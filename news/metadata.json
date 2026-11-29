@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798533834
+    "Date": 1798548602
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797669834
+    "Date": 1797684602
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,29 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795940034
+    "Date": 1795954802
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: オンブズマン, ジャパンカップ, ダノンデサイル, #Overwatch.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #YouTuberガチャ, #GOスト, #豊臣兄弟, カウコン.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795938234
+    "Date": 1795953002
   },
   {
-    "id": "news_nme_ce709d0487",
-    "Title": "🎸 The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow”",
-    "Description": "The singer co-wrote some of the band's biggest hits, including ‘Good Vibrations’, ‘California Girls’ and ‘Kokomo’ The post The Beach Boys co-founder Mike Love dies aged 85: “The deeper the joy, the deeper the sorrow” ...",
+    "id": "news_nme_2de056a611",
+    "Title": "🎸 Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
+    "Description": "Six public figures have each selected 10 objects to celebrate the opening of the museum’s new home in Smithfield The post Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Mu...",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/mike_love_rip.jpg"
+      "https://www.nme.com/wp-content/uploads/2026/11/Mathieu_Zazzo_Frederic_Ananda.jpg"
     ],
     "Important": false,
     "Author": "NME Music",
-    "Date": 1795941273
+    "Date": 1795952437
+  },
+  {
+    "id": "news_nme_393edebf46",
+    "Title": "🎸 Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right”",
+    "Description": "The bassist has revealed that he, Kirk Hammett and James Hetfield have already been developing ideas The post Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right” appeared firs...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/11/robert_trujillo_metallica.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1795948600
+  },
+  {
+    "id": "news_billboard_856a06611e",
+    "Title": "🏆 Jamie Miller’s ‘Babydoll’ is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
+    "Description": "The last Welsh act to achieve a six-week run came in 1971.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/01-jamie-miller-billboard-2026-bb12-cr-matthew-langlois-1800.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795948594
+  },
+  {
+    "id": "news_billboard_12aeb43219",
+    "Title": "🏆 Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
+    "Description": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/Take-That-Carsten-Windhorst-billboard-1800.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795948571
   },
   {
     "id": "news_rolling_89432c4884",
@@ -60,17 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1795933767
-  },
-  {
-    "id": "news_billboard_ae96dd4ac3",
-    "Title": "🏆 John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love",
-    "Description": "John Stamos, Carnie Wilson and more are remembering the Beach Boys co-founder, who died Saturday (Nov. 28) at 85.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/2219856746-e1795930826229.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795931097
   },
   {
     "id": "news_rolling_681b74b77c",
@@ -93,28 +115,6 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1795927703
-  },
-  {
-    "id": "news_billboard_18fbe07674",
-    "Title": "🏆 Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
-    "Description": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/kelly-osbourne-sid-wilson-2026-grammy-awards-billboard-1800.jpg?crop=0px%2C42px%2C1800px%2C1116px&#038;resize=237%2C147"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795926986
-  },
-  {
-    "id": "news_nme_ef0ed41b03",
-    "Title": "🎸 Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice",
-    "Description": "The singer has offered to meet with the university’s president alongside PETA scientists during his upcoming UK tour The post Morrissey writes to Queen Mary University to end “grotesque” sepsis experiments on mice app...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/morrissey_live_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1795866091
   },
   {
     "id": "news_pitchfork_907236ea12",
