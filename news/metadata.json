@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798548602
+    "Date": 1798562323
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797684602
+    "Date": 1797698323
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795954802
+    "Date": 1795968523
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #YouTuberガチャ, #GOスト, #豊臣兄弟, カウコン.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #YouTuberガチャ, #FoolInLoveEP16, PUPPY BITES HUH, Frimpong.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795953002
+    "Date": 1795966723
+  },
+  {
+    "id": "news_rolling_cd213058b3",
+    "Title": "⚡ Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
+    "Description": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2018/06/rs-177930-mikelove.jpg?w=1401&#038;h=788&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795969035
+  },
+  {
+    "id": "news_rolling_0cb4554835",
+    "Title": "⚡ Katseye Postpone Mexico City Show Due to Illness",
+    "Description": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2300407233.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795966913
+  },
+  {
+    "id": "news_pitchfork_3c36487ad9",
+    "Title": "🎼 Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
+    "Description": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b0c412cc1a439ba080a8e9b/16:9/w_1280,c_limit/GettyImages-2307297396.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1795966861
   },
   {
     "id": "news_nme_2de056a611",
@@ -84,28 +117,6 @@
     "Date": 1795948571
   },
   {
-    "id": "news_rolling_89432c4884",
-    "Title": "⚡ See Mike Love and Brian Wilson Close Out Their Last Concerts With Same Song",
-    "Description": "The last time they each took the stage, when they were unable to stand and could barely sing, both men ended the night with 1964's \"Fun, Fun, Fun\"",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/mike-love-flashback.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795933767
-  },
-  {
-    "id": "news_rolling_681b74b77c",
-    "Title": "⚡ John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
-    "Description": "\"It’s been a privilege to have loved someone enough to hurt this much,\" Longtime Beach Boys special guest writes",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2219885619.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795929846
-  },
-  {
     "id": "news_pitchfork_65fb7c67f5",
     "Title": "🎼 The Beach Boys’ Mike Love Dies at 85",
     "Description": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1795927703
-  },
-  {
-    "id": "news_pitchfork_907236ea12",
-    "Title": "🎼 Olivia Rodrigo Delivers Another Christmas Song",
-    "Description": "Listen to “Miss This Christmas”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b09b2b2114076789c0bb78f/16:9/w_1280,c_limit/Olivia%20Rodrigo%20-%20miss%20this%20christmas%20-%20AMO%20Art.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1795798044
   }
 ]
