@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798562323
+    "Date": 1798576953
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797698323
+    "Date": 1797712953
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795968523
+    "Date": 1795983153
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #YouTuberガチャ, #FoolInLoveEP16, PUPPY BITES HUH, Frimpong.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Arsenal, #ARSMCI, Gyokeres, Donnarumma.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795966723
+    "Date": 1795981353
+  },
+  {
+    "id": "news_billboard_7f73fa9ea0",
+    "Title": "🏆 ‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+    "Description": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795984537
+  },
+  {
+    "id": "news_billboard_64a9a5d5b1",
+    "Title": "🏆 Mastodon’s Brann Dailor Shares Health Update After Heart Surgery: ‘Get Your Ticker Checked’",
+    "Description": "The 51-year-old drummer said doctors recently found an aneurysm near his heart.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/1159032270-e1793739724707.jpg?crop=0px%2C0px%2C1800px%2C1116px&#038;resize=237%2C147"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795982230
+  },
+  {
+    "id": "news_rolling_44f32943d0",
+    "Title": "⚡ Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
+    "Description": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2224771631.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795974615
   },
   {
     "id": "news_rolling_cd213058b3",
@@ -49,17 +82,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1795969035
-  },
-  {
-    "id": "news_rolling_0cb4554835",
-    "Title": "⚡ Katseye Postpone Mexico City Show Due to Illness",
-    "Description": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2300407233.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795966913
   },
   {
     "id": "news_pitchfork_3c36487ad9",
@@ -95,33 +117,11 @@
     "Date": 1795948600
   },
   {
-    "id": "news_billboard_856a06611e",
-    "Title": "🏆 Jamie Miller’s ‘Babydoll’ is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
-    "Description": "The last Welsh act to achieve a six-week run came in 1971.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/01-jamie-miller-billboard-2026-bb12-cr-matthew-langlois-1800.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795948594
-  },
-  {
-    "id": "news_billboard_12aeb43219",
-    "Title": "🏆 Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
-    "Description": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/Take-That-Carsten-Windhorst-billboard-1800.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795948571
-  },
-  {
     "id": "news_pitchfork_65fb7c67f5",
     "Title": "🎼 The Beach Boys’ Mike Love Dies at 85",
     "Description": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0bb0fb68882ac63da1457c/16:9/w_1280,c_limit/GettyImages-73906715.jpg"
+      "https://media.pitchfork.com/photos/6b0c3ba4091a3966f46d4089/16:9/w_1280,c_limit/Mike%20Love-Credit%20%C2%A9Capitol%20Records%20Archives.jpg"
     ],
     "Important": false,
     "Author": "Pitchfork",
