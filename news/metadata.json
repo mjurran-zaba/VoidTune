@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798505182
+    "Date": 1798520291
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797641182
+    "Date": 1797656291
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795911382
+    "Date": 1795926491
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #SurvivorSeries, #precure, #たんプリ, ハンニンダー.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Auburn, #SurvivorSeries, Bama, レジューノワール.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795909582
+    "Date": 1795924691
+  },
+  {
+    "id": "news_pitchfork_65fb7c67f5",
+    "Title": "🎼 The Beach Boys’ Mike Love Dies at 85",
+    "Description": "A co-founder of the legendary group, Love’s relationship with his bandmates remained contentious for decades",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b0bafba091a3966f46d3fbb/16:9/w_1280,c_limit/GettyImages-73988773.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1795927703
+  },
+  {
+    "id": "news_billboard_18fbe07674",
+    "Title": "🏆 Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+    "Description": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/kelly-osbourne-sid-wilson-2026-grammy-awards-billboard-1800.jpg?crop=0px%2C42px%2C1800px%2C1116px&#038;resize=237%2C147"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795926986
+  },
+  {
+    "id": "news_rolling_79cfb1e6c7",
+    "Title": "⚡ Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+    "Description": "Musician helped define the group’s sublime vocal mix and co-wrote many of its most enduring songs",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2018/06/mike-love-pre-obit.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795926004
+  },
+  {
+    "id": "news_billboard_ca8ef55bb3",
+    "Title": "🏆 KATSEYE Postpones Mexico City Concert Due to Illness",
+    "Description": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/P108QS1Z-e1794496190589.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795920678
   },
   {
     "id": "news_rolling_eeb7d3f909",
@@ -49,39 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1795908974
-  },
-  {
-    "id": "news_billboard_1221583dce",
-    "Title": "🏆 Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
-    "Description": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/chaka-khan-soul-train-awards-2026-billboard-1800.jpg?crop=0px%2C21px%2C1800px%2C1116px&#038;resize=237%2C147"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795907692
-  },
-  {
-    "id": "news_billboard_32a1481c41",
-    "Title": "🏆 The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
-    "Description": "Here's how to score a rare $50 discount on the newest Switch console.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2025/04/nintendo-switch-walmart.jpg?w=942&amp;h=623&amp;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795906314
-  },
-  {
-    "id": "news_rolling_0dbd308275",
-    "Title": "⚡ Devo Bring ‘Whip It’ to Thanksgiving Day Parade",
-    "Description": "New-wave legends hop aboard the GEICO float to bring their 1980 classic to the postponed parade",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2307254005.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795887890
   },
   {
     "id": "news_nme_ef0ed41b03",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1795798044
-  },
-  {
-    "id": "news_pitchfork_a797d096fb",
-    "Title": "🎼 The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
-    "Description": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b09a81b08af8f45c0997288/16:9/w_1280,c_limit/killers-dave-keunig-stroke.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1795795112
   }
 ]
