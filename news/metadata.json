@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798649731
+    "Date": 1798663186
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797785731
+    "Date": 1797799186
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,51 +26,84 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796055931
+    "Date": 1796069386
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #누구보다_빠른_12월_최애_선점, #내트리를꾸며줘, エバーグリーン, #Diploma.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #BJKvGS, Star Wars, Ndidi, Lemina.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796054131
+    "Date": 1796067586
   },
   {
-    "id": "news_billboard_7f6f08eba6",
-    "Title": "🏆 KATSEYE, Sombr & ADÉLA Honored on Forbes’ 2027 ’30 Under 30′ List",
-    "Description": "Actors such as Inde Navarrette, Connor Storrie and Hudson Williams also earned recognition.",
+    "id": "news_billboard_aac15f202c",
+    "Title": "🏆 Hearts2Hearts Explain Why It’s Important For Them to Communicate With Their Fans In Japan & The U.S. | MAMA Awards 2026",
+    "Description": "Hearts2Hearts caught up with Billboard’s Tetris Kelly on the red carpet at the MAMA Awards 2026.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/06/P106QP5P-e1786388728883.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/H2H.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796056970
+    "Date": 1796071188
   },
   {
-    "id": "news_rolling_938f317224",
-    "Title": "⚡ Roger Waters Claims ‘The Israel Lobby’ Prevented Him From Playing 80 ‘Wall’ Shows at Sphere",
-    "Description": "In a new interview with The Times , Waters lashed out at David Gilmour and claimed that “Irving Azoff, the well-known Zionist manager of the Eagles” blocked his Sphere residency",
+    "id": "news_rolling_b7bdd57cb6",
+    "Title": "⚡ Mike Love Died From Cardiac Arrest, Rep Confirms",
+    "Description": "The Beach Boys' longtime lead singer, who played his last concert in October, was 85",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/Roger-Waters-Sphere.jpg?crop=0px%2C18px%2C1800px%2C1014px&#038;resize=1600%2C900"
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2154085532.jpg?w=1600&#038;h=900&#038;crop=1"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796055971
+    "Date": 1796070995
   },
   {
-    "id": "news_billboard_957384dc43",
-    "Title": "🏆 Ella Langley’s ‘Choosin’ Texas’ Is 2026’s Year-End Streaming Songs No. 1",
-    "Description": "Langley becomes just the fourth woman to top the Streaming Songs Artists chart.",
+    "id": "news_rolling_8f16290698",
+    "Title": "⚡ Paul McGuinness, U2’s Longtime Manager, Dead at 75",
+    "Description": "McGuinness guided U2 for more than 30 years, starting in 1978 and overseeing their journey to becoming one of the biggest bands in the world",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/04/ella-langley-2026-press-columbia-cr-caylee-robillard-billboard-1800.jpg?w=1024"
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-829703940.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796070678
+  },
+  {
+    "id": "news_billboard_2ef11934ec",
+    "Title": "🏆 Sexyy Red’s Management Settles Security Guard Pay Lawsuit for $86,000",
+    "Description": "Label/management firm Rebel Music hopes to get the money back eventually through separate legal proceedings. The rapper is not personally on the hook.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/mary-j-blige-chicago-1992-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796055864
+    "Date": 1796069652
+  },
+  {
+    "id": "news_pitchfork_8994e2f6ff",
+    "Title": "🎼 Molly Santana, Chuquimamani-Condori, and More: This Week’s Pitchfork Selects Playlist",
+    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b0dd58e10cf7717ebe90c44/16:9/w_1280,c_limit/P4K26-1130_Selects_2x1.png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796068818
+  },
+  {
+    "id": "news_pitchfork_850eab41f3",
+    "Title": "🎼 Chuquimamani-Condori Shares New Song “Sartayaña Salay”",
+    "Description": "A fresh offering from the Los Thuthanaka and DJ E mastermind",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b0dadae51c3bfb8d3057464/16:9/w_1280,c_limit/GettyImages-2284532777%20(1).jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796058650
   },
   {
     "id": "news_nme_b1dfaccd0f",
@@ -93,38 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796055147
-  },
-  {
-    "id": "news_rolling_b31b824d5a",
-    "Title": "⚡ The Relentless Business of Getting Jay-Z’s ‘Dead Presidents’ on the Radio",
-    "Description": "An excerpt from The Blueprint: Inside the Business of Roc-A-Fella Records looks at the birth of Jay-Z’s empire",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/Jay-Blueprint-Book.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796054087
-  },
-  {
-    "id": "news_pitchfork_19a9f97222",
-    "Title": "🎼 GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
-    "Description": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0cc35304fcc97448ec8c67/16:9/w_1280,c_limit/GettyImages-2307410586.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1795999089
-  },
-  {
-    "id": "news_pitchfork_3c36487ad9",
-    "Title": "🎼 Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
-    "Description": "A rescheduled Macy’s Thanksgiving Day Parade couldn’t stop the Marching Illini from feeling the Illinoise",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0c412cc1a439ba080a8e9b/16:9/w_1280,c_limit/GettyImages-2307297396.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1795966861
   }
 ]
