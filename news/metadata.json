@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798607258
+    "Date": 1798622597
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797743258
+    "Date": 1797758597
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796013458
+    "Date": 1796028797
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Raiders, Browns, Watson, Chivas.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #比例定数削減反対, #議員定数削減反対, #ยัวร์ทูบเบอร์Q13, YOURTUBER Q13.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796011658
+    "Date": 1796026997
+  },
+  {
+    "id": "news_nme_b81f0d0266",
+    "Title": "🎸 The Chemical Brothers to headline London’s All Points East 2027",
+    "Description": "The iconic dance duo will be joined by The Streets, The Avalanches, Kelly Lee Owens and many more The post The Chemical Brothers to headline London’s All Points East 2027 appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/11/CHEMICAL_BROTHERS_LIVE_2000.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796029204
+  },
+  {
+    "id": "news_rolling_06bab01587",
+    "Title": "⚡ Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
+    "Description": "The Heart singer was scheduled to perform two concerts in Australia over the next week",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2275250132-1.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796026535
+  },
+  {
+    "id": "news_rolling_faec794ec4",
+    "Title": "⚡ Kelly Osbourne Responds to Public Reaction to Her Weight Loss: ‘How F-cking Cruel’",
+    "Description": "\"Throughout all of this, the worst comments on social media were always from women\"",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2294222423-1.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796024818
+  },
+  {
+    "id": "news_billboard_a05f0d95a0",
+    "Title": "🏆 Jimmy Barnes Sets 2027 Australian ‘Behind the Songs’ Tour",
+    "Description": "The Australian rock veteran will play five acoustic theater dates telling the stories behind his Cold Chisel and solo songs.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/07/1720160334-e1783835441944.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796020631
   },
   {
     "id": "news_billboard_51cfbe0c7b",
@@ -51,17 +95,6 @@
     "Date": 1796003958
   },
   {
-    "id": "news_billboard_9712ac4e04",
-    "Title": "🏆 Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video",
-    "Description": "The actor reprised his cowboy role from the single’s video at London’s O2 Arena, the largest headline date of Ware’s career.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/04/jessie-ware-2026-cr-jack-grange-billboard-1800.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796002495
-  },
-  {
     "id": "news_pitchfork_19a9f97222",
     "Title": "🎼 GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
     "Description": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
@@ -71,28 +104,6 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1795999089
-  },
-  {
-    "id": "news_rolling_c915e834a9",
-    "Title": "⚡ ‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
-    "Description": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GTA-VI-biggest-soundtrack.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795988614
-  },
-  {
-    "id": "news_rolling_43b49b27e7",
-    "Title": "⚡ Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
-    "Description": "Victim listed in stable condition following the incident Saturday at Marvel Stadium",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-1737974636.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795985169
   },
   {
     "id": "news_pitchfork_3c36487ad9",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1795952437
-  },
-  {
-    "id": "news_nme_393edebf46",
-    "Title": "🎸 Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right”",
-    "Description": "The bassist has revealed that he, Kirk Hammett and James Hetfield have already been developing ideas The post Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right” appeared firs...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/robert_trujillo_metallica.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1795948600
   }
 ]
