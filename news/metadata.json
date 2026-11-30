@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798576953
+    "Date": 1798591958
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797712953
+    "Date": 1797727958
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795983153
+    "Date": 1795998158
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Arsenal, #ARSMCI, Gyokeres, Donnarumma.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: España, Corinthians, Pedro Sánchez, Mac Jones.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795981353
+    "Date": 1795996358
+  },
+  {
+    "id": "news_billboard_1f064d8afa",
+    "Title": "🏆 Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
+    "Description": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/2219856746-e1795930826229.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1795999738
+  },
+  {
+    "id": "news_pitchfork_19a9f97222",
+    "Title": "🎼 GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
+    "Description": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b0cc35304fcc97448ec8c67/16:9/w_1280,c_limit/GettyImages-2307410586.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1795999089
+  },
+  {
+    "id": "news_rolling_c915e834a9",
+    "Title": "⚡ ‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
+    "Description": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GTA-VI-biggest-soundtrack.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795988614
+  },
+  {
+    "id": "news_rolling_43b49b27e7",
+    "Title": "⚡ Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+    "Description": "Victim listed in stable condition following the incident Saturday at Marvel Stadium",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-1737974636.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1795985169
   },
   {
     "id": "news_billboard_7f73fa9ea0",
@@ -49,39 +93,6 @@
     "Important": false,
     "Author": "Billboard",
     "Date": 1795984537
-  },
-  {
-    "id": "news_billboard_64a9a5d5b1",
-    "Title": "🏆 Mastodon’s Brann Dailor Shares Health Update After Heart Surgery: ‘Get Your Ticker Checked’",
-    "Description": "The 51-year-old drummer said doctors recently found an aneurysm near his heart.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/1159032270-e1793739724707.jpg?crop=0px%2C0px%2C1800px%2C1116px&#038;resize=237%2C147"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795982230
-  },
-  {
-    "id": "news_rolling_44f32943d0",
-    "Title": "⚡ Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
-    "Description": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2224771631.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795974615
-  },
-  {
-    "id": "news_rolling_cd213058b3",
-    "Title": "⚡ Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
-    "Description": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2018/06/rs-177930-mikelove.jpg?w=1401&#038;h=788&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1795969035
   },
   {
     "id": "news_pitchfork_3c36487ad9",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1795948600
-  },
-  {
-    "id": "news_pitchfork_65fb7c67f5",
-    "Title": "🎼 The Beach Boys’ Mike Love Dies at 85",
-    "Description": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0c3ba4091a3966f46d4089/16:9/w_1280,c_limit/Mike%20Love-Credit%20%C2%A9Capitol%20Records%20Archives.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1795927703
   }
 ]
