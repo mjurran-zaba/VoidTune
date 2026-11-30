@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798591958
+    "Date": 1798607258
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797727958
+    "Date": 1797743258
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,29 +26,40 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1795998158
+    "Date": 1796013458
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: España, Corinthians, Pedro Sánchez, Mac Jones.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Raiders, Browns, Watson, Chivas.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1795996358
+    "Date": 1796011658
   },
   {
-    "id": "news_billboard_1f064d8afa",
-    "Title": "🏆 Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
-    "Description": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform.",
+    "id": "news_billboard_51cfbe0c7b",
+    "Title": "🏆 The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
+    "Description": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/2219856746-e1795930826229.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/03/1251838460-e1772864510948.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1795999738
+    "Date": 1796003958
+  },
+  {
+    "id": "news_billboard_9712ac4e04",
+    "Title": "🏆 Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video",
+    "Description": "The actor reprised his cowboy role from the single’s video at London’s O2 Arena, the largest headline date of Ware’s career.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/04/jessie-ware-2026-cr-jack-grange-billboard-1800.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796002495
   },
   {
     "id": "news_pitchfork_19a9f97222",
@@ -82,17 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1795985169
-  },
-  {
-    "id": "news_billboard_7f73fa9ea0",
-    "Title": "🏆 ‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
-    "Description": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1795984537
   },
   {
     "id": "news_pitchfork_3c36487ad9",
