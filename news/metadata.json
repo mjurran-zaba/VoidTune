@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798679830
+    "Date": 1798697009
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797815830
+    "Date": 1797833009
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796086030
+    "Date": 1796103209
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #gfvip, Happy New Month, #PLN50RBCUMA40RB, Federica.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #ドキドキ3ブリンガーくじ, ゼンゼロ生放送, #ดูมันดิการกุศล2026, ホームドア.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796084230
+    "Date": 1796101409
+  },
+  {
+    "id": "news_billboard_fae68ad59b",
+    "Title": "🏆 Olivia Dean Cleans Up on Apple Music’s 2026 Year-End Chart For Australia",
+    "Description": "It’s official: Olivia Dean crushed it in Australia this year. The British pop star takes top spot on Apple Music’s year-end chart for the land down under with “Man I Need,” and scoops three of the top 10. Dean’s smash...",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/05/Olivia-Dean-2026-press-cr-lola-mansell-billboard-1800.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796102421
+  },
+  {
+    "id": "news_billboard_1dded63561",
+    "Title": "🏆 Richard Drummie, Co-Founder of ‘80s British Pop Group Go West, Dies at 67",
+    "Description": "Go West won a Brit Award for best British newcomer and enjoyed a top 10 on the Billboard Hot 100 with \"King Of Wishful Thinking.\"",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/richard-drummie-screengrab-dont-look-down-1800.jpg?w=837"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796098885
+  },
+  {
+    "id": "news_rolling_6b0a0a27be",
+    "Title": "⚡ Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
+    "Description": "Bruce Springsteen manager paid tribute to McGuinness, who died at age 75 on Monday",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/Paul-McGuinness.png?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796095285
   },
   {
     "id": "news_nme_4e03d2b56c",
@@ -51,17 +84,6 @@
     "Date": 1796087471
   },
   {
-    "id": "news_billboard_3b298ba570",
-    "Title": "🏆 ‘Avengers: Doomsday’ Appears to Have an MF DOOM Easter Egg",
-    "Description": "Some fans believe Marvel is paying tribute to the late rapper's son, who died at just 14 years old in 2017.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2021/01/MF-Doom-2011-london-billboard-1548-1610466848.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796086284
-  },
-  {
     "id": "news_rolling_04dc53cbed",
     "Title": "⚡ Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
     "Description": "The band scored a major court victory when a judge ruled its members were no longer bound by their personal-services contract, but label Rancho Humilde vowed to appeal",
@@ -71,28 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796085701
-  },
-  {
-    "id": "news_billboard_13833f8287",
-    "Title": "🏆 U.K. Government Is Fast-Tracking Ticket Tout Ban to ‘Put Fans First’",
-    "Description": "Ed Sheeran, Dua Lipa and Sam Fender have all backed the law.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/P108F1O2-e1793697084142.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796083200
-  },
-  {
-    "id": "news_rolling_991b796e39",
-    "Title": "⚡ Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
-    "Description": "\"Our love of the music was always more important than anything else,\" Jardine wrote, subtly acknowledging their acrimonious history",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/al-jardine-mike-love-letter.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796074265
   },
   {
     "id": "news_nme_9b6f4f8369",
