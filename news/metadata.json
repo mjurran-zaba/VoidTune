@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798725316
+    "Date": 1798739235
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797861316
+    "Date": 1797875235
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,105 +26,105 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796131516
+    "Date": 1796145435
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #ゼンゼロアプデ直前生放送, #恋とき, #DMDCHARITYDAY26, #DelimitationBillDebate.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #DMDCHARITYDAY26, #NariShaktiKoAdhikar, #DhanyawadModiJi, #DelimitationBillDebate.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796129716
+    "Date": 1796143635
   },
   {
-    "id": "news_billboard_b8608caceb",
-    "Title": "🏆 Timothée Chalamet Confirms He Couldn’t Handle the ‘Secondhand Smoke’ in Snoop Dogg’s Dressing Room: ‘Snoop Got Me’",
-    "Description": "The actor looked super relaxed on Monday's (Nov. 30) Jimmy Kimmel Live! after visiting Snoop's sticky-icky green room.",
+    "id": "news_billboard_cf2221f1ca",
+    "Title": "🏆 Julión Álvarez Lawsuit Says UMG Is Trapping Him in His Record Deal by Citing Mexican Cartel Sanctions",
+    "Description": "The superstar Música Mexicana singer claims his longtime label is using \"outrageous\" tricks to keep him locked into an expired deal.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/01-jamie-miller-billboard-2026-bb12-cr-matthew-langlois-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/2297454186-e1796062409534.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796132539
+    "Date": 1796147198
   },
   {
-    "id": "news_nme_3c531ceff6",
-    "Title": "🎸 ‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
-    "Description": "The blockbuster record features original music from Dua Lipa, Lana Del Rey, Justice and Travis Scott The post ‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart appeared first on ...",
+    "id": "news_billboard_7703da9799",
+    "Title": "🏆 Billy Strings, Dave Matthews Band To Headline 2027 Railbird Music Festival",
+    "Description": "The 2027 Railbird Music Festival is set for June 12-13.",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/09/Grand-Theft-Auto-6-The-Album.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796129568
-  },
-  {
-    "id": "news_billboard_515fd83d81",
-    "Title": "🏆 Al Jardine Pays Tribute to Late Beach Boys Bandmate Mike Love: ‘So Long, Dear Brother’",
-    "Description": "The last surviving original band member said goodbye to the singer who died on Saturday (Nov. 28) at age 85.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/Paul-McGuiness-Billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/04/P101K3SU-e1776702568871.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796128928
+    "Date": 1796146484
   },
   {
-    "id": "news_nme_c9c62e3842",
-    "Title": "🎸 PJ Harvey pays tribute to former manager Paul McGuinness: “I’m so grateful to have had him as my guide”",
-    "Description": "U2 said that they “owe him so much”, and Bruce Springsteen’s manager Jon Landau said he “personified the values and beliefs of his artist better than any other manager” The post PJ Harvey pays tribute to former manage...",
+    "id": "news_pitchfork_686ddb1c7a",
+    "Title": "🎼 Power Trip Launch 2027 North American Tour",
+    "Description": "They’ll traverse the continent with Nails, 200 Stab Wounds, Converge, and more this spring",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/pj-harvey-paul-mcguinness@2000x1270.jpg"
+      "https://media.pitchfork.com/photos/6b0eeb626bf32781faaf841f/16:9/w_1280,c_limit/POWER%20TRIP_MAIN%20PROMO_Samantha%20Tellez.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796144523
+  },
+  {
+    "id": "news_nme_c021fcef1e",
+    "Title": "🎸 Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin",
+    "Description": "Jack Antonoff's band previously shared their cover of the track from New York’s Electric Lady Studios The post Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin appeared first o...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/2026_thewaterboys_bleachers_getty_2000x1270.jpg"
     ],
     "Important": false,
     "Author": "NME Music",
-    "Date": 1796128191
+    "Date": 1796144458
   },
   {
-    "id": "news_rolling_efac140010",
-    "Title": "⚡ Watch Busta Rhymes Showcase ‘This Woman,’ What We Got in Common’ on ‘Fallon’",
-    "Description": "The rapper tapped Common and Jon Batiste for the lively performance",
+    "id": "news_pitchfork_0635a17561",
+    "Title": "🎼 Kim Gordon’s Tiny Desk Ends With a Five-Minute Noise Jam",
+    "Description": "Plus: thumb piano",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2307158496-1.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796111399
-  },
-  {
-    "id": "news_rolling_6b0a0a27be",
-    "Title": "⚡ Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
-    "Description": "Bruce Springsteen manager paid tribute to McGuinness, who died at age 75 on Monday",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/Paul-McGuinness.png?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796095285
-  },
-  {
-    "id": "news_pitchfork_8994e2f6ff",
-    "Title": "🎼 Molly Santana, Chuquimamani-Condori, and More: This Week’s Pitchfork Selects Playlist",
-    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0dd58e10cf7717ebe90c44/16:9/w_1280,c_limit/P4K26-1130_Selects_2x1.png"
+      "https://media.pitchfork.com/photos/6b0ef4f22c085a6d1d22901e/16:9/w_1280,c_limit/kim-gordon-tiny-desk.JPG"
     ],
     "Important": false,
     "Author": "Pitchfork",
-    "Date": 1796068818
+    "Date": 1796142795
   },
   {
-    "id": "news_pitchfork_850eab41f3",
-    "Title": "🎼 Chuquimamani-Condori Shares New Song “Sartayaña Salay”",
-    "Description": "A fresh offering from the Los Thuthanaka and DJ E mastermind",
+    "id": "news_nme_ff074f699e",
+    "Title": "🎸 Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely man, gone too soon”",
+    "Description": "Rick Astley, Duran Duran, Nik Kershaw, Bros and Beverley Knight are among those who paid tribute to the late pop star The post Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely ma...",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0dadae51c3bfb8d3057464/16:9/w_1280,c_limit/GettyImages-2284532777%20(1).jpg"
+      "https://www.nme.com/wp-content/uploads/2026/12/2026_richarddrummie_getty_2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796058650
+    "Author": "NME Music",
+    "Date": 1796139824
+  },
+  {
+    "id": "news_rolling_bf46b529bb",
+    "Title": "⚡ Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
+    "Description": "Grohl drummed on “Movement,” while Byrne sang “Home” and the Talking Heads classic “Once In a Lifetime”",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2292999484.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796138790
+  },
+  {
+    "id": "news_rolling_02927c43f0",
+    "Title": "⚡ Snail Mail Announces 2027 North American Tour",
+    "Description": "Michelle Branch will join four stops on the cross-country trek",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/snail-mail-tour.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796137200
   }
 ]
