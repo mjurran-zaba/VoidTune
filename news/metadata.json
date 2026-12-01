@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798713093
+    "Date": 1798725316
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797849093
+    "Date": 1797861316
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,62 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796119293
+    "Date": 1796131516
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #ดูมันดิการกุศล2026, Happy New Month, #ドキドキ3ブリンガーくじ, ゼンゼロ生放送.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #ゼンゼロアプデ直前生放送, #恋とき, #DMDCHARITYDAY26, #DelimitationBillDebate.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796117493
+    "Date": 1796129716
   },
   {
-    "id": "news_nme_43343ed053",
-    "Title": "🎸 Watch LCD Soundsystem bring out Dave Grohl, David Byrne, Norah Jones and more for 100th NYC residency show",
-    "Description": "Oscar Isaac also came out as a special guest and helped the band perform a Talking Heads cover The post Watch LCD Soundsystem bring out Dave Grohl, David Byrne, Norah Jones and more for 100th NYC residency show appear...",
+    "id": "news_billboard_b8608caceb",
+    "Title": "🏆 Timothée Chalamet Confirms He Couldn’t Handle the ‘Secondhand Smoke’ in Snoop Dogg’s Dressing Room: ‘Snoop Got Me’",
+    "Description": "The actor looked super relaxed on Monday's (Nov. 30) Jimmy Kimmel Live! after visiting Snoop's sticky-icky green room.",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/lcd-soundsystem@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796119319
-  },
-  {
-    "id": "news_billboard_031e5bd327",
-    "Title": "🏆 Snoopy Dogg Says He Smoked His First Joint at Age 7 or 8",
-    "Description": "The veteran rapper visited \"Jimmy Kimmel Live\" for an update on his forthcoming biopic and his Christmas special.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/snoop-xmas-nbc-2026-NUP-211520-00608-1800.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/11/01-jamie-miller-billboard-2026-bb12-cr-matthew-langlois-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796118512
+    "Date": 1796132539
   },
   {
-    "id": "news_nme_1b21570bad",
-    "Title": "🎸 The Strokes announced for London’s BST Hyde Park and Leeds’ Roundhay Festival 2027",
-    "Description": "The indie icons will be joined by Beabadoobee and Interpol at both shows The post The Strokes announced for London’s BST Hyde Park and Leeds’ Roundhay Festival 2027 appeared first on NME .",
+    "id": "news_nme_3c531ceff6",
+    "Title": "🎸 ‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
+    "Description": "The blockbuster record features original music from Dua Lipa, Lana Del Rey, Justice and Travis Scott The post ‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart appeared first on ...",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/the_Strokes_live_2000.jpg"
+      "https://www.nme.com/wp-content/uploads/2026/09/Grand-Theft-Auto-6-The-Album.jpg"
     ],
     "Important": false,
     "Author": "NME Music",
-    "Date": 1796115616
+    "Date": 1796129568
   },
   {
-    "id": "news_billboard_3c36f5de5e",
-    "Title": "🏆 The Strokes Announce Pair of Massive U.K. Headline Shows for Summer 2027",
-    "Description": "The group will be supported by Beabadoobee and Interpol at both shows.",
+    "id": "news_billboard_515fd83d81",
+    "Title": "🏆 Al Jardine Pays Tribute to Late Beach Boys Bandmate Mike Love: ‘So Long, Dear Brother’",
+    "Description": "The last surviving original band member said goodbye to the singer who died on Saturday (Nov. 28) at age 85.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/the-strokes-asbury-2026-billboard-1800.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/11/Paul-McGuiness-Billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796115600
+    "Date": 1796128928
+  },
+  {
+    "id": "news_nme_c9c62e3842",
+    "Title": "🎸 PJ Harvey pays tribute to former manager Paul McGuinness: “I’m so grateful to have had him as my guide”",
+    "Description": "U2 said that they “owe him so much”, and Bruce Springsteen’s manager Jon Landau said he “personified the values and beliefs of his artist better than any other manager” The post PJ Harvey pays tribute to former manage...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/pj-harvey-paul-mcguinness@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796128191
   },
   {
     "id": "news_rolling_efac140010",
