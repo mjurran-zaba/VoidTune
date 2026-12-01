@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798739235
+    "Date": 1798753907
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797875235
+    "Date": 1797889907
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796145435
+    "Date": 1796160107
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #DMDCHARITYDAY26, #NariShaktiKoAdhikar, #DhanyawadModiJi, #DelimitationBillDebate.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Michael Caine, Schumer, Alfred, Christmas.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796143635
+    "Date": 1796158307
   },
   {
-    "id": "news_billboard_cf2221f1ca",
-    "Title": "🏆 Julión Álvarez Lawsuit Says UMG Is Trapping Him in His Record Deal by Citing Mexican Cartel Sanctions",
-    "Description": "The superstar Música Mexicana singer claims his longtime label is using \"outrageous\" tricks to keep him locked into an expired deal.",
+    "id": "news_rolling_6a8aca931d",
+    "Title": "⚡ Immigration Judge Claims She Was Fired for Taking a Photo With Joan Baez in New Lawsuit",
+    "Description": "The folk legend and activist appeared in Victoria Levin's Arizona courtroom in October for a bond hearing for a man who'd been held in ICE detention for two years",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/2297454186-e1796062409534.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2041954278.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796160740
+  },
+  {
+    "id": "news_billboard_a26006ba3a",
+    "Title": "🏆 WINWIN Covers Billboard China ‘SPOTLIGHT’ with Debut Solo Mini Album",
+    "Description": "RE-fresh officially launched his solo music chapter.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/WIN-WIN-billboard-china.jpg?w=230"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796147198
+    "Date": 1796160578
   },
   {
-    "id": "news_billboard_7703da9799",
-    "Title": "🏆 Billy Strings, Dave Matthews Band To Headline 2027 Railbird Music Festival",
-    "Description": "The 2027 Railbird Music Festival is set for June 12-13.",
+    "id": "news_billboard_22e7244519",
+    "Title": "🏆 How Big a Deal Is ‘Grand Theft Auto VI: The Album’ Becoming the First Video Game Soundtrack to Top the Billboard 200?",
+    "Description": "This week's Five Burning Questions looks at the sprawling musical accompaniment to the record-breaking video game, now a historic success in its own right.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/04/P101K3SU-e1776702568871.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/11/cover-gta-vi-grand-theft-auto-billboard-rockstar-games-1-jason-lucia-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796146484
+    "Date": 1796158324
+  },
+  {
+    "id": "news_rolling_cb5fc7326f",
+    "Title": "⚡ Lil Durk’s Release on Bond ‘Conditionally Granted,’ But Judge Wants ‘Draconian’ House Arrest",
+    "Description": "The federal judge issued his ruling Tuesday, saying any release still depends on his lawyers confirming his family “would indeed be destitute” if he fled",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/Lil-Dirk-Bond-Hearing.jpg?crop=0px%2C9px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796150319
   },
   {
     "id": "news_pitchfork_686ddb1c7a",
@@ -104,27 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796139824
-  },
-  {
-    "id": "news_rolling_bf46b529bb",
-    "Title": "⚡ Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
-    "Description": "Grohl drummed on “Movement,” while Byrne sang “Home” and the Talking Heads classic “Once In a Lifetime”",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2292999484.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796138790
-  },
-  {
-    "id": "news_rolling_02927c43f0",
-    "Title": "⚡ Snail Mail Announces 2027 North American Tour",
-    "Description": "Michelle Branch will join four stops on the cross-country trek",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/snail-mail-tour.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796137200
   }
 ]
