@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798663186
+    "Date": 1798679830
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797799186
+    "Date": 1797815830
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,62 +26,84 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796069386
+    "Date": 1796086030
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #BJKvGS, Star Wars, Ndidi, Lemina.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #gfvip, Happy New Month, #PLN50RBCUMA40RB, Federica.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796067586
+    "Date": 1796084230
   },
   {
-    "id": "news_billboard_aac15f202c",
-    "Title": "🏆 Hearts2Hearts Explain Why It’s Important For Them to Communicate With Their Fans In Japan & The U.S. | MAMA Awards 2026",
-    "Description": "Hearts2Hearts caught up with Billboard’s Tetris Kelly on the red carpet at the MAMA Awards 2026.",
+    "id": "news_nme_4e03d2b56c",
+    "Title": "🎸 Music industry celebrates as UK government accelerates ban on ticket touts: “A real win for music fans everywhere”",
+    "Description": "\"Right now touts hoover up tickets in seconds and sell them back to fans at eye-watering prices, and it's ordinary people who lose out,\" said Prime Minister Andy Burnham. \"That's not right, so we're changing it\" The p...",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/H2H.jpg?w=1024"
+      "https://www.nme.com/wp-content/uploads/2026/10/NMEAR_NME-READING-2026-FONTAINES-DC-LIVE-31-CREDIT-ANDY-FORD@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796087471
+  },
+  {
+    "id": "news_billboard_3b298ba570",
+    "Title": "🏆 ‘Avengers: Doomsday’ Appears to Have an MF DOOM Easter Egg",
+    "Description": "Some fans believe Marvel is paying tribute to the late rapper's son, who died at just 14 years old in 2017.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2021/01/MF-Doom-2011-london-billboard-1548-1610466848.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796071188
+    "Date": 1796086284
   },
   {
-    "id": "news_rolling_b7bdd57cb6",
-    "Title": "⚡ Mike Love Died From Cardiac Arrest, Rep Confirms",
-    "Description": "The Beach Boys' longtime lead singer, who played his last concert in October, was 85",
+    "id": "news_rolling_04dc53cbed",
+    "Title": "⚡ Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
+    "Description": "The band scored a major court victory when a judge ruled its members were no longer bound by their personal-services contract, but label Rancho Humilde vowed to appeal",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-2154085532.jpg?w=1600&#038;h=900&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/fuerza-regida-rancho-humilde.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796070995
+    "Date": 1796085701
   },
   {
-    "id": "news_rolling_8f16290698",
-    "Title": "⚡ Paul McGuinness, U2’s Longtime Manager, Dead at 75",
-    "Description": "McGuinness guided U2 for more than 30 years, starting in 1978 and overseeing their journey to becoming one of the biggest bands in the world",
+    "id": "news_billboard_13833f8287",
+    "Title": "🏆 U.K. Government Is Fast-Tracking Ticket Tout Ban to ‘Put Fans First’",
+    "Description": "Ed Sheeran, Dua Lipa and Sam Fender have all backed the law.",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/GettyImages-829703940.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796070678
-  },
-  {
-    "id": "news_billboard_2ef11934ec",
-    "Title": "🏆 Sexyy Red’s Management Settles Security Guard Pay Lawsuit for $86,000",
-    "Description": "Label/management firm Rebel Music hopes to get the money back eventually through separate legal proceedings. The rapper is not personally on the hook.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/mary-j-blige-chicago-1992-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/P108F1O2-e1793697084142.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796069652
+    "Date": 1796083200
+  },
+  {
+    "id": "news_rolling_991b796e39",
+    "Title": "⚡ Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
+    "Description": "\"Our love of the music was always more important than anything else,\" Jardine wrote, subtly acknowledging their acrimonious history",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/11/al-jardine-mike-love-letter.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796074265
+  },
+  {
+    "id": "news_nme_9b6f4f8369",
+    "Title": "🎸 U2 pay tribute after death of former manager Paul McGuinness: “We owe him so much”",
+    "Description": "\"It’s not even about our success. It’s not something you can add or subtract. It’s an incalculable loss\" The post U2 pay tribute after death of former manager Paul McGuinness: “We owe him so much” appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/11/U2_PAUL_MCGUINNESS_1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796072478
   },
   {
     "id": "news_pitchfork_8994e2f6ff",
@@ -104,27 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796058650
-  },
-  {
-    "id": "news_nme_b1dfaccd0f",
-    "Title": "🎸 Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London",
-    "Description": "See photos, footage and more from the epic show – which also included a sing-along of 'Happy Birthday' to Grian Chatten's mum The post Fontaines D.C. cap off 2026 ‘Dopamine Chamber’ arena tour at The O2 in London appe...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/FONTAINES_O2_1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796055290
-  },
-  {
-    "id": "news_nme_d0af4e5b3c",
-    "Title": "🎸 The Pogues’ icon Shane MacGowan remembered on third anniversary of death: “A magnificent human being, with a heart that reached out to the lost”",
-    "Description": "“Words can sound so hollow, Shane’s words never did and never will” The post The Pogues’ icon Shane MacGowan remembered on third anniversary of death: “A magnificent human being, with a heart that reached out to the l...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/shane-macgowan@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796055147
   }
 ]
