@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798753907
+    "Date": 1798767684
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797889907
+    "Date": 1797903684
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,62 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796160107
+    "Date": 1796173884
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Michael Caine, Schumer, Alfred, Christmas.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Warren Buffett, #CorridaDasBlogueiras8, 投資の神様, Aysha.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796158307
+    "Date": 1796172084
   },
   {
-    "id": "news_rolling_6a8aca931d",
-    "Title": "⚡ Immigration Judge Claims She Was Fired for Taking a Photo With Joan Baez in New Lawsuit",
-    "Description": "The folk legend and activist appeared in Victoria Levin's Arizona courtroom in October for a bond hearing for a man who'd been held in ICE detention for two years",
+    "id": "news_billboard_cdaaaeaa88",
+    "Title": "🏆 Alicia Keys to Kick Off 2027 Super Bowl With Pre-Game Performance: ‘There’s No Stage in the World Like the Super Bowl’",
+    "Description": "The Grammy winner will join forces with her husband, Swizz Beatz, for their Lovers Rose album, which arrives on Feb. 5 ahead of the big game.",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2041954278.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796160740
-  },
-  {
-    "id": "news_billboard_a26006ba3a",
-    "Title": "🏆 WINWIN Covers Billboard China ‘SPOTLIGHT’ with Debut Solo Mini Album",
-    "Description": "RE-fresh officially launched his solo music chapter.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/WIN-WIN-billboard-china.jpg?w=230"
+      "https://www.billboard.com/wp-content/uploads/2026/07/jay-z-yankee-stadium-the-blueprint-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796160578
+    "Date": 1796173531
   },
   {
-    "id": "news_billboard_22e7244519",
-    "Title": "🏆 How Big a Deal Is ‘Grand Theft Auto VI: The Album’ Becoming the First Video Game Soundtrack to Top the Billboard 200?",
-    "Description": "This week's Five Burning Questions looks at the sprawling musical accompaniment to the record-breaking video game, now a historic success in its own right.",
+    "id": "news_billboard_8ba9adc4b0",
+    "Title": "🏆 Latin Christmas Songs & Albums for Your 2026 Playlist: Chino Pacas, Ryan Castro, Leslie Grace & More",
+    "Description": "From sweet collabs to Christmas albums, listen to the festive recommendations below.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/cover-gta-vi-grand-theft-auto-billboard-rockstar-games-1-jason-lucia-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/olivia-rodrigo-take-me-home-4-christmas-behind-the-scenes-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796158324
+    "Date": 1796173200
   },
   {
-    "id": "news_rolling_cb5fc7326f",
-    "Title": "⚡ Lil Durk’s Release on Bond ‘Conditionally Granted,’ But Judge Wants ‘Draconian’ House Arrest",
-    "Description": "The federal judge issued his ruling Tuesday, saying any release still depends on his lawyers confirming his family “would indeed be destitute” if he fled",
+    "id": "news_rolling_17e876a4f3",
+    "Title": "⚡ All the Albums Coming Out in December",
+    "Description": "Check out our roundup for this month’s biggest new releases to watch for, including Slayyyter, Panda Bear, and Don Toliver",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/11/Lil-Dirk-Bond-Hearing.jpg?crop=0px%2C9px%2C1800px%2C1014px&#038;resize=1600%2C900"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/slayyyter-december-release-date.jpg?w=1600&#038;h=900&#038;crop=1"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796150319
+    "Date": 1796172750
+  },
+  {
+    "id": "news_rolling_589b76508f",
+    "Title": "⚡ Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
+    "Description": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Richard-Drummie-obit.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796167597
   },
   {
     "id": "news_pitchfork_686ddb1c7a",
