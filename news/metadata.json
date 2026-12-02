@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798825590
+    "Date": 1798840300
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797961590
+    "Date": 1797976300
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,51 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796231790
+    "Date": 1796246500
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Spotify, #FNS歌謡祭, #京本大我誕生祭2026, #スノ今年はふざけません.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Spotify, Dorgu, Cunha, Arda Güler.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796229990
+    "Date": 1796244700
   },
   {
-    "id": "news_billboard_9cf3acd423",
-    "Title": "🏆 Taylor Swift Talks to Julia Roberts About Her Wedding, Ignoring Social Media & Taking the Reins: ‘I’ll Live or Die By Being in Control’",
-    "Description": "Swift also shared the crucial lessons she's learned from Bruce Springsteen and Stevie Nicks and revealed her all-time favorite song she's released in the expansive chat.",
+    "id": "news_billboard_db505bcb5c",
+    "Title": "🏆 BOYNEXTDOOR Plays What Would you Queue? | Billboard",
+    "Description": "Ahead of their Billboard One Night Only show at New York’s Music Hall of Williamsburg on November 8, BOYNEXTDOOR joins Billboard for a round of What Would You Queue?, sharing their go-to songs for different moods, mom...",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/bon-jovi-edinburgh-1800-cr-david-bergman.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/12/wwyq_-boynextdoor_thumb.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796232182
+    "Date": 1796247236
   },
   {
-    "id": "news_billboard_0cd86970c1",
-    "Title": "🏆 Foo Fighters Plot 2027 North American Tour With Garbage, Public Enemy, Cage The Elephant & More",
-    "Description": "It'll be fans' last chance to see the band stateside for a while.",
+    "id": "news_billboard_87ab7b9d04",
+    "Title": "🏆 ‘By God,’ The New HARDY Single Demonstrates Singer-Songwriter’s Elasticity: ‘I Have Always Been Extremely Inspired by Gospel Music’",
+    "Description": "Billboard looks at the writing and recording behind HARDY's \"By God.\"",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/09/2293589794-e1790766920123.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/12/HARDY_CR-Tanner-Gallagher-billboard.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796232029
+    "Date": 1796246466
   },
   {
-    "id": "news_pitchfork_86d9056142",
-    "Title": "🎼 Slayyyter Announces the Wor$t Man in the World Tour",
-    "Description": "She’ll be taking her new album on the road across North America, South America, and Europe in 2027",
+    "id": "news_rolling_96ebb073aa",
+    "Title": "⚡ George Clinton Remembers ‘The Heartbeat of the Groove’ Maceo Parker",
+    "Description": "In a tribute to the late saxophonist, Clinton called Parker \"one of the sharpest, coolest musicians to ever pick up a saxophone\"",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b104a4713e5b38f1608942a/16:9/w_1280,c_limit/Slayyyter.jpeg"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/George-Clinton-remembers-Maceo-Parker.jpg?crop=0px%2C26px%2C1800px%2C1015px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796243644
+  },
+  {
+    "id": "news_pitchfork_ac9bbe9713",
+    "Title": "🎼 Mandy, Indiana Line Up Brief U.S. Tour",
+    "Description": "Dates in Brooklyn, Los Angeles, Chicago, and Seattle are set for March 2027",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b101bd015b6a90594eff84d/16:9/w_1280,c_limit/Mandy-Indiana-2027-tour.jpeg"
     ],
     "Important": false,
     "Author": "Pitchfork",
-    "Date": 1796231622
+    "Date": 1796234903
+  },
+  {
+    "id": "news_pitchfork_53635ab3c4",
+    "Title": "🎼 Naomi Scott Announces F.I.G - Live From the Bowery Ballroom",
+    "Description": "The live album features a cover of Anita Baker’s “Sweet Love”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b10450e15b6a90594effc1c/16:9/w_1280,c_limit/unnamed%20(1).png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796233938
   },
   {
     "id": "news_nme_0594a2e163",
@@ -95,17 +117,6 @@
     "Date": 1796231140
   },
   {
-    "id": "news_rolling_1b4965afbd",
-    "Title": "⚡ Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
-    "Description": "“DtMF,” the title track from his acclaimed album Debí Tirar Más Fotos , is named one of the Global Top Songs, while the album itself is the Number One Global Top Album of 2026",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Bad-bunny-spotify.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796229769
-  },
-  {
     "id": "news_nme_c7d31e2548",
     "Title": "🎸 The O2 apologises after fans complain of long queues and missing start of Phoebe Bridgers’ phone-free show",
     "Description": "The venue said it was “working to ensure a smoother entry experience” for night two, after some called last night’s admission process a “disgrace” The post The O2 apologises after fans complain of long queues and miss...",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796227730
-  },
-  {
-    "id": "news_pitchfork_3a3cfa2040",
-    "Title": "🎼 Pitchfork to Host Tinashe for Zine Launch Event",
-    "Description": "The Popstar pop star will join Kiana Mickles at New York’s Rough Trade Below for a conversation about Pitchfork’s Artist of the Year cover story",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b10329d13e5b38f1608919d/16:9/w_1280,c_limit/P4k0326_Tinashe_pages%2002-03g.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796227299
   }
 ]
