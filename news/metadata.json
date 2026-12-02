@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798799028
+    "Date": 1798811632
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797935028
+    "Date": 1797947632
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796205228
+    "Date": 1796217832
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #FNS歌謡祭, ヘイラッシャ, Warren Buffett, ODTÜ.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #FNS歌謡祭, #スノ今年はふざけません, #SpotifyWrapped, #SnowMan.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796203428
+    "Date": 1796216032
   },
   {
-    "id": "news_nme_7eba3e0c63",
-    "Title": "🎸 U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”",
-    "Description": "Dylan also has songwriting credits on U2’s ‘Rattle And Hum’ album, and Bono also joined him on stage in Ireland in 1984 to sing ‘Blowin’ In The Wind’ The post U2 have an unfinished song with Bob Dylan from the 1980s “...",
+    "id": "news_billboard_642b37984e",
+    "Title": "🏆 2026 Spotify Wrapped: KATSEYE Make History as Spotify’s First Global Breakthrough Artist, Bad Bunny Repeats as Global Top Artist",
+    "Description": "This year's Wrapped also give Global Top Songs crown to Djo, Global Top Album to Benito's DeBÍ TiRAR MáS FOToS and Ella Langley's \"Choosin' Texas\" as Top U.S. Song.",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/bob-dylan@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796204209
-  },
-  {
-    "id": "news_billboard_970b8a1149",
-    "Title": "🏆 Ann Wilson Shares Update After Leg Surgery",
-    "Description": "“My surgery went well and my body is strong and healing already!”",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/ann-wilson-2026.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/10/P108QSNG-e1792420817723.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796201113
+    "Date": 1796219495
+  },
+  {
+    "id": "news_nme_8526e0185a",
+    "Title": "🎸 Outbreak announce Manchester all-dayer celebrating 20 years of Enter Shikari",
+    "Description": "“As our big UK festival before we go dormant at the end of 2027, we want to make sure it’s memorable,\" they said of the date with Gurriers, Boston Manor, UnPeople and more The post Outbreak announce Manchester all-day...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/enter-shikari@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796219063
+  },
+  {
+    "id": "news_nme_3517d59a17",
+    "Title": "🎸 Spotify Wrapped 2026 launches – here’s how to see your top songs, artists, albums and more",
+    "Description": "New features include an insight into the first song you played this year, which other user globally has the most similar music taste to you and more The post Spotify Wrapped 2026 launches – here’s how to see your top ...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Spotify-Wrapped-2026-logo@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796216429
+  },
+  {
+    "id": "news_billboard_713c77c26b",
+    "Title": "🏆 Ne-Yo, Akon & Ashanti to Headline New AllOut R&B Festival in Milton Keynes",
+    "Description": "\"We have wanted to create a U.K. festival on this scale for R&B fans for a long time,\" organizers have said.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/P1055GT3-e1796206177429.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796215894
   },
   {
     "id": "news_rolling_da1068c4fa",
@@ -71,17 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796198419
-  },
-  {
-    "id": "news_billboard_42b2f6d524",
-    "Title": "🏆 Bon Jovi Expands 2027 Stadium Tour of Australia",
-    "Description": "The Rock Hall-inducted band will now play three east coast dates in Australia, following \"strong demand.\"",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/bon-jovi-edinburgh-1800-cr-david-bergman.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796191412
   },
   {
     "id": "news_rolling_e7b465c652",
@@ -104,17 +115,6 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796144523
-  },
-  {
-    "id": "news_nme_c021fcef1e",
-    "Title": "🎸 Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin",
-    "Description": "Jack Antonoff's band previously shared their cover of the track from New York’s Electric Lady Studios The post Watch The Waterboys’ Mike Scott join Bleachers to cover ‘The Whole Of The Moon’ in Dublin appeared first o...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/2026_thewaterboys_bleachers_getty_2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796144458
   },
   {
     "id": "news_pitchfork_0635a17561",
