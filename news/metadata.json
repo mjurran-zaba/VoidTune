@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798767684
+    "Date": 1798783205
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797903684
+    "Date": 1797919205
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796173884
+    "Date": 1796189405
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Warren Buffett, #CorridaDasBlogueiras8, 投資の神様, Aysha.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Warren Buffett, #推しメンの魅力紹介, #祝乃木フェス9周年キャンペーン, #CorridaDasBlogueiras8.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796172084
+    "Date": 1796187605
   },
   {
-    "id": "news_billboard_cdaaaeaa88",
-    "Title": "🏆 Alicia Keys to Kick Off 2027 Super Bowl With Pre-Game Performance: ‘There’s No Stage in the World Like the Super Bowl’",
-    "Description": "The Grammy winner will join forces with her husband, Swizz Beatz, for their Lovers Rose album, which arrives on Feb. 5 ahead of the big game.",
+    "id": "news_billboard_c53d33bc3b",
+    "Title": "🏆 ‘A Real Inspiration’: Rick Astley, Bros, Nik Kershaw & More Remember Go West’s Richard Drummie",
+    "Description": "Julian Lennon, Richard Marx, Five Star, Debbie Gibson, Apollonia and many others shared thoughts and good wishes for the late British artist.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/07/jay-z-yankee-stadium-the-blueprint-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/12/go-west-screengrab-call-me-1800.jpg?w=922"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796173531
+    "Date": 1796186802
   },
   {
-    "id": "news_billboard_8ba9adc4b0",
-    "Title": "🏆 Latin Christmas Songs & Albums for Your 2026 Playlist: Chino Pacas, Ryan Castro, Leslie Grace & More",
-    "Description": "From sweet collabs to Christmas albums, listen to the festive recommendations below.",
+    "id": "news_billboard_83285d5f50",
+    "Title": "🏆 PJ Harvey Salutes Late Manager Paul McGuinness",
+    "Description": "The late Irishman guided PJ Harvey's career for 20 years, from 1993.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/olivia-rodrigo-take-me-home-4-christmas-behind-the-scenes-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/Paul-McGuiness-Billboard-1800.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796173200
+    "Date": 1796182474
+  },
+  {
+    "id": "news_rolling_e7b465c652",
+    "Title": "⚡ Ann Wilson Shares Surgery Update After Breaking Her Leg",
+    "Description": "The singer canceled her upcoming Sydney concerts after breaking her femur",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/ann-wilson-broken-leg-update.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796181557
   },
   {
     "id": "news_rolling_17e876a4f3",
@@ -71,17 +82,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796172750
-  },
-  {
-    "id": "news_rolling_589b76508f",
-    "Title": "⚡ Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
-    "Description": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Richard-Drummie-obit.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796167597
   },
   {
     "id": "news_pitchfork_686ddb1c7a",
