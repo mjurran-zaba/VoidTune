@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798783205
+    "Date": 1798799028
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797919205
+    "Date": 1797935028
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796189405
+    "Date": 1796205228
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Warren Buffett, #推しメンの魅力紹介, #祝乃木フェス9周年キャンペーン, #CorridaDasBlogueiras8.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #FNS歌謡祭, ヘイラッシャ, Warren Buffett, ODTÜ.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796187605
+    "Date": 1796203428
   },
   {
-    "id": "news_billboard_c53d33bc3b",
-    "Title": "🏆 ‘A Real Inspiration’: Rick Astley, Bros, Nik Kershaw & More Remember Go West’s Richard Drummie",
-    "Description": "Julian Lennon, Richard Marx, Five Star, Debbie Gibson, Apollonia and many others shared thoughts and good wishes for the late British artist.",
+    "id": "news_nme_7eba3e0c63",
+    "Title": "🎸 U2 have an unfinished song with Bob Dylan from the 1980s “in the vault somewhere”",
+    "Description": "Dylan also has songwriting credits on U2’s ‘Rattle And Hum’ album, and Bono also joined him on stage in Ireland in 1984 to sing ‘Blowin’ In The Wind’ The post U2 have an unfinished song with Bob Dylan from the 1980s “...",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/go-west-screengrab-call-me-1800.jpg?w=922"
+      "https://www.nme.com/wp-content/uploads/2026/12/bob-dylan@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796204209
+  },
+  {
+    "id": "news_billboard_970b8a1149",
+    "Title": "🏆 Ann Wilson Shares Update After Leg Surgery",
+    "Description": "“My surgery went well and my body is strong and healing already!”",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/ann-wilson-2026.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796186802
+    "Date": 1796201113
   },
   {
-    "id": "news_billboard_83285d5f50",
-    "Title": "🏆 PJ Harvey Salutes Late Manager Paul McGuinness",
-    "Description": "The late Irishman guided PJ Harvey's career for 20 years, from 1993.",
+    "id": "news_rolling_da1068c4fa",
+    "Title": "⚡ Watch 2 Chainz Team Up With Mary J. Blige for ‘Special’ on ‘Fallon’",
+    "Description": "The rapper will release his 10th album, Playaz Only Live Once , on Friday",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/Paul-McGuiness-Billboard-1800.jpg?w=1024"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2307270667-1.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796198419
+  },
+  {
+    "id": "news_billboard_42b2f6d524",
+    "Title": "🏆 Bon Jovi Expands 2027 Stadium Tour of Australia",
+    "Description": "The Rock Hall-inducted band will now play three east coast dates in Australia, following \"strong demand.\"",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/bon-jovi-edinburgh-1800-cr-david-bergman.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796182474
+    "Date": 1796191412
   },
   {
     "id": "news_rolling_e7b465c652",
@@ -71,17 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796181557
-  },
-  {
-    "id": "news_rolling_17e876a4f3",
-    "Title": "⚡ All the Albums Coming Out in December",
-    "Description": "Check out our roundup for this month’s biggest new releases to watch for, including Slayyyter, Panda Bear, and Don Toliver",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/slayyyter-december-release-date.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796172750
   },
   {
     "id": "news_pitchfork_686ddb1c7a",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796142795
-  },
-  {
-    "id": "news_nme_ff074f699e",
-    "Title": "🎸 Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely man, gone too soon”",
-    "Description": "Rick Astley, Duran Duran, Nik Kershaw, Bros and Beverley Knight are among those who paid tribute to the late pop star The post Go West guitarist and co-founder Richard Drummie dies, aged 67: “Quite simply, a lovely ma...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/2026_richarddrummie_getty_2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796139824
   }
 ]
