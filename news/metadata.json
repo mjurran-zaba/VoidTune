@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798840300
+    "Date": 1798855194
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797976300
+    "Date": 1797991194
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,51 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796246500
+    "Date": 1796261394
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Spotify, Dorgu, Cunha, Arda Güler.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Botafogo, Spotify, Cebolinha, 恐怖新聞.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796244700
+    "Date": 1796259594
   },
   {
-    "id": "news_billboard_db505bcb5c",
-    "Title": "🏆 BOYNEXTDOOR Plays What Would you Queue? | Billboard",
-    "Description": "Ahead of their Billboard One Night Only show at New York’s Music Hall of Williamsburg on November 8, BOYNEXTDOOR joins Billboard for a round of What Would You Queue?, sharing their go-to songs for different moods, mom...",
+    "id": "news_billboard_d6d4658e2f",
+    "Title": "🏆 Billboard’s Music Industry Events Calendar",
+    "Description": "A complete rundown of the most important events across the music business.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/wwyq_-boynextdoor_thumb.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796247236
+    "Date": 1796263020
   },
   {
-    "id": "news_billboard_87ab7b9d04",
-    "Title": "🏆 ‘By God,’ The New HARDY Single Demonstrates Singer-Songwriter’s Elasticity: ‘I Have Always Been Extremely Inspired by Gospel Music’",
-    "Description": "Billboard looks at the writing and recording behind HARDY's \"By God.\"",
+    "id": "news_billboard_54ba1cc22e",
+    "Title": "🏆 Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices",
+    "Description": "The shopping event will take place Dec. 3-6, with a virtual waiting room opening at 7:30 p.m. ET on launch day.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/HARDY_CR-Tanner-Gallagher-billboard.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Bath-Body-Works-Candle-Day-Online-3.png?w=300"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796246466
+    "Date": 1796260511
   },
   {
-    "id": "news_rolling_96ebb073aa",
-    "Title": "⚡ George Clinton Remembers ‘The Heartbeat of the Groove’ Maceo Parker",
-    "Description": "In a tribute to the late saxophonist, Clinton called Parker \"one of the sharpest, coolest musicians to ever pick up a saxophone\"",
+    "id": "news_rolling_c124fedbbe",
+    "Title": "⚡ Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
+    "Description": "The artists' top fans got a surprise message from the streaming platform",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/George-Clinton-remembers-Maceo-Parker.jpg?crop=0px%2C26px%2C1800px%2C1015px&#038;resize=1600%2C900"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/troye-role-model.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796243644
+    "Date": 1796256646
+  },
+  {
+    "id": "news_rolling_b6b387f15a",
+    "Title": "⚡ Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
+    "Description": "The record will arrive on Feb. 5, just over a week before Keys performs at the Super Bowl LXI opening ceremony",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Swizz-Keys.jpg?w=1500&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796253844
   },
   {
     "id": "news_pitchfork_ac9bbe9713",
@@ -104,17 +115,6 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796231594
-  },
-  {
-    "id": "news_rolling_8e9b05f4a6",
-    "Title": "⚡ Foo Fighters Unveil 2027 Take Cover World Tour Dates",
-    "Description": "The tour made stops in Europe earlier this year in support of Foo Fighters’ latest studio album, Your Favorite Toy",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/foo-fighters-tour.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796231140
   },
   {
     "id": "news_nme_c7d31e2548",
