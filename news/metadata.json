@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798912480
+    "Date": 1798926441
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798048480
+    "Date": 1798062441
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796318680
+    "Date": 1796332641
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #HappyBirthdayJin, seokjin, #FoolInLoveEP17, #HappyJinDay.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #الهلال_الدرعيه, Huang, Ekiti, #Reis.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796316880
+    "Date": 1796330841
   },
   {
-    "id": "news_billboard_94d957a153",
-    "Title": "🏆 ‘American Idol’ Season 25 Preview To Air After 2027 Grammy Awards",
-    "Description": "A sneak peek at the upcoming season will air on Feb. 7 on ABC, Disney+ and Hulu.",
+    "id": "news_rolling_209f2cc606",
+    "Title": "⚡ The Distillers to Return With ‘Prey,’ First New Album in 24 Years",
+    "Description": "Hear first single \"Black Daffodils\" from Brody Dalle and company's first LP since 2003's Coral Fang",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Bath-Body-Works-Candle-Day-Online.png?w=237&#038;h=147&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-955110198.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796334053
+  },
+  {
+    "id": "news_billboard_f465e20c0e",
+    "Title": "🏆 NIVA Says Speculative Ticketing Bill Before Congress Creates a Loophole for Deceptive Resellers",
+    "Description": "The trade organization believes the TICKET Act would allow bad actors to continue selling tickets to consumers that they don't actually possess.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2025/09/us-capitol-building-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796319289
+    "Date": 1796332477
   },
   {
-    "id": "news_billboard_2f81ee90f2",
-    "Title": "🏆 RAYE, Ella Langley and… All of ‘Grand Theft Auto VI’? Which Pop Stars Won November 2026?",
-    "Description": "This Who Won the Month episode of the 'Greatest Pop Stars' podcast looks at a month with few big new releases but plenty of big moments.",
+    "id": "news_billboard_b966eef95e",
+    "Title": "🏆 Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His Lawyers Are About to Try",
+    "Description": "Drake and Universal Music are headed to court for a pivotal hearing in their legal war over Lamar’s epic diss track. Here’s everything you need to know.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/P10X48Z-e1794852331877.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2025/08/drake-kings-raptors-toronto-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796318804
+    "Date": 1796330660
+  },
+  {
+    "id": "news_rolling_cbe6f21c5d",
+    "Title": "⚡ See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
+    "Description": "Performance features on upcoming Back to the Beginning release",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/ozzy-final-im-coming-home.jpg?crop=0px%2C69px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796327599
+  },
+  {
+    "id": "news_pitchfork_3f49fdc5d9",
+    "Title": "🎼 Michelle Zauner Announces 2027 Book Tour for New Memoir",
+    "Description": "Thank You for Your Suffering follows the Japanese Breakfast auteur’s 2021 bestseller, Crying in H Mart",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b11c386534d653c69fef4d2/16:9/w_1280,c_limit/GettyImages-2283786684.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796326445
   },
   {
     "id": "news_nme_71b30a45db",
@@ -73,28 +106,6 @@
     "Date": 1796317763
   },
   {
-    "id": "news_rolling_5490e85d53",
-    "Title": "⚡ Japanese Breakfast’s Michelle Zauner Announces North American Tour for New Memoir",
-    "Description": "Thank You for Your Suffering will follow Zauner's journey through the heart of South Korea",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Michelle-Zauner.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796317200
-  },
-  {
-    "id": "news_rolling_0a35a0adc6",
-    "Title": "⚡ Ella Langley’s ‘Dandelion’ Tour Just Got a Whole Lot Bigger",
-    "Description": "\"Choosin' Texas\" singer to play two-night stands in Dallas, New York, Los Angeles, Nashville, and other cities on 2027 tour",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/ella-langley-tours.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796315500
-  },
-  {
     "id": "news_pitchfork_48d665fcca",
     "Title": "🎼 Watch @ Perform Five Songs in an Old Mine",
     "Description": "Victoria Rose and Stone Filipczak went underground to record live versions of “Autosmile,” “Bird,” and more",
@@ -104,17 +115,6 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796314834
-  },
-  {
-    "id": "news_pitchfork_e773e248a0",
-    "Title": "🎼 Ella Langley Announces 2027 Arena Tour",
-    "Description": "The country traditionalist has dozens of new dates in North America, the UK, and Ireland",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1191d369c2e6ea7bb68ed4/16:9/w_1280,c_limit/ella-langley-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796313887
   },
   {
     "id": "news_nme_5da904a09f",
