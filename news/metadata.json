@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798870134
+    "Date": 1798886152
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798006134
+    "Date": 1798022152
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,84 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796276334
+    "Date": 1796292352
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Botafogo, #冬もちいかわとワクワクしよっ, Cruzeiro, #プレイステーションの日.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertLIVE, WILLIAMEST REIGN BEGINS, #IWillAlwaysSaveYou, JUNGKOOK.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796274534
+    "Date": 1796290552
+  },
+  {
+    "id": "news_nme_561a610381",
+    "Title": "🎸 Bruno Mars announces 2027 UK and European ‘The Romantic Tour’ with Anderson .Paak and Janelle Monáe",
+    "Description": "They'll also be a dedicated Silk Sonic segment at each show The post Bruno Mars announces 2027 UK and European ‘The Romantic Tour’ with Anderson .Paak and Janelle Monáe appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/01/Bruno-Mars-CreditJohnV.Esparza-Updated.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796292137
+  },
+  {
+    "id": "news_nme_e5aa28a40c",
+    "Title": "🎸 Hootie & The Blowfish hit out at Tom Hanks for leaving them out of documentary: “Fuck Tom Hanks”",
+    "Description": "“You do a whole three-hour show on ’90s music and you don’t mention us?” The post Hootie & The Blowfish hit out at Tom Hanks for leaving them out of documentary: “Fuck Tom Hanks” appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Tom-Hanks-2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796292083
+  },
+  {
+    "id": "news_billboard_316f9a47f1",
+    "Title": "🏆 Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
+    "Description": "The 29-year-old rapper was allegedly taken into custody when officers responded to a 911 call about a \"physical struggle.\"",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/P1070IOS-e1796287186981.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796287545
+  },
+  {
+    "id": "news_rolling_91464b8799",
+    "Title": "⚡ Watch Jamie Foxx Perform ‘Little Drummer Boy’ on Snoop Dogg’s Christmas Special",
+    "Description": "Christmas With Snoop also featured Kristin Chenoweth, October London, Nicole Scherzinger, and Gwen Stefani",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/NUP_211520_00911-1.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796286119
+  },
+  {
+    "id": "news_billboard_62c686e6d7",
+    "Title": "🏆 Snoop Dogg Checks In For Christmas With All-Star Special",
+    "Description": "NBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/Christmas-With-Snoop-Hero-Billboard-1548.jpg?w=300"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796280722
+  },
+  {
+    "id": "news_pitchfork_51fb414858",
+    "Title": "🎼 Mastodon Cover Black Sabbath’s “Supernaut”",
+    "Description": "In honor of the late Ozzy Osbourne’s birthday",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1107244a6b19f83c6b4bf1/16:9/w_1280,c_limit/MixCollage-03-Dec-2026-01-03-AM-7986.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796278181
   },
   {
     "id": "news_rolling_e5668791c9",
@@ -51,39 +117,6 @@
     "Date": 1796274375
   },
   {
-    "id": "news_billboard_b478cc5e35",
-    "Title": "🏆 Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special",
-    "Description": "Kelly Clarkson, Ejae, Wynonna Judd, Alanis Morissette, Brad Paisley and others spread the Christmas spirit.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2024/12/kelly-clarkson-underneath-the-tree-screenshot-billboard-1800.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796273964
-  },
-  {
-    "id": "news_billboard_ab11400ac5",
-    "Title": "🏆 Calvin Harris and Dua Lipa’s ‘One Kiss’ Passes 1 Billion Views on YouTube",
-    "Description": "Five videos, including three electronic music cuts, pass the one billion views threshold.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2022/06/Calvin-Harris-Dua-Lipa-One-Kiss-billboard-1800.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796270536
-  },
-  {
-    "id": "news_rolling_c124fedbbe",
-    "Title": "⚡ Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
-    "Description": "The artists' top fans got a surprise message from the streaming platform",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/troye-role-model.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796256646
-  },
-  {
     "id": "news_pitchfork_ac9bbe9713",
     "Title": "🎼 Mandy, Indiana Line Up Brief U.S. Tour",
     "Description": "Dates in Brooklyn, Los Angeles, Chicago, and Seattle are set for March 2027",
@@ -93,38 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796234903
-  },
-  {
-    "id": "news_pitchfork_53635ab3c4",
-    "Title": "🎼 Naomi Scott Announces F.I.G - Live From the Bowery Ballroom",
-    "Description": "The live album features a cover of Anita Baker’s “Sweet Love”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b10450e15b6a90594effc1c/16:9/w_1280,c_limit/unnamed%20(1).png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796233938
-  },
-  {
-    "id": "news_nme_0594a2e163",
-    "Title": "🎸 Fans are revisiting Michael Caine’s cult compilation of chill-out music",
-    "Description": "The late actor landed a record deal in 2007 after Elton John was impressed by his extensive music knowledge The post Fans are revisiting Michael Caine’s cult compilation of chill-out music appeared first on NME .",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/michael-caine@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796231594
-  },
-  {
-    "id": "news_nme_c7d31e2548",
-    "Title": "🎸 The O2 apologises after fans complain of long queues and missing start of Phoebe Bridgers’ phone-free show",
-    "Description": "The venue said it was “working to ensure a smoother entry experience” for night two, after some called last night’s admission process a “disgrace” The post The O2 apologises after fans complain of long queues and miss...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796227730
   }
 ]
