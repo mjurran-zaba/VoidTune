@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798886152
+    "Date": 1798898112
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798022152
+    "Date": 1798034112
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,51 +26,62 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796292352
+    "Date": 1796304312
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertLIVE, WILLIAMEST REIGN BEGINS, #IWillAlwaysSaveYou, JUNGKOOK.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: 真空ジェシカ, #deprem, アインシュタイン, ママタルト.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796290552
+    "Date": 1796302512
   },
   {
-    "id": "news_nme_561a610381",
-    "Title": "🎸 Bruno Mars announces 2027 UK and European ‘The Romantic Tour’ with Anderson .Paak and Janelle Monáe",
-    "Description": "They'll also be a dedicated Silk Sonic segment at each show The post Bruno Mars announces 2027 UK and European ‘The Romantic Tour’ with Anderson .Paak and Janelle Monáe appeared first on NME .",
+    "id": "news_billboard_6d9d33226c",
+    "Title": "🏆 In Rare Interview, Britney Spears Calls Her 45th Birthday ‘Forever’ Zine a ‘Trip Down Memory Lane’",
+    "Description": "The singer says the throwback pics are from a time before social media, \"when you told a story with your outfits on and off stage.\"",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/01/Bruno-Mars-CreditJohnV.Esparza-Updated.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796292137
-  },
-  {
-    "id": "news_nme_e5aa28a40c",
-    "Title": "🎸 Hootie & The Blowfish hit out at Tom Hanks for leaving them out of documentary: “Fuck Tom Hanks”",
-    "Description": "“You do a whole three-hour show on ’90s music and you don’t mention us?” The post Hootie & The Blowfish hit out at Tom Hanks for leaving them out of documentary: “Fuck Tom Hanks” appeared first on NME .",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Tom-Hanks-2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796292083
-  },
-  {
-    "id": "news_billboard_316f9a47f1",
-    "Title": "🏆 Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
-    "Description": "The 29-year-old rapper was allegedly taken into custody when officers responded to a 911 call about a \"physical struggle.\"",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/P1070IOS-e1796287186981.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/07/945568744-e1796303280295.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796287545
+    "Date": 1796306003
+  },
+  {
+    "id": "news_nme_89a37e6d95",
+    "Title": "🎸 UK Eurovision Song Contest 2027 entrant revealed",
+    "Description": "The award-winning singer-songwriter has six UK Number One singles to her name and will compete in Bulgaria next May The post UK Eurovision Song Contest 2027 entrant revealed appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/kamille_eurovision_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796304768
+  },
+  {
+    "id": "news_billboard_2d830c1afc",
+    "Title": "🏆 Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’",
+    "Description": "Keys is gearing up to perform during the pre-game for Super Bowl LXI on Feb. 14.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/2292006000-e1796299734872.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796302756
+  },
+  {
+    "id": "news_nme_fc61117a2b",
+    "Title": "🎸 Here’s how much the ‘GTA 6’ soundtrack cost Rockstar in licensing fees",
+    "Description": "Artists behind the 800 licensed songs were paid according to how many records they'd sold The post Here’s how much the ‘GTA 6’ soundtrack cost Rockstar in licensing fees appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/11/Gta-6-night-out1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796301821
   },
   {
     "id": "news_rolling_91464b8799",
@@ -82,17 +93,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796286119
-  },
-  {
-    "id": "news_billboard_62c686e6d7",
-    "Title": "🏆 Snoop Dogg Checks In For Christmas With All-Star Special",
-    "Description": "NBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Christmas-With-Snoop-Hero-Billboard-1548.jpg?w=300"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796280722
   },
   {
     "id": "news_pitchfork_51fb414858",
