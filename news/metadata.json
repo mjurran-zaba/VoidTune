@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798855194
+    "Date": 1798870134
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1797991194
+    "Date": 1798006134
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796261394
+    "Date": 1796276334
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Botafogo, Spotify, Cebolinha, 恐怖新聞.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Botafogo, #冬もちいかわとワクワクしよっ, Cruzeiro, #プレイステーションの日.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796259594
+    "Date": 1796274534
   },
   {
-    "id": "news_billboard_d6d4658e2f",
-    "Title": "🏆 Billboard’s Music Industry Events Calendar",
-    "Description": "A complete rundown of the most important events across the music business.",
+    "id": "news_rolling_e5668791c9",
+    "Title": "⚡ Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
+    "Description": "Police say an alleged victim was transported to the hospital",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/blueface-arrest.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796274375
+  },
+  {
+    "id": "news_billboard_b478cc5e35",
+    "Title": "🏆 Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special",
+    "Description": "Kelly Clarkson, Ejae, Wynonna Judd, Alanis Morissette, Brad Paisley and others spread the Christmas spirit.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2024/12/kelly-clarkson-underneath-the-tree-screenshot-billboard-1800.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796263020
+    "Date": 1796273964
   },
   {
-    "id": "news_billboard_54ba1cc22e",
-    "Title": "🏆 Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices",
-    "Description": "The shopping event will take place Dec. 3-6, with a virtual waiting room opening at 7:30 p.m. ET on launch day.",
+    "id": "news_billboard_ab11400ac5",
+    "Title": "🏆 Calvin Harris and Dua Lipa’s ‘One Kiss’ Passes 1 Billion Views on YouTube",
+    "Description": "Five videos, including three electronic music cuts, pass the one billion views threshold.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Bath-Body-Works-Candle-Day-Online-3.png?w=300"
+      "https://www.billboard.com/wp-content/uploads/2022/06/Calvin-Harris-Dua-Lipa-One-Kiss-billboard-1800.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796260511
+    "Date": 1796270536
   },
   {
     "id": "news_rolling_c124fedbbe",
@@ -71,17 +82,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796256646
-  },
-  {
-    "id": "news_rolling_b6b387f15a",
-    "Title": "⚡ Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
-    "Description": "The record will arrive on Feb. 5, just over a week before Keys performs at the Super Bowl LXI opening ceremony",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Swizz-Keys.jpg?w=1500&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796253844
   },
   {
     "id": "news_pitchfork_ac9bbe9713",
