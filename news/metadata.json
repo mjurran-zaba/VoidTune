@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798941549
+    "Date": 1798952539
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798077549
+    "Date": 1798088539
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,62 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796347749
+    "Date": 1796358739
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GHVIPGala3, #あったかグルメもauPAY, #DISKON10RBSEMUAFILM, VIVANT.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Rams, Mahomes, Chiefs, VIVANT.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796345949
+    "Date": 1796356939
   },
   {
-    "id": "news_billboard_aa65a4c5f2",
-    "Title": "🏆 Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
-    "Description": "The FBI announced the charges on social media. Details have not yet been revealed.",
+    "id": "news_rolling_0a08b36dee",
+    "Title": "⚡ Lana Del Rey Spreads the Holiday Cheer With ‘Calico Christmas’",
+    "Description": "\"This is the most festive way of celebrating our albums being finished!\" singer-songwriter says of upcoming dual album release",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2024/07/Sauce-Walka-Freestyles-2024-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796349033
-  },
-  {
-    "id": "news_billboard_1f94f4a406",
-    "Title": "🏆 Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
-    "Description": "An unnamed John Doe claimed the late hip-hop pioneer abused him starting when he was 12 years old.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/04/466961828-e1775764425496.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796347446
-  },
-  {
-    "id": "news_rolling_3e428b262f",
-    "Title": "⚡ Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
-    "Description": "A Bronx judge signed the ruling five months after the hip-hop pioneer's death",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Afrika-Bambaataa-accuser.jpg?w=1600&#038;h=900&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Lana-Del-Rey-Drops-Christmas-Song.jpg?crop=0px%2C123px%2C1800px%2C1014px&#038;resize=1600%2C900"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796341965
+    "Date": 1796360445
   },
   {
-    "id": "news_rolling_209f2cc606",
-    "Title": "⚡ The Distillers to Return With ‘Prey,’ First New Album in 24 Years",
-    "Description": "Hear first single \"Black Daffodils\" from Brody Dalle and company's first LP since 2003's Coral Fang",
+    "id": "news_billboard_6914cd1855",
+    "Title": "🏆 Slayyyter’s ‘Wor$t Man in America’: All 9 Tracks Ranked",
+    "Description": "Billboard takes a look at the new \"brother album\" to Slayyyter's 2026 breakout set 'Wor$t Girl in America.'",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-955110198.jpg?w=1600&#038;h=900&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/12/slayyyter-coachella-2026-billboard-1800.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796360400
+  },
+  {
+    "id": "news_billboard_641285ce9e",
+    "Title": "🏆 Slayyyter Suits Up for ‘Wor$t Man in America’: Stream It Now",
+    "Description": "The LP serves as a \"brother album\" to the star's breakthrough album Wor$t Girl in America .",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/08/2287486330-e1787699142147.jpg?crop=0px%2C141px%2C6000px%2C3720px&#038;resize=237%2C147"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796358087
+  },
+  {
+    "id": "news_pitchfork_6debedb0a9",
+    "Title": "🎼 Listen to Two New Burial Songs",
+    "Description": "His latest two-tracker “Shy Occult/Laters” is out now",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1222fc00130d5aac2e619d/16:9/w_1280,c_limit/aside_Burial.png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796351530
+  },
+  {
+    "id": "news_rolling_9626c9f736",
+    "Title": "⚡ Cardi B’s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit",
+    "Description": "Cardi dared the company behind BZR WKND Jamaica to sue her, and it did",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/CardiBLawsuit-1.jpg?w=1600&#038;h=900&#038;crop=1"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796334053
+    "Date": 1796349709
   },
   {
     "id": "news_pitchfork_3f49fdc5d9",
@@ -104,17 +115,6 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796317763
-  },
-  {
-    "id": "news_pitchfork_48d665fcca",
-    "Title": "🎼 Watch @ Perform Five Songs in an Old Mine",
-    "Description": "Victoria Rose and Stone Filipczak went underground to record live versions of “Autosmile,” “Bird,” and more",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b118ed004c3ed49ac4a485c/16:9/w_1280,c_limit/Screenshot%202026-12-03%20at%2010.40.17%E2%80%AFAM.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796314834
   },
   {
     "id": "news_nme_5da904a09f",
