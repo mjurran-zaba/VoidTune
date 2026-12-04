@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798995219
+    "Date": 1799009073
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798131219
+    "Date": 1798145073
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,95 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796401419
+    "Date": 1796415273
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GamerBio, #遊んだゲームで年齢がバレる, ゲーム年齢, #OurWinterLoveSoobin.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #النصر_القادسيه, #GSvRİZ, John Bolton, #GamerBio.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796399619
+    "Date": 1796413473
+  },
+  {
+    "id": "news_billboard_5a61ab01f9",
+    "Title": "🏆 From Don Toliver to LISA to Lana Del Rey, Which New Music Release Is Your Favorite This Week? Vote!",
+    "Description": "Freya Skye and Slayyyter also dropped fresh projects.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/P108F0HG.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796416807
+  },
+  {
+    "id": "news_billboard_25489694fc",
+    "Title": "🏆 Cardi B Thinks U.S. Will Scapegoat Black People After Trump’s Deportation Push: ‘They’re Going to Start Blaming Black People’",
+    "Description": "The rapper and media personality sent the warning after addressing comments from a 'No Jumper' clip alleging that she gets paid to talk politics.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796416698
+  },
+  {
+    "id": "news_pitchfork_b35a8ae906",
+    "Title": "🎼 Watch Carly Rae Jepsen Attempt to Play GTA VI",
+    "Description": "“I only killed one person!”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b13169105af6b194b1aad09/16:9/w_1280,c_limit/GettyImages-2304050979.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796412902
+  },
+  {
+    "id": "news_rolling_11d2623ec3",
+    "Title": "⚡ Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
+    "Description": "Musician’s original songs and score features in the Luca Guadagnino-directed film, which arrives in theaters worldwide on Jan. 8",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Damon-Albarn-Previews.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796410341
+  },
+  {
+    "id": "news_pitchfork_341721e5d1",
+    "Title": "🎼 What Happened at Pitchfork’s Zine Launch With Tinashe",
+    "Description": "At Rough Trade Below, our newly crowned Artist of the Year brought us under the hood of Popstar with writer Kiana Mickles",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b12e3b46c13e46b46829b76/16:9/w_1280,c_limit/01_TINASHEROUGHTRADE-71.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796409733
+  },
+  {
+    "id": "news_nme_c8f554d455",
+    "Title": "🎸 Noel Gallagher’s handwritten Oasis lyric sheets go up for sale",
+    "Description": "Manuscripts for ‘Don’t Look Back In Anger’, ‘Champagne Supernova’ and more are available for up to £18,500 The post Noel Gallagher’s handwritten Oasis lyric sheets go up for sale appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/noel_gallagher.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796406187
+  },
+  {
+    "id": "news_rolling_77c5450481",
+    "Title": "⚡ Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
+    "Description": "“It would be crazy to just look at this song alone and not look at what preceded it,\" an appellate judge said during oral arguments on Friday",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/not-like-us-drake.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796404319
   },
   {
     "id": "news_nme_ed8c946b04",
@@ -49,82 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796402477
-  },
-  {
-    "id": "news_pitchfork_6bdb32c0be",
-    "Title": "🎼 The Distillers Unveil First Album in 24 Years",
-    "Description": "Joining 2026’s roster of unexpected comebacks, Brody Dalle’s punk band will release Prey on February 12",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b12d371c0c934ee308768ce/16:9/w_1280,c_limit/Distillers-Brody-Dalle.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796402256
-  },
-  {
-    "id": "news_nme_8dddd7a50d",
-    "Title": "🎸 Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour",
-    "Description": "\"We're here to share catharsis through a sonic assault\" The post Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour appeared first on NME .",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Wargasmannouncesecondalbumsharenewsingle-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796402208
-  },
-  {
-    "id": "news_billboard_f4dd909e0e",
-    "Title": "🏆 Cynthia Erivo Continues Her Bond Theme Campaign & Clarifies One Important Detail: ‘I’m Not Interested in Playing Bond’",
-    "Description": "\"I know people have put that out there,\" she said on The Tonight Show Starring Jimmy Fallon about suggestions that she wanted to be in the next 007 film.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2022/10/daniel-craig-james-bond-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796401377
-  },
-  {
-    "id": "news_rolling_32b353c26b",
-    "Title": "⚡ How Bootsy Collins Reimagined ‘I’d Rather Be With You’ With Dionne Warwick, Saweetie",
-    "Description": "\"The hardest part was convincing artists that we were not going to be competing with the original,\" bassist says",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Rather-Be-With-You-bootsy.jpg?crop=0px%2C9px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796401115
-  },
-  {
-    "id": "news_billboard_5e47474123",
-    "Title": "🏆 Producer of the Year, Non-Classical Nominees Discuss the 2027 Class & Why ‘Trying Hard is Back En Vogue’",
-    "Description": "The five hopefuls discuss their reactions to being up for the trophy at the 69th annual Grammy Awards on Feb. 7, 2027.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/clive-davis-billboard-2026-bb13-cr-frank-micelotta-getty-1800.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796400156
-  },
-  {
-    "id": "news_rolling_53babe0858",
-    "Title": "⚡ The Roots, Jon Batiste, Juanes, More to Headline Montreux Jazz Festival Miami 2027",
-    "Description": "The annual fest will also feature Alfredo Rodríguez and Friends and an intimate tribute to D'Angelo at the Montreux Jam Session",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/The-Roots-Montreux-Jazz-Festival.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796400000
-  },
-  {
-    "id": "news_pitchfork_1f5223c7fe",
-    "Title": "🎼 Watch Malibu and Oklou’s New Short Film",
-    "Description": "Set to a pair of tracks from Malibu’s recent Vanities expansion",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b12de591c5953f24fad7985/16:9/w_1280,c_limit/malibu_oklou.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796398993
   }
 ]
