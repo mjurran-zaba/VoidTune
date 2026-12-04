@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798966717
+    "Date": 1798981675
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798102717
+    "Date": 1798117675
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,29 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796372917
+    "Date": 1796387875
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #centralchidlomxKengNamping, #毎週金曜はおつピザ, KNP HERE AT CENTRAL, #hololivefesEXPO27.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #原神予告番組, #それスノ, シザーハンズ, #タイムレスマン.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796371117
+    "Date": 1796386075
   },
   {
-    "id": "news_rolling_88972d0842",
-    "Title": "⚡ Sienna Spiro Shares ‘The End of the World’ Cover From ‘Avengers: Doomsday’",
-    "Description": "The song reimagines the Skeeter Davis heartbreak classic for the forthcoming Marvel film",
+    "id": "news_nme_4a98aab2db",
+    "Title": "🎸 Watch Ozzy Osbourne’s emotional ‘Mama, I’m Coming Home’ performance from ‘Back To The Beginning’ concert film",
+    "Description": "The late Prince Of Darkness would have turned 78 yesterday (December 3) The post Watch Ozzy Osbourne’s emotional ‘Mama, I’m Coming Home’ performance from ‘Back To The Beginning’ concert film appeared first on NME .",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/SS_TETOW_final-1.jpg?w=1600&#038;h=900&#038;crop=1"
+      "https://www.nme.com/wp-content/uploads/2026/09/back-to-the-beginning-ozzy@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796389222
+  },
+  {
+    "id": "news_nme_d2237ed084",
+    "Title": "🎸 Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ soundtrack",
+    "Description": "The film will mark the first time that Albarn has worked with director Luca Guadagnino The post Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ s...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/damon-albarn@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796388964
+  },
+  {
+    "id": "news_billboard_b0d4d11b44",
+    "Title": "🏆 Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
+    "Description": "Dion will perform two shows at London's BST Hyde Park in July 2027.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/09/celine-dion-paris-sept-12-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796386999
+  },
+  {
+    "id": "news_rolling_d0c48a9012",
+    "Title": "⚡ Dakota Johnson, Machine Gun Kelly Join Taylor Swift for Chiefs Game",
+    "Description": "The trio cheered on Swift's husband Travis Kelce at SoFi Stadium on Thursday night",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2307530029-1.jpg?w=1600&#038;h=900&#038;crop=1"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796370855
+    "Date": 1796382509
+  },
+  {
+    "id": "news_rolling_50e28296da",
+    "Title": "⚡ Drake to Headline Fortnite’s ‘Out of Time’ Live Event",
+    "Description": "The rapper will perform inside the game, marking his first solo show in three years",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2224854126-1.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796382189
   },
   {
     "id": "news_billboard_f9c07241dd",
@@ -60,28 +104,6 @@
     "Important": false,
     "Author": "Billboard",
     "Date": 1796365675
-  },
-  {
-    "id": "news_billboard_5121c2c5be",
-    "Title": "🏆 Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
-    "Description": "The Houston hip-hop star is back for round two.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/01/don-toliver-press-credit-jack-mckain-octane-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796364695
-  },
-  {
-    "id": "news_rolling_081a800829",
-    "Title": "⚡ Druski Surprise Drops Soundtrack for Comedy Series ‘Collect and Praise’",
-    "Description": "The album features Kirk Franklin, Fridayy, Belly Gang Kushington, Jac Ross, Mike Epps, and more",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/druski-soundtrack-comedy-series.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796361893
   },
   {
     "id": "news_pitchfork_10e8167906",
@@ -104,27 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796351530
-  },
-  {
-    "id": "news_nme_71b30a45db",
-    "Title": "🎸 Damon Albarn pleads guilty to speeding at 95mph",
-    "Description": "The musician could face a driving ban The post Damon Albarn pleads guilty to speeding at 95mph appeared first on NME .",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/04/GORILLAZ-Cardiff-20260327-PHOTO-CREDIT-Will-Bailey_044-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796317763
-  },
-  {
-    "id": "news_nme_5da904a09f",
-    "Title": "🎸 Watch Charli XCX debut ‘Wuthering Heights’ songs live with Heritage Orchestra at gothic Apple Music Hall show",
-    "Description": "Margot Robbie and Emerald Fennell were among the special guests at the intimate one-off gig The post Watch Charli XCX debut ‘Wuthering Heights’ songs live with Heritage Orchestra at gothic Apple Music Hall show appear...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/CharliXCXAppleMusicHall-show-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796312444
   }
 ]
