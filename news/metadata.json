@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798981675
+    "Date": 1798995219
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798117675
+    "Date": 1798131219
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,105 +26,105 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796387875
+    "Date": 1796401419
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #原神予告番組, #それスノ, シザーハンズ, #タイムレスマン.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GamerBio, #遊んだゲームで年齢がバレる, ゲーム年齢, #OurWinterLoveSoobin.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796386075
+    "Date": 1796399619
   },
   {
-    "id": "news_nme_4a98aab2db",
-    "Title": "🎸 Watch Ozzy Osbourne’s emotional ‘Mama, I’m Coming Home’ performance from ‘Back To The Beginning’ concert film",
-    "Description": "The late Prince Of Darkness would have turned 78 yesterday (December 3) The post Watch Ozzy Osbourne’s emotional ‘Mama, I’m Coming Home’ performance from ‘Back To The Beginning’ concert film appeared first on NME .",
+    "id": "news_nme_ed8c946b04",
+    "Title": "🎸 Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’",
+    "Description": "“I couldn’t understand why people didn’t get it, but then they did” The post Madonna reveals which of her other albums she’d make a sequel to after ‘Confessions II’ appeared first on NME .",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/09/back-to-the-beginning-ozzy@2000x1270.jpg"
+      "https://www.nme.com/wp-content/uploads/2026/12/madonna_2026.jpg"
     ],
     "Important": false,
     "Author": "NME Music",
-    "Date": 1796389222
+    "Date": 1796402477
   },
   {
-    "id": "news_nme_d2237ed084",
-    "Title": "🎸 Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ soundtrack",
-    "Description": "The film will mark the first time that Albarn has worked with director Luca Guadagnino The post Damon Albarn shares “unorthodox” new tracks ‘The Saddest Song’ and ‘Panphallic’ from “soaringly beautiful” ‘Artificial’ s...",
+    "id": "news_pitchfork_6bdb32c0be",
+    "Title": "🎼 The Distillers Unveil First Album in 24 Years",
+    "Description": "Joining 2026’s roster of unexpected comebacks, Brody Dalle’s punk band will release Prey on February 12",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/damon-albarn@2000x1270.jpg"
+      "https://media.pitchfork.com/photos/6b12d371c0c934ee308768ce/16:9/w_1280,c_limit/Distillers-Brody-Dalle.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796402256
+  },
+  {
+    "id": "news_nme_8dddd7a50d",
+    "Title": "🎸 Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour",
+    "Description": "\"We're here to share catharsis through a sonic assault\" The post Wargasm announce new album ‘Right To Remain Violent’ with gnarly single ‘Violence’ and 2027 UK tour appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Wargasmannouncesecondalbumsharenewsingle-news-story.jpg"
     ],
     "Important": false,
     "Author": "NME Music",
-    "Date": 1796388964
+    "Date": 1796402208
   },
   {
-    "id": "news_billboard_b0d4d11b44",
-    "Title": "🏆 Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
-    "Description": "Dion will perform two shows at London's BST Hyde Park in July 2027.",
+    "id": "news_billboard_f4dd909e0e",
+    "Title": "🏆 Cynthia Erivo Continues Her Bond Theme Campaign & Clarifies One Important Detail: ‘I’m Not Interested in Playing Bond’",
+    "Description": "\"I know people have put that out there,\" she said on The Tonight Show Starring Jimmy Fallon about suggestions that she wanted to be in the next 007 film.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/09/celine-dion-paris-sept-12-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2022/10/daniel-craig-james-bond-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796386999
+    "Date": 1796401377
   },
   {
-    "id": "news_rolling_d0c48a9012",
-    "Title": "⚡ Dakota Johnson, Machine Gun Kelly Join Taylor Swift for Chiefs Game",
-    "Description": "The trio cheered on Swift's husband Travis Kelce at SoFi Stadium on Thursday night",
+    "id": "news_rolling_32b353c26b",
+    "Title": "⚡ How Bootsy Collins Reimagined ‘I’d Rather Be With You’ With Dionne Warwick, Saweetie",
+    "Description": "\"The hardest part was convincing artists that we were not going to be competing with the original,\" bassist says",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2307530029-1.jpg?w=1600&#038;h=900&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Rather-Be-With-You-bootsy.jpg?crop=0px%2C9px%2C1800px%2C1014px&#038;resize=1600%2C900"
     ],
     "Important": false,
     "Author": "Rolling Stone",
-    "Date": 1796382509
+    "Date": 1796401115
   },
   {
-    "id": "news_rolling_50e28296da",
-    "Title": "⚡ Drake to Headline Fortnite’s ‘Out of Time’ Live Event",
-    "Description": "The rapper will perform inside the game, marking his first solo show in three years",
+    "id": "news_billboard_5e47474123",
+    "Title": "🏆 Producer of the Year, Non-Classical Nominees Discuss the 2027 Class & Why ‘Trying Hard is Back En Vogue’",
+    "Description": "The five hopefuls discuss their reactions to being up for the trophy at the 69th annual Grammy Awards on Feb. 7, 2027.",
     "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2224854126-1.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796382189
-  },
-  {
-    "id": "news_billboard_f9c07241dd",
-    "Title": "🏆 Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
-    "Description": "Drizzy joins a decorated list of rappers to collaborate with Fortnite , including Snoop Dogg, Lil Wayne, Eminem and Travis Scott.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/02/2089852875-e1770920504696.jpg?w=1024"
+      "https://www.billboard.com/wp-content/uploads/2026/12/clive-davis-billboard-2026-bb13-cr-frank-micelotta-getty-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796365675
+    "Date": 1796400156
   },
   {
-    "id": "news_pitchfork_10e8167906",
-    "Title": "🎼 Lana Del Rey Presents “Calico Christmas”",
-    "Description": "“This is the most festive way of celebrating our albums being finished!”",
+    "id": "news_rolling_53babe0858",
+    "Title": "⚡ The Roots, Jon Batiste, Juanes, More to Headline Montreux Jazz Festival Miami 2027",
+    "Description": "The annual fest will also feature Alfredo Rodríguez and Friends and an intimate tribute to D'Angelo at the Montreux Jam Session",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b118a9804c3ed49ac4a4853/16:9/w_1280,c_limit/lana-rey-calico-christmas.jpg"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/The-Roots-Montreux-Jazz-Festival.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796400000
+  },
+  {
+    "id": "news_pitchfork_1f5223c7fe",
+    "Title": "🎼 Watch Malibu and Oklou’s New Short Film",
+    "Description": "Set to a pair of tracks from Malibu’s recent Vanities expansion",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b12de591c5953f24fad7985/16:9/w_1280,c_limit/malibu_oklou.jpg"
     ],
     "Important": false,
     "Author": "Pitchfork",
-    "Date": 1796360573
-  },
-  {
-    "id": "news_pitchfork_6debedb0a9",
-    "Title": "🎼 Listen to Two New Burial Songs",
-    "Description": "His latest two-tracker “Shy Occult/Laters” is out now",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1222fc00130d5aac2e619d/16:9/w_1280,c_limit/aside_Burial.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796351530
+    "Date": 1796398993
   }
 ]
