@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799080969
+    "Date": 1799095391
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798216969
+    "Date": 1798231391
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,40 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796487169
+    "Date": 1796501591
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #SixTONESANN, Liverpool, Coventry, #WilliamEstConcertD1.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Drake, Fortnite, #_طاقة, Coventry.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796485369
+    "Date": 1796499791
+  },
+  {
+    "id": "news_billboard_8328367009",
+    "Title": "🏆 Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+    "Description": "The pop superstar discussed how she chooses collaborators in an interview with Julia Roberts for THR .",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796500722
+  },
+  {
+    "id": "news_billboard_091bb8ec2c",
+    "Title": "🏆 Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+    "Description": "The pop superstar earns her 12th No. 1 at the format.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/2304668689-e1796142118717.jpg?w=237&#038;h=147&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796500129
   },
   {
     "id": "news_rolling_bfde39fcda",
@@ -49,17 +71,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796488473
-  },
-  {
-    "id": "news_billboard_b62632fa95",
-    "Title": "🏆 Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
-    "Description": "Plus, Fuerza Regida revisits música mexicana classics and Maluma and Grupo Niche spark a salsa-fueled reunion.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Torneo-EC-2K26-PHOTO-EDIT_358A2109-1-e1796404347229.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796482800
   },
   {
     "id": "news_nme_4c0deabcf2",
@@ -93,17 +104,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796455050
-  },
-  {
-    "id": "news_billboard_916b651b9f",
-    "Title": "🏆 Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
-    "Description": "The singer-songwriter played fan favorite “21” as her first surprise song of the tour in Denver.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/08/Gracie-Abrams-Getty-Hero-Billboard-1548.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796452274
   },
   {
     "id": "news_pitchfork_4574537b52",
