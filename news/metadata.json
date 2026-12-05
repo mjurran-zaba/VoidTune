@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799038445
+    "Date": 1799052240
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798174445
+    "Date": 1798188240
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,40 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796444645
+    "Date": 1796458440
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertD1, #遊んだゲームで年齢がバレる, #GamerBio, ゲーム年齢.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertD1, WILLIAMEST ONE REIGN, ウインバリアシオン, #遊んだゲームで年齢がバレる.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796442845
+    "Date": 1796456640
+  },
+  {
+    "id": "news_rolling_2ced376e2c",
+    "Title": "⚡ Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
+    "Description": "Paris previously accused the estate of mismanaging funds",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/paris-jackson-legal-fees-estate.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796455050
+  },
+  {
+    "id": "news_billboard_916b651b9f",
+    "Title": "🏆 Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+    "Description": "The singer-songwriter played fan favorite “21” as her first surprise song of the tour in Denver.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/08/Gracie-Abrams-Getty-Hero-Billboard-1548.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796452274
   },
   {
     "id": "news_rolling_79b1b8c0a9",
@@ -60,28 +82,6 @@
     "Important": false,
     "Author": "Billboard",
     "Date": 1796436000
-  },
-  {
-    "id": "news_billboard_da46a526e7",
-    "Title": "🏆 How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
-    "Description": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Alenoise-Photo-Maho-Korogi.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796435807
-  },
-  {
-    "id": "news_rolling_9e0cdc997c",
-    "Title": "⚡ Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
-    "Description": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/billy-holiday-trump.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796427231
   },
   {
     "id": "news_pitchfork_4574537b52",
