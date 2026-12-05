@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799024456
+    "Date": 1799038445
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798160456
+    "Date": 1798174445
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,51 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796430656
+    "Date": 1796444645
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GamerBio, #遊んだゲームで年齢がバレる, ゲーム年齢, Poduje.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertD1, #遊んだゲームで年齢がバレる, #GamerBio, ゲーム年齢.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796428856
+    "Date": 1796442845
   },
   {
-    "id": "news_billboard_c4c16f8010",
-    "Title": "🏆 Billie Holiday and Anuel AA Pardoned by President Trump",
-    "Description": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
+    "id": "news_rolling_79b1b8c0a9",
+    "Title": "⚡ Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+    "Description": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2021/08/Boosie-Badazz-aug-2020-billboard-1548-1629734274.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/Anuel-AA-Trump-Pardon.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796436079
+  },
+  {
+    "id": "news_billboard_4739de004c",
+    "Title": "🏆 Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
+    "Description": "The North American trek kicked off in Denver on June 26.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/06/Chris-Brown-Usher-2026-Credit-Justin-Ongeri-billboard-1800.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796430040
+    "Date": 1796436000
   },
   {
-    "id": "news_billboard_2d3c95d348",
-    "Title": "🏆 Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
-    "Description": "Could the 2015 cult-classic debut on next week's Billboard Hot 100?",
+    "id": "news_billboard_da46a526e7",
+    "Title": "🏆 How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+    "Description": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/Carly-Rae-Jepsen-Run-Away-With-Me-Crop.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/12/Alenoise-Photo-Maho-Korogi.jpg?w=1024"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796429941
+    "Date": 1796435807
   },
   {
     "id": "news_rolling_9e0cdc997c",
@@ -71,17 +82,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796427231
-  },
-  {
-    "id": "news_rolling_318dc263e3",
-    "Title": "⚡ Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
-    "Description": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/bad-bunny-wins.jpg?crop=60px%2C30px%2C1740px%2C979px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796422295
   },
   {
     "id": "news_pitchfork_4574537b52",
