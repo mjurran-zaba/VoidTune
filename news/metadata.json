@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799066995
+    "Date": 1799080969
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798202995
+    "Date": 1798216969
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,40 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796473195
+    "Date": 1796487169
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: めちゃイケ, #めちゃめちゃメチャってるッ, #_وطن, #WilliamEstConcertD1.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #SixTONESANN, Liverpool, Coventry, #WilliamEstConcertD1.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796471395
+    "Date": 1796485369
+  },
+  {
+    "id": "news_rolling_bfde39fcda",
+    "Title": "⚡ Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+    "Description": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2297492269.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796488473
+  },
+  {
+    "id": "news_billboard_b62632fa95",
+    "Title": "🏆 Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
+    "Description": "Plus, Fuerza Regida revisits música mexicana classics and Maluma and Grupo Niche spark a salsa-fueled reunion.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/12/Torneo-EC-2K26-PHOTO-EDIT_358A2109-1-e1796404347229.jpg?w=1024"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796482800
   },
   {
     "id": "news_nme_4c0deabcf2",
@@ -82,28 +104,6 @@
     "Important": false,
     "Author": "Billboard",
     "Date": 1796452274
-  },
-  {
-    "id": "news_rolling_79b1b8c0a9",
-    "Title": "⚡ Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
-    "Description": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Anuel-AA-Trump-Pardon.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796436079
-  },
-  {
-    "id": "news_billboard_4739de004c",
-    "Title": "🏆 Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
-    "Description": "The North American trek kicked off in Denver on June 26.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/06/Chris-Brown-Usher-2026-Credit-Justin-Ongeri-billboard-1800.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796436000
   },
   {
     "id": "news_pitchfork_4574537b52",
