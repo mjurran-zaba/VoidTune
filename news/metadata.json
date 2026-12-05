@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799009073
+    "Date": 1799024456
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798145073
+    "Date": 1798160456
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796415273
+    "Date": 1796430656
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #النصر_القادسيه, #GSvRİZ, John Bolton, #GamerBio.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GamerBio, #遊んだゲームで年齢がバレる, ゲーム年齢, Poduje.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796413473
+    "Date": 1796428856
   },
   {
-    "id": "news_billboard_5a61ab01f9",
-    "Title": "🏆 From Don Toliver to LISA to Lana Del Rey, Which New Music Release Is Your Favorite This Week? Vote!",
-    "Description": "Freya Skye and Slayyyter also dropped fresh projects.",
+    "id": "news_billboard_c4c16f8010",
+    "Title": "🏆 Billie Holiday and Anuel AA Pardoned by President Trump",
+    "Description": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/P108F0HG.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2021/08/Boosie-Badazz-aug-2020-billboard-1548-1629734274.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796416807
+    "Date": 1796430040
   },
   {
-    "id": "news_billboard_25489694fc",
-    "Title": "🏆 Cardi B Thinks U.S. Will Scapegoat Black People After Trump’s Deportation Push: ‘They’re Going to Start Blaming Black People’",
-    "Description": "The rapper and media personality sent the warning after addressing comments from a 'No Jumper' clip alleging that she gets paid to talk politics.",
+    "id": "news_billboard_2d3c95d348",
+    "Title": "🏆 Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
+    "Description": "Could the 2015 cult-classic debut on next week's Billboard Hot 100?",
     "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
+      "https://www.billboard.com/wp-content/uploads/2026/11/Carly-Rae-Jepsen-Run-Away-With-Me-Crop.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796416698
+    "Date": 1796429941
+  },
+  {
+    "id": "news_rolling_9e0cdc997c",
+    "Title": "⚡ Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
+    "Description": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/billy-holiday-trump.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796427231
+  },
+  {
+    "id": "news_rolling_318dc263e3",
+    "Title": "⚡ Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+    "Description": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/bad-bunny-wins.jpg?crop=60px%2C30px%2C1740px%2C979px&#038;resize=1600%2C900"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796422295
+  },
+  {
+    "id": "news_pitchfork_4574537b52",
+    "Title": "🎼 You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
+    "Description": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b13270d1a33eea92c5e977a/16:9/w_1280,c_limit/Adrianne%20Lenker.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796420058
   },
   {
     "id": "news_pitchfork_b35a8ae906",
@@ -73,28 +106,6 @@
     "Date": 1796412902
   },
   {
-    "id": "news_rolling_11d2623ec3",
-    "Title": "⚡ Damon Albarn Previews ‘Artificial’ Soundtrack With Two New Songs",
-    "Description": "Musician’s original songs and score features in the Luca Guadagnino-directed film, which arrives in theaters worldwide on Jan. 8",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Damon-Albarn-Previews.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796410341
-  },
-  {
-    "id": "news_pitchfork_341721e5d1",
-    "Title": "🎼 What Happened at Pitchfork’s Zine Launch With Tinashe",
-    "Description": "At Rough Trade Below, our newly crowned Artist of the Year brought us under the hood of Popstar with writer Kiana Mickles",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b12e3b46c13e46b46829b76/16:9/w_1280,c_limit/01_TINASHEROUGHTRADE-71.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796409733
-  },
-  {
     "id": "news_nme_c8f554d455",
     "Title": "🎸 Noel Gallagher’s handwritten Oasis lyric sheets go up for sale",
     "Description": "Manuscripts for ‘Don’t Look Back In Anger’, ‘Champagne Supernova’ and more are available for up to £18,500 The post Noel Gallagher’s handwritten Oasis lyric sheets go up for sale appeared first on NME .",
@@ -104,17 +115,6 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796406187
-  },
-  {
-    "id": "news_rolling_77c5450481",
-    "Title": "⚡ Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
-    "Description": "“It would be crazy to just look at this song alone and not look at what preceded it,\" an appellate judge said during oral arguments on Friday",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/not-like-us-drake.jpg?crop=0px%2C0px%2C1800px%2C1014px&#038;resize=1600%2C900"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796404319
   },
   {
     "id": "news_nme_ed8c946b04",
