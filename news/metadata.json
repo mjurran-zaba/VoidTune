@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799138647
+    "Date": 1799153342
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798274647
+    "Date": 1798289342
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,40 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796544847
+    "Date": 1796559542
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: ミッキーファイト, ウィルソンテソーロ, パイロマンサー, #WilliamEstConcertD2.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GOスト, #豊臣兄弟, #WilliamEstConcertD2, BBS SHEA.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796543047
+    "Date": 1796557742
+  },
+  {
+    "id": "news_nme_ff698e1a67",
+    "Title": "🎸 Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Free Palestine Tour’",
+    "Description": "“The aim is to silence and intimidate, and the chilling effect extends far beyond one act” The post Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore’s ‘Fr...",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/10/macklemore_live_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796557350
+  },
+  {
+    "id": "news_nme_a4906117d6",
+    "Title": "🎸 Soulwax release new Christmas jumper in collaboration with Meryll Rogge",
+    "Description": "The jumpers have been released via the Dewaele brothers’ own record label, DEEWEE The post Soulwax release new Christmas jumper in collaboration with Meryll Rogge appeared first on NME .",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/soulwax_christmas_jumper.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796552889
   },
   {
     "id": "news_rolling_e896c95721",
@@ -52,8 +74,8 @@
   },
   {
     "id": "news_billboard_ce713c5b31",
-    "Title": "🏆 Don Toliver Makes ‘Saturday Night Live’ Musical Guest Debut",
-    "Description": "The Houston star hit Studio 8H one day after releasing his sixth album, NITROUS .",
+    "Title": "🏆 Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
+    "Description": "The Houston star hit Studio 8H one day after releasing his sixth album.",
     "ImageURL": [
       "https://www.billboard.com/wp-content/uploads/2026/12/Don-Toliver-Perform-Getty-Hero-Billboard-1548.jpg?w=1024"
     ],
@@ -82,28 +104,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796488473
-  },
-  {
-    "id": "news_nme_4c0deabcf2",
-    "Title": "🎸 Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows",
-    "Description": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones’ live hiatus “frustrating” as he hints at more shows appeared first on NME .",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/07/The-Rolling-Stones-Credit-Mark-Seliger.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796471182
-  },
-  {
-    "id": "news_nme_34e819b635",
-    "Title": "🎸 Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years",
-    "Description": "The former bandmates made an appearance in Athens, Georgia last night (Friday December 4) The post Watch R.E.M.’s Michael Stipe and Peter Buck reunite to perform ‘Swan Swan H’ for first time in 21 years appeared first...",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/02/2025_rem_getty_2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796465877
   },
   {
     "id": "news_pitchfork_4574537b52",
