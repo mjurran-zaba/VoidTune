@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799110221
+    "Date": 1799124977
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798246221
+    "Date": 1798260977
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,29 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796516421
+    "Date": 1796531177
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #precure, #たんプリ, Arch, しるくさん.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #WilliamEstConcertD2, WILLIAMEST REIGN TOGETHER, UCLA, #GOJEKMULAI1000DIGOPAY.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796514621
+    "Date": 1796529377
+  },
+  {
+    "id": "news_billboard_d0024cfc21",
+    "Title": "🏆 Amanda Seyfried & Don Toliver on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
+    "Description": "Livestream the actress hosting and rapper/singer performing on Dec. 5 — watch live online for free.",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796518800
   },
   {
     "id": "news_billboard_4bb3bd2be1",
@@ -49,17 +60,6 @@
     "Important": false,
     "Author": "Billboard",
     "Date": 1796512131
-  },
-  {
-    "id": "news_billboard_d1f97846eb",
-    "Title": "🏆 Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
-    "Description": "The rap superstar brought “God’s Plan,” “Hotline Bling” and other hits to the game’s Chapter 7 finale.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/02/2089852875-e1770920504696.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796506440
   },
   {
     "id": "news_rolling_bfde39fcda",
