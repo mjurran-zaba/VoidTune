@@ -6,9 +6,14 @@ on:
     - cron: '0 */4 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: music-news-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
 
@@ -23,10 +28,8 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Scrapling & Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install "scrapling[fetchers,rag]"
+      - name: Test news publisher (standard library only)
+        run: python -m unittest discover -s tools/tests -v
 
       - name: Scrape & Sync Music News
         run: |
@@ -42,9 +45,9 @@ jobs:
           if git diff --staged --quiet; then
             echo "No new news changes detected."
           else
-            git commit -m "chore(news): auto-sync trending music news via Scrapling"
+            git commit -m "chore(news): sync verified RSS music discovery feed"
             # Push to current branch
             git push origin HEAD
             # Also keep VoidTune branch synced
-            git push origin HEAD:VoidTune || true
+            git push origin HEAD:VoidTune
           fi
