@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799153342
+    "Date": 1799167191
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798289342
+    "Date": 1798303191
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,18 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796559542
+    "Date": 1796573391
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #GOスト, #豊臣兄弟, #WilliamEstConcertD2, BBS SHEA.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #FoolInLoveEP18, WAIT FOR ME ONLY ME, Verstappen, Lisa.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796557742
+    "Date": 1796571591
+  },
+  {
+    "id": "news_billboard_71bb265d5d",
+    "Title": "🏆 Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+    "Description": "The U.S. star is No. 1 on the Official Singles Chart after dethroning Jamie Miller's \"Babydoll\" after six weeks.",
+    "ImageURL": [
+      "https://i.imgur.com/2HpFicp.png"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796574512
+  },
+  {
+    "id": "news_billboard_60bbc026bc",
+    "Title": "🏆 Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+    "Description": "The 86-year-old has earned his eighth U.K. No. 1 album in total.",
+    "ImageURL": [
+      "https://i.imgur.com/2HpFicp.png"
+    ],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796574247
+  },
+  {
+    "id": "news_rolling_fb6fd18c50",
+    "Title": "⚡ Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
+    "Description": "Playing his first shows at London's Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an Another Side of Bob Dylan classic",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-1698497901.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796572155
+  },
+  {
+    "id": "news_pitchfork_13686eb99a",
+    "Title": "🎼 La Monte Young Dies at 91",
+    "Description": "The avant-garde composer and titan of American minimalism died “peacefully of natural causes” on Friday",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/5cbdba94d0bb3c689f5c1f19/16:9/w_1280,c_limit/La-Monte-Young.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796566517
+  },
+  {
+    "id": "news_rolling_940fd4fc81",
+    "Title": "⚡ La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
+    "Description": "Musician's droning compositions profoundly shaped the sound of the latter half of the 20th century",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/01/GettyImages-2152395237.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796565786
   },
   {
     "id": "news_nme_ff698e1a67",
@@ -62,50 +117,6 @@
     "Date": 1796552889
   },
   {
-    "id": "news_rolling_e896c95721",
-    "Title": "⚡ ‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
-    "Description": "The rapper debuts on SNL a day after the release of Nitrous",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-06-at-2.52.53-AM.png?w=1360&#038;h=765&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796544227
-  },
-  {
-    "id": "news_billboard_ce713c5b31",
-    "Title": "🏆 Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
-    "Description": "The Houston star hit Studio 8H one day after releasing his sixth album.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/12/Don-Toliver-Perform-Getty-Hero-Billboard-1548.jpg?w=1024"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796540754
-  },
-  {
-    "id": "news_billboard_d0024cfc21",
-    "Title": "🏆 Amanda Seyfried & Don Toliver on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
-    "Description": "Livestream the actress hosting and rapper/singer performing on Dec. 5 — watch live online for free.",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796518800
-  },
-  {
-    "id": "news_rolling_bfde39fcda",
-    "Title": "⚡ Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
-    "Description": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2297492269.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796488473
-  },
-  {
     "id": "news_pitchfork_4574537b52",
     "Title": "🎼 You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
     "Description": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796420058
-  },
-  {
-    "id": "news_pitchfork_b35a8ae906",
-    "Title": "🎼 Watch Carly Rae Jepsen Attempt to Play GTA VI",
-    "Description": "“I only killed one person!”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b13169105af6b194b1aad09/16:9/w_1280,c_limit/GettyImages-2304050979.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796412902
   }
 ]
