@@ -6,7 +6,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1799167191
+    "Date": 1799181692
   },
   {
     "id": "voidtune_arc_v1",
@@ -15,7 +15,7 @@
     "ImageURL": [],
     "Important": true,
     "Author": "Mjurran",
-    "Date": 1798303191
+    "Date": 1798317692
   },
   {
     "id": "trend_tiktok_reels_radar",
@@ -26,40 +26,73 @@
     ],
     "Important": false,
     "Author": "TikTok & Reels Radar",
-    "Date": 1796573391
+    "Date": 1796587892
   },
   {
     "id": "trend_x_social_pulse",
     "Title": "⚡ X / Twitter Music Pulse: What's Buzzing Today",
-    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: #FoolInLoveEP18, WAIT FOR ME ONLY ME, Verstappen, Lisa.",
+    "Description": "Rangkuman komprehensif topik hangat, perbincangan fandom musik, dan hashtag terpopuler yang merajai linimasa X/Twitter hari ini: Arsenal, Arteta, Odegaard, Havertz.",
     "ImageURL": [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&crop=1"
     ],
     "Important": false,
     "Author": "X / Twitter Pulse",
-    "Date": 1796571591
+    "Date": 1796586092
   },
   {
-    "id": "news_billboard_71bb265d5d",
-    "Title": "🏆 Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
-    "Description": "The U.S. star is No. 1 on the Official Singles Chart after dethroning Jamie Miller's \"Babydoll\" after six weeks.",
+    "id": "news_pitchfork_0839dea3b8",
+    "Title": "🎼 Billie Holiday and Anuel AA Pardoned by Donald Trump",
+    "Description": "The jazz legend and the Puerto Rican rapper have been cleared of respective narcotics and gun possession charges",
     "ImageURL": [
-      "https://i.imgur.com/2HpFicp.png"
+      "https://media.pitchfork.com/photos/6b15b7ac4ce7139c6a82965b/16:9/w_1280,c_limit/MixCollage-06-Dec-2026-02-29-PM-9918.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796588996
+  },
+  {
+    "id": "news_billboard_9790ec1fac",
+    "Title": "🏆 ‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
+    "Description": "Plus, holiday albums control half of the top 10, led by Bing Crosby’s Ultimate Christmas .",
+    "ImageURL": [
+      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796574512
+    "Date": 1796587202
   },
   {
-    "id": "news_billboard_60bbc026bc",
-    "Title": "🏆 Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
-    "Description": "The 86-year-old has earned his eighth U.K. No. 1 album in total.",
+    "id": "news_billboard_be780222d2",
+    "Title": "🏆 Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
+    "Description": "The “Choosin’ Texas” singer reflected on her breakout year during an interview with CBS Sunday Morning .",
     "ImageURL": [
-      "https://i.imgur.com/2HpFicp.png"
+      "https://www.billboard.com/wp-content/uploads/2026/08/P1056AVD-e1786640247972.jpg?w=237&#038;h=147&#038;crop=1"
     ],
     "Important": false,
     "Author": "Billboard",
-    "Date": 1796574247
+    "Date": 1796584061
+  },
+  {
+    "id": "news_pitchfork_9d57a68676",
+    "Title": "🎼 Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+    "Description": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b159d896788b1b6260ec2f8/16:9/w_1280,c_limit/GettyImages-2175063883.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork",
+    "Date": 1796581053
+  },
+  {
+    "id": "news_rolling_007f0e9fd8",
+    "Title": "⚡ See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
+    "Description": "\"Nobody’s called me about reforming the Beach Boys,\" Jardine recently told Variety . \"My band membership is superb, and I would like to take the high road and keep doing that\"",
+    "ImageURL": [
+      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2299772475.jpg?w=1600&#038;h=900&#038;crop=1"
+    ],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796580810
   },
   {
     "id": "news_rolling_fb6fd18c50",
@@ -71,28 +104,6 @@
     "Important": false,
     "Author": "Rolling Stone",
     "Date": 1796572155
-  },
-  {
-    "id": "news_pitchfork_13686eb99a",
-    "Title": "🎼 La Monte Young Dies at 91",
-    "Description": "The avant-garde composer and titan of American minimalism died “peacefully of natural causes” on Friday",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/5cbdba94d0bb3c689f5c1f19/16:9/w_1280,c_limit/La-Monte-Young.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796566517
-  },
-  {
-    "id": "news_rolling_940fd4fc81",
-    "Title": "⚡ La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
-    "Description": "Musician's droning compositions profoundly shaped the sound of the latter half of the 20th century",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/01/GettyImages-2152395237.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796565786
   },
   {
     "id": "news_nme_ff698e1a67",
@@ -115,16 +126,5 @@
     "Important": false,
     "Author": "NME Music",
     "Date": 1796552889
-  },
-  {
-    "id": "news_pitchfork_4574537b52",
-    "Title": "🎼 You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-    "Description": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b13270d1a33eea92c5e977a/16:9/w_1280,c_limit/Adrianne%20Lenker.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796420058
   }
 ]
