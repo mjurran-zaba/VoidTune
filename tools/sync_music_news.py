@@ -5,6 +5,7 @@ import datetime as dt
 import email.utils
 import hashlib
 import html
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -88,6 +89,126 @@ def classify(title, default):
         return 'Releases News'
     return default
 
+class FeedParagraphs(HTMLParser):
+    """Preserve RSS prose boundaries, excluding embeds and publisher boilerplate."""
+    BLOCKS = {'p', 'div', 'section', 'article', 'h2', 'h3', 'li', 'blockquote'}
+    SKIP = {'script', 'style', 'iframe', 'figure', 'figcaption', 'nav', 'footer', 'noscript'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts, self.buffer, self.skipped = [], [], []
+
+    def flush(self):
+        value = clean(''.join(self.buffer))
+        value = re.sub(r'\s+([,.;:!?])', r'\1', value)
+        if value:
+            self.parts.append(value)
+        self.buffer = []
+
+    def handle_starttag(self, tag, attrs):
+        if self.skipped:
+            if tag not in {'img', 'br', 'hr', 'meta', 'link', 'input', 'source', 'wbr'}:
+                self.skipped.append(tag)
+            return
+        attr = dict(attrs)
+        classes = (attr.get('class', '') + ' ' + attr.get('id', '')).lower()
+        if tag in self.SKIP or re.search(r'(?:^|[ _-])(related|newsletter|advertisement|social-share|read-more|byline|post-credit)(?:$|[ _-])', classes):
+            self.flush()
+            self.skipped.append(tag)
+        elif tag in self.BLOCKS or tag == 'br':
+            self.flush()
+            if tag == 'li':
+                self.buffer.append('- ')
+
+    def handle_endtag(self, tag):
+        if self.skipped:
+            if tag == self.skipped[-1]:
+                self.skipped.pop()
+            return
+        if tag in self.BLOCKS:
+            self.flush()
+
+    def handle_data(self, value):
+        if not self.skipped:
+            self.buffer.append(value)
+
+
+def article_paragraphs(raw, title):
+    parser = FeedParagraphs()
+    parser.feed(raw)
+    parser.flush()
+    results, seen, used = [], set(), 0
+    for value in parser.parts:
+        # RSS summaries often append linked title + byline, not article prose.
+        if title and title.casefold() in value.casefold():
+            at = value.casefold().find(title.casefold())
+            if at > 50 and re.search(r'[.!?。]\s*$', value[:at]):
+                value = value[:at].strip()
+        if not value or value.casefold() == title.casefold():
+            continue
+        if re.search(r'^(the post .* appeared first on|please click the link|read (?:the full|more)|subscribe|sign up|follow us|related[: ]|all rights reserved)', value, re.I):
+            continue
+        key = value.casefold()
+        if key in seen or len(value) < 25:
+            continue
+        if used + len(value) > 3000:
+            # End on a sentence boundary rather than chopping words.
+            room = 3000 - used
+            sentences = re.split(r'(?<=[.!?])\s+|(?<=。)', value)
+            kept = []
+            for sentence in sentences:
+                if len(' '.join(kept + [sentence])) > room:
+                    break
+                kept.append(sentence)
+            value = ' '.join(kept)
+            if len(value) < 50:
+                break
+        results.append(value)
+        seen.add(key)
+        used += len(value)
+        if len(results) >= 6 or used >= 3000:
+            break
+    return results
+
+def prose_quality(paragraphs):
+    """Heuristic, not a factuality score: reward unique, complete prose."""
+    seen, score = set(), 0
+    for paragraph in paragraphs:
+        key = clean(paragraph).casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        weight = 0.45 if paragraph.rstrip().endswith(('…', '...')) else 1.0
+        if re.search(r'(?i)(subscribe|sign up|all rights reserved|click here)', paragraph):
+            weight = 0
+        score += min(len(paragraph), 900) * weight
+    return score
+
+
+def retain_good_prose(previous, incoming):
+    """Only protect same-item modern news prose; never preserve obsolete tour dates.
+
+    New credit and source links win. Substantial newer text wins even if shorter;
+    explicit correction/retraction notices always win over length heuristics.
+    """
+    def sections(text):
+        return [p.strip() for p in text.split('\n\n') if p.strip()]
+    def prose(parts):
+        return [p for p in parts if not p.startswith(('#', '>', '['))]
+    old, new = sections(previous), sections(incoming)
+    if not any(p.startswith('[Sumber:') for p in old):
+        return incoming
+    old_prose, new_prose = prose(old), prose(new)
+    if re.search(r'\b(correction|corrected|retraction|retracted|koreksi|ralat|ditarik)\b', incoming, re.I):
+        return incoming
+    old_score, new_score = prose_quality(old_prose), prose_quality(new_prose)
+    if old_score >= 600 and new_score < old_score * 0.35:
+        prefix = [p for p in new if p.startswith('>')]
+        links = [p for p in new if p.startswith('[')]
+        return '\n\n'.join(prefix + old_prose + links) + '\n'
+    return incoming
+
+
 def parse_feed(data, source, category, now):
     root = ET.fromstring(data)
     atom = '{http://www.w3.org/2005/Atom}'
@@ -107,7 +228,12 @@ def parse_feed(data, source, category, now):
             continue
         url = canonical(url.strip())
         raw_desc = entry.findtext('description') or entry.findtext(atom + 'summary') or ''
-        desc = clean(raw_desc)[:500]
+        full = entry.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or entry.findtext(atom + 'content') or ''
+        paragraphs = article_paragraphs(full, title)
+        summary = article_paragraphs(raw_desc, title)
+        if prose_quality(summary) > prose_quality(paragraphs):
+            paragraphs = summary
+        desc = (paragraphs[0] if paragraphs else '')[:500]
         images, videos = [], []
         for media in entry.iter():
             local = media.tag.split('}')[-1]
@@ -126,7 +252,13 @@ def parse_feed(data, source, category, now):
         item_id = 'news_' + hashlib.sha256(url.encode()).hexdigest()[:20]
         card = {'id': item_id, 'Title': title, 'Description': desc, 'ImageURL': list(dict.fromkeys(images))[:3], 'Important': False, 'Author': source, 'Date': date, 'SourceURL': url, 'Category': item_category, 'MusicRelevant': True}
         # URLs remain article links, never masquerade as playable image thumbnails.
-        lines = [f'# {title}', '', f'> {source} · {item_category}', '', desc or 'Baca liputan di sumber asli.', '', f'[Baca / tonton di sumber asli]({url})']
+        author = clean(entry.findtext('{http://purl.org/dc/elements/1.1/}creator') or entry.findtext(atom + 'author/' + atom + 'name') or '')
+        published = dt.datetime.fromtimestamp(date, dt.timezone.utc).strftime('%d %b %Y')
+        credit = ' · '.join(dict.fromkeys(x for x in (source, author, published) if x))
+        lines = [f'> {credit}', '']
+        for paragraph in paragraphs:
+            lines += [paragraph, '']
+        lines += [f'[Sumber: {source}]({url})']
         for video in videos[:1]:
             lines += ['', f'[Video dari feed sumber]({video})']
         results.append((card, '\n'.join(lines) + '\n'))
@@ -292,7 +424,11 @@ def sync(root=ROOT, dry_run=False):
     if not dry_run:
         for card in catalog:
             if card['id'] in bodies:
-                atomic_write(news / 'content' / card['id'], bodies[card['id']])
+                path = news / 'content' / card['id']
+                incoming = bodies[card['id']]
+                if card['id'].startswith('news_') and path.is_file():
+                    incoming = retain_good_prose(path.read_text(encoding='utf-8'), incoming)
+                atomic_write(path, incoming)
         atomic_write(news / 'metadata.json', json.dumps(catalog, ensure_ascii=False, indent=2) + '\n')
         # Old content is deliberately retained: an APK may still have an older catalog cached.
     return catalog

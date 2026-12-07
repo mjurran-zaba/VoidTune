@@ -100,3 +100,57 @@ class PromoterTests(unittest.TestCase):
     def test_failed_snapshot_preserves_upcoming_listing(self):
         c=card('event_old',author='Frontier Touring',EventDates=['2027-01-10'])
         self.assertEqual(n.merge_catalog([c],[],set(),NOW),[c])
+
+class ArticleTests(unittest.TestCase):
+    def test_paragraphs_not_flattened(self):
+        raw='<p>First paragraph with enough actual information.</p><p>Second paragraph with additional details here.</p>'
+        self.assertEqual(len(n.article_paragraphs(raw,'Title')),2)
+    def test_drop_embeds_and_related(self):
+        raw='<p>Main article has enough information to keep.</p><script>evil</script><div class="related"><p>Unrelated story with plenty of words.</p></div><p>Next paragraph is still kept for the reader.</p>'
+        parts=n.article_paragraphs(raw,'Title')
+        self.assertEqual(len(parts),2)
+        self.assertNotIn('evil',' '.join(parts))
+    def test_summary_title_byline_tail(self):
+        raw='<p>The singer performed a classic song at a public concert in the city. Pope Leo Fans Out to Jennifer Hudson Alex Young</p>'
+        result=n.article_paragraphs(raw,'Pope Leo Fans Out to Jennifer Hudson')
+        self.assertEqual(result,['The singer performed a classic song at a public concert in the city.'])
+    def test_full_feed_content_preferred(self):
+        xml=b'<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><title>Title</title><link>https://example.com/a</link><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description>Short summary.</description><content:encoded>&lt;p&gt;First paragraph with enough information here.&lt;/p&gt;&lt;p&gt;Second paragraph with additional information here.&lt;/p&gt;</content:encoded></item></channel></rss>'
+        body=n.parse_feed(xml,'Source','News',NOW)[0][1]
+        self.assertIn('First paragraph',body)
+        self.assertIn('Second paragraph',body)
+        self.assertNotIn('Short summary',body)
+    def test_bounded_and_no_repeated_paragraph(self):
+        raw=''.join('<p>'+str(i)+' '+('A sentence containing source material. '*30)+'</p>' for i in range(20))
+        parts=n.article_paragraphs(raw,'Title')
+        self.assertLessEqual(sum(map(len,parts)),3000)
+        self.assertLessEqual(len(parts),6)
+
+class PolishTests(unittest.TestCase):
+    def test_inline_tags_do_not_split_words(self):
+        self.assertEqual(n.article_paragraphs('<p>Mus<b>ik</b> Indonesia hadir dengan cerita yang jelas .</p>','X'),['Musik Indonesia hadir dengan cerita yang jelas.'])
+    def test_clean_filter_not_undone_by_fallback(self):
+        xml=b'<rss><channel><item><title>Title</title><link>https://example.com/a</link><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><description>Please click the link below to read the full article.</description></item></channel></rss>'
+        c,body=n.parse_feed(xml,'S','News',NOW)[0]
+        self.assertNotIn('Please click',body)
+        self.assertFalse(body.startswith('#'))
+    def test_keep_substantial_older_prose_when_summary_regresses(self):
+        old='> Old credit\n\n'+('Substantial original source sentence. '*40)+'\n\n[Sumber: S](https://example.com/a)\n'
+        new='> Fresh credit\n\nA short summary only.\n\n[Sumber: S](https://example.com/a)\n'
+        result=n.retain_good_prose(old,new)
+        self.assertIn('Substantial',result)
+        self.assertIn('Fresh credit',result)
+        self.assertNotIn('Old credit',result)
+    def test_correction_wins(self):
+        old='> Credit\n\n'+('Original source sentence. '*60)+'\n\n[Sumber: S](https://example.com/a)'
+        new='> Credit\n\nCorrection: story retracted.\n\n[Sumber: S](https://example.com/a)'
+        self.assertEqual(n.retain_good_prose(old,new),new)
+    def test_quality_penalizes_boilerplate(self):
+        self.assertGreater(n.prose_quality(['An informative and complete sentence.']),n.prose_quality(['Subscribe and sign up. '*20]))
+    def test_japanese_and_broken_html(self):
+        parts=n.article_paragraphs('<p>日本の音楽公演について正式な発表がありました。開催日時と会場の案内があります。<p>Informasi konser Indonesia tersedia dari sumber resmi.', 'Title')
+        self.assertEqual(len(parts),2)
+        self.assertIn('日本',parts[0])
+    def test_repeated_title_inside_normal_sentence_preserved(self):
+        text='In this detailed interview the artist discusses the song titled A New Song with fans.'
+        self.assertEqual(n.article_paragraphs('<p>'+text+'</p>','A New Song'),[text])
