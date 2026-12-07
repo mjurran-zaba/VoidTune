@@ -20,9 +20,452 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796676569,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_5375a9067494c2c54e69",
+    "Title": "Ye Settles Final Discrimination Lawsuits From Former Donda Academy Employees",
+    "Description": "Ye (formerly Kanye West) has reached settlements to resolve the final remaining lawsuits brought by former employees of his short-lived private school Donda Academy.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796676338,
+    "SourceURL": "https://www.billboard.com/pro/kanye-west-settles-last-lawsuits-donda-academy-employees/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_21df60a5f7eb8a515548",
+    "Title": "MOD SUN Lives by a Tattoo: “Five Minutes From Now Could Be Your Best Moment”: Podcast",
+    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Music | Pocket Cast | More Platforms | YouTube MOD SUN has a lyric tattooed on his body that doubles as his philosophy: “No matter the amount of the negativity you’re presented with, five minutes from now could be your best moment.” He’s lived the idea.…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/mod-sun-going-there-with-dr-mike-podcast.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796676199,
+    "SourceURL": "https://consequence.net/2026/12/mod-sun-lives-by-a-tattoo-five-minutes-from-now-could-be-your-best-moment-podcast/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_83b63b5f71d9b2a1b849",
+    "Title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
+    "Description": "Queen legend Brian May says that smartphones have taken the joy out of playing guitar in live settings because the constant filming adds pressure to be perfect while performing in concert. In a YouTube interview with classical guitarist Rosie Bennet (as transcribed by Guitar World), May lamented, “In the old days,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2023/09/Brian-May-of-Queen.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796675514,
+    "SourceURL": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1f7072e71819032be9d2",
+    "Title": "Electric Forest Drops 2027 Lineup With Ninajirachi b2b Porter Robinson, Martin Garrix, Pretty Lights & More",
+    "Description": "Electric Forest has announced its 2027 lineup, with a stacked bill spanning house, bass, pop, dance pop, jam and beyond.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796675234,
+    "SourceURL": "https://www.billboard.com/music/music-news/electric-forest-2027-lineup-1236397417/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e7f22aec07c870c4aaff",
+    "Title": "Jack White Announces Spring 2027 North American Headline Run",
+    "Description": "Jack White is loading up his schedule with more tour dates as he continues supporting his latest album, Frozen Charlotte. The new North American headline run takes place in April and May 2027, along with his previously announced headline performance at New Orleans Jazz & Heritage Festival.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796675215,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9edc0a2f5d54121a35b5",
+    "Title": "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
+    "Description": "The run follows underscores’ first Grammy nomination, a breakout year for U, and a new wave of attention after “Do It” landed in Grand Theft Auto VI.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/underscores-2027-North-American-.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796675069,
+    "SourceURL": "https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_88796a6b3654fb6635de",
+    "Title": "RAYE, Queen Latifah, Lainey Wilson & Reba McEntire Lead ‘NBC100’ Music Performance Lineup",
+    "Description": "How do you celebrate 100 years of one of America’s most iconic television networks? With a music performance lineup that spans genres and generations.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796674864,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/nbc100-performance-lineup-music-1236397501/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fbc51f90983dbf0a46a2",
+    "Title": "Country Radio Seminar Shares Performers Lineup for New Faces of Country Music Show 2027",
+    "Description": "Country Radio Broadcasters revealed the performers lineup for the 2027 Country Radio Seminar (CRS) New Faces of Country Music Show, slated for Friday, March 19, 2027. The showcase takes place during CRS, to be held March 17-19 at the Omni Hotel Nashville.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796674094,
+    "SourceURL": "https://www.billboard.com/music/country/country-radio-seminar-new-faces-country-music-2027-1236397480/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f9ce21c5a41fe17e7d8d",
+    "Title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
+    "Description": "Mikey Shulman, CEO/co-founder of AI music company Suno, released a new blog post on Monday (Dec. 7), saying the company supports YouTube and other streaming platforms’ recent moves to demonetize fully AI-generated music. “We agree with YouTube’s decision and believe it’s important to center monetization around rewarding human artistry and creativity,” wrote Shulman.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796673600,
+    "SourceURL": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1e27c330ceb3c121d22f",
+    "Title": "The Year in Charts: Here Are Billboard’s Top 5 New Latin Artists of 2026",
+    "Description": "The Billboard Year-End Charts have once again revealed Bad Bunny as the Top Latin Artist of the year, reigning for an eight consecutive year (since 2019). Matching his run, with an eight-year strike, Karol G continues to dominate as the Top Latin Female Artist of the year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796673548,
+    "SourceURL": "https://www.billboard.com/lists/year-in-charts-billboard-top-5-new-latin-artists-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cb275de126412f79feaf",
+    "Title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+    "Description": "The Brooklyn nonprofit has faced multiple boycotts after renting its space to the notorious surveillance company",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b16f9474c3e8a836530a132/master/pass/GettyImages-2249837879.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796673380,
+    "SourceURL": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_152dbb9860e02918457e",
+    "Title": "Top Tours: Mariah Carey’s ‘Christmas Time’ Tour Earns Chart Debut",
+    "Description": "Mariah Carey is back on the Pollstar charts while touring with the latest edition of her “Christmas Time” holiday concert series, an international affair in 2026 with shows booked in South America, Europe and Asia. The pop star joins the lineup on the Artist Power Index at No. 12, based on her live performances that began Nov. 17 and are set to wrap on Dec.12.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796673346,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/top-tours-mariah-careys-christmas-time-tour-earns-chart-debut/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dace06dd545d36b5f75",
+    "Title": "Billboard’s Music Industry Events Calendar",
+    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796673120,
+    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3aeada4fb8a8d5a051d5",
+    "Title": "Stella Lefty Talks Her Favorite Christmas Tune & What City She Would Write A Song About Next | Jingle Ball 2026",
+    "Description": "Stella Lefty caught up with Billboard’s Tetris Kelly on the red carpet at Jingle Ball 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796672948,
+    "SourceURL": "https://www.billboard.com/video/stella-lefty-jingle-ball-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bc9928ee62aec73bcce0",
+    "Title": "Young The Giant To Headline Show At OCVIBE’s New Concert Hall",
+    "Description": "Another hometown act will grace the stage at Southern California’s newest venue. OCVIBE announced that local band Young The Giant will join the opening programming for its 5,000-capacity Concert Hall in Anaheim on March 25.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796672879,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/young-the-giant-to-headline-show-at-ocvibes-new-concert-hall/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_453ba3b26a089e622572",
+    "Title": "Underscores Reboots Canceled Shows for 2027",
+    "Description": "She’d postponed a chunk of her North American tour to open for Charli xcx",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b16f306a6650034eb10749f/master/pass/Underscores.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796671756,
+    "SourceURL": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2bd4601ae4d64eb85971",
+    "Title": "Wham!’s ‘Last Christmas’ Leads Both Billboard Global Charts",
+    "Description": "Wham!’s “Last Christmas” remains the No. 1 song in the world, holding for a fourth week atop the Billboard Global 200 chart.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796671489,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-dec-12-1236397459/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_33d45aae9db2d58ff8cb",
+    "Title": "JYT Really Wants to Collaborate With 82Major | Jingle Ball 2026",
+    "Description": "JYT caught up with Billboard’s Tetris Kelly on the red carpet at Jingle Ball 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796671487,
+    "SourceURL": "https://www.billboard.com/video/jyt-jingle-ball-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c86e60e6afde420e9091",
+    "Title": "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
+    "Description": "A group of Mark Lanegan’s friends and collaborators will gather in Seattle early next year for a pair of tribute concerts celebrating the late singer’s life and music. “Mark Lanegan – A Celebration in Seattle” was originally scheduled as a one-night event set to take place January 29th, 2027, at…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Mark-Lanegan-tribute-concerts-poster-scaled.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Mark-Lanegan-Seattle-tribute.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/mark-lanegan-seattle-memorial-benefit.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796670615,
+    "SourceURL": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_97afb422fa753f54fb77",
+    "Title": "Drake’s ‘Fortnite’ Concert Draws Record-Breaking 19 Million Players",
+    "Description": "Drake has made history, setting a new record with his Fortnite debut. The Toronto-based artist headlined the game’s highly anticipated Chapter 7 “Out of Time” event on Dec. 5, performing a slew of hits from his discography. The virtual concert drew more than 19 million concurrent players, setting a new benchmark for the game’s in-game musical performances, according to Epic Games. The show featured Drake remade using Epic Games’ MetaHuman technology, bringing Drizzy’s stage presence to the metav",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796667208,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/drakes-fortnite-concert-draws-record-breaking-19-million-players/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c1f27c51a5701ea6704b",
+    "Title": "Burial, Dub Cameron Winter, Pz’, and More: This Week’s Pitchfork Selects Playlist",
+    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b16f4f0ed45a53ffec522c1/master/pass/P4K26-1207_Selects_2x1.gif"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796667030,
+    "SourceURL": "https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_835bd0d340bbe533af0e",
+    "Title": "Jack White Adds 2027 Tour Dates",
+    "Description": "The North American run behind Frozen Charlotte continues",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b16f51ded67dff79701d8fa/master/pass/jack-white-2027-tour.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796666862,
+    "SourceURL": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9603a7f583ecc0c25920",
+    "Title": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
+    "Description": "Actor denies it’s closed, saying, \"I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796666821,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/ruby-rose-sexual-assault-katy-perry-investigation-closed-1235671001/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_137a515f575f9bfe1e87",
+    "Title": "Jack White Announces 2027 North American Tour Dates",
+    "Description": "Jack White has announced a new stretch of 2027 North American tour dates. The spring trek follows White’s 2026 world tour, launched in support of his seventh solo album, Frozen Charlotte. The trek kicks off in Asheville on April 22nd, followed by a set in Birmingham and an appearance at New…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-North-American-Tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-Tour-Poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-Tour-Poster.jpg?quality=80&w=785"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796666709,
+    "SourceURL": "https://consequence.net/2026/12/jack-white-2027-north-american-tour-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4baee72eb1003e71e5ce",
+    "Title": "Cúsica Fest Returns to Caracas With Pop, Urban Beats, and a Much-Needed Sense of Togetherness: Recap & Photos",
+    "Description": "Two years after its last edition and after a turbulent year in the country, the festival brought a welcome escape for a city searching for answers.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Cusica-Fest-2026-Stage.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Cusica-Fest-Stage-2026-frontal.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Proyecto-1-Cusica-Fest-2026.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796666697,
+    "SourceURL": "https://consequence.net/2026/12/cusica-fest-returns-returns-caracas-pop/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f2ef3f07fcd4f5fb5ad8",
+    "Title": "Kanye West Settles Pair of Lawsuits From Donda Academy Staffers Involving Antisemitic Tirades",
+    "Description": "The artist, now known as Ye, was set to begin trials in the cases early next year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796666533,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/kanye-west-donda-academy-lawsuit-settlement-antisemitic-1235670908/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_63318756df18d5876ed4",
+    "Title": "Third Eye Blind, 311 Set Summer 2027 Tour Dates",
+    "Description": "311 and Third Eye Blind will hit the sheds next summer in a U.S. run featuring Saves the Day on all dates. Each band will perform its self-titled debut album in full, with hits and fan favorites also included in the set. The Live Nation-promoted 28-date tour launches June 12 at the Shoreline Amphitheatre in Mountain View, California, with other highlights including dates at L.A.’s Hollywood Bowl (June 15) and Morrison, Colorado’s Red Rocks Amphitheatre (June 24) before wrapping at Walmart AMP in",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796665496,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/third-eye-blind-311-set-summer-2027-tour-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c4964e71ba51f6f5c6be",
+    "Title": "Chicago and Styx Announce Summer 2027 US Tour",
+    "Description": "Chicago and Styx are teaming up for a Summer 2027 US run of their “Windy Cities Tour,” just as they did this past summer. The two legendary bands will hit the road beginning July 13th in Bangor, Maine, and wrapping up August 5th in Fort Worth, Texas. Along the way,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/AdmatStyxChicago2027.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Chicago-and-Styx.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/AdmatStyxChicago2027.jpg?quality=80&w=800"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796664702,
+    "SourceURL": "https://consequence.net/2026/12/chicago-styx-summer-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_23ac0433b1bf91b37e42",
+    "Title": "Carter Faith - Class Introduction (| Vevo DSCVR Artists to Watch 2027)",
+    "Description": "",
+    "ImageURL": [
+      "https://i1.ytimg.com/vi/dNQL5IVSW14/hqdefault.jpg"
+    ],
+    "Important": false,
+    "Author": "Vevo",
+    "Date": 1796664640,
+    "SourceURL": "https://www.youtube.com/shorts/dNQL5IVSW14",
+    "Category": "Videos",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cdea6b24b4266b22a1c7",
+    "Title": "Victoria Williams on She Rocks Awards, a New Album, and the Birth of Sweet Relief: Podcast",
+    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms “I guess I’m not supposed to say anything about it,” Victoria Williams tells Kyle Meredith, just after saying she plans to put out a record in 2027. By then, she’s already let slip the best part of the story. The songs were on cassettes…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/kyle-meredith-with-victoria-williams-she-rocks-awards-sweet-relief.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796664214,
+    "SourceURL": "https://consequence.net/2026/12/victoria-williams-she-rocks-awards-sweet-relief/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9cc590120f6a1771c9e4",
+    "Title": "Creed Readies 2027 39-City ‘The One Tour’",
+    "Description": "Creed’s “The One Tour,” a 39-city, Live Nation North American jaunt by the multi-platinum Grammy-winning rock band, will kick off at KFC Yum! Center in Louisville, KY, on June 2, and wrap at Ruoff Music Center in Noblesville, Indiana, on Aug. 20, with Shinedown supporting on all dates. Tim Montana, Ashes of Billy and Return to Dust will appear on select dates, with DJ Rock Feed hosting.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796664007,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/creed-readies-2027-39-city-the-one-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_558febcbfd30f33ad822",
+    "Title": "Carter Faith \"Pearl Handled Pistol\" (Vevo DSCVR Artists to Watch 2027)",
+    "Description": "",
+    "ImageURL": [
+      "https://i2.ytimg.com/vi/AOK-9CaR6b8/hqdefault.jpg"
+    ],
+    "Important": false,
+    "Author": "Vevo",
+    "Date": 1796663739,
+    "SourceURL": "https://www.youtube.com/shorts/AOK-9CaR6b8",
+    "Category": "Videos",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_78997ff452482152ab59",
-    "Title": "Crowded House Announce New Album Far Beyond, Map Out 2027 Tour",
-    "Description": "Crowded House are back to announce a new album, Far Beyond, along with a 2027 tour of North America, the UK, and Europe. The New Zealand/Australian alt-rock group, led by Neil Finn, have yet to announce a release date or tracklist details for Far Beyond; they teased the new album on…",
+    "Title": "Crowded House Announce New Album Far Beyond and 2027 Tour",
+    "Description": "Crowded House are back to announce their new album, Far Beyond, along with a 2027 tour of North America, the UK, and Europe. Due out in the first half of 2027, Far Beyond marks the follow-up to the Neil Finn-led band’s 2024 album, Gravity Stairs. The New Zealand/Australian alt-rock veterans…",
     "ImageURL": [
       "https://consequence.net/wp-content/uploads/2026/12/Crowded-House-2027-Tour-New-Album-Far-Beyond.jpg?quality=80",
       "https://consequence.net/wp-content/uploads/2026/12/Crowded-House-2027-Tour-Poster.jpg?quality=80",
@@ -1141,33 +1584,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "event_614457f7731125b70194",
-    "Title": "Tash Sultana 2027",
-    "Description": "Frontier Touring · 10 upcoming listed date(s). First listed: 2027-04-22. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/tash-sultana-2027-hb65fvr/Ta87b43f_1080x1080.png"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796601121,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/tashsultana",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-22",
-      "2027-04-23",
-      "2027-04-25",
-      "2027-04-26",
-      "2027-05-01",
-      "2027-05-04",
-      "2027-05-07",
-      "2027-05-10",
-      "2027-05-12",
-      "2027-05-13"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
     "id": "news_9378bc62f4ec7d064823",
     "Title": "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
     "Description": "“Dolly is, and forever will be, my hero,” Miley Cyrus said while accepting the 2026 CNN Hero Legacy Award on the late country icon’s behalf on Saturday (Dec. 5). Dolly is godmother to Miley, who was on the verge of tears as she gave a speech that honored Parton’s generosity and shared what they talked about on their last phone call together.",
@@ -1462,18 +1878,6 @@
     "Date": 1796514040,
     "SourceURL": "https://www.antaranews.com/berita/5901555/dari-mariah-carey-hingga-wham-ini-7-lagu-natal-terpopuler",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f75bdf5788987cd2e721",
-    "Title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
-    "Description": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests with the songs “Respect” and “(You Make Me Feel Like) A Natural Woman” popularized by Aretha Franklin during a Christmas concert Saturday (Dec. 5). at the Vatican.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796512131,
-    "SourceURL": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -2425,424 +2829,6 @@
     "Date": 1796233938,
     "SourceURL": "https://pitchfork.com/story/naomi-scott-announces-fig-live-from-the-bowery-ballroom/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3dd5c00b43fa035292e3",
-    "Title": "Slayyyter Announces the Wor$t Man in the World Tour",
-    "Description": "She’ll be taking her new album on the road across North America, South America, and Europe in 2027",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b104a4713e5b38f1608942a/master/pass/Slayyyter.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796231622,
-    "SourceURL": "https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_afaf7fe971c72268e660",
-    "Title": "Pitchfork to Host Tinashe for Zine Launch Event",
-    "Description": "The Popstar pop star will join Kiana Mickles at New York’s Rough Trade Below for a conversation about Pitchfork’s Artist of the Year cover story",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b10329d13e5b38f1608919d/master/pass/P4k0326_Tinashe_pages%2002-03g.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796227299,
-    "SourceURL": "https://pitchfork.com/story/pitchfork-to-host-tinashe-for-zine-launch-event/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fc993d8c0709824a67d6",
-    "Title": "Maceo Parker, Funk-Soul Saxophonist, Dies at 83",
-    "Description": "The go-to brass musician played on James Brown’s iconic hits, Parliament-Funkadelic’s Mothership Connection, and more",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b103b83621ddbfbc49fe187/master/pass/GettyImages-1255003254.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796227153,
-    "SourceURL": "https://pitchfork.com/story/maceo-parker-funk-soul-saxophonist-dies-at-83/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_77bb2a391de8856fd4e5",
-    "Title": "Foo Fighters Plot 2027 Tour",
-    "Description": "The Take Cover trek is coming to North America and Europe, with support from Garbage, Public Enemy, and more",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b10381c621ddbfbc49fe105/master/pass/foo-fighters-2027-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796225223,
-    "SourceURL": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c82eaee0aad5a61c234e",
-    "Title": "Peaches Remixes Gelli Haha’s “Klouds Will Carry Me to Sleep”",
-    "Description": "“Horny horny a see-saw” —Peaches",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0f17936bf32781faaf89ab/master/pass/peachesgelli.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796224036,
-    "SourceURL": "https://pitchfork.com/story/peaches-remixes-gelli-hahas-klouds-will-carry-me-to-sleep/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c464999ddb612dac6814",
-    "Title": "Cameron Winter’s Heavy Metal Gets Dub Remix From Darkside’s Dave Harrington",
-    "Description": "“This is insane hahahah”—Cameron Winter",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b103e38adce08839c836ebb/master/pass/Cameron-Winter-Dave-Harrington.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796223427,
-    "SourceURL": "https://pitchfork.com/story/cameron-winters-heavy-metal-gets-dub-remix-from-darksides-dave-harrington/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f3e5d58e44d6f51ccbae",
-    "Title": "Lafa Pratomo Gandeng Hindia dan Banda Neira dalam Singel Sampaikan ke Kawan",
-    "Description": "Lafa Pratomo merilis “Sampaikan ke Kawan” bersama Hindia dan Banda Neira pada 1 Desember 2026 melalui KithLabo. Berangkat dari obrolan mengenai kondisi Indonesia dan rasa lelah menghadapi berbagai keadaan, lagu ini membahas cara untuk tetap bergerak tanpa mengabaikan diri sendiri. Perilisan tersebut sekaligus melengkapi enam lagu dalam album mini Garis Tegak.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/2026-11-12-Lafa-Pratomo-Hindia-Banda-Neira-Sampaikan-Ke-Kawan-01956-Edit-2-e1796109139363.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796209206,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/lafa-pratomo-gandeng-hindia-dan-banda-neira-dalam-singel-sampaikan-ke-kawan/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_509582eab4f82df70d68",
-    "Title": "Album Guruh Gipsy Rayakan 50 Tahun dengan Edisi Vinyl dan Pameran Seni",
-    "Description": "Album Guruh Gipsy akan hadir dalam edisi vinyl deluxe berformat picture disc melalui perayaan Resonansi 50 di Titik Dua Ubud, Bali, pada 5 Desember 2026. La Munai Records menyiapkan rilisan terbatas tersebut dengan melibatkan tujuh seniman visual sebagai bagian dari peringatan 50 tahun album kolaborasi Guruh Soekarnoputra dan Gipsy.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/GURUH-GIPSY_001-e1796198928728.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796206186,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/album-guruh-gipsy-rayakan-50-tahun-dengan-edisi-vinyl-dan-pameran-seni/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_090831ba81f7f91718da",
-    "Title": "Love Irony, Babak Terakhir Trilogi Emosional Blueskys",
-    "Description": "Blueskys, unit musik pop asal Bogor, merampungkan rangkaian trilogi emosional mereka melalui singel terbaru berjudul “Love Irony”. Lagu ini menjadi penutup cerita yang sebelumnya dibangun melalui “Bittersweet” pada 2024 dan “Mawar” yang dirilis pada Juli 2026. Ketiga rilisan tersebut menggambarkan perjalanan seseorang dalam menghadapi perpisahan, kehilangan, hingga menerima kenyataan yang tidak selalu berjalan sesuai harapan.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-44.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796205696,
-    "SourceURL": "https://pophariini.com/news/love-irony-babak-terakhir-trilogi-emosional-blueskys/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_48decf861a7a3d4f38d6",
-    "Title": "Terinspirasi Pengalaman Personal, Nandoshi Perkenalkan Spell",
-    "Description": "Penyanyi sekaligus pencipta lagu asal Jakarta, Nandoshi, merilis singel terbaru berjudul “Spell” pada 13 November 2026 melalui label LUNAR. Lagu ini mengangkat cerita tentang hubungan tanpa kepastian yang membuat seseorang terus terjebak dalam harapan. Meski menyadari hubungan tersebut tidak memiliki arah yang jelas, perhatian yang datang sesekali membuatnya tetap sulit untuk pergi.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-45.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796205599,
-    "SourceURL": "https://pophariini.com/news/terinspirasi-pengalaman-personal-nandoshi-perkenalkan-spell/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cfa455c343c6fa4484e8",
-    "Title": "EVANESCENCE / Ave Mujica ライヴ写真が到着！",
-    "Description": "EVANESCENCE ジャパン・ツアー初日の模様を収めた写真が到着！",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796200013,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/02/109887/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1ec5151809f596a056c",
-    "Title": "EVANESCENCE 大阪公演残りわずか！2Fスタンディングの追加販売が決定！",
-    "Description": "EVANESCENCE 12/4(金)大阪公演が残りわずかとなりました！これを受けて2Fスタンディングの追加販売が決定となりました！",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796194471,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/02/109884/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0a87024482544cdedac9",
-    "Title": "MICHAEL MONROE 東京公演NIGHT ONEの模様が到着！！",
-    "Description": "今回のジャパン・ツアー終盤にしてハイライトとなる東京の2公演のうちの初日！",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796192903,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/02/109874/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b24981f5db9addbc1177",
-    "Title": "Zilqy “Birth of Riot”ツアーファイナルまでメンバーがカウントダウン！動画が到着！",
-    "Description": "Zilqy の”Birth of Riot”ツアーファイナルの12/16(水)Zepp Shinjuku公演までメンバーによるカウントダウンがスタート！ 動画をチェック！ 公演詳細はこちら",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796180616,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/02/109820/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a9a7c780f896fa186336",
-    "Title": "EVANESCENCE 東京公演初日の映像が到着！",
-    "Description": "バンドが最高に良い状態だと観て分かるほどの完成された楽曲と完璧なパフォーマンスにオーディンエスの熱狂も最高潮に！",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796179807,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/02/109865/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_72fac2654de56d0467c2",
-    "Title": "Mollie Elizabeth - Class Introduction | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i4.ytimg.com/vi/owpzKyNVkVA/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796148900,
-    "SourceURL": "https://www.youtube.com/shorts/owpzKyNVkVA",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_380a2381464f563b614b",
-    "Title": "Mollie Elizabeth \"Run Rabbit\" | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i1.ytimg.com/vi/0pMwRgKNIoI/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796148039,
-    "SourceURL": "https://www.youtube.com/shorts/0pMwRgKNIoI",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_34d94203d2cb7b75a808",
-    "Title": "Evanescence 12/2(水)東京公演 当日券のお知らせ",
-    "Description": "2026/12/2(水) SGC HALL ARIAKE 公演の当日券を以下のように販売いたします。 18:00～会場当日券売場にて販売 アリーナスタンディング ￥17,500（税込） ※予定枚数に達し次第終了となります […]",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796118849,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/01/109849/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f5a397e36e787676f123",
-    "Title": "LOUDNESS 新規公演決定！",
-    "Description": "LOUDNESS 45th Anniversary Tour 2025-2026 -EXTRA- Nothing is. 45周年の節目を超え、今年まだいけてなかった中四国地方のライヴが決定！ そして、最後はいつものあの […]",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796094117,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/01/109827/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fc10d38d1969d4e8ccd1",
-    "Title": "WEEZER 2/13(土)東京公演、注釈付き指定席の追加販売が決定！",
-    "Description": "2/13(土)東京ガーデンシアター公演につきまして注釈付き指定席の販売が決定いたしました。",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796094091,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/01/109833/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_90d4f305b6b24566ee1f",
-    "Title": "Dexter and The Moonrocks Class Introduction | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i4.ytimg.com/vi/cHKNXUEIRqc/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796065538,
-    "SourceURL": "https://www.youtube.com/shorts/cHKNXUEIRqc",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c34cb6c5a5cc0c1a3a99",
-    "Title": "Dexter and The Moonrocks - Why Don't You Say So | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/q8jR4wS-Dr0/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796065240,
-    "SourceURL": "https://www.youtube.com/shorts/q8jR4wS-Dr0",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ef7d16e8f2a1e31f90ad",
-    "Title": "Ruger, ODUMODUBLVCK - \"DRTY\" | Global Video of the Week",
-    "Description": "",
-    "ImageURL": [
-      "https://i3.ytimg.com/vi/vIMwLQDrqHM/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796061640,
-    "SourceURL": "https://www.youtube.com/shorts/vIMwLQDrqHM",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9b0896104b40a67db561",
-    "Title": "Chloe Qisha - The Story Behind \"Mama!\"",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/QxPn1DOUOfg/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796058040,
-    "SourceURL": "https://www.youtube.com/shorts/QxPn1DOUOfg",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a4696e35fb7582455dd9",
-    "Title": "Star’s Revenge – ‘Star’s Revenge II’ review: indie rock supergroup return bigger and bolder",
-    "Description": "Star’s Revenge – the side project of Geese’s Emily Green and Sunflower Bean’s Olive Faber – was formed as an excuse for the two musicians to “just do whatever the fuck you want” away from the confines of their main bands. It’s been almost three years since their scrappy, lo-fi self-titled debut album was released and in that time, Geese have become one of the most-talked about groups on the planet thanks to the experimental rock’n’roll of ‘Getting Killed’ while Sunflower Bean dropped their best ",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/Stars-Revenge-Credit-Nika-De-Carlo.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1795770007,
-    "SourceURL": "https://www.nme.com/reviews/album/stars-revenge-stars-revenge-ii-review-3976985",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2868a09620cd6a415243",
-    "Title": "Priya Ragu – ‘Madras’ review: cultural symphony that reveals the power of alignment",
-    "Description": "Authenticity is a multilayered thing. In a world of artifice and consumerism that makes us question what it means to be human, Priya Ragu turns from this maelstrom of distractions and reflects on her inner self. Three years in the making, her second album ‘Madras’ explores the significance of culture and connection in an age where humanity is more dissociated than ever before.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/Priya-Ragu-Credit-Bhumika-Sharma.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1795683601,
-    "SourceURL": "https://www.nme.com/reviews/album/priya-ragu-madras-review-3976983",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_00dbbf1453067ab64195",
-    "Title": "Kenapa mayoritas film di Indonesia rilis hari Kamis? Ini alasannya",
-    "Description": "Pernahkah Anda memperhatikan bahwa banyak film Indonesia mulai tayang di bioskop pada hari Kamis? Mulai dari film...",
-    "ImageURL": [
-      "https://img.antaranews.com/cache/800x533/2026/08/16/IMG_20260702_165952.jpg"
-    ],
-    "Important": false,
-    "Author": "ANTARA Hiburan",
-    "Date": 1794615396,
-    "SourceURL": "https://www.antaranews.com/berita/5853267/kenapa-mayoritas-film-di-indonesia-rilis-hari-kamis-ini-alasannya",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cbde7a879454e2e0d1e0",
-    "Title": "Say Now – ‘Say What You See’ EP review: another step closer to becoming girls of the moment",
-    "Description": "Say Now‘s debut EP arrives four years after they launched as Needanamebro, a gimmicky moniker they swapped out around 12 months later. On the one hand, ‘Say What You See’ does feel a bit tardy – or at least a long time coming. But on the other, Say Now’s steady build since 2022 – support slots with Kylie Minogue and JADE, followed by festival sets this summer – reflects the patience it now takes to break a new British girl group. When Say Now appeared on NME’s The Cover just over a year ago, ban",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/Say-Now-Credit-Press.jpeg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1794560452,
-    "SourceURL": "https://www.nme.com/reviews/album/say-now-say-what-you-see-ep-review-3975820",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1794e02ce187c9e5f1d1",
-    "Title": "U2 – ‘Carnaval de Luz’ review: brighter, poppier and still a little bit bombastic",
-    "Description": "It has been a decade since U2 last released a record of all-new material, but Bono is still Bono. Even a cursory listen to his band’s sixteenth studio album ‘Carnaval De Luz’ will put to bed any suspicions that he might be moving past his penchant for lyrical grandiosity as he reaches his mid-sixties. Across 12 tracks, he finds majesty in the mundane (‘La Reina’), writes about love with a religious fervour (‘Glorify’), compares Rosalía to the Catholic patron saint of music (‘The Mirror Maker’) a",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/U2-Credit-Viviane-Sassen.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1794474041,
-    "SourceURL": "https://www.nme.com/reviews/album/u2-carnaval-de-luz-review-3975730",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8652bf24e34758f5967d",
-    "Title": "Skepta – ‘The Fork And Knife’ review: timely social commentary amid a hazy narrative structure",
-    "Description": "The UK’s social climate has changed a lot since Skepta‘s last album, 2019’s ‘Ignorance Is Bliss’. Even in the 33 months since the titan of British rap music first teased ‘The Fork And Knife’ with the single ‘Gas Me Up’ in January 2024, hostility towards immigrants and minorities has surged from fringe to mainstream, reflected by the success of right-wing electoral forces like Reform UK. Skepta’s decision to tackle this landscape head-on in his new LP reflects his confidence and authority at the ",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/Skepta-Credit-Press.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1794389433,
-    "SourceURL": "https://www.nme.com/reviews/album/skepta-the-fork-and-knife-review-3975634",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_27728b75cd3e89a9b311",
-    "Title": "2hollis – ‘Pirouette’ review: a lovestruck fantasist faces his fears of vulnerability",
-    "Description": "2hollis has fallen in love. At just 22, the rapper, singer and producer has already developed a distinctive sound, blending underground experimentation with emotionally driven pop. His new record arrives off the back of his 2025 major label debut ‘Star’, which brought a wave of newfound fame and affection, and lyrically wrestled with that feeling of being put on a pedestal. Now, on ‘Pirouette’, he explores what happens when things go deeper, and how loving and being loved has left someone with u",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/11/2hollis-Credit-Noah-Dillon-1.jpeg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1794387615,
-    "SourceURL": "https://www.nme.com/reviews/album/2hollis-pirouette-review-3975633",
-    "Category": "Reviews",
     "MusicRelevant": true
   }
 ]
