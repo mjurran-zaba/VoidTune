@@ -20,6 +20,138 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_e4cc008f77f93d161f20",
+    "Title": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
+    "Description": "Gwyneth Paltrow was busted smoking cigarettes as a seventh grader by her late dad, TV producer and director Bruce Paltrow, so he did what any Hollywood father would do at the time: he asked Madonna to intervene.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796648079,
+    "SourceURL": "https://www.billboard.com/culture/lifestyle/gwyneth-paltrow-letter-madonna-teen-habit-quit-smoking-1236396967/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e499e5b79ca70324ad40",
+    "Title": "Drake’s ‘Fortnite’ gig breaks record for biggest live event in game’s history",
+    "Description": "More than 19million people tuned into Drake’s live Fortnite concert over the weekend, making it the biggest virtual gig of all time.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Fornite-Out-Of-Time-Drake-Captain-X.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1796647175,
+    "SourceURL": "https://www.nme.com/news/music/drake-fortnite-gig-out-time-record-breaking-infinite-rewatch-3977993",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b6f8b9b4e3280625be69",
+    "Title": "Kevin Godley, Founding Member of 10cc & Music Video Pioneer, Dead at 81",
+    "Description": "Kevin Godley, the founding drummer and singer of English pop group 10cc, has died, at age 81.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796645902,
+    "SourceURL": "https://www.billboard.com/music/pop/kevin-godley-death-10cc-dies-obituary-1236396950/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_87a3b5baf4f73d2facc6",
+    "Title": "These are the contenders for this year’s UK Christmas Number One",
+    "Description": "The contenders for this year’s UK Christmas Number One have been revealed, with WHAM!, Elton John and CMAT among those leading the way.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/kylie-minogue-elton-john-wham@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796645854,
+    "SourceURL": "https://www.nme.com/news/music/christmas-number-one-single-2026-list-3977985",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9322a191d0570c60b598",
+    "Title": "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
+    "Description": "London’s The O2 Arena is celebrating its 20th anniversary with a massive run of special shows throughout 2027. Artists announced to headline performances at the 20,000-capacity arena so far include Sombr, Backstreet Boys, Jorja Smith, Pet Shop Boys, Jamiroquai, Alt-J and more.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796641549,
+    "SourceURL": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cf6fa4c9b54eb147a9b5",
+    "Title": "Menuju Album 12, eleventwelfth Rilis ACT III – arises / up from the edge",
+    "Description": "eleventwelfth merilis maxi singel ACT III – arises / up from the edge pada 27 November 2026 melalui Angular//Momentum Records. Berisi dua lagu, rilisan ini mempertemukan balada piano dengan eksplorasi elektronik dan ritme math rock, sekaligus menjadi singel kedua menuju 12, bagian penutup proyek album naratif mereka yang dijadwalkan hadir pada Desember 2026.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/eleventwelfth.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796641250,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/menuju-album-12-eleventwelfth-rilis-act-iii-arises-up-from-the-edge/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fac83c85f971821d9c26",
+    "Title": "Line-up announced for Tim Burgess’ Glasgow Merch Market 2027",
+    "Description": "Tim Burgess is bringing back his Merch Market in 2027, and the line-up for the stacked Glasgow edition has now been revealed – featuring Mogwai, Franz Ferdinand and more.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/merch-market@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796641223,
+    "SourceURL": "https://www.nme.com/news/music/line-up-tim-burgess-glasgow-merch-market-2027-franz-ferdinand-mogwai-3977965",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_eff59647f60f73bd4983",
+    "Title": "BookMyShow Live Hails ‘New Live Production Era’ For India After Diljit Dosanjh’s Ahmedabad Performance",
+    "Description": "Diljit Dosanjh made history at Ahmedabad’s Narendra Modi Stadium, becoming the first artist of Indian origin to headline a concert at the world’s largest stadium on Nov. 21, 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796639695,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/bookmyshow-live-hails-new-live-production-era-for-india-after-diljit-dosanjhs-ahmedabad-performance/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_76ae5b4eeac6957fc7b1",
+    "Title": "Tributes paid after 10cc legend and music video pioneer Kevin Godley dies, aged 81: “A true Pop visionary who touched so many great records”",
+    "Description": "Tributes have been paid for the 10cc legend and music video pioneer Kevin Godley, who has died aged 81.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/kevin-godley@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796637476,
+    "SourceURL": "https://www.nme.com/news/music/tributes-paid-10cc-legend-music-video-pioneer-kevin-godley-dies-aged-81-3977958",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4438ebc487120672cb47",
+    "Title": "Tiffany Day is ‘gettinreadi’ in her exclusive playlist for The Cover",
+    "Description": "This week’s star of The Cover, Tiffany Day, has curated an exclusive playlist she’s titled ‘gettinreadi’ – check it out here.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/TIFFANY-DAY-CREDIT-ALLY-WEI-FOR-NME@2000X1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796635842,
+    "SourceURL": "https://www.nme.com/news/music/tiffany-day-nme-the-cover-playlist-3977940",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_f6e06aa4c36f940b449e",
     "Title": "Kevin Godley, Singer and Drummer for 10cc, Dead at 81",
     "Description": "The English musician also directed music videos for Duran Duran, Elton John, the Police, and Frankie Goes to Hollywood",
@@ -842,7 +974,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/don_toliver_live-2.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796549617,
     "SourceURL": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
     "Category": "Releases News",
@@ -856,7 +988,7 @@
       "https://www.nme.com/wp-content/uploads/2024/12/LANEGAN_GIG_gahan_homme.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796548235,
     "SourceURL": "https://www.nme.com/news/music/queens-of-the-stone-age-josh-homme-depeche-mode-dave-gahan-afghan-whigs-greg-dulli-mark-lanegan-tribute-concert-3977895",
     "Category": "Live News",
