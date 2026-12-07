@@ -20,6 +20,54 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_f6e06aa4c36f940b449e",
+    "Title": "Kevin Godley, Singer and Drummer for 10cc, Dead at 81",
+    "Description": "The English musician also directed music videos for Duran Duran, Elton John, the Police, and Frankie Goes to Hollywood",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796631381,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b86eb03adb3bd838062",
+    "Title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+    "Description": "The Ivors Academy has confirmed that music containing AI-generated portions will be considered ineligible for the 2027 Ivor Novello Awards (Dec. 7).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796630400,
+    "SourceURL": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fffe487ea7d5cea88646",
+    "Title": "THE HALO EFFECT 来日公演決定！",
+    "Description": "ザ・ヘイロー・エフェクトの来日公演が決定！ 既にメロディック・デス・メタル・シーンで確固たる地位を確立しているメンバーが その才能を遺憾無く発揮しているスーパーバンド＝ザ・ヘイロー・エフェクト 再来日が早くも決定！ 琴線 […]",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1796630374,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/07/109631/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_62cc3fa21ad83eeb172c",
+    "Title": "JUJU 新規公演決定！",
+    "Description": "『billboard classics JUJU PREMIUM CLASSIC CONCERT 2027』日程・会場詳細発表！ 12/22(火)正午よりFC会員チケット最速先行受付スタート！ 公演詳細はこちら",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1796627898,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/07/109920/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_6cee44b523b9e70821af",
     "Title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
     "Description": "“Calico Christmas,” Lana Del Rey‘s new holiday song release, tops this week’s new music poll.",
@@ -926,10 +974,10 @@
       "https://www.nme.com/wp-content/uploads/2026/07/The-Rolling-Stones-Credit-Mark-Seliger.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796471182,
     "SourceURL": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -954,10 +1002,10 @@
       "https://www.nme.com/wp-content/uploads/2025/02/2025_rem_getty_2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796465877,
     "SourceURL": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
