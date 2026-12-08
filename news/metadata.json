@@ -20,6 +20,118 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cd48f010d557901e798a",
+    "Title": "Mike Love’s Cause of Death Revealed",
+    "Description": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796702640,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4840fbfe40c88ffb99b4",
+    "Title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+    "Description": "Mariah Carey will perform the national anthem at Super Bowl LXI, with Lainey Wilson and John Legend also set to take the stage as part of the pregame entertainment lineup, the NFL announced Monday (Dec. 7).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796702539,
+    "SourceURL": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c402d18c60e07e920fb3",
+    "Title": "Mariah Carey to Sing National Anthem at Super Bowl LXI",
+    "Description": "Additionally, John Legend will perform \"Lift Every Voice and Sing,\" while Lainey Wilson will sing \"America the Beautiful\" as part of the pregame festivities.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Mariah-Carey.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796699829,
+    "SourceURL": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fa4241eca93cf919836e",
+    "Title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
+    "Description": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796698829,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_267aaef3a6e7c3a57ba7",
+    "Title": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
+    "Description": "In an era defined by dating apps, algorithms and digital connection, new research suggests the dance floor remains one of the most powerful social networks around.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796698136,
+    "SourceURL": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3efd18d0af707ef34273",
+    "Title": "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
+    "Description": "The world tour will see the legendary drummer and former Police member reimagine some of the band's biggest hits with the accompaniment of symphonic orchestra",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Stewart-Copeland.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796698083,
+    "SourceURL": "https://consequence.net/2026/12/stewart-copeland-police-deranged-2027-orchestral-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d1e2f17cfac8b31fd8d9",
+    "Title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
+    "Description": "Pink Floyd’s The Dark Side of the Moon – which continues to be the record-holder as the album with the most weeks on the Billboard 200 chart – reaches a milestone 1,000th week on the tally this week. On the chart dated Dec. 12, the set nabs its 1,000th nonconsecutive week on the list, as it climbs from No. 147 to No. 123.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796695320,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_12f911d7f39d02cff726",
+    "Title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+    "Description": "Details of the sex trafficking case against Houston rapper Sauce Walka have been revealed in newly unsealed court records.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796693949,
+    "SourceURL": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_55887237e4f37883f10e",
+    "Title": "Latin Music Icon Luis Miguel Unveils Dates For 2027 Tour",
+    "Description": "After teasing a new tour in September, Latin music icon Luis Miguel made it official Monday, unveiling the first 36 dates of his global tour.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796692829,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/latin-music-icon-luis-miguel-unveils-dates-for-2027-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cff0a5335628a94939f9",
     "Title": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
     "Description": "In another life, Bruno Mars would have been a lucha libre wrestler. The pop superstar said as much in a video posted Monday (Dec. 7) on his social media.",
@@ -1103,18 +1215,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_b6f8b9b4e3280625be69",
-    "Title": "Kevin Godley, Founding Member of 10cc & Music Video Pioneer, Dead at 81",
-    "Description": "Kevin Godley, the founding drummer and singer of English pop group 10cc, has died, at age 81.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796645902,
-    "SourceURL": "https://www.billboard.com/music/pop/kevin-godley-death-10cc-dies-obituary-1236396950/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_87a3b5baf4f73d2facc6",
     "Title": "These are the contenders for this year’s UK Christmas Number One",
     "Description": "The contenders for this year’s UK Christmas Number One have been revealed, with WHAM!, Elton John and CMAT among those leading the way.",
@@ -1122,21 +1222,9 @@
       "https://www.nme.com/wp-content/uploads/2026/12/kylie-minogue-elton-john-wham@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796645854,
     "SourceURL": "https://www.nme.com/news/music/christmas-number-one-single-2026-list-3977985",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9322a191d0570c60b598",
-    "Title": "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
-    "Description": "London’s The O2 Arena is celebrating its 20th anniversary with a massive run of special shows throughout 2027. Artists announced to headline performances at the 20,000-capacity arena so far include Sombr, Backstreet Boys, Jorja Smith, Pet Shop Boys, Jamiroquai, Alt-J and more.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796641549,
-    "SourceURL": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1221,18 +1309,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_2b86eb03adb3bd838062",
-    "Title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
-    "Description": "The Ivors Academy has confirmed that music containing AI-generated portions will be considered ineligible for the 2027 Ivor Novello Awards (Dec. 7).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796630400,
-    "SourceURL": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_fffe487ea7d5cea88646",
     "Title": "THE HALO EFFECT 来日公演決定！",
     "Description": "ザ・ヘイロー・エフェクトの来日公演が決定！ 既にメロディック・デス・メタル・シーンで確固たる地位を確立しているメンバーが その才能を遺憾無く発揮しているスーパーバンド＝ザ・ヘイロー・エフェクト 再来日が早くも決定！ 琴線 […]",
@@ -1254,18 +1330,6 @@
     "Date": 1796627898,
     "SourceURL": "https://www.creativeman.co.jp/2026/12/07/109920/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6cee44b523b9e70821af",
-    "Title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
-    "Description": "“Calico Christmas,” Lana Del Rey‘s new holiday song release, tops this week’s new music poll.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796614173,
-    "SourceURL": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2752,76 +2816,6 @@
     "Date": 1796313887,
     "SourceURL": "https://pitchfork.com/story/ella-langley-announces-2027-arena-tour/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5fad11023c32587961e3",
-    "Title": "Justice Drop Two More GTA VI Songs",
-    "Description": "The French duo’s full score for the video game arrives next week",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1190b369c2e6ea7bb68ecb/master/pass/GettyImages-2242812463.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796313423,
-    "SourceURL": "https://pitchfork.com/story/justice-drop-two-more-gta-vi-songs/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_81497f865c0fa69cb893",
-    "Title": "Helado Negro and Sō Percussion Unite for New Album and Tour",
-    "Description": "“Mind Moves On” leads the singer-songwriter and chamber collective’s Paper Sky",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b11872c534d653c69feee73/master/pass/5x29Vo1M.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796311208,
-    "SourceURL": "https://pitchfork.com/story/helado-negro-and-s-percussion-unite-for-new-album-and-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9446726e10d2539d046c",
-    "Title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
-    "Description": "The new parents debuted the track on Caleb Hearon’s HBO special Model Comedian",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b116be0534d653c69feeb54/master/pass/GettyImages-2296670321.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796306753,
-    "SourceURL": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b0381623dd42bede1090",
-    "Title": "Good Morning Everyone Hidupkan Nuansa Boyband 2000-an dalam Sudah",
-    "Description": "Good Morning Everyone (GME) merilis “Sudah” pada 27 November 2026 dengan mengusung nuansa pop boyband awal 2000-an. Band asal Semarang ini memadukan pop romantis dan ritme dinamis untuk mengangkat cerita tentang dua orang yang masih saling mencintai, tetapi harus menerima bahwa hubungan mereka tidak bisa dilanjutkan. Tanggal perilisan tersebut tercatat dalam katalog Apple Music.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/GME-3-e1796111032509.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796295628,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/good-morning-everyone-hidupkan-nuansa-boyband-2000-an-dalam-sudah/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9b7699f1e42c1bec9e41",
-    "Title": "Mastodon Cover Black Sabbath’s “Supernaut”",
-    "Description": "In honor of the late Ozzy Osbourne’s birthday",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1107244a6b19f83c6b4bf1/master/pass/MixCollage-03-Dec-2026-01-03-AM-7986.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796278181,
-    "SourceURL": "https://pitchfork.com/story/mastodon-cover-black-sabbaths-supernaut/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
