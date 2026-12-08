@@ -20,6 +20,216 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cff0a5335628a94939f9",
+    "Title": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
+    "Description": "In another life, Bruno Mars would have been a lucha libre wrestler. The pop superstar said as much in a video posted Monday (Dec. 7) on his social media.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796688268,
+    "SourceURL": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7ac391406f0cf6d12d28",
+    "Title": "Pollstar’s Holly Gleason Wins 3 Awards At National Arts & Entertainment Journalism Awards",
+    "Description": "Long-time Pollstar Sr. Contributing Editor Holly Gleason picked up three awards at Sunday’s National Arts & Entertainment Journalism Awards, hosted at the historic Biltmore Hotel by the Los Angeles Press Club. In addition to taking a Second Place finish – alongside co-author Kenny Chesney – in the Nonfiction Book category for HEART LIFE MUSIC, Gleason scored two Third Place recognitions for her work at Pollstar.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796685998,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/pollstars-holly-gleason-wins-3-awards-at-national-arts-entertainment-journalism-awards/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3ed68b62e17dd821f844",
+    "Title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
+    "Description": "Cardi B made her Tiny Desk Concert debut in October, and less than two months later, the hit-laden medley is coming to streaming services.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796685217,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_522e3eb3caeed5f9370d",
+    "Title": "Billboard Hot 100 Top 10 Countdown for December 12, 2026 | Billboard News",
+    "Description": "Mariah Carey is back on top of the Hot 100 with her Christmas classic, as several other holiday favorites from Wham!, Brenda Lee, Ariana Grande and Kelly Clarkson round out the top 10.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796685152,
+    "SourceURL": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-12th-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6b85857a60831a6271d1",
+    "Title": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
+    "Description": "She vogues in it, of course",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1734a5be75b380edac9e5c/master/pass/Screenshot%202026-12-07%20at%205.27.56%E2%80%AFPM.png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796684606,
+    "SourceURL": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_880a61dbbfd5283b6f20",
+    "Title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
+    "Description": "It looks like Olivia Rodrigo is getting her wish. Just a few days after the pop star put it out into the world that she wants Lea Michele’s character Rachel Berry to sing one of her songs on the upcoming Glee reboot, Ryan Murphy revealed that he and his show’s leading lady have already discussed the possibility — and they’re both in.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796684454,
+    "SourceURL": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_09d56bd553ca5702e6e9",
+    "Title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
+    "Description": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/67336cff9ebd57320e1adee0/master/pass/STILL_HOUSE_PLANTS_PITCHFORK_SAM_HUDDLESTON-4.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796683357,
+    "SourceURL": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_781c6041643c7ad2b246",
+    "Title": "Lil Nas X Is Coming for the Dance Floor in New Music Teaser: ‘OK I’m Ready’",
+    "Description": "Lil Nas X has his sights set on taking over the dance floor when it comes to his next era. The 27-year-old previewed an unreleased track on Sunday that appears to be the choice for his upcoming single heading into Dreamboy.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796682663,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/lil-nas-x-new-music-teaser-dreamboy-1236397887/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e7140050d0494a74ec34",
+    "Title": "‘That Night Was Just Overwhelming’: Ahead of NBC Special, Alan Jackson Looks Back on His Final Concert",
+    "Description": "This summer on June 27, when Country Music Hall of Famer Alan Jackson performed the final show of his touring career in Nashville, he not only packed Nashville’s Nissan Stadium but had fans filling Nashville’s Lower Broadway to watch the show on livestream. The show was billed as “Last Call: One More for the Road – The Finale,” marking the conclusion to Jackson’s touring career.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796682648,
+    "SourceURL": "https://www.billboard.com/music/country/alan-jackson-last-show-1236397799/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b71b46bf75735bf265d8",
+    "Title": "Court Says Rap Video Should Have Been Banned From Murder Trial — But Upholds Guilty Verdict Anyway",
+    "Description": "Connecticut’s top court says prosecutors shouldn’t have used a rap music video to convict a man of murder, but that the verdict can stand anyway — sparking a stinging dissent that says the trial was “stained” by “poisonous” stereotypes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796682113,
+    "SourceURL": "https://www.billboard.com/pro/rap-trial-court-upholds-murder-conviction-rap-music-video/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5a302e2876362bcbd5e5",
+    "Title": "Luis Miguel Reveals First Stops of His 2027 World Tour: Here Are the Dates",
+    "Description": "Luis Miguel has officially announced his return to the stage with the reveal of his world tour, which will take him through Mexico, Central and South America, as well as the United States in 2027. On Monday (Dec. 7), the Mexican superstar unveiled the first dates of his ambitious tour, which will kick off at the Estadio GNP Seguros in Mexico City on June 3 and June 5.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796681988,
+    "SourceURL": "https://www.billboard.com/music/latin/luis-miguel-2027-tour-dates-1236397895/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c76324ae2707b572a73a",
+    "Title": "Taylor Swift Reacts to Golden Globes Nod for ‘Toy Story 5’ Song: ‘Blown Away by This Honor’",
+    "Description": "Taylor Swift is grateful to infinity and beyond for her new Golden Globes nomination.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796681742,
+    "SourceURL": "https://www.billboard.com/music/awards/taylor-swift-reacts-golden-globes-nod-toy-story-5-song-1236397904/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cd4fe6998525f35d489a",
+    "Title": "All the Guests at Karol G’s Viajando Por El Mundo Tropitour",
+    "Description": "Karol G is in the midst of her Viajando Por El Mundo Tropitour that kicked off July 24 at Soldier Field in Chicago and will run until 2027 — along the way, she’s surprising fans left and right.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796680800,
+    "SourceURL": "https://www.billboard.com/lists/karol-g-viajando-por-el-mundo-tropitour-all-guests-list/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3ecf0c1eb76ba19d1592",
+    "Title": "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
+    "Description": "James T. Russell, the physicist whose pioneering work in optical digital recording helped lay the groundwork for the compact disc, has died at 95. Russell died November 25th at his home in Bellevue, Washington. His breakthrough began with an audiophile’s problem: he hated what repeated plays were doing to his…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/CDs-russell-dead-at-95.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796678962,
+    "SourceURL": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_05bca6c5c95655bc6cb6",
+    "Title": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
+    "Description": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796678436,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_450489661e135ebb1b55",
+    "Title": "AEG Presents, Monqui Presents Unveil Stumptown Music Hall In Portland OR, Jack White Set To Open Venue In April",
+    "Description": "AEG Presents and Monqui Presents unveil Stumptown Music Hall, with Jack White set to open Portland’s newest venue with two shows on April 27 & 28, 2027. The venue, with a flexible capacity of 2,000 to 4,250, is opening in the heart of the city’s Lloyd District, with plans to host 125 to 150 shows a year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796678275,
+    "SourceURL": "https://news.pollstar.com/2026/12/07/aeg-presents-monqui-presents-unveil-stumptown-music-hall/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_980a3fc2d71a2ca4e766",
+    "Title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
+    "Description": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796677504,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_187165c15753fa0fcb8e",
     "Title": "David Kushner 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
@@ -327,7 +537,7 @@
   {
     "id": "news_9603a7f583ecc0c25920",
     "Title": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
-    "Description": "Actor denies it’s closed, saying, \"I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed\"",
+    "Description": "Actor denies it’s closed, saying, “I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -383,7 +593,7 @@
   {
     "id": "news_63318756df18d5876ed4",
     "Title": "Third Eye Blind, 311 Set Summer 2027 Tour Dates",
-    "Description": "311 and Third Eye Blind will hit the sheds next summer in a U.S. run featuring Saves the Day on all dates. Each band will perform its self-titled debut album in full, with hits and fan favorites also included in the set. The Live Nation-promoted 28-date tour launches June 12 at the Shoreline Amphitheatre in Mountain View, California, with other highlights including dates at L.A.’s Hollywood Bowl (June 15) and Morrison, Colorado’s Red Rocks Amphitheatre (June 24) before wrapping at Walmart AMP in",
+    "Description": "311 and Third Eye Blind will hit the sheds next summer for a U.S. run featuring Saves the Day on all dates. Each band will perform its self-titled debut album in full, with hits and fan favorites also included in the set. The Live Nation-promoted 28-date tour launches June 12 at the Shoreline Amphitheatre in Mountain View, California, with other highlights including dates at L.A.’s Hollywood Bowl (June 15) and Morrison, Colorado’s Red Rocks Amphitheatre (June 24) before wrapping at Walmart AMP i",
     "ImageURL": [],
     "Important": false,
     "Author": "Pollstar",
@@ -439,7 +649,7 @@
   {
     "id": "news_9cc590120f6a1771c9e4",
     "Title": "Creed Readies 2027 39-City ‘The One Tour’",
-    "Description": "Creed’s “The One Tour,” a 39-city, Live Nation North American jaunt by the multi-platinum Grammy-winning rock band, will kick off at KFC Yum! Center in Louisville, KY, on June 2, and wrap at Ruoff Music Center in Noblesville, Indiana, on Aug. 20, with Shinedown supporting on all dates. Tim Montana, Ashes of Billy and Return to Dust will appear on select dates, with DJ Rock Feed hosting.",
+    "Description": "Creed’s “The One Tour,” a 39-city Live Nation North American jaunt by the multi-platinum Grammy-winning rock band, will kick off at KFC Yum! Center in Louisville, KY, on June 2, and wrap at Ruoff Music Center in Noblesville, Indiana, on Aug. 20, with Shinedown supporting on all dates. Tim Montana, Ashes of Billy and Return to Dust will appear on select dates, with DJ Rock Feed hosting.",
     "ImageURL": [],
     "Important": false,
     "Author": "Pollstar",
@@ -625,7 +835,7 @@
   {
     "id": "news_bbbdbd43ff0fcfa3f7d5",
     "Title": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
-    "Description": "\"I Knew It, I Knew You\" will battle it out with original songs from La Bola Negra, Wildwood, The Odyssey, and more",
+    "Description": "“I Knew It, I Knew You” will battle it out with original songs from La Bola Negra, Wildwood, The Odyssey, and more",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -952,10 +1162,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/merch-market@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796641223,
     "SourceURL": "https://www.nme.com/news/music/line-up-tim-burgess-glasgow-merch-market-2027-franz-ferdinand-mogwai-3977965",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1055,30 +1265,6 @@
     "Author": "Billboard",
     "Date": 1796614173,
     "SourceURL": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a86f56c284cf9c472af9",
-    "Title": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
-    "Description": "Jeanne Pruett, whose recording of “Satin Sheets” was a country hit in the 1970s and who became a mainstay on the Grand Ole Opry stage, died Sunday (Dec. 6) at her home in Franklin, Tenn., from complications due to dementia. The singer, who was born Norma Jean Bowman in 1935, was 91 at the time of her death.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796610614,
-    "SourceURL": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cee941a3f8c0cddeabc7",
-    "Title": "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
-    "Description": "As Taylor Swift watched an advance of Toy Story 5, there was a scene that unlocked her way into writing “I Knew It, I Knew You,” the movie’s end-title song that spent two weeks at No. 1 on the Billboard Hot 100.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796602119,
-    "SourceURL": "https://www.billboard.com/music/country/taylor-swif-i-knew-it-i-knew-you-song-meaning-toy-story-5-1236396529/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1584,30 +1770,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_9378bc62f4ec7d064823",
-    "Title": "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
-    "Description": "“Dolly is, and forever will be, my hero,” Miley Cyrus said while accepting the 2026 CNN Hero Legacy Award on the late country icon’s behalf on Saturday (Dec. 5). Dolly is godmother to Miley, who was on the verge of tears as she gave a speech that honored Parton’s generosity and shared what they talked about on their last phone call together.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796597061,
-    "SourceURL": "https://www.billboard.com/music/music-news/miley-cyrus-dolly-parton-final-phone-call-cnn-award-speech-1236396478/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0b24af74ad19b0b38aeb",
-    "Title": "Amanda Seyfried Sings ‘Mamma Mia’ and Shares Hopes for Third Film During ‘SNL’ Monologue: Watch",
-    "Description": "Amanda Seyfried revisited her Mamma Mia! roots during Saturday Night Live.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796589816,
-    "SourceURL": "https://www.billboard.com/music/music-news/amanda-seyfried-snl-mamma-mia-3-monologue-1236396438/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_pitchfork_0839dea3b8",
     "Title": "🎼 Billie Holiday and Anuel AA Pardoned by Donald Trump",
     "Description": "The jazz legend and the Puerto Rican rapper have been cleared of respective narcotics and gun possession charges",
@@ -1617,29 +1779,6 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796588996
-  },
-  {
-    "id": "news_billboard_9790ec1fac",
-    "Title": "🏆 ‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-    "Description": "Plus, holiday albums control half of the top 10, led by Bing Crosby’s Ultimate Christmas .",
-    "ImageURL": [
-      "https://www.billboard.com/wp-content/uploads/2026/11/gta-6-album-cover-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796587202
-  },
-  {
-    "id": "news_6bfb0a42091049820086",
-    "Title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
-    "Description": "Ella Langley is reflecting on the hard work and personal challenges behind her record-breaking year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796584061,
-    "SourceURL": "https://www.billboard.com/music/country/ella-langley-mental-health-record-breaking-year-interview-1236396390/",
-    "Category": "News",
-    "MusicRelevant": true
   },
   {
     "id": "news_pitchfork_9d57a68676",
@@ -1664,18 +1803,6 @@
     "Date": 1796580810
   },
   {
-    "id": "news_cfd38aca4a92f2779f69",
-    "Title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-    "Description": "Drake made digital concert history with his Fortnite debut.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796578390,
-    "SourceURL": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_d8e757f7e51e2eaff910",
     "Title": "Watch Don Toliver Make His Saturday Night Live Debut",
     "Description": "The Octane rapper performed “E85,” “Vogue,” and “Are You in Love?” alongside first-time host Amanda Seyfried",
@@ -1687,30 +1814,6 @@
     "Date": 1796575770,
     "SourceURL": "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f9116866db293cdfb8b5",
-    "Title": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
-    "Description": "Ashe has scored her first U.K. No. 1 single with “Stop the Wedding!” on the Official Singles Chart dated Dec. 3.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796574512,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1f8e0dffcd2aaafdddeb",
-    "Title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
-    "Description": "Cliff Richard is the oldest male solo act to score a No. 1 on the U.K.’s Official Albums Chart at age 86.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796574247,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1823,18 +1926,6 @@
     "Author": "Rolling Stone",
     "Date": 1796544227,
     "SourceURL": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_436593147f033bf4659b",
-    "Title": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
-    "Description": "Don Toliver made his Saturday Night Live musical guest debut this weekend, taking the Studio 8H stage just one day after releasing his sixth studio album, NITROUS.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796540754,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
     "Category": "Releases News",
     "MusicRelevant": true
   },
@@ -2730,104 +2821,6 @@
     "Author": "Pitchfork News",
     "Date": 1796278181,
     "SourceURL": "https://pitchfork.com/story/mastodon-cover-black-sabbaths-supernaut/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_75148e8cdb7d07736ea2",
-    "Title": "Jimi Multhazam dan Dongker Bawa Eksplorasi Elektronik ke Lintas Resonan Semarang",
-    "Description": "Jimi Multhazam dan Dongker akan melanjutkan rangkaian Lintas Resonan 2026 ke Semarang pada Minggu, 13 Desember 2026. Setelah menggelar pertunjukan di Bandung pada 22 November lalu, kolaborasi keduanya kali ini akan berlangsung di UTC Convention Semarang.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/DSC_6668-e1796110868791.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796274055,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/jimi-multhazam-dan-dongker-bawa-eksplorasi-elektronik-ke-lintas-resonan-semarang/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cc3ca35758dce9961c98",
-    "Title": "54 Ultra \"Honeymoon\" | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i4.ytimg.com/vi/7VpVaFS2OIY/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796265008,
-    "SourceURL": "https://www.youtube.com/shorts/7VpVaFS2OIY",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_45af0fce22297637d2d5",
-    "Title": "54 Ultra - Class Introduction | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/9l3Q_XBK0Es/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796265003,
-    "SourceURL": "https://www.youtube.com/shorts/9l3Q_XBK0Es",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c6ac2c83e80af9088b1f",
-    "Title": "Devon Again - Class Introduction | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/MIMpbkLMZII/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796248170,
-    "SourceURL": "https://www.youtube.com/shorts/MIMpbkLMZII",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_69a4099ac6a01336ea90",
-    "Title": "Devon Again \"slug\" | Vevo DSCVR Artists to Watch 2027",
-    "Description": "",
-    "ImageURL": [
-      "https://i4.ytimg.com/vi/7f8dDYuZx70/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796248094,
-    "SourceURL": "https://www.youtube.com/shorts/7f8dDYuZx70",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_757371dc4b1d52a332f7",
-    "Title": "Mandy, Indiana Line Up Brief U.S. Tour",
-    "Description": "Dates in Brooklyn, Los Angeles, Chicago, and Seattle are set for March 2027",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b101bd015b6a90594eff84d/master/pass/Mandy-Indiana-2027-tour.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796234903,
-    "SourceURL": "https://pitchfork.com/story/mandy-indiana-line-up-brief-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9e55abe3e766cce8de59",
-    "Title": "Naomi Scott Announces F.I.G - Live From the Bowery Ballroom",
-    "Description": "The live album features a cover of Anita Baker’s “Sweet Love”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b10450e15b6a90594effc1c/master/pass/unnamed%20(1).png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796233938,
-    "SourceURL": "https://pitchfork.com/story/naomi-scott-announces-fig-live-from-the-bowery-ballroom/",
     "Category": "News",
     "MusicRelevant": true
   }
