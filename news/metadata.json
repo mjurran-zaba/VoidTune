@@ -20,6 +20,44 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_b07e83d5ab6a5e3994f3",
+    "Title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
+    "Description": "Finn Wolfhard has announced his debut Australian tour, with the Stranger Things star set to bring his solo music project Down Under for three shows in February 2027.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796716969,
+    "SourceURL": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a4bcb2cab489805cb7d2",
+    "Title": "SIENNA SPIRO 東京公演がSOLD OUT！",
+    "Description": "1/4(月) 豊洲PITにて開催されるシエナ・スパイロの初来日公演がソールドアウトとなりました！",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1796709565,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/08/109991/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a70fcd5a917d7db774c3",
+    "Title": "D’MASIV Bawakan Di Antara Kalian Versi Dangdut bareng King Nassar",
+    "Description": "D’MASIV membawakan “Di Antara Kalian” dalam versi dangdut bareng King Nassar saat menutup tur Asia Home Run di Tennis Indoor Senayan, Jakarta, pada 5 Desember 2026. Rian Ekky Pradipta turut menyelipkan cengkok dangdut dalam penampilan tersebut, sebelum kolaborasi berlanjut dengan “Seperti Mati Lampu” milik Nassar.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/2026-12-05-Dmasiv-AHRJ-LiveAvenue-03859-e1796635444949.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796706028,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/dmasiv-bawakan-di-antara-kalian-versi-dangdut-bareng-king-nassar/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cd48f010d557901e798a",
     "Title": "Mike Love’s Cause of Death Revealed",
     "Description": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
@@ -1186,18 +1224,6 @@
     "Date": 1796648400,
     "SourceURL": "https://www.billboard.com/music/music-news/elton-john-spotify-billions-club-live-concert-london-1236396053/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e4cc008f77f93d161f20",
-    "Title": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
-    "Description": "Gwyneth Paltrow was busted smoking cigarettes as a seventh grader by her late dad, TV producer and director Bruce Paltrow, so he did what any Hollywood father would do at the time: he asked Madonna to intervene.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796648079,
-    "SourceURL": "https://www.billboard.com/culture/lifestyle/gwyneth-paltrow-letter-madonna-teen-habit-quit-smoking-1236396967/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2788,34 +2814,6 @@
     "Date": 1796317280,
     "SourceURL": "https://www.youtube.com/shorts/dfhS2X_9VgI",
     "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_199fe7401103284eca92",
-    "Title": "Watch @ Perform Five Songs in an Old Mine",
-    "Description": "Victoria Rose and Stone Filipczak went underground to record live versions of “Autosmile,” “Bird,” and more",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b118ed004c3ed49ac4a485c/master/pass/Screenshot%202026-12-03%20at%2010.40.17%E2%80%AFAM.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796314834,
-    "SourceURL": "https://pitchfork.com/story/watch-perform-five-songs-in-an-old-mine/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4c2d3d1eda631ea08041",
-    "Title": "Ella Langley Announces 2027 Arena Tour",
-    "Description": "The country traditionalist has dozens of new dates in North America, the UK, and Ireland",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1191d369c2e6ea7bb68ed4/master/pass/ella-langley-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796313887,
-    "SourceURL": "https://pitchfork.com/story/ella-langley-announces-2027-arena-tour/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
