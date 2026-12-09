@@ -20,6 +20,517 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_390ea3588541ac127f96",
+    "Title": "Macklemore 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/macklemore",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-06",
+      "2027-06-08",
+      "2027-06-09",
+      "2027-06-11",
+      "2027-06-14",
+      "2027-06-18",
+      "2027-06-20",
+      "2027-06-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_e510f4ca1a4ea79611e7",
+    "Title": "Pitbull 2027",
+    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/pitbull",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-09-11",
+      "2027-09-14",
+      "2027-09-15",
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-24",
+      "2027-09-25"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_c1e957a5b465848dd30a",
+    "Title": "Gracie Abrams 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-27",
+      "2027-07-28",
+      "2027-07-30",
+      "2027-08-03",
+      "2027-08-04",
+      "2027-08-06"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_3e6a72f4f773d7c0f624",
+    "Title": "Dylan 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dylan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-04",
+      "2027-05-06",
+      "2027-05-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_0336159502e5182248cd",
+    "Title": "Dove Ellis 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/doveellis",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-04",
+      "2027-03-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_f214bba3df8507597e44",
+    "Title": "Beck 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/beck",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-18"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_191480a5a9970ecf0b07",
+    "Title": "Gavin Adcock 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-03",
+      "2027-03-09",
+      "2027-03-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d5ee36b1d3a0dc4e851b",
+    "Title": "Rico Nasty 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/riconasty",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09",
+      "2027-02-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5a91656c21646543e975",
+    "Title": "MUNA 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/muna",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-15"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5c15bfedc446110b39f1",
+    "Title": "This Is Lorelei 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-14",
+      "2027-07-15",
+      "2027-07-17"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_18fda5ca0ffa5678b5f7",
+    "Title": "Beth Orton 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beth-orton-QYdzywN/Beth Orton 27_1080x1080_No Datesjpg.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bethorton",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-17",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_6be8f447e0ad6a8966bd",
+    "Title": "Jonah Kagen 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/jonah-kagen-jc1kbqt/0olp7627_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796850046,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/jonahkagen",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-09",
+      "2027-04-13",
+      "2027-04-14",
+      "2027-04-20",
+      "2027-04-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_6d6f8c5bf22a5d56b449",
+    "Title": "EJAE, Laufey, Jackson Wang & More Speak Out About Jacky Liang NYC Subway Killing: ‘I Hope We Never Become Desensitized’",
+    "Description": "As the country continues to grapple with the shocking New York City subway killing of Brooklyn chef Jie Cai “Jacky” Liang, EJAE, Laufey, Jackson Wang and more artists are speaking out.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796849702,
+    "SourceURL": "https://www.billboard.com/music/music-news/ejae-laufey-jackson-wang-jacky-liang-nyc-subway-killing-1236400484/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_46c1e8159a198d8d3202",
+    "Title": "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
+    "Description": "THE BIG STORY: If Kendrick Lamar defamed Drake by calling him a pedophile in the diss track “Not Like Us,” did Champagne Papi also defame K.Dot by claiming his son was fathered by another man?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796848373,
+    "SourceURL": "https://www.billboard.com/pro/drake-not-like-us-lawsuit-mariah-carey-christmas-music-law/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_af868fc939a058fd9923",
+    "Title": "Live Nation Announces Return Of Lawn Pass",
+    "Description": "Live Nation is bringing back its Lawn Pass in 2027, offering fans the chance to see shows throughout the summer season at their chosen amphitheater while saving hundreds. Previous passholders will get the first opportunity to buy passes – and pay the same all-in price of $239 they paid in 2024.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796848175,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/live-nation-announces-return-of-lawn-pass/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_eca73066211ace0288ea",
+    "Title": "Hurray For The Riff Raff Sets 40-Show Global Tour for New Year",
+    "Description": "The Alynda Segarra-fronted alt-roots band Hurray for the Riff Raff returns to the road in the spring of 2027 to headline nearly 40 shows across North America, Europe and the U.K. as part of its Utopian Impulse Tour.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796848053,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/hurray-for-the-riff-raff-sets-40-show-global-tour-for-new-year/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8e3dca70862d1c08b1ef",
+    "Title": "The Biz: Bad Bunny Leads Spotify Rankings; Goldenvoice, Coachella Sue Walmart; State AGs Probe LN Data Breach",
+    "Description": "It’s Spotify Wrapped season, launching a litany of Instagram Stories featuring top artists and songs and “Spotify Twin” which links user to the most similar other user worldwide in what is surely the starting point of the next Hallmark movie.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796847163,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/the-biz-bad-bunny-leads-spotify-rankings-goldenvoice-coachella-sue-walmart-state-ags-probe-ln-data-breach/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9fd3ced0d9e4f2920c42",
+    "Title": "Rising Mexican Music Star Chuyin Maps Out 2027 US Tour",
+    "Description": "Chuyin is hitting the road for the first time in the States. The música Mexicana singer announced his 13-date “Rehabilitado Tour 2027,” with stops in major markets like Los Angeles, Houston, Brooklyn, and Chicago.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796847030,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/rising-mexican-music-star-chuyin-maps-out-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5d174d44d374436f9067",
+    "Title": "Taskmaster Announces New York and Los Angeles Live Shows",
+    "Description": "Taskmaster Live on Stage will see Greg Davies and Alex Horne taking their beloved comedy game show to Madison Square Garden and the Hollywood Bowl in summer 2027.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Taskmaster-tour-scaled.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Taskmaster-Live-on-Stage-2027-Tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Taskmaster-tour-scaled.jpg?quality=80&w=819"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796846369,
+    "SourceURL": "https://consequence.net/2026/12/taskmaster-live-on-stage-new-york-los-angeles-2027/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b6964658e82e61d46f92",
+    "Title": "Styx, Chicago Co-Headline Live Nation Tour Set for Summer 2027",
+    "Description": "Rock and roll stalwarts Styx and Chicago will team up for “The Windy Cities Tour – All the Hits…Your Kind of Tour,” a Live Nation-promoted tour that kicks off July 13, 2027, in Bangor, Maine, with a series of co-headlining show dates after their successful pairing this past summer.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796846061,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/styx-chicago-co-headline-live-nation-tour-set-for-summer-2027/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5be8c1645c26aab1a10e",
+    "Title": "Nicko McBrain Thinks Iron Maiden Are Done Making Albums",
+    "Description": "Nicko McBrain, the retired Iron Maiden drummer who played with the band for roughly 40 years, doesn’t believe the legendary metal act will record any more albums. He does, however, believe the Rock & Roll Hall of Fame band still has plenty more touring left. Get Iron Maiden Tickets Here…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Iron-Maiden-Bruce-Nicko.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796845866,
+    "SourceURL": "https://consequence.net/2026/12/nicko-mcbrain-no-more-iron-maiden-albums/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_349d35f6d7ad2ac1909e",
+    "Title": "Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More",
+    "Description": "December marks a warm welcome to the holiday season, and what better way to celebrate than with new music?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796845813,
+    "SourceURL": "https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_541105c3f8703ecb4f57",
+    "Title": "Top 10 Highest Grossing Country Tours of the Year",
+    "Description": "Billboard revealed its year-end Boxscore charts earlier this month, ranking the top tours, venues and promoters of 2026. We’re breaking it down further, looking at the biggest live acts, genre by genre. Here, we continue with the highest grossing country tours of the year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796845461,
+    "SourceURL": "https://www.billboard.com/lists/top-10-country-tours-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dace06dd545d36b5f75",
+    "Title": "Billboard’s Music Industry Events Calendar",
+    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796842980,
+    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5fce2f7a53b5dfea57f6",
+    "Title": "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
+    "Description": "What’s left to say about Paul McCartney? As it turns out, plenty – at least in the hands of the right storyteller.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796842948,
+    "SourceURL": "https://www.billboard.com/music/rock/man-on-the-run-director-morgan-neville-paul-mccartney-2-1236399602/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_627cd109dae21bf73ab3",
+    "Title": "They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again",
+    "Description": "Two Austrian tech entrepreneurs, a concert promoter from New Zealand, and original Fyre legend Andy King believe they can do a luxe island getaway right — will bands, brands, and fans trust them?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796842846,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_de16cb895ed6c72c8ec9",
+    "Title": "Olivia Rodrigo’s Unraveled Tour Melting Dress Trick Malfunctions (in the Most Ironic City)",
+    "Description": "Olivia Rodrigo might be in the rare company of people who visit Seattle and don’t get enough rain. While performing at the Climate Pledge Arena on Monday (Dec. 7), the pop star experienced a slight malfunction in her set when her melting dress didn’t fully dissolve on stage.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796842759,
+    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-melting-dress-trick-malfunction-seattle-show-1236400374/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4c679aa49bb8ccc6c4cd",
+    "Title": "Site Planning And Infrastructure Platform MasterGrid Launches To Simplify Event Production",
+    "Description": "Launched by live industry and technology veterans, a new platform called MasterGrid looks to centralize and simplify event operations and management and offer a new approach to how major events and venues are planned, built, operated and managed.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796842417,
+    "SourceURL": "https://news.pollstar.com/2026/12/09/site-planning-and-infrastructure-platform-mastergrid-launches-to-simplify-event-planning-production/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c8a95af2eb935950821e",
+    "Title": "Dominic Fike Signs Publishing Admin Deal With Warner Chappell Music",
+    "Description": "Dominic Fike has signed a worldwide administration deal with Warner Chappell Music, the publisher announced on Wednesday (Dec. 9).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796841189,
+    "SourceURL": "https://www.billboard.com/pro/dominic-fike-publishing-admin-deal-warner-chappell-music/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_467d083b35116891f779",
+    "Title": "Jennifer Lopez Recalls How Family ‘Exploded’ Amid Ben Affleck Divorce: ‘It Was So Disappointing for All of Us’",
+    "Description": "Jennifer Lopez just got real about the effects her divorce from Ben Affleck had on her family — specifically her children.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796840156,
+    "SourceURL": "https://www.billboard.com/music/music-news/jennifer-lopez-ben-affleck-divorce-disappointing-her-kids-1236400246/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1de447740c2bbdcc56e8",
+    "Title": "Teksupport Founder Rob Toma Announces New Live Events Company",
+    "Description": "New York nightlife promoter Rob Toma is launching a new dance event company and show series that will start on New Year’s Day with a four-hour set from Innervisions co-founder Dixon.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796839461,
+    "SourceURL": "https://www.billboard.com/pro/rob-toma-new-venture-workshop-live-teksupport-tce-presents/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1cc6fcf2d2f8b79c2830",
+    "Title": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
+    "Description": "The drummer recently had to abandon two concerts for unexplained medical emergencies",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796838513,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_69dc302c7268f4b8ba58",
+    "Title": "Tony Iommi Opens Chemo Ward for Cancer Patients at Birmingham Hospital",
+    "Description": "Legendary Black Sabbath guitarist Tony Iommi has opened a new chemotherapy unit for cancer patients at Queen Elizabeth Hospital in his hometown of Birmingham, England, and was present for a ribbon-cutting ceremony. Iommi himself suffered from cancer, being diagnosed with lymphoma 15 years ago, receiving support that saved his life.…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/07/RH-2025-07-05-4928.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796837098,
+    "SourceURL": "https://consequence.net/2026/12/tony-iommi-opens-chemo-ward-birmingham/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_4e3900f54d2459048cee",
     "Title": "Dinosaur Jr. 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-01-16. Check the official page for latest status.",
@@ -1113,42 +1624,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_453b3fa95d6ae21efc33",
-    "Title": "Anuel AA Ends 5-Year Wait for Top Latin Albums No. 1 With ‘Real Hasta La Muerte II’",
-    "Description": "Real Hasta La Muerte II vaults 8-1 on Billboard’s Top Latin Albums chart dated Dec. 12, following the album’s first full tracking week of activity, knocking Bad Bunny’s Debí Tirar Más Fotos from the top spot to No. 2. Anuel’s fifth studio album also gives him a fifth chart-topper and first in five years. The set also sends 18 songs onto Hot Latin Songs — including 14 debuts.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796773382,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/anuel-aa-top-latin-albums-number-1-real-hasta-la-muerte-ii-1236399516/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_deaedac193e506a1810a",
-    "Title": "EJAE on What Makes ‘Christmas in New York’ So Special, Her Debut Album Plans & What She Knows About ‘KPop Demon Hunters’ Sequel",
-    "Description": "While many of us met EJAE last year as the singer/songwriter behind the sky-high vocals of KPop Demon Hunters‘ eight-week Billboard Hot 100 No. 1 hit “Golden,” now she’s taking us on a cozy and jazzy new musical journey with her holiday single “Christmas in New York.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796771551,
-    "SourceURL": "https://www.billboard.com/media/podcasts/ejae-christmas-in-new-york-demon-hunters-pop-shop-podcast-1236399167/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2df6269bb624f3f95947",
-    "Title": "Billboard’s Holiday Song Picks, Festive Traditions & Aperol Spritzes | Billboard News",
-    "Description": "This is sponsored content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796771355,
-    "SourceURL": "https://www.billboard.com/video/billboard-holiday-song-picks-festive-traditions-aperol/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8745a338b5580eec5474",
     "Title": "NewJeans to Return as a Duo With a New Album in 2027",
     "Description": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein",
@@ -1157,30 +1632,6 @@
     "Author": "Rolling Stone",
     "Date": 1796770995,
     "SourceURL": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cff0a5335628a94939f9",
-    "Title": "Bruno Mars Appears as His Alter Ego, The Masked ‘Capitán Fuego,’ At His Third Show in Mexico",
-    "Description": "UPDATE (Dec. 8): Bruno Mars took his passion for Mexican professional wrestling to the next level on Monday night, appearing onstage at Mexico City’s GNP Seguros Stadium as his alter ego “El Capitán Fuego.” The pop superstar wore a red mask and a black cape adorned with gold and pink embroidered designs — which he had previously worn in earlier shows — featuring the Spanish phrase “El Romántico” (The Romantic).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796770800,
-    "SourceURL": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1640311cce77a964179",
-    "Title": "Which Album Released in 2026 Is Your Album of the Year? Vote!",
-    "Description": "This year was absolutely stacked in terms of new album releases, from pop to country, rock and everything in between.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796770057,
-    "SourceURL": "https://www.billboard.com/music/pop/best-album-2026-poll-vote-favorite-lp-released-this-year-1236399434/",
     "Category": "Releases News",
     "MusicRelevant": true
   },
@@ -1243,25 +1694,13 @@
   {
     "id": "news_d16b27e129b79fb0e769",
     "Title": "Influential Cleveland Promoter Jules Belkin Dies",
-    "Description": "When the Rock & Roll Hall of Fame was deciding a location for its museum, Jules Belkin knew it had to be Cleveland, Ohio. He and his brother Mike had made Cleveland a launching, proving and developing ground for countless inductees via Belkin Productions. Whether you were immediate family, a friend, a coworker, an artist, an agent, a manager or just someone who loved music, Cleveland, sports teams or a smile, Jules Belkin’s passion for life connected him to – seemingly – the world.",
+    "Description": "When the Rock & Roll Hall of Fame was deciding a location for its museum, Jules Belkin knew it had to be Cleveland, Ohio. He and his brother Mike had made Cleveland a launching, proving and developing ground for countless Rock Hall inductees via Belkin Productions. Whether you were immediate family, a friend, a coworker, an artist, an agent, a manager or just someone who loved music, Cleveland, sports teams or a smile, Jules Belkin’s passion for life connected him to – seemingly – the world.",
     "ImageURL": [],
     "Important": false,
     "Author": "Pollstar",
     "Date": 1796762350,
     "SourceURL": "https://news.pollstar.com/2026/12/08/influential-cleveland-promoter-jules-belkin-dies/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0e6b490c4459417b0949",
-    "Title": "Mariah Carey, ‘Grand Theft Auto VI,’ Jimmy Fallon & More: Highlights of This Week’s Billboard Charts",
-    "Description": "Tuesday is new Billboard chart day each week! As all charts update each Tuesday, here’s a look at highlights of the latest rankings, dated Dec. 12 and reflecting the Nov. 27-Dec. 3 measurement week, according to data tracker Luminate.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796760755,
-    "SourceURL": "https://www.billboard.com/lists/mariah-carey-gta-6-jimmy-fallon-chart-highlights-dec-12-2026/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1290,30 +1729,6 @@
     "Date": 1796760328,
     "SourceURL": "https://consequence.net/2026/12/live-nation-lawn-pass-2027/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_40c4b2a1ac24a7f66507",
-    "Title": "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
-    "Description": "Bad Bunny is speaking out against the White House after the Trump administration used his music to promote its immigration crackdown earlier this year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796760040,
-    "SourceURL": "https://www.billboard.com/music/latin/bad-bunny-slams-trump-white-house-government-comedy-show-1236398987/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7dace06dd545d36b5f75",
-    "Title": "Billboard’s Music Industry Events Calendar",
-    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796759400,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1357,18 +1772,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9d46ed846bce21d9f7de",
-    "Title": "Bad Bunny Leads 2026 Global Tour Rankings as Mexican Music Ticket Clicks Jump 74% on Bandsintown",
-    "Description": "Latin music continued to generate outsized interest on Bandsintown in 2026. Ticket clicks for Latin music rose 37.6% year over year, nearly three times the platformwide increase of 12.9%. Bad Bunny topped Bandsintown’s global ranking of the most-clicked tours, ahead of Ariana Grande, Canadian experimental rock duo Angine de Poitrine, The Weeknd and Tame Impala.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796757706,
-    "SourceURL": "https://www.billboard.com/pro/bad-bunny-leads-2026-global-tour-rankings-bandsintown-report/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3067e61a61e385ad399a",
     "Title": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
     "Description": "The singer-songwriter has announced a fresh slate of North American dates for April and May",
@@ -1389,18 +1792,6 @@
     "Author": "Pollstar",
     "Date": 1796756091,
     "SourceURL": "https://news.pollstar.com/2026/12/08/lynyrd-skynyrd-foreigner-join-forces-for-double-trouble-double-vision-tour-in-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3a7dbd5804989c562585",
-    "Title": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
-    "Description": "Detroit’s hallowed festival Movement has announced the phase-one lineup for its 2027 event.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796755887,
-    "SourceURL": "https://www.billboard.com/music/music-news/movement-festival-2027-phase-one-lineup-1236398905/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -2374,20 +2765,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9edc0a2f5d54121a35b5",
-    "Title": "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
-    "Description": "The run follows underscores’ first Grammy nomination, a breakout year for U, and a new wave of attention after “Do It” landed in Grand Theft Auto VI.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/underscores-2027-North-American-.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796675069,
-    "SourceURL": "https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_cb275de126412f79feaf",
     "Title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
     "Description": "The Brooklyn nonprofit has faced multiple boycotts after renting its space to the notorious surveillance company",
@@ -2437,300 +2814,6 @@
     "Date": 1796671756,
     "SourceURL": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c86e60e6afde420e9091",
-    "Title": "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
-    "Description": "A group of Mark Lanegan’s friends and collaborators will gather in Seattle early next year for a pair of tribute concerts celebrating the late singer’s life and music. “Mark Lanegan – A Celebration in Seattle” was originally scheduled as a one-night event set to take place January 29th, 2027, at…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Mark-Lanegan-tribute-concerts-poster-scaled.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Mark-Lanegan-Seattle-tribute.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/mark-lanegan-seattle-memorial-benefit.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796670615,
-    "SourceURL": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_97afb422fa753f54fb77",
-    "Title": "Drake’s ‘Fortnite’ Concert Draws Record-Breaking 19 Million Players",
-    "Description": "Drake has made history, setting a new record with his Fortnite debut. The Toronto-based artist headlined the game’s highly anticipated Chapter 7 “Out of Time” event on Dec. 5, performing a slew of hits from his discography. The virtual concert drew more than 19 million concurrent players, setting a new benchmark for the game’s in-game musical performances, according to Epic Games. The show featured Drake remade using Epic Games’ MetaHuman technology, bringing Drizzy’s stage presence to the metav",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796667208,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/drakes-fortnite-concert-draws-record-breaking-19-million-players/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1f27c51a5701ea6704b",
-    "Title": "Burial, Dub Cameron Winter, Pz’, and More: This Week’s Pitchfork Selects Playlist",
-    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16f4f0ed45a53ffec522c1/master/pass/P4K26-1207_Selects_2x1.gif"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796667030,
-    "SourceURL": "https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_835bd0d340bbe533af0e",
-    "Title": "Jack White Adds 2027 Tour Dates",
-    "Description": "The North American run behind Frozen Charlotte continues",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16f51ded67dff79701d8fa/master/pass/jack-white-2027-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796666862,
-    "SourceURL": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9603a7f583ecc0c25920",
-    "Title": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
-    "Description": "Actor denies it’s closed, saying, “I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796666821,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/ruby-rose-sexual-assault-katy-perry-investigation-closed-1235671001/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_137a515f575f9bfe1e87",
-    "Title": "Jack White Announces 2027 North American Tour Dates",
-    "Description": "Jack White has announced a new stretch of 2027 North American tour dates. The spring trek follows White’s 2026 world tour, launched in support of his seventh solo album, Frozen Charlotte. The trek kicks off in Asheville on April 22nd, followed by a set in Birmingham and an appearance at New…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-North-American-Tour.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-Tour-Poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Jack-White-2027-Tour-Poster.jpg?quality=80&w=785"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796666709,
-    "SourceURL": "https://consequence.net/2026/12/jack-white-2027-north-american-tour-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f2ef3f07fcd4f5fb5ad8",
-    "Title": "Kanye West Settles Pair of Lawsuits From Donda Academy Staffers Involving Antisemitic Tirades",
-    "Description": "The artist, now known as Ye, was set to begin trials in the cases early next year",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796666533,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/kanye-west-donda-academy-lawsuit-settlement-antisemitic-1235670908/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_63318756df18d5876ed4",
-    "Title": "Third Eye Blind, 311 Set Summer 2027 Tour Dates",
-    "Description": "311 and Third Eye Blind will hit the sheds next summer for a U.S. run featuring Saves the Day on all dates. Each band will perform its self-titled debut album in full, with hits and fan favorites also included in the set. The Live Nation-promoted 28-date tour launches June 12 at the Shoreline Amphitheatre in Mountain View, California, with other highlights including dates at L.A.’s Hollywood Bowl (June 15) and Morrison, Colorado’s Red Rocks Amphitheatre (June 24) before wrapping at Walmart AMP i",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796665496,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/third-eye-blind-311-set-summer-2027-tour-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_23ac0433b1bf91b37e42",
-    "Title": "Carter Faith - Class Introduction (| Vevo DSCVR Artists to Watch 2027)",
-    "Description": "",
-    "ImageURL": [
-      "https://i1.ytimg.com/vi/dNQL5IVSW14/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796664640,
-    "SourceURL": "https://www.youtube.com/shorts/dNQL5IVSW14",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9cc590120f6a1771c9e4",
-    "Title": "Creed Readies 2027 39-City ‘The One Tour’",
-    "Description": "Creed’s “The One Tour,” a 39-city Live Nation North American jaunt by the multi-platinum Grammy-winning rock band, will kick off at KFC Yum! Center in Louisville, KY, on June 2, and wrap at Ruoff Music Center in Noblesville, Indiana, on Aug. 20, with Shinedown supporting on all dates. Tim Montana, Ashes of Billy and Return to Dust will appear on select dates, with DJ Rock Feed hosting.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796664007,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/creed-readies-2027-39-city-the-one-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_558febcbfd30f33ad822",
-    "Title": "Carter Faith \"Pearl Handled Pistol\" (Vevo DSCVR Artists to Watch 2027)",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/AOK-9CaR6b8/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796663739,
-    "SourceURL": "https://www.youtube.com/shorts/AOK-9CaR6b8",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_76de5b0c6fc19f44db13",
-    "Title": "Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park",
-    "Description": "Celine Dion has announced another show at BST Hyde Park 2027 – making her the first artist ever to headline three nights at the outdoor concert series.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/celine-dion@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796662120,
-    "SourceURL": "https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_95153a9f190ad9a10e17",
-    "Title": "Limp Bizkit Honors Fan Who Died at 2001 Show, Brings Father Onstage",
-    "Description": "The band brought Jessica Michalik’s father onstage at Good Things Sydney, 25 years after Michalik died during their Big Day Out set",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796660806,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/limp-bizkit-honors-fan-2001-show-1235670912/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7b76051704c53e6dcffb",
-    "Title": "Katy Perry No Longer Under Investigation for Alleged Sexual Assault of Ruby Rose",
-    "Description": "Australian police say the Orange Is the New Black actor has failed to provide a formal statement",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16d4e6e625432bd81a6245/master/pass/katy-perry-assault.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796659353,
-    "SourceURL": "https://pitchfork.com/story/katy-perry-no-longer-under-investigation-for-alleged-sexual-assault-of-ruby-rose/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0af7753d116d10962079",
-    "Title": "Shudder to Think Reveal First Album Since 1997",
-    "Description": "The D.C. post-hardcore vets will release Yes Machine on February 26 via their original label, Dischord",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16c455e625432bd81a6172/master/pass/Shudder-to-Think.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796658749,
-    "SourceURL": "https://pitchfork.com/story/shudder-to-think-reveal-first-album-since-1997/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bbbdbd43ff0fcfa3f7d5",
-    "Title": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
-    "Description": "“I Knew It, I Knew You” will battle it out with original songs from La Bola Negra, Wildwood, The Odyssey, and more",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796658487,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/taylor-swift-golden-globe-nomination-toy-story-5-song-1235670830/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b412485de03fb5e69b29",
-    "Title": "OzzFest 2027: Line-up announced for UK edition",
-    "Description": "Ozzfest has announced the line-up for the 2027 UK edition, and it features Limp Bizkit, Spiritbox and more.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/ozzy-osbourne@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796658427,
-    "SourceURL": "https://www.nme.com/news/music/ozzfest-2027-line-up-announced-for-uk-edition-tickets-3978014",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6fad32d29e62d860f178",
-    "Title": "Jewel Announces ‘An Evening With Jewel’ 2027 Solo Acoustic Tour",
-    "Description": "Jewel has announced “An Evening with Jewel,” an intimate solo acoustic 2027 tour with performances of the artist’s most career-defining hits and fan favorites alike.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796656966,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/jewel-announces-an-evening-with-jewel-2027-solo-acoustic-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4067c98e35a6fd835db9",
-    "Title": "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
-    "Description": "James Blake and the Decemberists’ Colin Meloy are also among the nominees",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16ce9eb799cf3baad1ddec/master/pass/golden-globes-music-2027.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796656912,
-    "SourceURL": "https://pitchfork.com/story/golden-globes-2027-taylor-swift-travis-scott-damon-albarn-nominated/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4f2fa274dd9accefaa67",
-    "Title": "Phoebe Bridgers speaks out on Kalshi trader who made $30k betting on her album sales on same week as KATSEYE’s release",
-    "Description": "Phoebe Bridgers has spoken out about the Kalshi trader who made $30,000 by betting on the sales of her new album, which dropped the same week as a KATSEYE release.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796653217,
-    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-on-kalshi-trader-made-30k-betting-album-sales-compared-katseye-3977997",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d3d07b127247e4d6cf73",
-    "Title": "Severine Philardeau To Lead CTS Eventim’s UK Ticketing Business",
-    "Description": "Severine Philardeau, currently Chief Commercial Officer of Eventim UK, will take over the leadership of CTS Eventim’s UK ticketing business as of Jan. 1, 2027.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796650789,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/severine-philardeau-to-lead-cts-eventims-uk-ticketing-business/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ba260f5e661c5c14249c",
-    "Title": "New Music Releases and Upcoming Albums in 2026 and 2027",
-    "Description": "A regularly updated guide to the new albums, EPs, mixtapes, and projects getting released in the coming weeks and months",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/695c3b7ccbe218402ba3e885/master/pass/1.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796650482,
-    "SourceURL": "https://pitchfork.com/news/new-album-releases/",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
