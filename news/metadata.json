@@ -20,6 +20,216 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_d57b433f7af6060c824b",
+    "Title": "Caamp 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796778145,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/caamp",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-01",
+      "2027-04-03",
+      "2027-04-06",
+      "2027-04-09",
+      "2027-04-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_503f596734feabb9ba7f",
+    "Title": "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
+    "Description": "Chris Brown has reached a post-trial settlement with a former housekeeper who was mauled by a 200-pound dog while working for the R&B star.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796777071,
+    "SourceURL": "https://www.billboard.com/pro/chris-brown-settles-housekeeper-lawsuit-dog-attack/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7ab74cd0c9c428efee20",
+    "Title": "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
+    "Description": "Fans of the Grand Theft Auto series know that the game has a reputation of putting a satirical spin on American life and pop culture. And apparently, the wildly popular Grand Theft Auto VI, which was released Nov. 19, parodies Diddy and his much-publicized “freak-offs.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796775746,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/grand-theft-auto-vi-diddy-mission-dante-fresh-1236399301/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0de2c98dca33153dacf9",
+    "Title": "Can You Feel It in the Air Tonight? 11 Best Moments From 2026 Rock & Roll Hall of Fame Induction Ceremony",
+    "Description": "While many of the headlines leading up to the 2026 Rock & Roll Hall of Fame induction ceremony were about who wouldn’t be there, our highlights from the Nov. 14 show at L.A.’s Peacock Theatre are all about who showed up and showed out.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796774700,
+    "SourceURL": "https://www.billboard.com/lists/2026-rock-roll-hall-fame-ceremony-recap-best-moments/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1016f9a2b1097407588b",
+    "Title": "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
+    "Description": "Carín León released Aquellos Vatos, a five-song EP, on Tuesday night (Dec. 8), previewing a full album set for 2027. With this release, the Mexican music star seeks to further position country music as an expression of his versatility and vision within the regional genre.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796774400,
+    "SourceURL": "https://www.billboard.com/lists/carin-leon-aquellos-vatos-ep-interview-track-breakdown/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c951909a91d0af34e1ac",
+    "Title": "Ryo Asai’s ‘In the Megachurch’ Sweeps 3 Categories at Inaugural Year-End Billboard Japan Book Charts Awards: Event Recap",
+    "Description": "BOOK MEETS NEXT 2026’s special event exploring the appeal and potential of Japanese publishing from both domestic and international perspectives took place at the Hosho Noh Theater in Tokyo on Nov. 14. The occasion — with a title that roughly means “Japanese Books Reaching the World: Aiming for an Award that Spreads the Appeal of Japanese Books” — was the main event of BOOK MEETS NEXT, a campaign that brings together people across the book world under the slogan “A New Encounter with Books Begin",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796773774,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/ryo-asai-in-the-megachurch-2026-japan-book-charts-awards-1236399538/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_453b3fa95d6ae21efc33",
+    "Title": "Anuel AA Ends 5-Year Wait for Top Latin Albums No. 1 With ‘Real Hasta La Muerte II’",
+    "Description": "Real Hasta La Muerte II vaults 8-1 on Billboard’s Top Latin Albums chart dated Dec. 12, following the album’s first full tracking week of activity, knocking Bad Bunny’s Debí Tirar Más Fotos from the top spot to No. 2. Anuel’s fifth studio album also gives him a fifth chart-topper and first in five years. The set also sends 18 songs onto Hot Latin Songs — including 14 debuts.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796773382,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/anuel-aa-top-latin-albums-number-1-real-hasta-la-muerte-ii-1236399516/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_deaedac193e506a1810a",
+    "Title": "EJAE on What Makes ‘Christmas in New York’ So Special, Her Debut Album Plans & What She Knows About ‘KPop Demon Hunters’ Sequel",
+    "Description": "While many of us met EJAE last year as the singer/songwriter behind the sky-high vocals of KPop Demon Hunters‘ eight-week Billboard Hot 100 No. 1 hit “Golden,” now she’s taking us on a cozy and jazzy new musical journey with her holiday single “Christmas in New York.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796771551,
+    "SourceURL": "https://www.billboard.com/media/podcasts/ejae-christmas-in-new-york-demon-hunters-pop-shop-podcast-1236399167/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2df6269bb624f3f95947",
+    "Title": "Billboard’s Holiday Song Picks, Festive Traditions & Aperol Spritzes | Billboard News",
+    "Description": "This is sponsored content.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796771355,
+    "SourceURL": "https://www.billboard.com/video/billboard-holiday-song-picks-festive-traditions-aperol/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8745a338b5580eec5474",
+    "Title": "NewJeans to Return as a Duo With a New Album in 2027",
+    "Description": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796770995,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cff0a5335628a94939f9",
+    "Title": "Bruno Mars Appears as His Alter Ego, The Masked ‘Capitán Fuego,’ At His Third Show in Mexico",
+    "Description": "UPDATE (Dec. 8): Bruno Mars took his passion for Mexican professional wrestling to the next level on Monday night, appearing onstage at Mexico City’s GNP Seguros Stadium as his alter ego “El Capitán Fuego.” The pop superstar wore a red mask and a black cape adorned with gold and pink embroidered designs — which he had previously worn in earlier shows — featuring the Spanish phrase “El Romántico” (The Romantic).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796770800,
+    "SourceURL": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c1640311cce77a964179",
+    "Title": "Which Album Released in 2026 Is Your Album of the Year? Vote!",
+    "Description": "This year was absolutely stacked in terms of new album releases, from pop to country, rock and everything in between.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796770057,
+    "SourceURL": "https://www.billboard.com/music/pop/best-album-2026-poll-vote-favorite-lp-released-this-year-1236399434/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ec33da3cf909e5d61992",
+    "Title": "Watch Jim James Get Intimate at Tiny New York Show",
+    "Description": "My Morning Jacket singer talks with Dave Eggers and enchants at latest Soho Sessions",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796766752,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b7df46a7e10bc766b6a3",
+    "Title": "Madness Announce 2027 North American Tour",
+    "Description": "Madness have announced “Stateside Prescribed,” an extensive 2027 North American tour taking the British ska legends through the US and Canada next spring. The run kicks off May 5th in San Francisco and includes stops in Sacramento, Los Angeles, San Diego, Austin, Denver, Chicago, Toronto, Philadelphia, New York, Washington, D.C.,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Madness-tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Madness-Tour-Dates.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Madness-2027-tour.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796765117,
+    "SourceURL": "https://consequence.net/2026/12/madness-2027-north-american-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0eaea3246ad368af1826",
+    "Title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "Description": "",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796764582,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_05a218cdf039c98e73f6",
+    "Title": "The HU and Apocalyptica Announce Spring 2027 North American Tour",
+    "Description": "The HU and Apocalyptica are teaming up for a co-headlining 2027 North American tour, just as they did earlier this year. The outing kicks off April 10th in Wheatland, California, and runs through a May 15th show in Montclair, New Jersey, hitting Seattle, Denver, Detroit, Boston, Toronto, and other cities…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/The-HU-and-Apocalyptica-Tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/02/The-Hu-Apocalyptica.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/The-HU-and-Apocalyptica-Tour.jpg?quality=80&w=819"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796763864,
+    "SourceURL": "https://consequence.net/2026/12/the-hu-apocalyptica-spring-2027-north-american-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_d16b27e129b79fb0e769",
     "Title": "Influential Cleveland Promoter Jules Belkin Dies",
     "Description": "When the Rock & Roll Hall of Fame was deciding a location for its museum, Jules Belkin knew it had to be Cleveland, Ohio. He and his brother Mike had made Cleveland a launching, proving and developing ground for countless inductees via Belkin Productions. Whether you were immediate family, a friend, a coworker, an artist, an agent, a manager or just someone who loved music, Cleveland, sports teams or a smile, Jules Belkin’s passion for life connected him to – seemingly – the world.",
@@ -1228,30 +1438,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_d1e2f17cfac8b31fd8d9",
-    "Title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
-    "Description": "Pink Floyd’s The Dark Side of the Moon – which continues to be the record-holder as the album with the most weeks on the Billboard 200 chart – reaches a milestone 1,000th week on the tally this week. On the chart dated Dec. 12, the set nabs its 1,000th nonconsecutive week on the list, as it climbs from No. 147 to No. 123.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796695320,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_12f911d7f39d02cff726",
-    "Title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
-    "Description": "Details of the sex trafficking case against Houston rapper Sauce Walka have been revealed in newly unsealed court records.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796693949,
-    "SourceURL": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_55887237e4f37883f10e",
     "Title": "Latin Music Icon Luis Miguel Unveils Dates For 2027 Tour",
     "Description": "After teasing a new tour in September, Latin music icon Luis Miguel made it official Monday, unveiling the first 36 dates of his global tour.",
@@ -1264,18 +1450,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_cff0a5335628a94939f9",
-    "Title": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
-    "Description": "In another life, Bruno Mars would have been a lucha libre wrestler. The pop superstar said as much in a video posted Monday (Dec. 7) on his social media.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796688268,
-    "SourceURL": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_7ac391406f0cf6d12d28",
     "Title": "Pollstar’s Holly Gleason Wins 3 Awards At National Arts & Entertainment Journalism Awards",
     "Description": "Long-time Pollstar Sr. Contributing Editor Holly Gleason picked up three awards at Sunday’s National Arts & Entertainment Journalism Awards, hosted at the historic Biltmore Hotel by the Los Angeles Press Club. In addition to taking a Second Place finish – alongside co-author Kenny Chesney – in the Nonfiction Book category for HEART LIFE MUSIC, Gleason scored two Third Place recognitions for her work at Pollstar.",
@@ -1285,30 +1459,6 @@
     "Date": 1796685998,
     "SourceURL": "https://news.pollstar.com/2026/12/07/pollstars-holly-gleason-wins-3-awards-at-national-arts-entertainment-journalism-awards/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3ed68b62e17dd821f844",
-    "Title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
-    "Description": "Cardi B made her Tiny Desk Concert debut in October, and less than two months later, the hit-laden medley is coming to streaming services.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796685217,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_522e3eb3caeed5f9370d",
-    "Title": "Billboard Hot 100 Top 10 Countdown for December 12, 2026 | Billboard News",
-    "Description": "Mariah Carey is back on top of the Hot 100 with her Christmas classic, as several other holiday favorites from Wham!, Brenda Lee, Ariana Grande and Kelly Clarkson round out the top 10.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796685152,
-    "SourceURL": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-12th-2026/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1326,18 +1476,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_880a61dbbfd5283b6f20",
-    "Title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
-    "Description": "It looks like Olivia Rodrigo is getting her wish. Just a few days after the pop star put it out into the world that she wants Lea Michele’s character Rachel Berry to sing one of her songs on the upcoming Glee reboot, Ryan Murphy revealed that he and his show’s leading lady have already discussed the possibility — and they’re both in.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796684454,
-    "SourceURL": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_09d56bd553ca5702e6e9",
     "Title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
     "Description": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April",
@@ -1348,54 +1486,6 @@
     "Author": "Pitchfork News",
     "Date": 1796683357,
     "SourceURL": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_781c6041643c7ad2b246",
-    "Title": "Lil Nas X Is Coming for the Dance Floor in New Music Teaser: ‘OK I’m Ready’",
-    "Description": "Lil Nas X has his sights set on taking over the dance floor when it comes to his next era. The 27-year-old previewed an unreleased track on Sunday that appears to be the choice for his upcoming single heading into Dreamboy.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796682663,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/lil-nas-x-new-music-teaser-dreamboy-1236397887/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e7140050d0494a74ec34",
-    "Title": "‘That Night Was Just Overwhelming’: Ahead of NBC Special, Alan Jackson Looks Back on His Final Concert",
-    "Description": "This summer on June 27, when Country Music Hall of Famer Alan Jackson performed the final show of his touring career in Nashville, he not only packed Nashville’s Nissan Stadium but had fans filling Nashville’s Lower Broadway to watch the show on livestream. The show was billed as “Last Call: One More for the Road – The Finale,” marking the conclusion to Jackson’s touring career.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796682648,
-    "SourceURL": "https://www.billboard.com/music/country/alan-jackson-last-show-1236397799/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b71b46bf75735bf265d8",
-    "Title": "Court Says Rap Video Should Have Been Banned From Murder Trial — But Upholds Guilty Verdict Anyway",
-    "Description": "Connecticut’s top court says prosecutors shouldn’t have used a rap music video to convict a man of murder, but that the verdict can stand anyway — sparking a stinging dissent that says the trial was “stained” by “poisonous” stereotypes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796682113,
-    "SourceURL": "https://www.billboard.com/pro/rap-trial-court-upholds-murder-conviction-rap-music-video/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5a302e2876362bcbd5e5",
-    "Title": "Luis Miguel Reveals First Stops of His 2027 World Tour: Here Are the Dates",
-    "Description": "Luis Miguel has officially announced his return to the stage with the reveal of his world tour, which will take him through Mexico, Central and South America, as well as the United States in 2027. On Monday (Dec. 7), the Mexican superstar unveiled the first dates of his ambitious tour, which will kick off at the Estadio GNP Seguros in Mexico City on June 3 and June 5.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796681988,
-    "SourceURL": "https://www.billboard.com/music/latin/luis-miguel-2027-tour-dates-1236397895/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -1922,38 +2012,6 @@
     "Date": 1796656912,
     "SourceURL": "https://pitchfork.com/story/golden-globes-2027-taylor-swift-travis-scott-damon-albarn-nominated/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_33eba3a2e2ef5bf7d038",
-    "Title": "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
-    "Description": "311 and Third Eye Blind are joining forces for a co-headlining Summer 2027 US tour, featuring support from Saves the Day. The 28-date outing kicks off June 12th in Mountain View, California, and runs through a July 25th show in Rogers, Arkansas, hitting such cities as Los Angeles, Phoenix, Cincinnati,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/311-and-Third-Eye-Blind.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/311-Third-Eye-Blind-tour-poster.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/311-Third-Eye-Blind-tour-poster.jpeg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796656253,
-    "SourceURL": "https://consequence.net/2026/12/311-third-eye-blind-summer-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9b1f6e2bd4a6b8f449a9",
-    "Title": "Creed Announce 2027 North American Tour with Shinedown",
-    "Description": "Creed have announced a massive 2027 North American tour with direct support from Shinedown, and also including opening acts Tim Montana, Return to Dust, Ashes of Billy, and host DJ Rock Feed. The outing, dubbed “The ONE Tour,” kicks off June 2nd in Louisville, Kentucky, and runs through an August…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Creed.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Creed-2027-Tour-Poster.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Creed-2027-Tour-Poster.jpeg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796655643,
-    "SourceURL": "https://consequence.net/2026/12/creed-2027-north-american-tour-shinedown/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -2624,26 +2682,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "event_bab4a10372d51b5fc398",
-    "Title": "Westside Cowboy 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-08. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/westside-cowboy-KsKHH67/5io98727_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796601121,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/westsidecowboy",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-08",
-      "2027-03-10",
-      "2027-03-11"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
     "id": "news_pitchfork_0839dea3b8",
     "Title": "🎼 Billie Holiday and Anuel AA Pardoned by Donald Trump",
     "Description": "The jazz legend and the Puerto Rican rapper have been cleared of respective narcotics and gun possession charges",
@@ -2774,46 +2812,6 @@
     "Author": "NME Music",
     "Date": 1796549617,
     "SourceURL": "https://www.nme.com/news/music/don-toliver-saturday-night-live-debut-vogue-are-you-in-love-e85-3977899",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_69b1159266f31d5d5334",
-    "Title": "Queens Of The Stone Age’s Josh Homme, Depeche Mode’s Dave Gahan, Afghan Whigs’ Greg Dulli and more for Mark Lanegan tribute concert in Seattle",
-    "Description": "Queens Of The Stone Age’s Josh Homme, Depeche Mode’s Dave Gahan and The Afghan Whigs’ Greg Dulli are among the artists set to perform at a tribute concert for the late Mark Lanegan in Seattle next year.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2024/12/LANEGAN_GIG_gahan_homme.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796548235,
-    "SourceURL": "https://www.nme.com/news/music/queens-of-the-stone-age-josh-homme-depeche-mode-dave-gahan-afghan-whigs-greg-dulli-mark-lanegan-tribute-concert-3977895",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dbc3aa6a6d9f7ef5780c",
-    "Title": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
-    "Description": "The rapper debuts on SNL a day after the release of Nitrous",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796544227,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8d914623b4ee5e851c2d",
-    "Title": "Shakira Jasmine Perkenalkan Nama Panggung kira melalui EP MAKHLUK TUHAN PALING SASSY",
-    "Description": "kira, nama panggung baru Shakira Jasmine, merilis EP MAKHLUK TUHAN PALING SASSY pada 30 November 2026 melalui Musica Studios. Berisi tiga lagu, rilisan ini memperkenalkan arah pop yang lebih playful, sekaligus identitas visual baru yang didominasi warna merah muda dan gaya Y2K khas awal 2000-an.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Kira.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796533216,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/shakira-jasmine-perkenalkan-nama-panggung-kira-melalui-ep-makhluk-tuhan-paling-sassy/",
     "Category": "Releases News",
     "MusicRelevant": true
   }
