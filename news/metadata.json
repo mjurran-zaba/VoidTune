@@ -20,6 +20,86 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cceee0563ca3984118ba",
+    "Title": "A Perfect Circle, Pusciferグッズ販売のご案内",
+    "Description": "12/15(火) Zepp DiverCity Tokyo：14:30〜 VIP / 15:00〜 一般",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1796809409,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/09/110035/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9f610bebfe83a443ebeb",
+    "Title": "NewJeans confirm new album is coming in 2027",
+    "Description": "NewJeans are set to return with a new album in 2027, their record label has confirmed.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/newjeans_live_2024.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796809255,
+    "SourceURL": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9e4dc3298d68231c02d7",
+    "Title": "Vevo is shutting down in 2027",
+    "Description": "Music video platform Vevo has announced that it will cease operations in March 2027, bringing an end to the company’s 17-year run.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/vevo_logo_blackwhite.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796806320,
+    "SourceURL": "https://www.nme.com/news/music/vevo-is-shutting-down-in-2027-3978279",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fd96635a5f81629058d2",
+    "Title": "Victoria Mary Clarke on the legacy of Shane MacGowan: “When someone you love dies, you kind of want the whole world to notice”",
+    "Description": "Shane MacGowan’s widow Victoria Mary Clarke has spoken to NME about the new all-star tribute album to The Pogues icon, as well as plans to release unheard music and hopes for a biopic.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/SHANE_MACGOWAN_VICTORIA_1_credit-Andrew-Catlin.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796803255,
+    "SourceURL": "https://www.nme.com/news/music/shane-macgowan-victoria-mary-clarke-interview-the-pogues-tribute-album-legacy-biopic-3977913",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b893d95b031aa69c64c9",
+    "Title": "Phoebe Bridgers says Cameron Winter is “Jesus Christ on Earth” and hits back at industry plant allegations",
+    "Description": "Phoebe Bridgers has hailed Cameron Winter as “Jesus Christ on Earth” and hit back at suggestions that he and his band Geese are industry plants.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Andreas_Rentz_Kevin_Mazur.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796802041,
+    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-cameron-winter-jesus-christ-on-earth-industry-plant-allegations-3978155",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_993efe3ff1a6cdc52762",
+    "Title": "The Tullamarines Sign Global Deal With Dew Process",
+    "Description": "ADELAIDE, Australia — The Tullamarines are the latest addition to the Dew Process roster.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796801762,
+    "SourceURL": "https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_10bf2f75fdf8ba4cd392",
     "Title": "Paviliun Records dan Manuver Records Rilis Kompilasi Do Re Mi Fa Sol La Si Do Vol. 1",
     "Description": "Dua dekade setelah merilis kompilasi Paviliun: Do Re Mi, Paviliun Records kembali menghadirkan proyek dokumentasi musik independen melalui Do Re Mi Fa Sol La Si Do Vol. 1. Kali ini, mereka berkolaborasi dengan Manuver Records, label independen asal Jakarta, untuk merangkum keberagaman skena indie pop Indonesia melalui sembilan band dari berbagai daerah. Kompilasi tersebut dijadwalkan hadir dalam format kaset edisi terbatas pada 12 Desember 2026.",
@@ -905,7 +985,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/trnsmt_festival_rip.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796747500,
     "SourceURL": "https://www.nme.com/news/music/trnsmt-festival-announces-that-it-will-not-return-3978118",
     "Category": "Live News",
@@ -1083,10 +1163,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/tom_morello_guitar.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796743935,
     "SourceURL": "https://www.nme.com/news/music/tom-morello-responds-backlash-i-am-not-yours-to-command-song-video-3978105",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1206,10 +1286,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/tunda_tvonthe_radio.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796740851,
     "SourceURL": "https://www.nme.com/news/music/watch-tv-on-the-radio-farewell-music-hall-williamsburg-final-gig-new-york-3978099",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1301,18 +1381,6 @@
     "Author": "NME Music",
     "Date": 1796734519,
     "SourceURL": "https://www.nme.com/news/music/now-youtube-have-demonetised-ai-music-too-3978093",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0e358e7ff6d996202149",
-    "Title": "Mike Love’s Cause of Death Revealed",
-    "Description": "Two weeks after the passing of the Beach Boys‘ Mike Love, the singer’s cause of death has been revealed. According to TMZ, Love, 85, was fighting cancer and heart disease in the months leading up to his death on Nov. 28.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796734075,
-    "SourceURL": "https://www.billboard.com/music/pop/mike-love-beach-boys-cause-of-death-1236398536/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2756,66 +2824,5 @@
     "Important": false,
     "Author": "Pitchfork",
     "Date": 1796588996
-  },
-  {
-    "id": "news_pitchfork_9d57a68676",
-    "Title": "🎼 Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-    "Description": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b159d896788b1b6260ec2f8/16:9/w_1280,c_limit/GettyImages-2175063883.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork",
-    "Date": 1796581053
-  },
-  {
-    "id": "news_rolling_007f0e9fd8",
-    "Title": "⚡ See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-    "Description": "\"Nobody’s called me about reforming the Beach Boys,\" Jardine recently told Variety . \"My band membership is superb, and I would like to take the high road and keep doing that\"",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2299772475.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796580810
-  },
-  {
-    "id": "news_d8e757f7e51e2eaff910",
-    "Title": "Watch Don Toliver Make His Saturday Night Live Debut",
-    "Description": "The Octane rapper performed “E85,” “Vogue,” and “Are You in Love?” alongside first-time host Amanda Seyfried",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b15c75d4ce7139c6a829697/master/pass/NUP_212488_00012.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796575770,
-    "SourceURL": "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_rolling_fb6fd18c50",
-    "Title": "⚡ Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
-    "Description": "Playing his first shows at London's Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an Another Side of Bob Dylan classic",
-    "ImageURL": [
-      "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-1698497901.jpg?w=1600&#038;h=900&#038;crop=1"
-    ],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796572155
-  },
-  {
-    "id": "news_24f6cb6bd9acd9bf19f0",
-    "Title": "La Monte Young Dies at 91",
-    "Description": "The avant-garde composer and titan of American minimalism died “peacefully of natural causes” on Friday",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/5cbdba94d0bb3c689f5c1f19/master/pass/La-Monte-Young.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796566517,
-    "SourceURL": "https://pitchfork.com/story/la-monte-young-dies-at-91/",
-    "Category": "News",
-    "MusicRelevant": true
   }
 ]
