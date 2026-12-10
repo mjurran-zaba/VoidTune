@@ -20,6 +20,124 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_d8c92a4da50de6cd674d",
+    "Title": "FSTVLST Perdana Tampil di Malaysia pada 2027 bersama The Adams",
+    "Description": "FSTVLST akan tampil untuk pertama kalinya di Malaysia pada 22 Januari 2027, berbagi panggung dengan The Adams di Zepp Kuala Lumpur, Bukit Bintang City Centre (BBCC). Konser yang digelar Neptunes Presents bersama demajors ini juga menjadi kunjungan kembali The Adams setelah tujuh tahun gak tampil di negara tersebut, menurut siaran pers penyelenggara.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/FSTVLST-The-Adams.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796878801,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/fstvlst-perdana-tampil-di-malaysia-pada-2027-bersama-the-adams/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_84073228f13c86a5cdc9",
+    "Title": "Lil Wayne, Kaskade Set For 2027 NBA All Star Music Fest",
+    "Description": "Lil Wayne and Kaskade will head to Phoenix, AZ next February for the jamboree that is the 2027 NBA All-Star Music Festival.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796878673,
+    "SourceURL": "https://www.billboard.com/music/concerts/lil-wayne-kaskade-2027-nba-all-star-music-festival-1236401419/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8eb26ddffddca8f4d8ce",
+    "Title": "Staffroom 214 Luncurkan Singel Perdana Shaky Moves tentang Nerdy Boy",
+    "Description": "Band power pop asal Jakarta, Staffroom 214, resmi menandai kemunculan mereka melalui singlel perdana berjudul “Shaky Moves” (06/10). Lagu ini mengangkat cerita tentang sosok nerdy boy yang kerap kehilangan keberanian ketika berhadapan dengan perempuan yang dikaguminya. Selain menggambarkan kisah cinta sebagai usaha untuk mendapatkan seseorang, Staffroom 214 justru menyoroti perasaan kagum yang terkadang lebih nyaman disimpan dari kejauhan.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-48.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796877138,
+    "SourceURL": "https://pophariini.com/news/staffroom-214-luncurkan-singel-perdana-shaky-moves-tentang-nerdy-boy/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ff93d980c157a1c3b8d4",
+    "Title": "Cinta dan Harapan di EP Terbaru Pillhs Castle Berjudul Age of Decay",
+    "Description": "Band post-punk asal Malang, Pillhs Castle merilis EP terbaru Age of Decay pada 20 November 2026. Melalui rilisan ini, mereka menghadirkan sejumlah cerita tentang cinta dan harapan yang dibalut dengan pendekatan musik post-punk bernuansa gelap. Pillhs Castle diperkuat oleh Torkis Waladan pada gitar, Nando Septian (vokal), dan Daniel Leo (drum).",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-49.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796877082,
+    "SourceURL": "https://pophariini.com/news/cinta-dan-harapan-di-ep-terbaru-pillhs-castle-berjudul-age-of-decay/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_06f56c842068c977fa18",
+    "Title": "Rapper Asal Jogja, ZeckoZICK Rilis Singel Terbaru Biar Berlalu",
+    "Description": "Rapper asal Yogyakarta, ZeckoZICK, yang memiliki nama asli Alfian Arroisi, kembali memperkenalkan karya terbaru “Biar Berlalu”. Dirilis 20 November 2026, singel ini mengangkat pengalaman masa lalu yang tak selalu mudah untuk dilewati. Sang lagu tak hanya berkutat pada kenangan buruk, ZeckoZICK coba mengolahnya menjadi sebuah cerita tentang pembelajaran dan proses menerima apa yang sudah terjadi.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/IMG_3316-e1796805328639.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796876442,
+    "SourceURL": "https://pophariini.com/news/rapper-asal-jogja-zeckozick-rilis-singel-terbaru-biar-berlalu/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_91d04e6f0b5e71e2ad34",
+    "Title": "Paul McCartney Remembers ‘Supremely Creative’ Kevin Godley",
+    "Description": "Kevin Godley, the late co-founder of 10cc and music video pioneer, was also an unflinching animal rights activist with an “extremely brave” streak.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796875333,
+    "SourceURL": "https://www.billboard.com/music/music-news/paul-mccartney-remembers-brave-creative-kevin-godley-1236401391/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d07aeae4385936143b16",
+    "Title": "Black Promoters Collective & City of New Orleans Partner to Produce New ONYX Festival",
+    "Description": "The City of New Orleans is partnering with the Black Promoters Collective (BPC) to produce the ONYX Festival, a new national festival whose inaugural edition will take place over the July 4 weekend next year. The announcement comes on the heels of the Essence Festival of Culture — a New Orleans staple for more than 30 years — recently revealing its departure from the city.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796869911,
+    "SourceURL": "https://www.billboard.com/pro/new-orleans-new-onyx-festival-essence-fest-leaves-city/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e45331ebf5ba8cb9df68",
+    "Title": "Olivia Dean Copyright Battle With Bill Withers Publisher Reaches Tentative Settlement",
+    "Description": "The parties are nearing a deal for the \"amicable resolution of the case in its entirety,\" according to a new filing",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796868074,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-dean-copyright-battle-bill-withers-publisher-1235673257/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1b05c947b96f71e7321b",
+    "Title": "Ellie Goulding Drops Lawsuit Against Ex-Managers Over Live Nation Ties",
+    "Description": "Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b19f2e5af08b8b22f6f0c3a/master/pass/GettyImages-2283748308.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796867156,
+    "SourceURL": "https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_2db0dfbe5e9f76682b04",
     "Title": "Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles",
     "Description": "Newman later revealed that Swift was in attendance that night as he unveiled his song about her",
@@ -1290,10 +1408,10 @@
       "https://www.nme.com/wp-content/uploads/2024/03/michael_jackson_jacket.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796822962,
     "SourceURL": "https://www.nme.com/news/music/michael-jackson-iconic-thriller-jacket-sells-world-record-breaking-13million-3978352",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1509,18 +1627,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9322a191d0570c60b598",
-    "Title": "Backstreet Boys Add 20th Residency Date to The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
-    "Description": "London’s The O2 Arena is celebrating its 20th anniversary with a massive run of special shows throughout 2027. Artists announced to headline performances at the 20,000-capacity arena so far include Jennifer Lopez, Sombr, Backstreet Boys, Jorja Smith, Pet Shop Boys, Jamiroquai, Alt-J and more.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796810280,
-    "SourceURL": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_cceee0563ca3984118ba",
     "Title": "A Perfect Circle, Pusciferグッズ販売のご案内",
     "Description": "12/15(火) Zepp DiverCity Tokyo：14:30〜 VIP / 15:00〜 一般",
@@ -1589,18 +1695,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_993efe3ff1a6cdc52762",
-    "Title": "The Tullamarines Sign Global Deal With Dew Process",
-    "Description": "ADELAIDE, Australia — The Tullamarines are the latest addition to the Dew Process roster.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796801762,
-    "SourceURL": "https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_10bf2f75fdf8ba4cd392",
     "Title": "Paviliun Records dan Manuver Records Rilis Kompilasi Do Re Mi Fa Sol La Si Do Vol. 1",
     "Description": "Dua dekade setelah merilis kompilasi Paviliun: Do Re Mi, Paviliun Records kembali menghadirkan proyek dokumentasi musik independen melalui Do Re Mi Fa Sol La Si Do Vol. 1. Kali ini, mereka berkolaborasi dengan Manuver Records, label independen asal Jakarta, untuk merangkum keberagaman skena indie pop Indonesia melalui sembilan band dari berbagai daerah. Kompilasi tersebut dijadwalkan hadir dalam format kaset edisi terbatas pada 12 Desember 2026.",
@@ -1624,18 +1718,6 @@
     "Date": 1796792411,
     "SourceURL": "https://www.creativeman.co.jp/2026/12/09/110003/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c53f5672a9cfe44a7043",
-    "Title": "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
-    "Description": "He might be retired from holding elected public office, but Barack Obama sure uses his downtime wisely when it comes to playing music.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796790821,
-    "SourceURL": "https://www.billboard.com/music/music-news/barack-obama-2026-playlist-bruce-springsteen-olivia-dean-1236399683/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2726,92 +2808,5 @@
     "SourceURL": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
     "Category": "News",
     "MusicRelevant": true
-  },
-  {
-    "id": "news_09d56bd553ca5702e6e9",
-    "Title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
-    "Description": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/67336cff9ebd57320e1adee0/master/pass/STILL_HOUSE_PLANTS_PITCHFORK_SAM_HUDDLESTON-4.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796683357,
-    "SourceURL": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3ecf0c1eb76ba19d1592",
-    "Title": "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
-    "Description": "James T. Russell, the physicist whose pioneering work in optical digital recording helped lay the groundwork for the compact disc, has died at 95. Russell died November 25th at his home in Bellevue, Washington. His breakthrough began with an audiophile’s problem: he hated what repeated plays were doing to his…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/CDs-russell-dead-at-95.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796678962,
-    "SourceURL": "https://consequence.net/2026/12/james-t-russell-compact-disc-pioneer-dead-95/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_05bca6c5c95655bc6cb6",
-    "Title": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
-    "Description": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796678436,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_450489661e135ebb1b55",
-    "Title": "AEG Presents, Monqui Presents Unveil Stumptown Music Hall In Portland OR, Jack White Set To Open Venue In April",
-    "Description": "AEG Presents and Monqui Presents unveil Stumptown Music Hall, with Jack White set to open Portland’s newest venue with two shows on April 27 & 28, 2027. The venue, with a flexible capacity of 2,000 to 4,250, is opening in the heart of the city’s Lloyd District, with plans to host 125 to 150 shows a year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796678275,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/aeg-presents-monqui-presents-unveil-stumptown-music-hall/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_980a3fc2d71a2ca4e766",
-    "Title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
-    "Description": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796677504,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_187165c15753fa0fcb8e",
-    "Title": "David Kushner 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796676569,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/davidkushner",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-06-10",
-      "2027-06-12",
-      "2027-06-13",
-      "2027-06-15",
-      "2027-06-17",
-      "2027-06-19"
-    ],
-    "SourceKind": "Official promoter"
   }
 ]
