@@ -20,6 +20,345 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_69b95df85380f0edec44",
+    "Title": "Bella Kay 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-04-28. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796936550,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bellakay",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-28",
+      "2027-04-30",
+      "2027-05-02",
+      "2027-05-05"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_4c89f674df211ed60b5b",
+    "Title": "Queen’s ‘A Day at the Races’: All 10 Tracks Ranked",
+    "Description": "The Marx Brothers got laughs with their pair of film comedies A Night at the Opera and A Day at the Races. Queen, meanwhile, did some serious business with its back-to-back mid-’70s albums of the same titles.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796936090,
+    "SourceURL": "https://www.billboard.com/lists/queen-a-day-at-the-races-songs-ranked/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_25922be8a59937620f8f",
+    "Title": "Grupo Frontera To Host El Cruce Fest In Texas With Carín León As Headliner",
+    "Description": "As they prepare to close out their successful “Triste Pero Bien C*brón Tour,” Grupo Frontera announced that they’re extending the party in their hometown of McAllen, Texas. The regional Mexican band announced the inaugural El Cruce Fest, a 2027 music festival curated by the quintet, with Carín León as a headliner.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796934672,
+    "SourceURL": "https://news.pollstar.com/2026/12/10/grupo-frontera-to-host-el-cruce-fest-in-texas-with-carin-leon-as-headliner/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_522699c57b0f6dd9c61a",
+    "Title": "Lindsey Buckingham Is an Indie Rock Artist Now",
+    "Description": "The former Fleetwood Mac musician will release his next solo album on Secretly Canadian",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1afc6f0818b893686016ee/master/pass/Lindsey-Buckingham.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796933658,
+    "SourceURL": "https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_eb2b0aa833650f72feab",
+    "Title": "Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban",
+    "Description": "Nearly three decades after forbidding his son from playing Grand Theft Auto, Michael McDonald has him to thank for an unexpected career resurgence. The veteran singer teamed up with his son Dylan and French electronic duo Justice to write “Starting From Zero” for the opening credits of Grand Theft Auto VI.…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Michael-McDonald-Son-Co-Wrote-GTA-VI-Song-Banned-Playing-Game.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796933477,
+    "SourceURL": "https://consequence.net/2026/12/michael-mcdonald-son-gta-6-song/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1b562a92c0524c39ebba",
+    "Title": "The Obsessed Announce New Album, Unleash “Abomination’s Wings”: Stream",
+    "Description": "The Obsessed have announced a new album titled Live Fast, Love Hard, Die Free, set to arrive March 19th via Heavy Psych Records. The veteran doom-metal band has also unveiled its lead single “Abomination’s Wings” via Decibel (listen below). The track begins with a Motörhead-style sense of righteous charge, with the…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/The-Obsessed.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/obsessed-live-fast-love-hard-die-free.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/obsessed-live-fast-love-hard-die-free.jpg?quality=80&w=1024"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796933212,
+    "SourceURL": "https://consequence.net/2026/12/the-obsessed-new-studio-album-single-abominations-wings/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e08607ab0d8743bb65fe",
+    "Title": "From Fleetwood Mac To Lady Gaga, These Artists Often Top Year-End Charts With Years-Old Hits",
+    "Description": "These enduring recordings often rank high on Billboard’s year-end charts long after their releases, and in 2026 they topped several — whether due to boosts from special performances and high-profile synchs or that they’re simply too beloved to ever go away.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796933050,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/fleetwood-mac-lady-gaga-year-end-years-old-number-ones-1236400507/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_906250a40b7e7a3bc9f8",
+    "Title": "Give the Gift of a ‘KPop Demon Hunters’ Bedroom Makeover With Pottery Barn’s New Collection for Kids",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796932640,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/kpop-demon-hunters-pottery-barn-collection-shop-online-1236401940/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_489a031f507dd2fd1450",
+    "Title": "Olivia Dean Brings ‘The Art of Loving’ to NPR’s Tiny Desk",
+    "Description": "Singer scored six nominations at 2027 Grammys, including Album of the Year, Song of the Year, and Record of the Year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796932439,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-dean-npr-tiny-desk-1235673685/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_00eb50c42761d40a6437",
+    "Title": "Lindsey Buckingham Signs to Secretly Canadian for New Solo Album Coming in 2027",
+    "Description": "Lindsey Buckingham has announced he is gearing up to release a new solo album in 2027 after signing with Secretly Canadian. Though he didn’t share further details, a press release promises more will be revealed next year. “I am extremely pleased to be collaborating with Secretly Canadian on my new album,”…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Lindsey-Buckingham-photo-by-Nikki-Neumann-new-album-announcement.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796931800,
+    "SourceURL": "https://consequence.net/2026/12/lindsey-buckingham-new-solo-album-2027/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b3208e9d12c78623f026",
+    "Title": "The 10 Hottest Female Rappers of 2026: Staff Picks",
+    "Description": "The constant chatter about hip-hop being cooked is becoming tiring. While this era is proving to be tougher than most, it’s hard to close the curtains on a genre that remains as relevant as ever, especially when an incredible cast of women are holding it together.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796931023,
+    "SourceURL": "https://www.billboard.com/lists/hottest-female-rappers-2026-staff-picks/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_016f4b95b0ed728e0beb",
+    "Title": "The Sound, Streams & Songwriting That Made ‘Choosin’ Texas’ a Crossover Smash",
+    "Description": "Ella Langley’s country heartbreaker “Choosin’ Texas” debuted on the Billboard Hot 100 at No. 39 upon its October 2025 release — and it skyrocketed up the Billboard charts in 2026. In February, the song became the first by a woman artist to simultaneously top the Hot 100, Hot Country Songs and Country Airplay charts. As both country and pop radio continued to choose Texas throughout the summer and social media lent extra fuel to the song’s surge, it became entrenched atop the Hot 100, breaking re",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796930748,
+    "SourceURL": "https://www.billboard.com/music/country/ella-langley-choosin-texas-hot-100-number-one-analysis-1236400485/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3a3680370b9a59dfee49",
+    "Title": "Dream Theater Announce New Album Live in Santiago, Unveil “A Rite of Passage”: Stream",
+    "Description": "Dream Theater have announced a new live album, Living the Dream: Live in Santiago, due out February 26th via InsideOutMusic. The band has also unveiled a video of their live performance of “A Rite of Passage” from the upcoming release, recorded during the concert at the Movistar Arena in Santiago,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/dream-theater-band-shot.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Dream-Theater-Living-the-Dream.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Dream-Theater-Living-the-Dream.jpg?quality=80&w=1024"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796930725,
+    "SourceURL": "https://consequence.net/2026/12/dream-theater-live-album-living-the-dream-album/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_15e6b53bda20b188cf82",
+    "Title": "Randy Newman Wrote a Song About Taylor Swift",
+    "Description": "In it, he calls her “the greatest celebrity the world has ever known”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1afa2a0818b893686016c0/master/pass/MixCollage-10-Dec-2026-01-50-PM-6098.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796930618,
+    "SourceURL": "https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fe3361761f5f92ecda00",
+    "Title": "Kelela Reveals How She Found the Sacred Space Between Mosh Pits & Raves on Her New Avatar Tour: ‘I Want You to Be Confused’",
+    "Description": "While many contemporary pop shows opt for fantastical world-building to escape from the pressures of the outside world, Kelela used her 2026 tour to force fans to wrestle with how those external forces impact their relationship with her music and art.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796930241,
+    "SourceURL": "https://www.billboard.com/music/features/kelela-talks-new-avatar-tour-remix-album-sonic-racism-music-1236402065/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e4f4112fd48b66fa8bf5",
+    "Title": "Charli XCX Looks Back on 2026 (and Razzes John Summit)",
+    "Description": "“I always knew that my work from the mid-2010s, alongside that of my peers, was part of something interesting, helping pave the way for a different type of pop star to be front and centre,” she writes",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796929986,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/charli-xcx-2026-wuthering-heights-music-fashion-film-essay-1235673518/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5f930032ad1f6d45538c",
+    "Title": "Olivia Dean Brings Elegance & Bops to Her Soulful Tiny Desk Concert: ‘I’ve Been Waiting to Do This’",
+    "Description": "Olivia Dean had been waiting years to get her chance to perform a Tiny Desk Concert, but — ahem — “A Couple Minutes” delay was more than worth it for the fans, as the British singer’s refreshing debut at the NPR office in Washington, D.C., was released on Thursday (Dec. 10).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796929208,
+    "SourceURL": "https://www.billboard.com/music/pop/olivia-dean-tiny-desk-concert-debut-1236401946/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_923353c1307e9707882b",
+    "Title": "Slash Auctioning Off His Prized Guitars for Charity",
+    "Description": "Slash has announced his first-ever charity guitar auction, which will see the Guns N’ Roses legend parting ways with some of his most prized instruments to benefit mental health organizations. The auction, dubbed “Strings of Impact” and in partnership with Charitybuzz, will include 15 stage-played instruments from Slash’s vault with…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/slash-guitar.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/slash-strings-of-charity.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/2010-Gibson-Custom-Les-Paul-Tiger-Burst-front-scaled.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796928977,
+    "SourceURL": "https://consequence.net/2026/12/slash-guitar-auction-charity/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_08658ce4af16e3cd75b2",
+    "Title": "Zendaya Channels Mother Monster in Iconic Throwback Lady Gaga Look at ‘Dune: Part 3’ Premiere",
+    "Description": "Ra-ra-ah-ah-ah, roma-roma-ma, Zendaya, ooh, la-la! The Dune star wants Lady Gaga‘s bad romance.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796928748,
+    "SourceURL": "https://www.billboard.com/music/music-news/zendaya-lady-gaga-bad-romance-look-dune-part-3-premiere-1236401974/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_67473421d766de59b562",
+    "Title": "Publishing Briefs: Pete Townshend and Questlove Join Primary Wave’s Artist Advisory Board",
+    "Description": "Primary Wave has launched the Artist Advisory Board, which will be joined by Pete Townshend and Questlove. David Simoné has been appointed as chairman of the board. The board will meet monthly and have five members, who will each be announced in the coming months.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796927740,
+    "SourceURL": "https://www.billboard.com/lists/publishing-briefs-pete-townshend-questlove-primary-wave/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4cfc82eedd582272440c",
+    "Title": "Tibet House to Hold Final Benefit Concert at Carnegie Hall in March 2027",
+    "Description": "Tibet House US has announced its final Carnegie Hall benefit concert, returning to the Stern Auditorium / Perelman Stage on March 4th, 2027. Titled “Tibet House US Annual Benefit Concert: Philip Glass & Friends,” the event will celebrate the nonprofit’s 40th anniversary. Glass, who co-founded the organization, will curate the…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Philip-Glass-final-Tibet-House-US-Benefit-Concert-photo-by-Ilya-Savenok-for-Getty-Images.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796927494,
+    "SourceURL": "https://consequence.net/2026/12/tibet-house-final-benefit-concert-march-2027/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a31ad5ae97cd0da20090",
+    "Title": "Lucy Dacus Named Next Newport Folk Festival Steward",
+    "Description": "Lucy Dacus has been named the next Newport Folk Steward for the Newport Folk Festival. As the second person to hold the three-year role, she follows inaugural Steward Nathaniel Rateliff and will be tasked with nurturing the future of the foundational festival. The Newport Stewardship program was established to further…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/newport-lucy-dacus-NEWPORT-FOLK-STEWARD.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796926336,
+    "SourceURL": "https://consequence.net/2026/12/lucy-dacus-newport-folk-festival-steward/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_efe05f3f83d66c0e9e84",
+    "Title": "Laura Itandehui Captivates Brooklyn With Boleros, Rancheras and Love Songs in Her NY Debut: Review",
+    "Description": "This past Sunday, December 6th, Mexican singer-songwriter Laura Itandehui took the stage at Public Records in Brooklyn. Presented as part of the World Music Series, the show was originally scheduled for September but ultimately postponed due to visa delays. Three months later, Itandehui finally made her New York debut with…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-and-Augusto-Bracho.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-talks-to-the-crowd-at-Public-Records.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-at-Public-Records.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796925934,
+    "SourceURL": "https://consequence.net/2026/12/laura-itandehui-brooklyn-show-review/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_18522b0b43c71411d381",
+    "Title": "Olivia Dean Performs Enchanting Tiny Desk Concert: Watch",
+    "Description": "Olivia Dean stopped by the NPR headquarters to perform her debut Tiny Desk Concert. Backed by a full band, horn players, and background vocalists, Dean provided an enchanting, soulful selection of songs, mostly from her 2025 album The Art of Loving. She started with a lovely rendition of “Lady Lady,” followed…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Olivia-Dean-Tiny-Desk-Concert-Watch.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796925121,
+    "SourceURL": "https://consequence.net/2026/12/olivia-dean-tiny-desk-concert-watch/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d735de04378251b969eb",
+    "Title": "Philip Glass & Friends Headline 40th And Final Tibet House U.S. Benefit Concert At Carnegie Hall",
+    "Description": "After four decades, the Tibet House U.S. Annual Benefit Concert: Philip Glass & Friends will take its final bow on March 4, 2027, returning to the Stern Auditorium/Perelman Stage at Carnegie Hall for a landmark 40th Anniversary Celebration.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796924964,
+    "SourceURL": "https://news.pollstar.com/2026/12/10/philip-glass-friends-headline-40th-and-final-tibet-house-u-s-benefit-concert-at-carnegie-hall/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_68ddf8fa00e6057823e7",
     "Title": "How a Label Exec’s Exit Inspired JADE’s Viral Hit ‘Angel Of My Dreams’",
     "Description": "Pop singer-songwriter JADE is no stranger to crafting a hit song. As part of the popular girl group Little Mix, formed as a byproduct of The X Factor in 2011, JADE — along with her three bandmates — produced nearly 20 top 10 hits on the U.K. Official Charts. Some of the success also traveled over to the U.S., as tracks like “Black Magic,” “Shout Out To My Ex” and “Wings” all ranked on the Billboard Hot 100 in the 2010s, cementing Little Mix as one of the most popular girl groups of the 21st cent",
@@ -84,7 +423,7 @@
   {
     "id": "news_d0a15ff3c6fad3b198eb",
     "Title": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
-    "Description": "Austin fest will put an \"even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.\"",
+    "Description": "Austin fest will put an “even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -469,10 +808,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/d4vd@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796902873,
     "SourceURL": "https://www.nme.com/news/music/victims-family-drop-wrongful-death-lawsuit-against-d4vd-to-focus-solely-on-criminal-case-3978439",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1182,30 +1521,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_6d6f8c5bf22a5d56b449",
-    "Title": "EJAE, Laufey, Jackson Wang & More Speak Out About Jacky Liang NYC Subway Killing: ‘I Hope We Never Become Desensitized’",
-    "Description": "As the country continues to grapple with the shocking New York City subway killing of Brooklyn chef Jie Cai “Jacky” Liang, EJAE, Laufey, Jackson Wang and more artists are speaking out.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796849702,
-    "SourceURL": "https://www.billboard.com/music/music-news/ejae-laufey-jackson-wang-jacky-liang-nyc-subway-killing-1236400484/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46c1e8159a198d8d3202",
-    "Title": "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
-    "Description": "THE BIG STORY: If Kendrick Lamar defamed Drake by calling him a pedophile in the diss track “Not Like Us,” did Champagne Papi also defame K.Dot by claiming his son was fathered by another man?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796848373,
-    "SourceURL": "https://www.billboard.com/pro/drake-not-like-us-lawsuit-mariah-carey-christmas-music-law/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_af868fc939a058fd9923",
     "Title": "Live Nation Announces Return Of Lawn Pass",
     "Description": "Live Nation is bringing back its Lawn Pass in 2027, offering fans the chance to see shows throughout the summer season at their chosen amphitheater while saving hundreds. Previous passholders will get the first opportunity to buy passes – and pay the same all-in price of $239 they paid in 2024.",
@@ -1296,54 +1611,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_349d35f6d7ad2ac1909e",
-    "Title": "Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More",
-    "Description": "December marks a warm welcome to the holiday season, and what better way to celebrate than with new music?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796845813,
-    "SourceURL": "https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_541105c3f8703ecb4f57",
-    "Title": "Top 10 Highest Grossing Country Tours of the Year",
-    "Description": "Billboard revealed its year-end Boxscore charts earlier this month, ranking the top tours, venues and promoters of 2026. We’re breaking it down further, looking at the biggest live acts, genre by genre. Here, we continue with the highest grossing country tours of the year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796845461,
-    "SourceURL": "https://www.billboard.com/lists/top-10-country-tours-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7dace06dd545d36b5f75",
-    "Title": "Billboard’s Music Industry Events Calendar",
-    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796842980,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5fce2f7a53b5dfea57f6",
-    "Title": "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
-    "Description": "What’s left to say about Paul McCartney? As it turns out, plenty – at least in the hands of the right storyteller.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796842948,
-    "SourceURL": "https://www.billboard.com/music/rock/man-on-the-run-director-morgan-neville-paul-mccartney-2-1236399602/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_627cd109dae21bf73ab3",
     "Title": "They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again",
     "Description": "Two Austrian tech entrepreneurs, a concert promoter from New Zealand, and original Fyre legend Andy King believe they can do a luxe island getaway right — will bands, brands, and fans trust them?",
@@ -1352,18 +1619,6 @@
     "Author": "Rolling Stone",
     "Date": 1796842846,
     "SourceURL": "https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_de16cb895ed6c72c8ec9",
-    "Title": "Olivia Rodrigo’s Unraveled Tour Melting Dress Trick Malfunctions (in the Most Ironic City)",
-    "Description": "Olivia Rodrigo might be in the rare company of people who visit Seattle and don’t get enough rain. While performing at the Climate Pledge Arena on Monday (Dec. 7), the pop star experienced a slight malfunction in her set when her melting dress didn’t fully dissolve on stage.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796842759,
-    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-melting-dress-trick-malfunction-seattle-show-1236400374/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -1377,30 +1632,6 @@
     "Date": 1796842417,
     "SourceURL": "https://news.pollstar.com/2026/12/09/site-planning-and-infrastructure-platform-mastergrid-launches-to-simplify-event-planning-production/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c8a95af2eb935950821e",
-    "Title": "Dominic Fike Signs Publishing Admin Deal With Warner Chappell Music",
-    "Description": "Dominic Fike has signed a worldwide administration deal with Warner Chappell Music, the publisher announced on Wednesday (Dec. 9).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796841189,
-    "SourceURL": "https://www.billboard.com/pro/dominic-fike-publishing-admin-deal-warner-chappell-music/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_467d083b35116891f779",
-    "Title": "Jennifer Lopez Recalls How Family ‘Exploded’ Amid Ben Affleck Divorce: ‘It Was So Disappointing for All of Us’",
-    "Description": "Jennifer Lopez just got real about the effects her divorce from Ben Affleck had on her family — specifically her children.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796840156,
-    "SourceURL": "https://www.billboard.com/music/music-news/jennifer-lopez-ben-affleck-divorce-disappointing-her-kids-1236400246/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1638,26 +1869,6 @@
     "EventDates": [
       "2027-03-13",
       "2027-03-16"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_bab4a10372d51b5fc398",
-    "Title": "Westside Cowboy 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-08. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/westside-cowboy-KsKHH67/5io98727_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/westsidecowboy",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-08",
-      "2027-03-10",
-      "2027-03-11"
     ],
     "SourceKind": "Official promoter"
   },
@@ -2605,224 +2816,6 @@
     "Date": 1796748285,
     "SourceURL": "https://www.rollingstone.com/music/music-news/pink-carey-hart-divorce-filing-1235671979/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_98ca06151379b360b46e",
-    "Title": "Mariah Carey to Sing National Anthem at Super Bowl 2027",
-    "Description": "John Legend and Lainey Wilson will round out the pre-game performances before Jay-Z’s halftime show",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b181572754b7094fcaab997/master/pass/Mariah-Carey.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796748074,
-    "SourceURL": "https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e28e821cab19b29f6b86",
-    "Title": "Phoebe Bridgers Says Cameron Winter Is “Jesus Christ on Earth”",
-    "Description": "Also, she has no plans to kill her friends",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b181b4351c0da93673ef895/master/pass/MixCollage-08-Dec-2026-09-58-AM-5544.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796747825,
-    "SourceURL": "https://pitchfork.com/story/phoebe-bridgers-says-cameron-winter-is-jesus-christ-on-earth/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2ffd43e04c85d53e27b3",
-    "Title": "Back Channel Music Festival Reveals Inaugural Lineup with Cage the Elephant and The War on Drugs",
-    "Description": "Back Channel Music Festival, a new independent two-day festival, will be mounted in Crownsville, Maryland, on June 5th-6th, 2027. Taking place at the Anne Arundel County Fairgrounds, the festival will feature headlining performances from Cage the Elephant and Deadmau5. Also set to play are The War on Drugs, Garbage, Bloc…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Back-Channel-Music-Festival-2027-Lineup-Cage-the-Elephant-The-War-on-Drugs.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Back-Channel-Music-Festival-2027-Lineup.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Back-Channel-Music-Festival-2027-Lineup.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796747793,
-    "SourceURL": "https://consequence.net/2026/12/back-channel-music-festival-inaugural-lineup-cage-the-elephant-the-war-on-drugs/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1a038d9e94ca3d540ed",
-    "Title": "Beck Lines Up 2027 Tour",
-    "Description": "More North American dates behind Ride Lonesome include New York and L.A. shows",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b183167d0e64860184615e3/master/pass/beck-2027-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796747770,
-    "SourceURL": "https://pitchfork.com/story/beck-lines-up-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8b7ec8d4e848e3fddb1d",
-    "Title": "TRNSMT Festival announces that it “will not return”",
-    "Description": "TRNSMT Festival has announced that it will not be returning, bringing an end to Scotland’s biggest music festival.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/trnsmt_festival_rip.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796747500,
-    "SourceURL": "https://www.nme.com/news/music/trnsmt-festival-announces-that-it-will-not-return-3978118",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2fac603a6ff2a38cbb29",
-    "Title": "Gatta Morta (Melvins, Butthole Surfers) Announce Inaugural US Tour for Early 2027",
-    "Description": "Gatta Morta, the supergroup composed of members of Melvins, Butthole Surfers, Big Business, and Mr. Phylzzz, have announced their inaugural US tour set for early 2027. The outing, dubbed the “Dressed Possessed Unblessed Tour,” is divided into two legs, with the first kicking off on February 12th in Long Beach,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/gatta-morta-tour-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/08/gatta-morta.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/gatta-morta-tour-poster.jpg?quality=80&w=960"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796747470,
-    "SourceURL": "https://consequence.net/2026/12/gatta-morta-us-tour-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_923a856fbc197d09ac1f",
-    "Title": "Flyleaf With Lacy Sturm Announce Final US Leg of 20th Anniversary Tour",
-    "Description": "Flyleaf with Lacy Sturm have announced a final US leg of their 20th anniversary tour, set for Spring 2027. The outing kicks off April 1st in Portland, Oregon, and runs through a May 16th show in Irving, Texas, with stops in Seattle, Los Angeles, Las Vegas, Baltimore, Boston, Louisville, and…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Flyleaf-2027-tour-poster.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/02/Flyleaf.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Flyleaf-2027-tour-poster.jpeg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796746685,
-    "SourceURL": "https://consequence.net/2026/12/flyleaf-with-lacy-sturm-20th-anniversary-tour-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_86e8b9f199a20b15f2e8",
-    "Title": "Lynyrd Skynyrd and Foreigner Announce 2027 US Tour",
-    "Description": "Lynyrd Skynyrd and Foreigner are teaming up for another leg of their “Double Trouble Double Vision Tour” in 2027 after a successful run this past summer. The US outing kicks off August 20th in Syracuse, New York, and runs through a September 25th show in Ridgefield, Washington, hitting such cities…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Lynyrd-Skynyrd-Foreigner.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Lynyrd-Skynyrd-Foreigner-2027-Tour-poster-scaled.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Lynyrd-Skynyrd-Foreigner-2027-Tour-poster-scaled.jpeg?quality=80&w=576"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796744741,
-    "SourceURL": "https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_86b7fb63cf6cfa0a62ae",
-    "Title": "Rosalía to Kick Off The New York Times’ New Live Music Series with LUX Performance",
-    "Description": "The New York Times is expanding its music coverage with a new live performance series, and Rosalía appears set to be the artist kicking things off. Titled “Popcast: Encore,” the new series is scheduled to premiere on Thursday, with the Spanish superstar expected to perform songs from her acclaimed album…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-to-Launch-Popcast-Encore-New-York-Times.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796744625,
-    "SourceURL": "https://consequence.net/2026/12/rosalia-new-york-times-new-live-music-series/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bcec90f457f62d44bc75",
-    "Title": "Beck Announces 2027 North American Tour",
-    "Description": "Beck has announced a 2027 North American tour in support of his latest album, Ride Lonesome. Following his February and March dates opening for U2, Beck will resume his headlining “Ride Lonesome Tour” on April 15th in Albany, New York, with subsequent stops in Brooklyn, Montreal, New Orleans, Austin, Los…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Becks-2027-Ride-Lonesome-Tour-dates.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Becks-2027-Ride-Lonesome-Tour-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Becks-2027-Ride-Lonesome-Tour-poster.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796744508,
-    "SourceURL": "https://consequence.net/2026/12/beck-2027-north-american-tour-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a02f194cbe2f46e3529d",
-    "Title": "Phoebe Bridgers Praises Cameron Winter: “He’s Like Jesus Christ on Earth to Save Us All from Bad Art”",
-    "Description": "Phoebe Bridgers heavily praised Cameron Winter in a new interview, saying that the Geese frontman is “like Jesus Christ on earth to save us all from bad art.” Speaking to her boygenius bandmates Lucy Dacus and Julien Baker for Interview Magazine, Bridgers brought up the recent release of Winter’s Live at…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-Cameron-Winter-Praise-Like-Jesus-to-Save-Us-from-Bad-Music.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796744298,
-    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-praises-cameron-winter-in-new-interview/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8c7ea5302ae24c5bfa14",
-    "Title": "Tom Morello responds to backlash to ‘I Am Not Yours To Command’ song and video",
-    "Description": "Tom Morello has responded to the backlash to his latest single ‘I Am Not Yours To Command’ and its accompanying video.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/tom_morello_guitar.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796743935,
-    "SourceURL": "https://www.nme.com/news/music/tom-morello-responds-backlash-i-am-not-yours-to-command-song-video-3978105",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1f94dc84d859233ffa05",
-    "Title": "NewJeans to Continue as a Duo After Label Fallout",
-    "Description": "The band’s label (and perpetual antagonist) ADOR says Haerin and Hyein will release an album in 2027",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b182131697129720b548f30/master/pass/newjeans-new-album-duo-2027.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796743751,
-    "SourceURL": "https://pitchfork.com/story/newjeans-to-continue-as-a-duo-after-label-fallout/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8958028784805037e32d",
-    "Title": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
-    "Description": "A rep told Rolling Stone that the musician, his family, and their pugs are safe",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796743101,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6e2ac4fc49f5b3191c0a",
-    "Title": "Bad Bunny Caps Off Landmark Year as TIME’s 2026 Icon of the Year",
-    "Description": "After a year in which he made Grammy history and once again emerged as the world’s most-streamed artist on Spotify, Bad Bunny has added another distinction to his growing list of accolades. The Puerto Rican superstar has been named TIME’s 2026 Icon of the Year. The Puerto Rican’s remarkable run…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Bad-Bunny-TIME-icon-of-the-year-2026.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796743041,
-    "SourceURL": "https://consequence.net/2026/12/bad-bunny-time-icon-of-the-year-2026/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
