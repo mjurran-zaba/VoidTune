@@ -20,6 +20,91 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1796896554,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_6f7a1eea5d9d4f2c69d8",
+    "Title": "宇宙人COSMOS PEOPLE 1F VIPスタンディングチケットがSOLD OUT！",
+    "Description": "宇宙人Cosmos People、3年ぶりとなる東京公演、 1F VIPスタンディングチケットはSOLD OUT！ 心温まる音楽を届ける台湾の人気バンドと、2027年春に東京で会う約束を。 1Fスタンディング、2F指定席 […]",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1796890555,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/10/110055/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4a63d3e070399944e82c",
+    "Title": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
+    "Description": "The evocative song comes off the singer's recent album, Lost Weekend",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796889304,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_74c64f56eae25a507d9b",
+    "Title": "Pixy Plum Hadirkan Konsep Jurnal Perjalanan dalam Marigold Crafters: Trails et Voyage Journals",
+    "Description": "Band alternatif asal Surabaya, Pixy Plum, resmi merilis EP bertajuk Marigold Crafters: Trails et Voyage Journals pada 21 November 2026. Melalui empat lagu di dalamnya, mereka menghadirkan sebuah konsep musikal yang terinspirasi dari perjalanan dan catatan jurnal. Menariknya, materi dalam EP ini berasal dari dua periode rekaman berbeda, yakni dua lagu yang dikerjakan pada 2022 dan dua lainnya pada 2025.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-50.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796884143,
+    "SourceURL": "https://pophariini.com/news/pixy-plum-hadirkan-konsep-jurnal-perjalanan-dalam-marigold-crafters-trails-et-voyage-journals/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b89ceed4b5875c5f5237",
+    "Title": "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
+    "Description": "Throughout their careers, McCartney collaborated with the 10cc co-founder, who also directed music videos for other musicians",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796883827,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/paul-mccartney-kevin-godley-tribute-1235673319/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_202d44db9abcbd6c3cfa",
+    "Title": "Brandi Carlile Took Her Kids to See Olivia Rodrigo’s Concert, And It Was ‘Heaven’",
+    "Description": "Brandi Carlile’s kids are living the life. The celebrated singer and songwriter took her little ones for an experience they’ll never forget — an Olivia Rodrigo concert in Seattle with a special introduction to the pop superstar. And yes, the Carliles got receipts.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796882465,
+    "SourceURL": "https://www.billboard.com/music/pop/brandi-carlile-olivia-rodrigo-concert-heaven-1236401435/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_d8c92a4da50de6cd674d",
     "Title": "FSTVLST Perdana Tampil di Malaysia pada 2027 bersama The Adams",
     "Description": "FSTVLST akan tampil untuk pertama kalinya di Malaysia pada 22 Januari 2027, berbagi panggung dengan The Adams di Zepp Kuala Lumpur, Bukit Bintang City Centre (BBCC). Konser yang digelar Neptunes Presents bersama demajors ini juga menjadi kunjungan kembali The Adams setelah tujuh tahun gak tampil di negara tersebut, menurut siaran pers penyelenggara.",
@@ -1538,7 +1623,9 @@
     "id": "news_1650fb2d9b40c19a4977",
     "Title": "Andi Rianto Kolaborasi bersama Nyanyi Bareng Jakarta untuk Abadikan Mengejar Matahari",
     "Description": "Andi Rianto akan merekam “Mengejar Matahari” bersama ratusan anggota komunitas Nyanyi Bareng Jakarta (NBJ) pada 19 Desember 2026 di Teater Salihara, Jakarta Selatan. Bertajuk Bukan Penyanyi, Tapi Punya Suara, proyek ini melibatkan peserta dari berbagai profesi dan tingkat kemampuan bernyanyi dalam proses rekaman langsung bersama.",
-    "ImageURL": [],
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Andi-Rianto-NBJ-x-Nadhif-10-Jun-2026-foto-Ade-Irhamsyah-5-e1796795815508.webp"
+    ],
     "Important": false,
     "Author": "POP Hari Ini",
     "Date": 1796814000,
@@ -1612,18 +1699,6 @@
     "Date": 1796810448,
     "SourceURL": "https://www.nme.com/news/music/cameron-winter-live-at-carnegie-hall-mubi-limited-35mm-theatrical-release-uk-ireland-3978165",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c04eab0234ff60e3d258",
-    "Title": "‘9 to 5,’ ‘Aladdin,’ ‘Moulin Rouge!’ & More Films Selected for the National Film Registry: Full List of 2026 Additions",
-    "Description": "Music is well-represented on the roster of 25 films selected for the National Film Registry. Four of the 25 films selected spawned No. 1 hits on the Billboard Hot 100: 9 to 5, highlighted by Dolly Parton’s pitch-perfect title song; Batman, which included Prince’s “Batdance”; Aladdin, which included Peabo Bryson & Regina Belle’s “A Whole New World (Aladdin’s Theme)” and Moulin Rouge!, which was highlighted by an all-star remake of Labelle’s “Lady Marmalade” by Christina Aguilera, Lil’ Kim, Mýa an",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796810400,
-    "SourceURL": "https://www.billboard.com/lists/national-film-registry-2026-additions-full-list/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2743,70 +2818,6 @@
     "Date": 1796699829,
     "SourceURL": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fa4241eca93cf919836e",
-    "Title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
-    "Description": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z’s headlining halftime gig",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796698829,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3efd18d0af707ef34273",
-    "Title": "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
-    "Description": "The world tour will see the legendary drummer and former Police member reimagine some of the band's biggest hits with the accompaniment of symphonic orchestra",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Stewart-Copeland.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796698083,
-    "SourceURL": "https://consequence.net/2026/12/stewart-copeland-police-deranged-2027-orchestral-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_55887237e4f37883f10e",
-    "Title": "Latin Music Icon Luis Miguel Unveils Dates For 2027 Tour",
-    "Description": "After teasing a new tour in September, Latin music icon Luis Miguel made it official Monday, unveiling the first 36 dates of his global tour.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796692829,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/latin-music-icon-luis-miguel-unveils-dates-for-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7ac391406f0cf6d12d28",
-    "Title": "Pollstar’s Holly Gleason Wins 3 Awards At National Arts & Entertainment Journalism Awards",
-    "Description": "Long-time Pollstar Sr. Contributing Editor Holly Gleason picked up three awards at Sunday’s National Arts & Entertainment Journalism Awards, hosted at the historic Biltmore Hotel by the Los Angeles Press Club. In addition to taking a Second Place finish – alongside co-author Kenny Chesney – in the Nonfiction Book category for HEART LIFE MUSIC, Gleason scored two Third Place recognitions for her work at Pollstar.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796685998,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/pollstars-holly-gleason-wins-3-awards-at-national-arts-entertainment-journalism-awards/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6b85857a60831a6271d1",
-    "Title": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
-    "Description": "She vogues in it, of course",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1734a5be75b380edac9e5c/master/pass/Screenshot%202026-12-07%20at%205.27.56%E2%80%AFPM.png"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796684606,
-    "SourceURL": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
