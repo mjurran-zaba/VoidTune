@@ -20,6 +20,204 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_2db0dfbe5e9f76682b04",
+    "Title": "Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles",
+    "Description": "Newman later revealed that Swift was in attendance that night as he unveiled his song about her",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796865088,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/randy-newman-taylor-swift-song-secret-show-los-angeles-1235673220/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d851301e4ed37fa97404",
+    "Title": "Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions",
+    "Description": "The settlements with a psychiatrist and two pharmacies were revealed as the wrongful death case against the remaining defendant, a dentist, is set to go to trial next month",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796864930,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/aaron-carter-son-princeton-settlement-xanax-prescriptions-1235673116/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_813eac98e08ae6136236",
+    "Title": "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
+    "Description": "Steve Schnur, worldwide president of music for Electronic Arts and a pioneer in music supervision for games, is set to receive the Legacy Award at the 2027 Guild of Music Supervisors Awards. The 17th annual awards ceremony will be held on Sunday, Feb. 21, 2027, at The Wiltern Theater in Los Angeles, as well as virtually.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796862779,
+    "SourceURL": "https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_95fd7e2c7ec12a68f6a7",
+    "Title": "MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing",
+    "Description": "MusiCares has expanded its Resilience on the Road program, an initiative designed to increase access to healthcare, financial support and wellness resources for touring professionals.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796861175,
+    "SourceURL": "https://www.billboard.com/pro/musicares-expands-program-support-touring-pros-health/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d6ac31546fcf7715c77d",
+    "Title": "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!",
+    "Description": "After conferring with members of the National Film Preservation Board and colleagues at the Library of Congress, the Librarian of Congress has made her final selections of the 25 films to be added to National Film Registry for 2026. Now it’s your turn to tell us which of these 25 selections is your favorite; the one that you were happiest to see get this prestigious acknowledgment.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796860837,
+    "SourceURL": "https://www.billboard.com/music/awards/national-film-registry-2026-additions-reader-poll-vote-1236401098/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_678c3b05650357393335",
+    "Title": "A Twin Peaks Video Game Is Coming",
+    "Description": "With the blessing of David Lynch’s estate",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796860560,
+    "SourceURL": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e3c35f16eef3ab1d4454",
+    "Title": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
+    "Description": "Cardi B has her hands full as a mother of four this holiday season. As part of an ad for her Grow-Good Beauty haircare brand, which was released Wednesday (Dec. 9), Cardi revealed what’s on her eldest daughter Kulture’s Christmas list.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796860496,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e12deed1463a1628ce44",
+    "Title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 12, 2026 | Billboard Latin",
+    "Description": "Anuel AA crashes into the top 10 with several entries from his new album ‘Real Hasta La Muerte II,’ with Karol G, Fuerza Regida and Bad Bunny continuing to dominate the top three spots.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796860301,
+    "SourceURL": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-for-dec-12-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_abc67e14b995a5b1862c",
+    "Title": "Ellie Goulding Ends Lawsuit Against Former Managers Over Live Nation Ties",
+    "Description": "Ellie Goulding has withdrawn a lawsuit against her former managers Ben Mawson and Ed Millet of TaP Music.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796860262,
+    "SourceURL": "https://www.billboard.com/pro/ellie-goulding-ends-lawsuit-former-managers-live-nation/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8d6acb5b190ea2c0746d",
+    "Title": "Olivia Dean ‘Art of Loving’ Song Lawsuit Reaches Settlement to End Case Over Bill Withers Track",
+    "Description": "A tentative settlement has been struck to end a lawsuit alleging an Olivia Dean track stole material from the late Bill Withers’ iconic “Just the Two of Us.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796858363,
+    "SourceURL": "https://www.billboard.com/pro/olivia-dean-art-of-loving-song-lawsuit-settlement/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0650c168e8425c3b1dd3",
+    "Title": "Mase Thinks Druski’s New Netflix Show ‘Collect & Praise Is ‘ Very Dangerous’",
+    "Description": "Mase has some strong opinions about Druski‘s new Netflix series Collect & Praise, in which the social media personality pokes fun at the megachurch ecosystem by playing a corrupt, money-hungry pastor who’s constantly scheming on his constituents alongside his deacon played by comedian Mike Epps.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796858122,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/mase-druski-netflix-show-collect-praise-dangerous-1236400418/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_12555c35195860db6b42",
+    "Title": "Billy Strings, Julie Andrews Documentaries Set to Premiere at Sundance Film Festival",
+    "Description": "Bruce Springsteen doc and film inspired by R.E.M. also set to premiere at first Boulder iteration of festival",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796856927,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/sundance-music-docs-bruce-julie-billy-strings-film-1235673200/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2df4114d1604beea7362",
+    "Title": "Ellie Goulding Withdraws Lawsuit Against Former Managers Over Live Nation Ties",
+    "Description": "The musician's former team at TaP Management denied her claims and planned to defend against them in court",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796856801,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/ellie-goulding-withdraws-lawsuit-against-former-managers-1235672991/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_61d199eb6298450050fb",
+    "Title": "How Big a Streaming Bump Did the Most Critically Acclaimed Albums of 2026 Get From Their Big Year-End List Finishes?",
+    "Description": "Welcome to Billboard Pro’s Trending Up newsletter, where we take a closer look at the songs, artists, curiosities and trends that have caught the music industry’s attention. Some have come out of nowhere, others have taken months to catch on, and all of them could become ubiquitous in the blink of a TikTok clip.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796855040,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/year-end-list-steraming-gains-tinashe-underscores-1236400509/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_870a275cc927dc8841dc",
+    "Title": "Katseye’s Sophia Laforteza Details Return to Stage: ‘I Can’t Wait to See Your Beautiful Faces’",
+    "Description": "HYBE previously revealed the group member, who took a mental health hiatus, would be back in January",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796850667,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/katseye-sophia-laforteza-return-to-stage-lollapalooza-india-1235672981/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a76e450c9406b6aca08e",
+    "Title": "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
+    "Description": "Nearly 10 years ago, the infamous Fyre Festival went viral as a failed music event that ultimately landed fraudster Billy McFarland in prison. After LimeWire purchased the brand’s IP last year, new owners Julian Zehetmayr and Marcus Feistl announced the festival’s return in 2027. Taking place November 8th through 12th,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-poster.jpg?quality=80&w=768"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796850051,
+    "SourceURL": "https://consequence.net/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_390ea3588541ac127f96",
     "Title": "Macklemore 2027",
     "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
@@ -981,7 +1179,7 @@
   {
     "id": "news_aaa9305c4bc781e42ff3",
     "Title": "Remember Beatle Boots? Paul McCartney Toasts the Footwear Phenomenon in ‘Chelsea Boots’ Video",
-    "Description": "Song features on special edition of Fab One's recent The Boys of Dungeon Lane album",
+    "Description": "Song features on special edition of Fab One’s recent The Boys of Dungeon Lane album",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1118,10 +1316,10 @@
       "https://www.nme.com/wp-content/uploads/2025/05/sleep-token-even-in-arcadia-review-credit-andy-ford.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796820784,
     "SourceURL": "https://www.nme.com/news/gaming-news/sleep-token-alkaline-remix-new-halo-trailer-reach-fest-soundtrack-3978347",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1174,10 +1372,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/billie_eilish_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796816272,
     "SourceURL": "https://www.nme.com/news/music/billie-eilish-fame-decade-in-music-time-capsule-interview-started-literally-child-3978324",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1453,18 +1651,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_459adc275ae8a65f9316",
-    "Title": "Harry Styles’ Stadium Tour of Australia Sparks Surges on ARIA Charts",
-    "Description": "Harry Styles fever is real and measurable on Australia’s charts, as the British pop star’s tour of these parts sends his records flying.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796788732,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/harry-styles-stadium-tour-australia-surges-aria-charts-1236399652/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_55f9b4d7a743d0db67f0",
     "Title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
     "Description": "The former president also featured Alabama Shakes, Swapmeet, Noah Kahan, Luke Combs, and more in his annual roundup of favorite songs",
@@ -1506,42 +1692,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0cb8e5560352e9a6066b",
-    "Title": "Kylie Cantrall Takes You Inside A Day in the Life of Performing at Jingle Ball | Billboard",
-    "Description": "Kylie Cantrall takes Billboard along for a Day in the Life as she gets ready to perform at Jingle Ball in Fort Worth, Texas. From her glam playlist and rehearsals to stepping onstage for her first Jingle Ball, Kylie shares the behind-the-scenes moments that made the night unforgettable.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796782371,
-    "SourceURL": "https://www.billboard.com/video/kylie-cantrall-day-in-the-life-jingle-ball-fort-worth-texas/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4acdb213f4a55837682f",
-    "Title": "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
-    "Description": "A$AP Rocky is now a member of the diamond club.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796781748,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0796da7d73a7981f79a0",
-    "Title": "A Full List of 2027 K-Pop Concerts (Updating)",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796778334,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/current-k-pop-concerts-1236234463/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_d57b433f7af6060c824b",
     "Title": "Caamp 2027",
     "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
@@ -1562,66 +1712,6 @@
       "2027-04-11"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_503f596734feabb9ba7f",
-    "Title": "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
-    "Description": "Chris Brown has reached a post-trial settlement with a former housekeeper who was mauled by a 200-pound dog while working for the R&B star.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796777071,
-    "SourceURL": "https://www.billboard.com/pro/chris-brown-settles-housekeeper-lawsuit-dog-attack/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7ab74cd0c9c428efee20",
-    "Title": "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
-    "Description": "Fans of the Grand Theft Auto series know that the game has a reputation of putting a satirical spin on American life and pop culture. And apparently, the wildly popular Grand Theft Auto VI, which was released Nov. 19, parodies Diddy and his much-publicized “freak-offs.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796775746,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/grand-theft-auto-vi-diddy-mission-dante-fresh-1236399301/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0de2c98dca33153dacf9",
-    "Title": "Can You Feel It in the Air Tonight? 11 Best Moments From 2026 Rock & Roll Hall of Fame Induction Ceremony",
-    "Description": "While many of the headlines leading up to the 2026 Rock & Roll Hall of Fame induction ceremony were about who wouldn’t be there, our highlights from the Nov. 14 show at L.A.’s Peacock Theatre are all about who showed up and showed out.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796774700,
-    "SourceURL": "https://www.billboard.com/lists/2026-rock-roll-hall-fame-ceremony-recap-best-moments/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1016f9a2b1097407588b",
-    "Title": "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
-    "Description": "Carín León released Aquellos Vatos, a five-song EP, on Tuesday night (Dec. 8), previewing a full album set for 2027. With this release, the Mexican music star seeks to further position country music as an expression of his versatility and vision within the regional genre.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796774400,
-    "SourceURL": "https://www.billboard.com/lists/carin-leon-aquellos-vatos-ep-interview-track-breakdown/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c951909a91d0af34e1ac",
-    "Title": "Ryo Asai’s ‘In the Megachurch’ Sweeps 3 Categories at Inaugural Year-End Billboard Japan Book Charts Awards: Event Recap",
-    "Description": "BOOK MEETS NEXT 2026’s special event exploring the appeal and potential of Japanese publishing from both domestic and international perspectives took place at the Hosho Noh Theater in Tokyo on Nov. 14. The occasion — with a title that roughly means “Japanese Books Reaching the World: Aiming for an Award that Spreads the Appeal of Japanese Books” — was the main event of BOOK MEETS NEXT, a campaign that brings together people across the book world under the slogan “A New Encounter with Books Begin",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796773774,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/ryo-asai-in-the-megachurch-2026-japan-book-charts-awards-1236399538/",
-    "Category": "News",
-    "MusicRelevant": true
   },
   {
     "id": "news_8745a338b5580eec5474",
@@ -2723,97 +2813,5 @@
       "2027-06-19"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_21df60a5f7eb8a515548",
-    "Title": "MOD SUN Lives by a Tattoo: “Five Minutes From Now Could Be Your Best Moment”: Podcast",
-    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Music | Pocket Cast | More Platforms | YouTube MOD SUN has a lyric tattooed on his body that doubles as his philosophy: “No matter the amount of the negativity you’re presented with, five minutes from now could be your best moment.” He’s lived the idea.…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/mod-sun-going-there-with-dr-mike-podcast.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796676199,
-    "SourceURL": "https://consequence.net/2026/12/mod-sun-lives-by-a-tattoo-five-minutes-from-now-could-be-your-best-moment-podcast/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_83b63b5f71d9b2a1b849",
-    "Title": "Queen’s Brian May: Smartphones Take Joy Away from Playing Guitar Live",
-    "Description": "Queen legend Brian May says that smartphones have taken the joy out of playing guitar in live settings because the constant filming adds pressure to be perfect while performing in concert. In a YouTube interview with classical guitarist Rosie Bennet (as transcribed by Guitar World), May lamented, “In the old days,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2023/09/Brian-May-of-Queen.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796675514,
-    "SourceURL": "https://consequence.net/2026/12/queen-brian-may-smartphones-take-joy-away-playing-guitar-live/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e7f22aec07c870c4aaff",
-    "Title": "Jack White Announces Spring 2027 North American Headline Run",
-    "Description": "Jack White is loading up his schedule with more tour dates as he continues supporting his latest album, Frozen Charlotte. The new North American headline run takes place in April and May 2027, along with his previously announced headline performance at New Orleans Jazz & Heritage Festival.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796675215,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cb275de126412f79feaf",
-    "Title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
-    "Description": "The Brooklyn nonprofit has faced multiple boycotts after renting its space to the notorious surveillance company",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16f9474c3e8a836530a132/master/pass/GettyImages-2249837879.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796673380,
-    "SourceURL": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_152dbb9860e02918457e",
-    "Title": "Top Tours: Mariah Carey’s ‘Christmas Time’ Tour Earns Chart Debut",
-    "Description": "Mariah Carey is back on the Pollstar charts while touring with the latest edition of her “Christmas Time” holiday concert series, an international affair in 2026 with shows booked in South America, Europe and Asia. The pop star joins the lineup on the Artist Power Index at No. 12, based on her live performances that began Nov. 17 and are set to wrap on Dec.12.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796673346,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/top-tours-mariah-careys-christmas-time-tour-earns-chart-debut/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bc9928ee62aec73bcce0",
-    "Title": "Young The Giant To Headline Show At OCVIBE’s New Concert Hall",
-    "Description": "Another hometown act will grace the stage at Southern California’s newest venue. OCVIBE announced that local band Young The Giant will join the opening programming for its 5,000-capacity Concert Hall in Anaheim on March 25.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796672879,
-    "SourceURL": "https://news.pollstar.com/2026/12/07/young-the-giant-to-headline-show-at-ocvibes-new-concert-hall/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_453ba3b26a089e622572",
-    "Title": "Underscores Reboots Canceled Shows for 2027",
-    "Description": "She’d postponed a chunk of her North American tour to open for Charli xcx",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b16f306a6650034eb10749f/master/pass/Underscores.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796671756,
-    "SourceURL": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
-    "Category": "News",
-    "MusicRelevant": true
   }
 ]
