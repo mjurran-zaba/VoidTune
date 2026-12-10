@@ -20,6 +20,316 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_68ddf8fa00e6057823e7",
+    "Title": "How a Label Exec’s Exit Inspired JADE’s Viral Hit ‘Angel Of My Dreams’",
+    "Description": "Pop singer-songwriter JADE is no stranger to crafting a hit song. As part of the popular girl group Little Mix, formed as a byproduct of The X Factor in 2011, JADE — along with her three bandmates — produced nearly 20 top 10 hits on the U.K. Official Charts. Some of the success also traveled over to the U.S., as tracks like “Black Magic,” “Shout Out To My Ex” and “Wings” all ranked on the Billboard Hot 100 in the 2010s, cementing Little Mix as one of the most popular girl groups of the 21st cent",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796923248,
+    "SourceURL": "https://www.billboard.com/pro/billboard-on-the-record-jade-angel-of-my-dreams/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c47a1be52f9341de858c",
+    "Title": "SXSW to Spotlight Emerging Talent With Class of 2027 Showcases",
+    "Description": "The South by Southwest (SXSW) festival announced a new artist showcase on Thursday (Dec. 10) called the Class of 2027. According to a release, the new initiative from SXSW Music is designed to “spotlight and amplify the next generation of music talent each year.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796922873,
+    "SourceURL": "https://www.billboard.com/music/music-news/sxsw-class-2027-emerging-talent-showcase-top-87-chart-1236401829/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8747400295ae0a178653",
+    "Title": "Nogizaka46 Earns 34th Japan Hot 100 No. 1 With ‘Kimi Loss’ as Super Tozanbu Makes First Chart Appearance",
+    "Description": "Nogizaka46‘s “Kimi Loss” soars 46-1 on the Billboard Japan Hot 100, released Dec. 9.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796922315,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d1b5b29992479ed47205",
+    "Title": "How Tame Impala Found ‘The Confidence to Do Anything’ — And Reached the Center of Pop Music",
+    "Description": "About a decade ago, Kevin Parker had a moment of revelation — thanks to a meme from Star Wars: Episode III – Revenge of the Sith.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796922157,
+    "SourceURL": "https://www.billboard.com/music/features/tame-impala-dracula-spiderman-gta-vi-coachella-1236398784/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8827cc19bb38ba063862",
+    "Title": "David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: “She’s Going With What She Believes”",
+    "Description": "In a new Rolling Stone interview with Olivia Rodrigo, Talking Heads legend David Byrne praised the pop superstar for standing by her convictions by founding her Daisy Chain Fields festival and for serving as an example to young women to make change themselves. “It’s a time where pop stars at that…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/david-byrne-olivia-rodrigo-activism-daisy-chain-fields.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796922123,
+    "SourceURL": "https://consequence.net/2026/12/david-byrne-praises-olivia-rodrigo-activism-daisy-chain-fields/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d0a15ff3c6fad3b198eb",
+    "Title": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
+    "Description": "Austin fest will put an \"even brighter spotlight on the artists we believe have the potential to become the next Billie Eilish, Kendrick Lamar or Fontaines D.C.\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796922000,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7b8fc18da12fc2c229e9",
+    "Title": "How Latin Music’s Global Rise Is Changing America’s Relationship With Spanish",
+    "Description": "For decades, crossing over into the U.S. mainstream often meant that Latin artists had to sing in English. Now, some English-speaking listeners are making the linguistic leap themselves. When Bad Bunny took over the Super Bowl LX halftime show on Feb. 8, bringing reggaetón, salsa and traditional Puerto Rican rhythms to an estimated 128.2 million viewers, according to Nielsen Big Data + Panel, his music wasn’t the only thing experiencing a surge in interest. So was the language in which he perfor",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796922000,
+    "SourceURL": "https://www.billboard.com/pro/latin-music-english-speaking-americans-learn-spanish/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6e83a60199105ed3c893",
+    "Title": "Jonny Greenwood says he and Dudu Tassa won’t tour UK due to protests and “a lot of opposition”",
+    "Description": "Jonny Greenwood has said that he will not be touring with Israeli rock musician Dudu Tassa in the UK any time soon, as there will be “a lot of opposition”.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/jonny-greenwood@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796921934,
+    "SourceURL": "https://www.nme.com/news/music/jonny-greenwood-dudu-tassa-wont-tour-uk-due-to-protests-and-opposition-3978507",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_042a103b4baf2f015cc4",
+    "Title": "Fyre Festival Reboot Puts Spotlight On Fiji, New Zealand",
+    "Description": "The latest reboot of Fyre Festival puts the international spotlight on two Pacific countries – the rise of New Zealand promoter Mitch Lowe, and the festival scene of Fiji where it is held over four days in November 2027.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796921097,
+    "SourceURL": "https://news.pollstar.com/2026/12/10/fyre-festival-reboot-puts-spotlight-on-fiji-new-zealand/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_47edf1437f5348591107",
+    "Title": "Taylor Swift Honors Randy Newman at 2026 Society of Composers & Lyricists Dinner: ‘He Ushers Us Through Our Childhoods’",
+    "Description": "Taylor Swift was in the house at the 2026 Society of Composers and Lyricists Holiday Dinner in Los Angeles on Wednesday (Dec. 9), continuing her string of award circuit appearances ahead of next year’s Golden Globes and Oscars.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796921001,
+    "SourceURL": "https://www.billboard.com/music/music-news/taylor-swift-honors-randy-newman-composers-lyricists-dinner-1236401789/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9a942f0ffd0058672d9",
+    "Title": "Meet the New Boss: Universal Latin’s Felipe Holguín on Joining the Label and the Future of LATAM",
+    "Description": "When Felipe Holguín was appointed CEO of Universal Music Latin and Iberian Peninsula in the wake of longstanding chief Jesús López’s departure last month, many were caught by surprise.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796920394,
+    "SourceURL": "https://www.billboard.com/pro/felipe-holguin-new-universal-latin-chief-talks-next-steps/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_56c29282fa1cfc1ce9dd",
+    "Title": "Ella Langley Has Extended Her 2027 Dandelion Tour: Here’s Where to Buy Tickets Online",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796920200,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e93fbf897b2c0cdb97af",
+    "Title": "Billboard No. 1s Covers, From 2014-2026",
+    "Description": "Billboard simply wouldn’t be Billboard without the charts, and that’s exactly why we celebrate the biggest artists and songs that dominated the Billboard Hot 100, the Billboard 200 and many of our other charts each year with the annual No. 1s issue.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796918973,
+    "SourceURL": "https://www.billboard.com/photos/billboard-no-1s-covers-1236397176/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_009bcc28a43735f1ddb8",
+    "Title": "Billboard 2026: Every Magazine Cover This Year",
+    "Description": "This year was full of incredible music, concerts and stories by some of the biggest names in pop, rock, country, Latin, dance, R&B and hip-hop — and Billboard was able to catch up with many of them in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796918898,
+    "SourceURL": "https://www.billboard.com/photos/billboard-2026-covers-1236395578/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2bcb35792406954a4e43",
+    "Title": "Watch Phoebe Bridgers team up with Punch Brothers for bluegrass-tinged rendition of ‘Kill Me’ on ‘Kimmel’",
+    "Description": "Phoebe Bridgers joined forces with Punch Brothers on Jimmy Kimmel Live and put a bluegrass spin on her song ‘Kill Me’. Check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270-2.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796918558,
+    "SourceURL": "https://www.nme.com/news/music/watch-phoebe-bridgers-team-up-with-punch-brothers-for-bluegrass-tinged-rendition-of-kill-me-on-kimmel-3978501",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2afe524385090565d114",
+    "Title": "OsamaSon Drop-Dashes Into Sonic the Hedgehog 4 Soundtrack",
+    "Description": "Give “Too Fast 4 U!” a spin now",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1acbf5093ac76929895bd2/master/pass/osamason-sonic-song-too-fast.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1796918463,
+    "SourceURL": "https://pitchfork.com/story/osamason-drop-dashes-into-sonic-the-hedgehog-4-soundtrack/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e5146ff57339558abe8a",
+    "Title": "Rex Berman Becomes GM At Mayo Civic Center In Rochester, MN",
+    "Description": "Experience Rochester and Legends Global have named industry veteran Rex Berman as General Manager of the Mayo Civic Center in Rochester, Minnesota.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796917446,
+    "SourceURL": "https://news.pollstar.com/2026/12/10/rex-berman-becomes-gm-at-mayo-civic-center-in-rochester-mn/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cb40b1ea955631b56429",
+    "Title": "Daft Punk’s Thomas Bangalter to Curate Japanese Festival Kyotophonie",
+    "Description": "Daft Punk‘s Thomas Bangalter will curate the 2027 edition of the Japanese festival Kyotophonie. Running from April 17th to May 16th in Kyoto, Kyotophonie is a biannual experimental music festival launched as a sister event to their photography festival, Kyotographie. Bangalter will be their first guest curator; per the Japan…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Thomas-Bangalter-Kyotophonie-2027.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796916840,
+    "SourceURL": "https://consequence.net/2026/12/thomas-bangalter-kyotophonie-curator-2027/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6332600c9860cb7e6a28",
+    "Title": "Rosalía Brings LUX to Life with Spellbinding Performance at The New York Times Newsroom: Watch",
+    "Description": "The New York Times’ newsroom played host to a rather extraordinary musical interlude as Rosalía stopped by for a surprise concert featuring songs from her acclaimed fourth album, LUX. The spellbinding performance, unveiled on Thursday, inaugurates “Popcast: Encore,” the newspaper’s new live music series. Trading the arenas of her recently…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-The-New-York-Times-Popcast-Encore.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796914757,
+    "SourceURL": "https://consequence.net/2026/12/rosalia-lux-the-new-york-times-performance/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8e90b69910582e8a0f1d",
+    "Title": "RUSH Add Even More Dates to Las Vegas Sphere Residency",
+    "Description": "RUSH have added three more dates to their “Elevate From the Norm” residency at Las Vegas’ Sphere, bringing the total to 13 shows. The new Sphere dates are set for June 29th, July 1st, and July 3rd. An artist pre-sale begins Tuesday, December 15th, at 10 a.m. PT via Ticketmaster,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/RUSH-Updated-Sphere-poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/RUSH.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/RUSH-Updated-Sphere-poster.jpg?quality=80&w=1024"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796912501,
+    "SourceURL": "https://consequence.net/2026/12/rush-three-more-dates-las-vegas-sphere-residency/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_635095d6a27edac99c2f",
+    "Title": "Adam Lambert on possibility of more Queen shows: “There was no closure”",
+    "Description": "Adam Lambert has spoken about the possibility of more Queen shows, saying he would “love to” perform with the band again.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/AdamLambertmoreQueenshowsupdate-news-story.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796912319,
+    "SourceURL": "https://www.nme.com/news/music/adam-lambert-on-possibility-of-more-queen-shows-i-would-love-to-3978466",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_efb907295578b2c52f41",
+    "Title": "Black Sabbath’s Tony Iommi opens new chemotherapy ward in Birmingham: “I’m very honoured”",
+    "Description": "Black Sabbath’s Tony Iommi has opened a new chemotherapy ward in Birmingham, following his previous battles with cancer.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/tony-iommi@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796912144,
+    "SourceURL": "https://www.nme.com/news/music/black-sabbaths-tony-iommi-opens-new-chemotherapy-ward-in-birmingham-im-very-honoured-3978479",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5bc49a1d1c124530abc7",
+    "Title": "Essence Festival Of Culture Moves To Atlanta In 2027",
+    "Description": "ESSENCE Festival of Culture is officially heading to Atlanta after more than three decades in New Orleans. Through a multiyear partnership with the City of Atlanta, the Festival will make its new home in the city from Thursday, July 1, through Sunday, July 4, 2027. The move aims to “reimagine” what the festival can be for a new generation while celebrating “Black women and their influence across industries,” the media publication shared.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796910440,
+    "SourceURL": "https://news.pollstar.com/2026/12/10/essence-festival-of-culture-moves-to-atlanta-in-2027/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_343380bd2a79bd1bdb8d",
+    "Title": "Phoebe Bridgers Performs “Kill Me” with Punch Brothers on Kimmel: Watch",
+    "Description": "Phoebe Bridgers put a new spin on “Kill Me,” one of the many standout tracks from her year-defining album Lost Weekend, teaming up with Punch Brothers for a performance on Jimmy Kimmel Live. The bluegrass group brought even more textures to the Grammy-nominated song with banjo, mandolin, violin, and upright…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-and-Punch-Brothers-on-Kimmel.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1796910180,
+    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-kill-me-punch-brothers-kimmel/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_498e9ced532af0e64b67",
     "Title": "Kelly Clarkson Gives Peek Into Her Dating Life and How it Matches Her Songwriting Preference: ‘Also Probably Why I’m Alone’",
     "Description": "Since her divorce from late husband Brandon Blackstock in 2022, Kelly Clarkson, 44, has rarely talked about what her dating life is like now. The singer and coach on The Voice offered a window into her mindset on romance in an interview with Gold Derby on Tuesday (Dec. 8), in which she asked to pretend that she’d auditioned for The Voice instead of American Idol in 2002.",
@@ -187,7 +497,7 @@
       "https://www.nme.com/wp-content/uploads/2025/09/NMEAR_NME-READING-2025-BMTH-LIVE-DEREK-BREMNER-14@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796899629,
     "SourceURL": "https://www.nme.com/news/bring-me-the-horizon-team-up-with-sega-bodega-on-intense-new-single-prototype-from-sonic-4-3978427",
     "Category": "Releases News",
@@ -201,10 +511,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/carl-craig@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796897094,
     "SourceURL": "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -257,7 +567,7 @@
   {
     "id": "news_4a63d3e070399944e82c",
     "Title": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
-    "Description": "The evocative song comes off the singer's recent album, Lost Weekend",
+    "Description": "The evocative song comes off the singer’s recent album, Lost Weekend",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -399,7 +709,7 @@
   {
     "id": "news_e45331ebf5ba8cb9df68",
     "Title": "Olivia Dean Copyright Battle With Bill Withers Publisher Reaches Tentative Settlement",
-    "Description": "The parties are nearing a deal for the \"amicable resolution of the case in its entirety,\" according to a new filing",
+    "Description": "The parties are nearing a deal for the “amicable resolution of the case in its entirety,\"”according to a new filing",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1094,18 +1404,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1de447740c2bbdcc56e8",
-    "Title": "Teksupport Founder Rob Toma Announces New Live Events Company",
-    "Description": "New York nightlife promoter Rob Toma is launching a new dance event company and show series that will start on New Year’s Day with a four-hour set from Innervisions co-founder Dixon.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796839461,
-    "SourceURL": "https://www.billboard.com/pro/rob-toma-new-venture-workshop-live-teksupport-tce-presents/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_1cc6fcf2d2f8b79c2830",
     "Title": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
     "Description": "The drummer recently had to abandon two concerts for unexplained medical emergencies",
@@ -1364,18 +1662,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_d5a5f6463b41be277570",
-    "Title": "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
-    "Description": "Sienna Spiro is the first confirmed performer for the 2027 BRIT Awards, the BRITs announced Wednesday (Dec. 9).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796836727,
-    "SourceURL": "https://www.billboard.com/music/awards/sienna-spiro-perform-2027-brit-awards-1236400194/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_bd8d62151719d79aa7bb",
     "Title": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost",
     "Description": "The beloved Philadelphia emo band has tacked on unreleased rarities, demos, and live tracks",
@@ -1386,18 +1672,6 @@
     "Author": "Pitchfork News",
     "Date": 1796836469,
     "SourceURL": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_30647c25fd779de50de3",
-    "Title": "Travis Kelce Says Taylor Swift Yells at Refs During Chiefs Games: ‘She’s Like, ‘That Wasn’t a F–king Hold!”",
-    "Description": "Travis Kelce knows that Taylor Swift is firmly on his side, even at times when the refs at his games aren’t.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796836164,
-    "SourceURL": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-yells-refs-chiefs-games-1236400151/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1416,18 +1690,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_51ffce5ebad80416665c",
-    "Title": "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
-    "Description": "A civil lawsuit filed against D4vd by the parents of murdered teenager Celeste Rivas Hernandez has been voluntarily dropped, as her family says they will “focus solely on the criminal case” as they seek “justice for Celeste.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796835781,
-    "SourceURL": "https://www.billboard.com/pro/d4vd-celeste-rivas-hernadez-parents-end-civil-case/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_2a8c406b6397ff868a89",
     "Title": "Westlife on Their 2027 North American Tour, Reimagining Their Hits, and Making New Music: Podcast",
     "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms It took Westlife roughly a quarter of a century to tour North America, but just three years to work their way up to Madison Square Garden. Nicky Byrne, Kian Egan, and Shane Filan caught up with Kyle Meredith to discuss their considerably expanded 2027…",
@@ -1442,18 +1704,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9a4279941c1400c64a9d",
-    "Title": "The 6 Biggest Music Mergers & Acquisitions of 2026",
-    "Description": "This year was front-loaded with a firehose of record-setting mergers and acquisitions among music companies, from BMG buying Concord to Sony buying Recognition to Primary Wave buying Kobalt.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796835600,
-    "SourceURL": "https://www.billboard.com/lists/biggest-music-mergers-acquisitions-2026-bmg-concord/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_94ef20add5b02e7bce34",
     "Title": "Check out Declan McKenna’s “nostalgic” new festive single ‘No Time (For Christmas)’",
     "Description": "Declan McKenna has shared a new festive single – listen to ‘No Time (For Christmas)’ below.",
@@ -1465,30 +1715,6 @@
     "Date": 1796835129,
     "SourceURL": "https://www.nme.com/news/music/declan-mckenna-releases-new-festive-single-no-time-for-christmas-listen-3978379",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_139660e2ec0a214cb857",
-    "Title": "Here’s Every Year-End Billboard Top New Artist",
-    "Description": "Every week, artists make their first chart appearances on Billboard charts. Upwards of 10 a week, or more … times 52 … equals more than 500 acts new to Billboard charts every year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796835108,
-    "SourceURL": "https://www.billboard.com/lists/top-new-artist-year-end/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f212b8765c04f0cfb83b",
-    "Title": "‘Timberlake’ Docuseries Director Says Janet Jackson Was Finally Ready to Talk Super Bowl ‘Wardrobe Malfunction’: ‘They Both Want to Put This Thing to Rest’",
-    "Description": "The upcoming four-part Apple TV Justin Timberlake docuseries, Timberlake, is an unvarnished look at the highs, lows and oh-nos of the former *NSYNC and solo superstar’s life in the spotlight. In addition to charting his rise from childhood striver to boy band icon and solo success, the series doesn’t shy away from one of the most controversial incidents in JT’s three-decade career: the infamous Janet Jackson Super Bowl “wardrobe malfunction.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796834860,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/timberlake-series-director-stevens-janet-jackson-super-bowl-1236400079/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1527,42 +1753,6 @@
     "Date": 1796833254,
     "SourceURL": "https://consequence.net/2026/12/drummer-deen-castronovo-parts-ways-journey/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b279cf57a8e614a8e24",
-    "Title": "Here’s Every Year-End Billboard Top Artist",
-    "Description": "It’s the biggest honor that an act can claim on Billboard’s charts each year: the coveted No. 1 spot on the annual Top Artists recap.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796832030,
-    "SourceURL": "https://www.billboard.com/lists/billboard-top-artist-year-each-year/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_617eee51fde8ca1db4b3",
-    "Title": "Taylor Swift Surprises Academy Women’s Luncheon Guests With Unannounced Appearance: Photos",
-    "Description": "Taylor Swift showed up in style at the Academy Women’s Luncheon in Los Angeles on Tuesday (Dec. 8), making a surprise appearance to mingle with fellow powerful ladies in Hollywood and celebrate the success of her Golden Globe-nominated Toy Story 5 track, “I Knew It, I Knew You.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796831996,
-    "SourceURL": "https://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cf4f01582141c92e1646",
-    "Title": "Top 10 Highest Grossing Latin Tours of the Year",
-    "Description": "Billboard revealed its year-end Boxscore charts earlier this week, ranking the top tours, venues and promoters of 2026. We’re breaking it down further, looking at the biggest live acts, genre by genre. Here, we begin with the highest grossing Latin tours of the year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796831526,
-    "SourceURL": "https://www.billboard.com/lists/top-10-latin-tours-2026/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2633,195 +2823,6 @@
     "Date": 1796743041,
     "SourceURL": "https://consequence.net/2026/12/bad-bunny-time-icon-of-the-year-2026/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5f588095f794d63424b7",
-    "Title": "James Taylor’s Berkshires Home Destroyed in Fire",
-    "Description": "A fire destroyed James Taylor’s home in the Berkshires region of western Massachusetts on Monday night. The Lenox Fire Department confirmed to media that no one was home at the time of the blaze and no injuries were reported. However, the $3.7 million residence, which Taylor had resided in since…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/James-Taylor.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796742928,
-    "SourceURL": "https://consequence.net/2026/12/james-taylor-house-fire-berkshires/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7cfe71f891f9856c8f77",
-    "Title": "Ms. Rachel and Mr. Aron’s Sanctuary of Joy Harbors No Illusions About Reality",
-    "Description": "\"Joy to me comes from service and helping kids and being present,\" Ms. Rachel says. \"Trying to be happy all the time is not a goal I want to pursue.\"",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/11/Ms.-Rachel-Mr.-Aron-Interview-2.png",
-      "https://consequence.net/wp-content/uploads/2026/11/Ms.-Rachel-Mr.-Aron-Interview.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796742119,
-    "SourceURL": "https://consequence.net/2026/12/ms-rachel-mr-aron-interview-exclusive/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4695feff20a027f40b2e",
-    "Title": "Stewart Copeland Plots ‘Deranged’ Police Orchestral Tour",
-    "Description": "The drummer will partner with symphonic ensembles around the world for special performances of Police songs next year",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796742094,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/stewart-copeland-police-orchestra-deranged-tour-1235671706/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a54a96a6776ec45c34d2",
-    "Title": "Sombr, Adéla, Myke Towers to Play Rolling Stone’s Future of Music Showcase",
-    "Description": "Billboard’s the Stage at SXSW will feature performances by American DJ Subtronics and Mexican singer-songwriter Tito Double P",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796742000,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e3a5c52a6621851370c6",
-    "Title": "Pink Floyd’s The Dark Side of the Moon Is First Album to Spend 1,000 Weeks on Billboard 200",
-    "Description": "Pink Floyd’s iconic 1973 release The Dark Side of the Moon has become the first album to spend 1,000 weeks on the Billboard 200 chart. The 53-year-old LP jumped from No. 147 to No. 123 on the latest Billboard 200 to notch it’s 1,000th non-consecutive week on the long-running chart…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Pink-Floyd.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Pink-Floyd-The-Dark-Side-of-the-Moon.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Pink-Floyd-The-Dark-Side-of-the-Moon.jpg?quality=80&w=1024"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796741348,
-    "SourceURL": "https://consequence.net/2026/12/pink-floyd-the-dark-side-of-the-moon-1000-weeks-billboard-200/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b82e9f836044342e80bb",
-    "Title": "Watch TV On The Radio bid farewell to Music Hall Of Williamsburg with final gig at iconic New York venue",
-    "Description": "TV On The Radio have brought the curtain down on Brooklyn’s Music Hall Of Williamsburg with a pair of farewell shows – see footage and the full setlist below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/tunda_tvonthe_radio.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796740851,
-    "SourceURL": "https://www.nme.com/news/music/watch-tv-on-the-radio-farewell-music-hall-williamsburg-final-gig-new-york-3978099",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f10e50fb7461f4bc9bfb",
-    "Title": "Mariah Carey Scores Nearly $600K in Legal Fees After ‘All I Want for Christmas Is You’ Copyright Win",
-    "Description": "Andy Stone unsuccessfully sued Carey for $20 million, claiming her holiday hit copied his 1980s song of the same name",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796739390,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/mariah-carey-600k-legal-fees-win-1235671013/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_04047b31741c29abbab2",
-    "Title": "U2 Add More North American Shows to 2027 World Tour",
-    "Description": "Due to demand, U2 has added five more shows for the North American leg of “The Greatest Show On Earth World Tour 2027.” The newly announced dates include additional performances in Miami (8/14), East Rutherford (8/30), Toronto (9/11), Foxborough (9/17), and Los Angeles (10/5). Get U2 2027 Tickets Here A…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/U2.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796739346,
-    "SourceURL": "https://consequence.net/2026/12/u2-add-more-north-american-shows-to-2027-world-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e5831af51f958962678c",
-    "Title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Thanks to GTA VI",
-    "Description": "\"Take us to the feeling” —Vice City Council",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b0c9785a4cbb93337a2aa45/master/pass/GettyImages-2304051122.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796739121,
-    "SourceURL": "https://pitchfork.com/story/carly-rae-jepsens-run-away-with-me-makes-hot-100-debut-thanks-to-gta-vi/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7f1484c25c46a93bdbb9",
-    "Title": "In De Goot Entertainment Expands Team, Promotes Alison Shepard To President & GM",
-    "Description": "Independent artist management company In De Goot Entertainment (IDG) has promoted one of its own to an executive role and added two new team members. Alison Shepard was elevated to president and general manager, and the company hired Ed Brennan as senior vice president of artist development and Alex McGinnis as artist manager and label services.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796738400,
-    "SourceURL": "https://news.pollstar.com/2026/12/08/in-de-groot-entertainment-expands-team-promotes-alison-shepard-to-president-gm/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d14b5740aa343a40fd8c",
-    "Title": "Ronnie Wood Announces First-Ever North American Solo Tour",
-    "Description": "Ronnie Wood will embark on his first-ever solo headline tour of North America in March 2027. The “Fearless Tour” will see Wood and his Ammo Band play shows in Chicago, Detroit, Toronto, Syracuse, Medford, and New York City, with setlists drawing from the guitarist’s six-decade career with The Rolling Stones,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Ronnie-Wood.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796737922,
-    "SourceURL": "https://consequence.net/2026/12/ronnie-wood-first-north-american-solo-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ebbb0ab8d465268eeb2a",
-    "Title": "Ron Wood Announces First North American Solo Tour in 34 Years",
-    "Description": "The Rolling Stones guitarist and his Ammo Band are coming to Detroit, Toronto, Syracuse, New York, and Medford, Massachusetts",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796735097,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/ron-wood-north-american-solo-tour-1235671270/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f66a853b56ba98fd62a1",
-    "Title": "Now YouTube have demonetised AI music too",
-    "Description": "YouTube are following in the footsteps of Bandcamp, Tidal, and more, by demonetising AI music on the platform.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/youtube@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796734519,
-    "SourceURL": "https://www.nme.com/news/music/now-youtube-have-demonetised-ai-music-too-3978093",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dfe2cfdac1fd5ec032cd",
-    "Title": "Paul McCartney “doesn’t see the point of worrying” about death",
-    "Description": "Paul McCartney has opened up about his thoughts on death and the afterlife, saying that he “doesn’t see the point of worrying” about it.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/paul-mccartney@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796731443,
-    "SourceURL": "https://www.nme.com/news/music/paul-mccartney-doesnt-see-the-point-of-worrying-about-death-3978080",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
