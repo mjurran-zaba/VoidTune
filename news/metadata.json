@@ -20,6 +20,114 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_be71ab57efd5f8e59bbd",
+    "Title": "Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc",
+    "Description": "Licensing music for movies can sometimes be tricky, especially if the song you’re after is from a major artist who doesn’t typically allow their songs to be used in film or TV shows. But when you’re Colin Farrell, and you just appeared in a Taylor Swift music video, the ask might be a bit easier.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796994314,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/colin-farrell-praise-taylor-swift-did-solid-licensing-song-1236403319/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b25ac4bd8ddd1d07210",
+    "Title": "Take That Unveiled As 2027 Recipients Of The Brit Award For Outstanding Contribution To Music",
+    "Description": "The BRIT Awards announced today that Take That, one of the UK’s most successful bands ever, will be honored with the Outstanding Contribution to Music award at this year’s ceremony, taking place at Manchester’s Co-op Live on Saturday Feb. 27, 2027.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1796993121,
+    "SourceURL": "https://news.pollstar.com/2026/12/11/take-that-unveiled-as-2027-recipients-of-the-brit-award-for-outstanding-contribution-to-music/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_adceef9292dfc5bd46b1",
+    "Title": "Charli XCX says Madonna collab “inspired me to start getting back into the studio with other artists again”",
+    "Description": "Charli XCX has said her recent collaboration with Madonna “inspired [her] to start getting back into the studio with other artists again”, while hinting at upcoming new music.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/05/charli_xcx_press.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796992971,
+    "SourceURL": "https://www.nme.com/news/charli-xcx-says-madonna-collab-inspired-her-to-get-in-studio-with-other-artists-3978606",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_17b6dfec783ee01c44de",
+    "Title": "BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award",
+    "Description": "Take That are set to be honoured with the Outstanding Contribution To Music award at the BRITs 2027.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2025/09/TakeThatTheCircusLive-tour-news.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796988685,
+    "SourceURL": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e9b3354b4a8e5bd56a3c",
+    "Title": "Hindia Lanjutkan Post Order Set di Jakarta dan Yogyakarta",
+    "Description": "Hindia akan membawa Post Order Set ke rangkaian Post Order Party di Jakarta pada 27 Januari 2027 dan Yogyakarta pada 29 Januari 2027. Acara yang berfokus pada musik dance dan elektronik ini dipersembahkan Sepuluh Dua Empat bersama Seraya Live dan Letralive Indonesia, dengan susunan penampil berbeda di setiap kota. Hal ini diumumkan pertama kali lewat unggahan di Instagram @sepuluh2empat.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Hindia-Doves-_25-Publicity-Photo-02-oleh-Meidiana-Tahir-e1796884398498.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1796986802,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/hindia-lanjutkan-post-order-set-di-jakarta-dan-yogyakarta/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f01a30ec3bd1c314fc74",
+    "Title": "Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for the first time since 2011",
+    "Description": "Queens Of The Stone Age played ‘I Was A Teenage Hand Model’ live for the first time in 15 years last night (Thursday December 10). Watch the footage below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2023-QUEENS-OF-THE-STONE-AGE-LIVE-6-PHOTO-CREDIT-ANDY-FORD@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796985717,
+    "SourceURL": "https://www.nme.com/news/music/watch-queens-of-the-stone-age-play-i-was-a-teenage-hand-model-for-first-time-since-2011-3978568",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1a81fc40be4deb02b8c5",
+    "Title": "Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis",
+    "Description": "Lady Gaga has joined the cast of The Witcher 4, playing the bloodthirsty Aurelia in the hit video game series.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796985543,
+    "SourceURL": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6288421327f2004cd0fd",
+    "Title": "Watch Sam Fender join Aaron Rowe on stage in London",
+    "Description": "Sam Fender made a surprise appearance on stage with Aaron Rowe in London last night (Thursday December 10). Watch the footage below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/01/NMEAR_NME-READING-2023-SAM-FENDER-LIVE-ANDY-FORD-8@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796983585,
+    "SourceURL": "https://www.nme.com/news/music/watch-sam-fender-join-aaron-rowe-on-stage-in-london-3978557",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_dccad3bb41f635314d62",
     "Title": "Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’",
     "Description": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3",
@@ -921,18 +1029,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_c47a1be52f9341de858c",
-    "Title": "SXSW to Spotlight Emerging Talent With Class of 2027 Showcases",
-    "Description": "The South by Southwest (SXSW) festival announced a new artist showcase on Thursday (Dec. 10) called the Class of 2027. According to a release, the new initiative from SXSW Music is designed to “spotlight and amplify the next generation of music talent each year.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796922873,
-    "SourceURL": "https://www.billboard.com/music/music-news/sxsw-class-2027-emerging-talent-showcase-top-87-chart-1236401829/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8827cc19bb38ba063862",
     "Title": "David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: “She’s Going With What She Believes”",
     "Description": "In a new Rolling Stone interview with Olivia Rodrigo, Talking Heads legend David Byrne praised the pop superstar for standing by her convictions by founding her Daisy Chain Fields festival and for serving as an example to young women to make change themselves. “It’s a time where pop stars at that…",
@@ -966,7 +1062,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/jonny-greenwood@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796921934,
     "SourceURL": "https://www.nme.com/news/music/jonny-greenwood-dudu-tassa-wont-tour-uk-due-to-protests-and-opposition-3978507",
     "Category": "Live News",
@@ -992,10 +1088,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270-2.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796918558,
     "SourceURL": "https://www.nme.com/news/music/watch-phoebe-bridgers-team-up-with-punch-brothers-for-bluegrass-tinged-rendition-of-kill-me-on-kimmel-3978501",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1076,10 +1172,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/AdamLambertmoreQueenshowsupdate-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796912319,
     "SourceURL": "https://www.nme.com/news/music/adam-lambert-on-possibility-of-more-queen-shows-i-would-love-to-3978466",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2717,104 +2813,6 @@
     "Author": "Rolling Stone",
     "Date": 1796766752,
     "SourceURL": "https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b7df46a7e10bc766b6a3",
-    "Title": "Madness Announce 2027 North American Tour",
-    "Description": "Madness have announced “Stateside Prescribed,” an extensive 2027 North American tour taking the British ska legends through the US and Canada next spring. The run kicks off May 5th in San Francisco and includes stops in Sacramento, Los Angeles, San Diego, Austin, Denver, Chicago, Toronto, Philadelphia, New York, Washington, D.C.,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Madness-tour.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Madness-Tour-Dates.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Madness-2027-tour.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796765117,
-    "SourceURL": "https://consequence.net/2026/12/madness-2027-north-american-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0eaea3246ad368af1826",
-    "Title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-    "Description": "",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796764582,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_05a218cdf039c98e73f6",
-    "Title": "The HU and Apocalyptica Announce Spring 2027 North American Tour",
-    "Description": "The HU and Apocalyptica are teaming up for a co-headlining 2027 North American tour, just as they did earlier this year. The outing kicks off April 10th in Wheatland, California, and runs through a May 15th show in Montclair, New Jersey, hitting Seattle, Denver, Detroit, Boston, Toronto, and other cities…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/The-HU-and-Apocalyptica-Tour.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/02/The-Hu-Apocalyptica.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/The-HU-and-Apocalyptica-Tour.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796763864,
-    "SourceURL": "https://consequence.net/2026/12/the-hu-apocalyptica-spring-2027-north-american-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d16b27e129b79fb0e769",
-    "Title": "Influential Cleveland Promoter Jules Belkin Dies",
-    "Description": "When the Rock & Roll Hall of Fame was deciding a location for its museum, Jules Belkin knew it had to be Cleveland, Ohio. He and his brother Mike had made Cleveland a launching, proving and developing ground for countless Rock Hall inductees via Belkin Productions. Whether you were immediate family, a friend, a coworker, an artist, an agent, a manager or just someone who loved music, Cleveland, sports teams or a smile, Jules Belkin’s passion for life connected him to – seemingly – the world.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796762350,
-    "SourceURL": "https://news.pollstar.com/2026/12/08/influential-cleveland-promoter-jules-belkin-dies/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e3617b70bff7e2aa139a",
-    "Title": "U2 Adds Stadium Dates To ‘The Greatest Show On Earth World Tour’",
-    "Description": "The greatest show on earth just got even greater. Citing “overwhelming demand,” U2 has added five new stadium shows to the itinerary for “Carnaval De Luz presents: The Greatest Show On Earth World Tour 2027.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796760355,
-    "SourceURL": "https://news.pollstar.com/2026/12/08/u2-adds-stadium-dates-to-the-greatest-show-on-earth-world-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3f72ee70c71e728c41db",
-    "Title": "Live Nation Announces Lawn Pass for 2027 Concert Season",
-    "Description": "Live Nation is bringing back its Lawn Pass for the 2027 concert season, offering fans general admission lawn access to participating amphitheater shows all summer for one flat price. Returning 2024 passholders can renew for the same $239 all-in price they previously paid through December 15th. General sales begin December…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Lawn-Drone.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Lawn-Pass-2027.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/lawn-pass-2027.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796760328,
-    "SourceURL": "https://consequence.net/2026/12/live-nation-lawn-pass-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_10345a3f7bab8a9cb210",
-    "Title": "Vevo Is Shutting Down After 17 Years",
-    "Description": "The music video company will shutter on March 30",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b185b06d0e648601846171c/master/pass/GettyImages-2252885319.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796759259,
-    "SourceURL": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
     "Category": "News",
     "MusicRelevant": true
   }
