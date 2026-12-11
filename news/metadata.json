@@ -20,6 +20,116 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_dccad3bb41f635314d62",
+    "Title": "Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’",
+    "Description": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1796980566,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ba6db65e0194d62daed0",
+    "Title": "Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent”",
+    "Description": "Don McLean, the US folk singer best known for ‘American Pie’, has died aged 81.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/DonMcLean-news-story.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1796979887,
+    "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_019c96289fbc2a809386",
+    "Title": "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade",
+    "Description": "The BRIT Awards has announced the first winner for its 2027 edition on Friday (Dec. 11): pop legends Take That.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796976000,
+    "SourceURL": "https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b064fe9ab5f06cc9675",
+    "Title": "Glastonbury Festival’s Michael Eavis Honored by U.K.’s Music Publishers Association",
+    "Description": "Glastonbury Festival founder Sir Michael Eavis was honored with the outstanding lifetime achievement award at the Music Publishers Association’s (MPA) annual Christmas lunch on Thursday (Dec. 10).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796973981,
+    "SourceURL": "https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_29e3d816a63d379e926d",
+    "Title": "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
+    "Description": "John Mayer has paid tribute to his late father and inspiration, Richard Mayer, who died Wednesday, Dec. 9 at the age of 99.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796973666,
+    "SourceURL": "https://www.billboard.com/music/music-news/john-mayer-mourns-death-father-richard-mayer-1236403010/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9fbff0211bf71c65329",
+    "Title": "Olivia Rodrigo Extends Chart Reign In Australia With ‘You Seem Pretty Sad’",
+    "Description": "It’s a happy week for Olivia Rodrigo, as You Seem Pretty Sad For A Gil So In Love (via Geffen/Universal) enters unchartered territory on the ARIA Albums Chart.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796970602,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_62ff469f6eb449e892fd",
+    "Title": "Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide",
+    "Description": "Billboard’s Friday Music Guide serves as a handy guide to New Music Friday’s most essential releases each week — the key music that everyone will be talking about today, and that will be dominating playlists this weekend and beyond.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796969498,
+    "SourceURL": "https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a0781e43a11d9ee67d52",
+    "Title": "‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List",
+    "Description": "Rockstar Game’s Grand Theft Auto VI swept the 2026 Game Awards, which were presented at the Peacock Theater in Los Angeles on Tuesday (Dec. 10). The blockbuster title, which was released on Nov. 19, received the show’s top honor, game of the year, and seven other awards: best score & music, best action/adventure, best narrative, best game direction, best audio design, best performance for Manni L. Perez and the players’ voice award.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796969381,
+    "SourceURL": "https://www.billboard.com/music/awards/2026-game-awards-full-nominations-list-winners-list-1236402883/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_834ffefe26e830f88d30",
+    "Title": "Lady Gaga Wants to ‘Change The World’ In ‘The Witcher 4’ Game Trailer: Watch",
+    "Description": "Lady Gaga is getting her game on.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1796967524,
+    "SourceURL": "https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_6dabed8f5f4007186ebc",
     "Title": "Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support",
     "Description": "Jelly Roll wants his fans to hold him accountable.",
@@ -823,30 +933,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_8747400295ae0a178653",
-    "Title": "Nogizaka46 Earns 34th Japan Hot 100 No. 1 With ‘Kimi Loss’ as Super Tozanbu Makes First Chart Appearance",
-    "Description": "Nogizaka46‘s “Kimi Loss” soars 46-1 on the Billboard Japan Hot 100, released Dec. 9.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796922315,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d1b5b29992479ed47205",
-    "Title": "How Tame Impala Found ‘The Confidence to Do Anything’ — And Reached the Center of Pop Music",
-    "Description": "About a decade ago, Kevin Parker had a moment of revelation — thanks to a meme from Star Wars: Episode III – Revenge of the Sith.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796922157,
-    "SourceURL": "https://www.billboard.com/music/features/tame-impala-dracula-spiderman-gta-vi-coachella-1236398784/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8827cc19bb38ba063862",
     "Title": "David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: “She’s Going With What She Believes”",
     "Description": "In a new Rolling Stone interview with Olivia Rodrigo, Talking Heads legend David Byrne praised the pop superstar for standing by her convictions by founding her Daisy Chain Fields festival and for serving as an example to young women to make change themselves. “It’s a time where pop stars at that…",
@@ -869,18 +955,6 @@
     "Author": "Rolling Stone",
     "Date": 1796922000,
     "SourceURL": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7b8fc18da12fc2c229e9",
-    "Title": "How Latin Music’s Global Rise Is Changing America’s Relationship With Spanish",
-    "Description": "For decades, crossing over into the U.S. mainstream often meant that Latin artists had to sing in English. Now, some English-speaking listeners are making the linguistic leap themselves. When Bad Bunny took over the Super Bowl LX halftime show on Feb. 8, bringing reggaetón, salsa and traditional Puerto Rican rhythms to an estimated 128.2 million viewers, according to Nielsen Big Data + Panel, his music wasn’t the only thing experiencing a surge in interest. So was the language in which he perfor",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796922000,
-    "SourceURL": "https://www.billboard.com/pro/latin-music-english-speaking-americans-learn-spanish/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -908,54 +982,6 @@
     "Date": 1796921097,
     "SourceURL": "https://news.pollstar.com/2026/12/10/fyre-festival-reboot-puts-spotlight-on-fiji-new-zealand/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_47edf1437f5348591107",
-    "Title": "Taylor Swift Honors Randy Newman at 2026 Society of Composers & Lyricists Dinner: ‘He Ushers Us Through Our Childhoods’",
-    "Description": "Taylor Swift was in the house at the 2026 Society of Composers and Lyricists Holiday Dinner in Los Angeles on Wednesday (Dec. 9), continuing her string of award circuit appearances ahead of next year’s Golden Globes and Oscars.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796921001,
-    "SourceURL": "https://www.billboard.com/music/music-news/taylor-swift-honors-randy-newman-composers-lyricists-dinner-1236401789/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b9a942f0ffd0058672d9",
-    "Title": "Meet the New Boss: Universal Latin’s Felipe Holguín on Joining the Label and the Future of LATAM",
-    "Description": "When Felipe Holguín was appointed CEO of Universal Music Latin and Iberian Peninsula in the wake of longstanding chief Jesús López’s departure last month, many were caught by surprise.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796920394,
-    "SourceURL": "https://www.billboard.com/pro/felipe-holguin-new-universal-latin-chief-talks-next-steps/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_56c29282fa1cfc1ce9dd",
-    "Title": "Ella Langley Has Extended Her 2027 Dandelion Tour: Here’s Where to Buy Tickets Online",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796920200,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e93fbf897b2c0cdb97af",
-    "Title": "Billboard No. 1s Covers, From 2014-2026",
-    "Description": "Billboard simply wouldn’t be Billboard without the charts, and that’s exactly why we celebrate the biggest artists and songs that dominated the Billboard Hot 100, the Billboard 200 and many of our other charts each year with the annual No. 1s issue.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796918973,
-    "SourceURL": "https://www.billboard.com/photos/billboard-no-1s-covers-1236397176/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2790,32 +2816,6 @@
     "Date": 1796759259,
     "SourceURL": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9db25d9eacba5a919288",
-    "Title": "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
-    "Description": "Tom Morello has been on the receiving end of constant barbs over the music video for his latest solo single, “I Am Not Yours to Command,” so much so that he’s penned a witty response to the online ridicule. In the music video, Morello trades in his trademark baseball cap…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Tom-Morello.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796758652,
-    "SourceURL": "https://consequence.net/2026/12/tom-morello-responds-ridicule-i-am-not-yours-to-command-video/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c928a3e894fd0c53a5a0",
-    "Title": "Snoh Aalegra Announces 2027 Arena Shows",
-    "Description": "Snoh Aalegra has announced two arena shows dubbed “With Love, Two Evenings with Snoh Aalegra,” in support of her latest album, Legendary Love. The two performances will take place at the Kia Forum in Los Angeles, on May 15, and Barclays Center in Brooklyn on May 22, 2027 marking her long-awaited return to live shows. These arena dates, promoted by Live Nation, follow her intimate, one-night-only performance at the El Rey Theatre in Los Angeles, which sold out immediately after the announcement a",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796757892,
-    "SourceURL": "https://news.pollstar.com/2026/12/08/snoh-aalegra-announces-2027-arena-shows/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   }
 ]
