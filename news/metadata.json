@@ -20,6 +20,44 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_b0ba943c3d322430b7f9",
+    "Title": "Rapper 8Ball Rilis Singel Terbaru Roman Tirani",
+    "Description": "Rapper 8Ball kembali menghadirkan karya terbaru melalui singel berjudul “Roman Tirani”. Kali ini, ia menawarkan pendekatan musikal yang berbeda dari karya-karya sebelumnya dengan meninggalkan format rap beat 16 bar yang selama ini lekat dengan musiknya. Diproduseri Benjamin, “Roman Tirani” hadir dengan komposisi yang lebih organik melalui permainan gitar, bas, dan drum, tanpa menghilangkan karakter liar yang telah menjadi identitas 8Ball.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-51.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797051653,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/rapper-8ball-rilis-singel-terbaru-roman-tirani/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dc2c7afcb2588439573d",
+    "Title": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
+    "Description": "2026 has been a jam-packed year for Charli xcx. The pop star released a pair of albums, starred in multiple films (including her own The Moment mockumentary), and is set to put a bow on the campaign with a Saturday Night Live performance on Dec. 19.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797042585,
+    "SourceURL": "https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7d4d97097b6d27aa39a0",
+    "Title": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
+    "Description": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797040876,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_86e13a3f85eb1b5f8f8d",
     "Title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
     "Description": "When the curtain dropped to kick off the Eternal Sunshine Tour in Oakland on June 6, Arianators were blown away by the polished final product, but didn’t have any clue as to the blood, sweat and tears that went into turning Ariana Grande‘s vision into a reality.",
@@ -1000,10 +1038,10 @@
       "https://www.nme.com/wp-content/uploads/2025/09/TakeThatTheCircusLive-tour-news.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796988685,
     "SourceURL": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1028,10 +1066,10 @@
       "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2023-QUEENS-OF-THE-STONE-AGE-LIVE-6-PHOTO-CREDIT-ANDY-FORD@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796985717,
     "SourceURL": "https://www.nme.com/news/music/watch-queens-of-the-stone-age-play-i-was-a-teenage-hand-model-for-first-time-since-2011-3978568",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1181,18 +1219,6 @@
     "Author": "Billboard",
     "Date": 1796965817,
     "SourceURL": "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b878a246bba7e739f1b8",
-    "Title": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
-    "Description": "There’s been plenty of nostalgia tied to 2016’s year in music, and Post Malone is leaning into that by celebrating a decade of his Stoney debut by releasing a 10th anniversary pack featuring eight previously unreleased songs that didn’t make the cut for the original tracklisting of the album.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796965487,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2771,33 +2797,5 @@
       "2027-03-16"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_bd8d62151719d79aa7bb",
-    "Title": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost",
-    "Description": "The beloved Philadelphia emo band has tacked on unreleased rarities, demos, and live tracks",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b198a01faf6eab242482816/master/pass/unnamed%20(25).jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796836469,
-    "SourceURL": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_21ae0e6ef382f2cb014f",
-    "Title": "BRIT Awards 2027: Sienna Spiro announced as first live performer",
-    "Description": "The BRIT Awards have announced Sienna Spiro as the first live performer for next year’s ceremony.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/05/spiro@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796835866,
-    "SourceURL": "https://www.nme.com/news/music/brit-awards-2027-sienna-spiro-announced-as-first-live-performer-3978330",
-    "Category": "News",
-    "MusicRelevant": true
   }
 ]
