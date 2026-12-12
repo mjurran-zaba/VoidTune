@@ -20,6 +20,178 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_17b1e127dc2f67400350",
+    "Title": "Craig David 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-22. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/craig-david-egU7s8D/CD_frontier_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/craigdavid",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-22",
+      "2027-05-23",
+      "2027-05-26",
+      "2027-05-28",
+      "2027-05-29"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_f16da1e89017e068ea0d",
+    "Title": "Haute & Freddy 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-03-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/haute-freddy-2ExM5Tl/1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/hauteandfreddy",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-02",
+      "2027-03-03",
+      "2027-03-05",
+      "2027-03-10",
+      "2027-03-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_4aa40ee311a5b2c7f351",
+    "Title": "Damien Rice 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/damien-rice-Yu6LMVr/DamienRice27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/damienrice",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d4074ee303bb34e84e7c",
+    "Title": "Zach Bryan 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-12-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/zachbryan-WdcIMVI/3463298472.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/zachbryan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-12-02",
+      "2027-12-03",
+      "2027-12-04",
+      "2027-12-10",
+      "2027-12-11",
+      "2027-12-17",
+      "2027-12-18",
+      "2027-12-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_b68edad9871f8c4289cc",
+    "Title": "Marlon Funaki 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-02-05. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/marlon-funaki-Htjz2g9/MarlonFunaki27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/marlonfunaki",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-05",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d74e72c3d99413a7b6b3",
+    "Title": "SUPAGLOO",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-04-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/supagloo-oSwnXUV/SUPAGLOO_Website_DEC-1080x1080.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/supagloo",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-02"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d40f9a6e90d317c9bf9a",
+    "Title": "The Mary Wallopers 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/the-mary-wallopers-gUzcMwt/TMW27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797108852,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/themarywallopers",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-15",
+      "2027-05-18",
+      "2027-05-21",
+      "2027-05-22",
+      "2027-05-25"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_ce1a26f9b5d02a8ee54d",
+    "Title": "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
+    "Description": "Britney Spears is seemingly responding to comments Justin Timberlake made about their past relationship in his new docuseries.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797104835,
+    "SourceURL": "https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1add9b4566dc3b5017c6",
+    "Title": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
+    "Description": "Boston Calling Music Festival is taking another year off.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797098853,
+    "SourceURL": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_0346d22e01bced7c5bd0",
     "Title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
     "Description": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
@@ -674,18 +846,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_aa8b963cc3396b6764ca",
-    "Title": "AEG Explores IPO With $20B Valuation: Report",
-    "Description": "Live events giant AEG is exploring an IPO with eyes on a $20 billion valuation, according to a report in the Wall Street Journal.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797010623,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/aeg-explores-ipo-with-20b-valuation-report/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_917f270a4aa534ceb153",
     "Title": "Fyre Festival to return in 2027 with Andy King but not Billy McFarland",
     "Description": "Fyre Festival is set to make a return in 2027, a decade on from the disastrous inaugural event in 2017.",
@@ -1064,6 +1224,18 @@
     "MusicRelevant": true
   },
   {
+    "id": "news_aa8b963cc3396b6764ca",
+    "Title": "AEG Explores IPO With $20B Valuation: Report",
+    "Description": "Live events giant AEG is exploring an IPO with eyes on a $20 billion valuation, according to a report in the Wall Street Journal.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797001200,
+    "SourceURL": "https://news.pollstar.com/2026/12/11/aeg-explores-ipo-with-20b-valuation-report/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_4e6d52164a7239163bd7",
     "Title": "International News: Bon Jovi Tour Expands To Queensland After Premier Intervenes; AEG’s New Asia Touring Chief",
     "Description": "Please login to your Pollstar subscriber account to view this content.",
@@ -1358,30 +1530,6 @@
     "Author": "Billboard",
     "Date": 1796970602,
     "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_62ff469f6eb449e892fd",
-    "Title": "Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide",
-    "Description": "Billboard’s Friday Music Guide serves as a handy guide to New Music Friday’s most essential releases each week — the key music that everyone will be talking about today, and that will be dominating playlists this weekend and beyond.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796969498,
-    "SourceURL": "https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a0781e43a11d9ee67d52",
-    "Title": "‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List",
-    "Description": "Rockstar Game’s Grand Theft Auto VI swept the 2026 Game Awards, which were presented at the Peacock Theater in Los Angeles on Tuesday (Dec. 10). The blockbuster title, which was released on Nov. 19, received the show’s top honor, game of the year, and seven other awards: best score & music, best action/adventure, best narrative, best game direction, best audio design, best performance for Manni L. Perez and the players’ voice award.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796969381,
-    "SourceURL": "https://www.billboard.com/music/awards/2026-game-awards-full-nominations-list-winners-list-1236402883/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2647,100 +2795,5 @@
     "SourceURL": "https://news.pollstar.com/2026/12/09/hurray-for-the-riff-raff-sets-40-show-global-tour-for-new-year/",
     "Category": "Live News",
     "MusicRelevant": true
-  },
-  {
-    "id": "news_8e3dca70862d1c08b1ef",
-    "Title": "The Biz: Bad Bunny Leads Spotify Rankings; Goldenvoice, Coachella Sue Walmart; State AGs Probe LN Data Breach",
-    "Description": "It’s Spotify Wrapped season, launching a litany of Instagram Stories featuring top artists and songs and “Spotify Twin” which links user to the most similar other user worldwide in what is surely the starting point of the next Hallmark movie.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796847163,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/the-biz-bad-bunny-leads-spotify-rankings-goldenvoice-coachella-sue-walmart-state-ags-probe-ln-data-breach/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9fd3ced0d9e4f2920c42",
-    "Title": "Rising Mexican Music Star Chuyin Maps Out 2027 US Tour",
-    "Description": "Chuyin is hitting the road for the first time in the States. The música Mexicana singer announced his 13-date “Rehabilitado Tour 2027,” with stops in major markets like Los Angeles, Houston, Brooklyn, and Chicago.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796847030,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/rising-mexican-music-star-chuyin-maps-out-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b6964658e82e61d46f92",
-    "Title": "Styx, Chicago Co-Headline Live Nation Tour Set for Summer 2027",
-    "Description": "Rock and roll stalwarts Styx and Chicago will team up for “The Windy Cities Tour – All the Hits…Your Kind of Tour,” a Live Nation-promoted tour that kicks off July 13, 2027, in Bangor, Maine, with a series of co-headlining show dates after their successful pairing this past summer.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796846061,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/styx-chicago-co-headline-live-nation-tour-set-for-summer-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_627cd109dae21bf73ab3",
-    "Title": "They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again",
-    "Description": "Two Austrian tech entrepreneurs, a concert promoter from New Zealand, and original Fyre legend Andy King believe they can do a luxe island getaway right — will bands, brands, and fans trust them?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796842846,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4c679aa49bb8ccc6c4cd",
-    "Title": "Site Planning And Infrastructure Platform MasterGrid Launches To Simplify Event Production",
-    "Description": "Launched by live industry and technology veterans, a new platform called MasterGrid looks to centralize and simplify event operations and management and offer a new approach to how major events and venues are planned, built, operated and managed.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796842417,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/site-planning-and-infrastructure-platform-mastergrid-launches-to-simplify-event-planning-production/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1cc6fcf2d2f8b79c2830",
-    "Title": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
-    "Description": "The drummer recently had to abandon two concerts for unexplained medical emergencies",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796838513,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_4e3900f54d2459048cee",
-    "Title": "Dinosaur Jr. 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-01-16. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dinosaurjr-oBi88rz/DJR27hb65f_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/dinosaurjr",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-01-16",
-      "2027-01-19",
-      "2027-01-21",
-      "2027-01-23",
-      "2027-01-24",
-      "2027-01-26"
-    ],
-    "SourceKind": "Official promoter"
   }
 ]
