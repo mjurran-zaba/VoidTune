@@ -20,6 +20,59 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_0346d22e01bced7c5bd0",
+    "Title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
+    "Description": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797093514,
+    "SourceURL": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_76d06fa76fec3c6df6a1",
+    "Title": "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
+    "Description": "Nearly five months after going public with her Parkinson’s disease diagnosis, Carly Simon has offered insight into how the neurological disorder has affected her everyday life physically and psychologically. During an interview with Diane Sawyer on Good Morning America this week, the Grammy-winning singer-songwriter recalled experiencing occasional tremors before her…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Carly-Simon.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Carly-Simon-Parkinsons-Disease-Diagnosis-Health-Update.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797092387,
+    "SourceURL": "https://consequence.net/2026/12/carly-simon-parkinsons-health-update/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dce2dfad3c075fd9a0d3",
+    "Title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+    "Description": "Azealia Banks’ scheduled December 14th concert at Sony Hall in New York City has been pulled from the venue’s calendar following racist and inflammatory comments the hip-hop artist made about Jacky Liang, a Chinese chef who died from injuries sustained in a brutal attack on the New York City subway.…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Azealia-Banks.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797089151,
+    "SourceURL": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8ad4b16c0f5a9421d49f",
+    "Title": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+    "Description": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second straight year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797085810,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_6ca85e75932ad8d10e94",
     "Title": "Brooks & Dunn 2027",
     "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-24. Check the official page for latest status.",
@@ -256,7 +309,7 @@
   {
     "id": "news_6f0a5223e614c3ff280f",
     "Title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
-    "Description": "In a new lawsuit, the Dutch singer claims he has “not received a single dollar” from Doechii’s hit",
+    "Description": "In a new lawsuit, the singer claims he has “not received a single dollar” from Doechii’s hit",
     "ImageURL": [
       "https://media.pitchfork.com/photos/6b1c6dc2d958d1a7f97d8e73/master/pass/MixCollage-11-Dec-2026-04-39-PM-407.jpg"
     ],
@@ -1333,18 +1386,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_834ffefe26e830f88d30",
-    "Title": "Lady Gaga Wants to ‘Change The World’ In ‘The Witcher 4’ Game Trailer: Watch",
-    "Description": "Lady Gaga is getting her game on.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796967524,
-    "SourceURL": "https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8044863a02690d8787cc",
     "Title": "Musik Indonesia 2026: Fenomena dan Perubahan",
     "Description": "Tahun 2026 memperlihatkan bagaimana musik Indonesia terus bergerak mengikuti perubahan zaman. Perkembangan ini tidak hanya terlihat dari karya-karya baru yang dirilis para musisi, tetapi juga dari cara musik ditemukan, didistribusikan, dinikmati, dan dibicarakan. Di tengah perubahan tersebut, berbagai pihak di dalam ekosistem musik turut mencari cara untuk tetap relevan sekaligus membuka kemungkinan baru.",
@@ -1932,22 +1973,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_8e90b69910582e8a0f1d",
-    "Title": "RUSH Add Even More Dates to Las Vegas Sphere Residency",
-    "Description": "RUSH have added three more dates to their “Elevate From the Norm” residency at Las Vegas’ Sphere, bringing the total to 13 shows. The new Sphere dates are set for June 29th, July 1st, and July 3rd. An artist pre-sale begins Tuesday, December 15th, at 10 a.m. PT via Ticketmaster,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/RUSH-Updated-Sphere-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/RUSH.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/RUSH-Updated-Sphere-poster.jpg?quality=80&w=1024"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796912501,
-    "SourceURL": "https://consequence.net/2026/12/rush-three-more-dates-las-vegas-sphere-residency/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_635095d6a27edac99c2f",
     "Title": "Adam Lambert on possibility of more Queen shows: “There was no closure”",
     "Description": "Adam Lambert has spoken about the possibility of more Queen shows, saying he would “love to” perform with the band again.",
@@ -1985,20 +2010,6 @@
     "Date": 1796910440,
     "SourceURL": "https://news.pollstar.com/2026/12/10/essence-festival-of-culture-moves-to-atlanta-in-2027/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_343380bd2a79bd1bdb8d",
-    "Title": "Phoebe Bridgers Performs “Kill Me” with Punch Brothers on Kimmel: Watch",
-    "Description": "Phoebe Bridgers put a new spin on “Kill Me,” one of the many standout tracks from her year-defining album Lost Weekend, teaming up with Punch Brothers for a performance on Jimmy Kimmel Live. The bluegrass group brought even more textures to the Grammy-nominated song with banjo, mandolin, violin, and upright…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-and-Punch-Brothers-on-Kimmel.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796910180,
-    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-kill-me-punch-brothers-kimmel/",
-    "Category": "Discovery",
     "MusicRelevant": true
   },
   {
@@ -2729,28 +2740,6 @@
       "2027-01-23",
       "2027-01-24",
       "2027-01-26"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_17b1e127dc2f67400350",
-    "Title": "Craig David 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-22. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/craig-david-egU7s8D/CD_frontier_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/craigdavid",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-05-22",
-      "2027-05-23",
-      "2027-05-26",
-      "2027-05-28",
-      "2027-05-29"
     ],
     "SourceKind": "Official promoter"
   }
