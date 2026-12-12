@@ -20,6 +20,46 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_ddc8965cd943004ed778",
+    "Title": "Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’",
+    "Description": "Gotye is suing Doechii for at least $10million (£7.5million), claiming that she never secured permission to sample his hit ‘Somebody That I Used To Know’ on ‘Anxiety’.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Rick_Diamond_Kevin_Mazur.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797064741,
+    "SourceURL": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_79239967aea04049576d",
+    "Title": "Cuts could be hitting the BBC – but what will it mean for new music?",
+    "Description": "With the BBC facing devastating cuts, artists, DJs and industry insiders have spoken to NME about what’s at stake if the broadcaster’s music coverage takes a significant hit.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/lambrini_bbc_intro.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797062418,
+    "SourceURL": "https://www.nme.com/news/music/cuts-could-be-hitting-the-bbc-but-what-will-it-mean-for-new-music-3978622",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_96a4885e6432950133ed",
+    "Title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
+    "Description": "It took Guns N’ Roses three goes to get their Melbourne show off the ground.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797055100,
+    "SourceURL": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_b0ba943c3d322430b7f9",
     "Title": "Rapper 8Ball Rilis Singel Terbaru Roman Tirani",
     "Description": "Rapper 8Ball kembali menghadirkan karya terbaru melalui singel berjudul “Roman Tirani”. Kali ini, ia menawarkan pendekatan musikal yang berbeda dari karya-karya sebelumnya dengan meninggalkan format rap beat 16 bar yang selama ini lekat dengan musiknya. Diproduseri Benjamin, “Roman Tirani” hadir dengan komposisi yang lebih organik melalui permainan gitar, bas, dan drum, tanpa menghilangkan karakter liar yang telah menjadi identitas 8Ball.",
@@ -59,7 +99,7 @@
   },
   {
     "id": "news_86e13a3f85eb1b5f8f8d",
-    "Title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
+    "Title": "8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
     "Description": "When the curtain dropped to kick off the Eternal Sunshine Tour in Oakland on June 6, Arianators were blown away by the polished final product, but didn’t have any clue as to the blood, sweat and tears that went into turning Ariana Grande‘s vision into a reality.",
     "ImageURL": [],
     "Important": false,
@@ -1024,10 +1064,10 @@
       "https://www.nme.com/wp-content/uploads/2026/05/charli_xcx_press.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796992971,
     "SourceURL": "https://www.nme.com/news/charli-xcx-says-madonna-collab-inspired-her-to-get-in-studio-with-other-artists-3978606",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1207,18 +1247,6 @@
     "Author": "Billboard",
     "Date": 1796967524,
     "SourceURL": "https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6dabed8f5f4007186ebc",
-    "Title": "Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support",
-    "Description": "Jelly Roll wants his fans to hold him accountable.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796965817,
-    "SourceURL": "https://www.billboard.com/music/country/jelly-roll-weight-gain-fans-help-1236402825/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2755,46 +2783,6 @@
       "2027-05-21",
       "2027-05-22",
       "2027-05-25"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_6ca85e75932ad8d10e94",
-    "Title": "Brooks & Dunn 2027",
-    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-24. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/brooks-dunn-2027/0271616300.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/brooksanddunn",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-24",
-      "2027-03-25",
-      "2027-03-27",
-      "2027-03-28"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_996c11257f1779da6f01",
-    "Title": "Eric Church 2027",
-    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-13. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/eric-church-uHx2ePD/ERCH27-1080x1080-SquareND.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/ericchurch",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-13",
-      "2027-03-16"
     ],
     "SourceKind": "Official promoter"
   }
