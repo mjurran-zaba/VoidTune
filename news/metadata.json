@@ -20,6 +20,100 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_6ca85e75932ad8d10e94",
+    "Title": "Brooks & Dunn 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-24. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/brooks-dunn-2027/0271616300.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797080322,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/brooksanddunn",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-27",
+      "2027-03-28"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_996c11257f1779da6f01",
+    "Title": "Eric Church 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-13. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/eric-church-uHx2ePD/ERCH27-1080x1080-SquareND.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797080322,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/ericchurch",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-13",
+      "2027-03-16"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_33209b52dfcf20653e3e",
+    "Title": "Check out Madonna’s huge 35-minute ‘Confessions II’ megamix",
+    "Description": "Madonna has shared a huge 35-minute megamix of her latest album ‘Confessions II’ – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/madonna_photo_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797075511,
+    "SourceURL": "https://www.nme.com/news/music/check-out-madonnas-huge-35-minute-confessions-ii-megamix-3978698",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_48c8e8d2b956ffd051bb",
+    "Title": "lovlaine Kolaborasi dengan Musisi Singapura teem dalam Singel gift store",
+    "Description": "Musisi dan produser asal Singapura, teem menggandeng musisi kelahiran Indonesia, lovlaine, dalam singel “gift store” yang dirilis pada 9 Desember 2026. Lagu folk-pop ini mempertemukan cerita pribadi keduanya tentang kenangan bersama seseorang dan masa lalu yang gak bisa diulang. Mereka menyusunnya layaknya percakapan, dengan masing-masing membawa pengalaman sendiri ke dalam lirik.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797073256,
+    "SourceURL": "https://pophariini.com/news/lovlaine-kolaborasi-dengan-musisi-singapura-teem-dalam-singel-gift-store/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_901692b354662eb664e7",
+    "Title": "Phoebe Bridgers shares 57 minutes of ‘Lost Weekend’ demos via USB with fans in Berlin",
+    "Description": "Phoebe Bridgers has shared 57 minutes of demos from her latest album ‘Lost Weekend’ on USB sticks with fans in Berlin – check them out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/phoebe_bridgers_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797072095,
+    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-57-minutes-lost-weekend-demos-usb-fans-berlin-3978693",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6b6da6a0d777bb66c306",
+    "Title": "Charli XCX reflects on 2026 and takes dig at John Summit",
+    "Description": "Charli XCX has reflected on her experiences in 2026, taking another dig at John Summit following their recent disagreement over the Grammys.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/charli_xcx_live.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797068258,
+    "SourceURL": "https://www.nme.com/news/music/charli-xcx-reflects-on-2026-and-takes-dig-at-john-summit-3978689",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_ddc8965cd943004ed778",
     "Title": "Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’",
     "Description": "Gotye is suing Doechii for at least $10million (£7.5million), claiming that she never secured permission to sample his hit ‘Somebody That I Used To Know’ on ‘Anxiety’.",
@@ -692,10 +786,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/JustinTimberlakeJanetJacksonSuperBowlHalftimeshow-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797006992,
     "SourceURL": "https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1014,10 +1108,10 @@
       "https://www.nme.com/wp-content/uploads/2025/12/TheCureRobertSmith-Olivia-Rodrigo.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1796998040,
     "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-on-friendship-with-the-cures-robert-smith-sheep-pictures-3978620",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2657,132 +2751,6 @@
       "2027-05-26",
       "2027-05-28",
       "2027-05-29"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_f16da1e89017e068ea0d",
-    "Title": "Haute & Freddy 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-03-02. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/haute-freddy-2ExM5Tl/1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/hauteandfreddy",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-02",
-      "2027-03-03",
-      "2027-03-05",
-      "2027-03-10",
-      "2027-03-11"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_4aa40ee311a5b2c7f351",
-    "Title": "Damien Rice 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/damien-rice-Yu6LMVr/DamienRice27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/damienrice",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-09"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_d4074ee303bb34e84e7c",
-    "Title": "Zach Bryan 2027",
-    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-12-02. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/zachbryan-WdcIMVI/3463298472.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/zachbryan",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-12-02",
-      "2027-12-03",
-      "2027-12-04",
-      "2027-12-10",
-      "2027-12-11",
-      "2027-12-17",
-      "2027-12-18",
-      "2027-12-19"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_b68edad9871f8c4289cc",
-    "Title": "Marlon Funaki 2027",
-    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-02-05. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/marlon-funaki-Htjz2g9/MarlonFunaki27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/marlonfunaki",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-05",
-      "2027-02-09",
-      "2027-02-10",
-      "2027-02-11"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_d74e72c3d99413a7b6b3",
-    "Title": "SUPAGLOO",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-04-02. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/supagloo-oSwnXUV/SUPAGLOO_Website_DEC-1080x1080.png"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/supagloo",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-02"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_d40f9a6e90d317c9bf9a",
-    "Title": "The Mary Wallopers 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-15. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/the-mary-wallopers-gUzcMwt/TMW27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796836893,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/themarywallopers",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-05-15",
-      "2027-05-18",
-      "2027-05-21",
-      "2027-05-22",
-      "2027-05-25"
     ],
     "SourceKind": "Official promoter"
   }
