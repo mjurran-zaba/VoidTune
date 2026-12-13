@@ -20,6 +20,123 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_f214bba3df8507597e44",
+    "Title": "Beck 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797166809,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/beck",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-18"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_191480a5a9970ecf0b07",
+    "Title": "Gavin Adcock 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797166809,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-03",
+      "2027-03-09",
+      "2027-03-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d5ee36b1d3a0dc4e851b",
+    "Title": "Rico Nasty 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797166809,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/riconasty",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09",
+      "2027-02-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5a91656c21646543e975",
+    "Title": "MUNA 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797166809,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/muna",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-15"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_4f8a3185a73e9c59fd99",
+    "Title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
+    "Description": "For the second time in the past week, super producer Andrew Watt and Red Hot Chili Peppers drummer Chad Smith took the stage to anchor an all-star jam session in New York. But whereas the first gig was bankrolled by Eldridge Industries founder Todd Boehly for his company’s annual holiday…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Mick-Jagger-and-Bruce-Springsteen.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797165160,
+    "SourceURL": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_998daebcb30726ac8656",
+    "Title": "Watch Jamie T bring out Suggs, Kate Nash, Carl Barât and Hugo White at Wembley",
+    "Description": "Jamie T brought out a host of special guests during his two shows at London’s OVO Arena Wembley this weekend – see footage and the full setlists below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/jamiet_reading_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797162536,
+    "SourceURL": "https://www.nme.com/news/music/watch-jamie-t-bring-out-suggs-kate-nash-carl-barat-and-hugo-white-at-wembley-3978718",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6fae25da0551ef29a528",
+    "Title": "Watch Slayyyter play ‘Brand New Chanel$’ and ‘Crank’ on ‘Saturday Night Live’ debut",
+    "Description": "Slayyyter made her debut as the musical guest on Saturday Night Live last night, performing tracks from both of her 2026 albums.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/slayyyter_live_2024.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797158187,
+    "SourceURL": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_5c15bfedc446110b39f1",
     "Title": "This Is Lorelei 2027",
     "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
@@ -59,6 +176,20 @@
       "2027-03-23"
     ],
     "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_27a362b58ae41ad4e542",
+    "Title": "Boston Calling festival postponed for second consecutive year, with return planned for 2028",
+    "Description": "The organisers of Boston Calling have announced that the festival will not be going ahead in 2027, having already taken a year off in 2026.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/boston_calling_festival.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797154720,
+    "SourceURL": "https://www.nme.com/news/music/boston-calling-festival-postponed-second-consecutive-year-return-planned-2028-3978710",
+    "Category": "Live News",
+    "MusicRelevant": true
   },
   {
     "id": "news_da3c2d2867a1420a2280",
@@ -522,10 +653,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/charli_xcx_live.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797068258,
     "SourceURL": "https://www.nme.com/news/music/charli-xcx-reflects-on-2026-and-takes-dig-at-john-summit-3978689",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -536,10 +667,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Rick_Diamond_Kevin_Mazur.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797064741,
     "SourceURL": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -550,10 +681,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/lambrini_bbc_intro.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797062418,
     "SourceURL": "https://www.nme.com/news/music/cuts-could-be-hitting-the-bbc-but-what-will-it-mean-for-new-music-3978622",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2259,20 +2390,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_cb40b1ea955631b56429",
-    "Title": "Daft Punk’s Thomas Bangalter to Curate Japanese Festival Kyotophonie",
-    "Description": "Daft Punk‘s Thomas Bangalter will curate the 2027 edition of the Japanese festival Kyotophonie. Running from April 17th to May 16th in Kyoto, Kyotophonie is a biannual experimental music festival launched as a sister event to their photography festival, Kyotographie. Bangalter will be their first guest curator; per the Japan…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Thomas-Bangalter-Kyotophonie-2027.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796916840,
-    "SourceURL": "https://consequence.net/2026/12/thomas-bangalter-kyotophonie-curator-2027/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_635095d6a27edac99c2f",
     "Title": "Adam Lambert on possibility of more Queen shows: “There was no closure”",
     "Description": "Adam Lambert has spoken about the possibility of more Queen shows, saying he would “love to” perform with the band again.",
@@ -2648,142 +2765,5 @@
     "SourceURL": "https://www.rollingstone.com/music/music-news/sundance-music-docs-bruce-julie-billy-strings-film-1235673200/",
     "Category": "Live News",
     "MusicRelevant": true
-  },
-  {
-    "id": "news_2df4114d1604beea7362",
-    "Title": "Ellie Goulding Withdraws Lawsuit Against Former Managers Over Live Nation Ties",
-    "Description": "The musician's former team at TaP Management denied her claims and planned to defend against them in court",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796856801,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/ellie-goulding-withdraws-lawsuit-against-former-managers-1235672991/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_870a275cc927dc8841dc",
-    "Title": "Katseye’s Sophia Laforteza Details Return to Stage: ‘I Can’t Wait to See Your Beautiful Faces’",
-    "Description": "HYBE previously revealed the group member, who took a mental health hiatus, would be back in January",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796850667,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/katseye-sophia-laforteza-return-to-stage-lollapalooza-india-1235672981/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_390ea3588541ac127f96",
-    "Title": "Macklemore 2027",
-    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/macklemore",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-06-06",
-      "2027-06-08",
-      "2027-06-09",
-      "2027-06-11",
-      "2027-06-14",
-      "2027-06-18",
-      "2027-06-20",
-      "2027-06-23"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_e510f4ca1a4ea79611e7",
-    "Title": "Pitbull 2027",
-    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/pitbull",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-09-11",
-      "2027-09-14",
-      "2027-09-15",
-      "2027-09-17",
-      "2027-09-18",
-      "2027-09-21",
-      "2027-09-22",
-      "2027-09-24",
-      "2027-09-25"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_c1e957a5b465848dd30a",
-    "Title": "Gracie Abrams 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-07-27",
-      "2027-07-28",
-      "2027-07-30",
-      "2027-08-03",
-      "2027-08-04",
-      "2027-08-06"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_3e6a72f4f773d7c0f624",
-    "Title": "Dylan 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/dylan",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-05-04",
-      "2027-05-06",
-      "2027-05-08"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_0336159502e5182248cd",
-    "Title": "Dove Ellis 2027",
-    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/doveellis",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-04",
-      "2027-03-08"
-    ],
-    "SourceKind": "Official promoter"
   }
 ]
