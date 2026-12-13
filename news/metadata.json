@@ -20,6 +20,146 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_a5cbb88e4d61700bceb3",
+    "Title": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
+    "Description": "The music community is remembering Journey drummer Deen Castronovo following his death at 62.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797194089,
+    "SourceURL": "https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1bcc61c5cf21011fa863",
+    "Title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
+    "Description": "Don Toliver captures his second No. 1 on the Billboard 200 albums chart as NITROUS debuts atop the list dated Dec. 19. It follows the No. 1 bow of OCTANE in February. He’s the second act, and first soloist, to land two No. 1s in 2026, following pop group ATEEZ.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797192023,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b43b1ac6ebb5f126ea97",
+    "Title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+    "Description": "Lee Majors, who starred in The Six Million Dollar Man and The Fall Guy and became one of the biggest stars in American television and pop culture in the 1970s and ’80s, has died. He was 87.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797189656,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e243f5fcb0dc9c2f6bbf",
+    "Title": "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
+    "Description": "The wife of The Killers guitarist Dave Keuning is sharing details of how she escaped a burglary at the couple’s Los Angeles home with their infant daughter.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797188264,
+    "SourceURL": "https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a056de34d5783875a9b4",
+    "Title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+    "Description": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1ee5bfdbd46872d70085ea/master/pass/GettyImages-1222967254.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797188248,
+    "SourceURL": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_69aa95665ef4b26c7138",
+    "Title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+    "Description": "Gerry Roslie, the singer of garage rock exemplars and punk forebears the Sonics, has died. Roslie was 82 years old, and his death was confirmed by Jordan Albertsen, the director of Boom: A Film About the Sonics, to Rolling Stone. “The world just got a lot quieter,” Albertsen said in…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/The-Sonics.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797186489,
+    "SourceURL": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a0c827f6d901718e044c",
+    "Title": "API Test Article",
+    "Description": "This is a test article in the API category. It should not appear in the home page news grid.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797186313,
+    "SourceURL": "https://news.pollstar.com/2026/12/13/api-test-article/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4f52a88784c0614a3aff",
+    "Title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
+    "Description": "Deen Castronovo, the longtime drummer for Journey, has died. He was 62.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797183747,
+    "SourceURL": "https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_555107626f8f9154a107",
+    "Title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+    "Description": "\"Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives,\" family said in a statement",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797181566,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2412921ac052eafdf3af",
+    "Title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+    "Description": "Trey Anastasio, Derek Trucks, and Susan Tedeschi also popped up at the Smith & Watt Steakhouse gig",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1ecfcb657d0c9eba1af8c9/master/pass/MixCollage-13-Dec-2026-12-00-PM-566.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797181488,
+    "SourceURL": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c6161a2a1978639d7255",
+    "Title": "Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Debut, Dies at 61",
+    "Description": "Tracy Marander, the former girlfriend of Kurt Cobain whose photograph of Nirvana graced the cover of their debut album Bleach, has died after a fight with cancer. Marander was 61 years old, and her husband, Matt Estrada, confirmed her death on a social media post, saying, “Our hearts are broken,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Bleach-cover.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797181461,
+    "SourceURL": "https://consequence.net/2026/12/tracy-marander-dies/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_390ea3588541ac127f96",
     "Title": "Macklemore 2027",
     "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
@@ -137,7 +277,7 @@
     "Title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
     "Description": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1eae94657d0c9eba1af827/master/pass/Screenshot%202026-12-13%20at%209.26.02%E2%80%AFAM.png"
+      "https://media.pitchfork.com/photos/6b1ee3d0dbd46872d70085e1/master/pass/GettyImages-2309134379.jpg"
     ],
     "Important": false,
     "Author": "Pitchfork News",
@@ -149,7 +289,7 @@
   {
     "id": "news_74924e63068700c00b60",
     "Title": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
-    "Description": "\"Gerry Roslie was one of rock and roll's greatest ever vocalists,\" Primal Scream writes of influential singer beloved by Dave Grohl, the Cramps, and LCD Soundsystem",
+    "Description": "“Gerry Roslie was one of rock and roll’s greatest ever vocalists,” Primal Scream writes of influential singer beloved by Dave Grohl, the Cramps, and LCD Soundsystem",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -284,6 +424,18 @@
     "Author": "NME Asia",
     "Date": 1797158187,
     "SourceURL": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e4b764dd6e70abdc53f8",
+    "Title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
+    "Description": "Slayyyter capped her breakout year with her Saturday Night Live debut.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797156300,
+    "SourceURL": "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
     "Category": "Releases News",
     "MusicRelevant": true
   },
@@ -466,7 +618,7 @@
   {
     "id": "news_7dc23541b0b6a13801bb",
     "Title": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-    "Description": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
+    "Description": "New York politicians called for cancelation of rapper’s Sony Hall show on Dec. 14 following Banks’ “dehumanizing comments” about “Jacky” Liang",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1530,18 +1682,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_7c4ec8ae8ec0b534a439",
-    "Title": "UTA’s Toni Wallace on Bad Bunny & Karol G’s Biggest Brand Moments & How to Build Longevity",
-    "Description": "When Toni Wallace began her career as a product manager at Microsoft in the 1990s, she wasn’t planning on joining the music industry. Back then, Wallace worked on Xbox Live, connecting with record labels to try to pitch artists on brand partnerships at a time when many saw the practice of taking money from those collaborations as anathema. But around the turn of the century, Napster’s rise began cutting into recorded-music royalties — and the phone started ringing.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797005412,
-    "SourceURL": "https://www.billboard.com/pro/uta-toni-wallace-brand-partnerships-bad-bunny-karol-g/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_603de77027146ce83d1c",
     "Title": "Angine de Poitrine Set South American Headlining Debut with Lollapalooza Chile Sideshow",
     "Description": "After a remarkable breakout year that has seen them become one of rock’s most unlikely international sensations, Angine de Poitrine are setting their sights on South America. The Quebec math rock duo will perform at Santiago’s Teatro Coliseo on March 15th as part of Lollapalooza Chile’s sideshow program, marking what…",
@@ -1555,30 +1695,6 @@
     "Date": 1797005192,
     "SourceURL": "https://consequence.net/2026/12/angine-de-poitrine-lollapalooza-chile-sideshow/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fe71ffef30090980af02",
-    "Title": "Op-Ed: Why ‘Choosin’ Texas’ May Not Be A Charts Outlier For Long",
-    "Description": "During the monthslong reign of Ella Langley’s “Choosin’ Texas” on the Billboard Hot 100 — setting the chart record in September with its 23rd week at No. 1, then pummeling it to eventually log 30 weeks on top — questions arose of how a midtempo, relatively muted country ballad could have crushed a chart record. But the better question would be: How could any song spend 30 weeks atop the Hot 100?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797005175,
-    "SourceURL": "https://www.billboard.com/pro/ella-langley-choosin-texas-hot-100-megahit-op-ed/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e23db7d955011906bc39",
-    "Title": "How Jamie MacDonald Overcame the Odds to Help Lead a New Era of Christian Music: ‘Now Everything Feels Wide-Open’",
-    "Description": "“There was no singing allowed in the house I grew up in,” Jamie MacDonald says. It was a rule enforced by her stepfather, and her mother, she explains, “felt she had to enforce it too … there was a lot of regret there.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797005150,
-    "SourceURL": "https://www.billboard.com/music/features/jamie-macdonald-christian-music-tour-background-fans-1236399240/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1621,7 +1737,7 @@
   },
   {
     "id": "news_a4f3b8ec6d11a954a54c",
-    "Title": "Going Global: Acts From All Genres Thriving In International Markets",
+    "Title": "In 2026 Going Global Goes Big: Acts From All Genres Thriving In International Markets",
     "Description": "Over the past 12 months, a K-pop group sold out three stadium shows in Brazil, a Puerto Rican moved 65,039 tickets in Poland, a hip-hop star played to 35,000 South Koreans at Goyang Stadium and a Colombian had a temporary 50,000-capacity stadium built for a 13-night residency in Madrid. Welcome to 2026.",
     "ImageURL": [],
     "Important": false,
@@ -1642,18 +1758,6 @@
     "Author": "Pitchfork News",
     "Date": 1797003313,
     "SourceURL": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2a753fa7751542966dfd",
-    "Title": "Ryan Fitzpatrick Got a Stern Talking to From Tom Hanks About His Unfortunate Sartorial Choice at Taylor Swift/Travis Kelce Wedding",
-    "Description": "The first rule of celebrity wedding club is you never, ever upstage the bride, or the groom, for that matter. That rule went double, it seems, for the celebrity-packed Taylor Swift/Travis Kelce wedding at New York’s Madison Square Garden in July.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797003275,
-    "SourceURL": "https://www.billboard.com/culture/lifestyle/ryan-fitzpatrick-tom-hanks-hat-taylor-swift-kelce-wedding-1236403458/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1824,18 +1928,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_be71ab57efd5f8e59bbd",
-    "Title": "Colin Farrell Praises Taylor Swift After She ‘Did Us a Solid’ Licensing a Song For His ‘Slightest Touch’ Doc",
-    "Description": "Licensing music for movies can sometimes be tricky, especially if the song you’re after is from a major artist who doesn’t typically allow their songs to be used in film or TV shows. But when you’re Colin Farrell, and you just appeared in a Taylor Swift music video, the ask might be a bit easier.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796994314,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/colin-farrell-praise-taylor-swift-did-solid-licensing-song-1236403319/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_2b25ac4bd8ddd1d07210",
     "Title": "Take That Unveiled As 2027 Recipients Of The Brit Award For Outstanding Contribution To Music",
     "Description": "The BRIT Awards announced today that Take That, one of the UK’s most successful bands ever, will be honored with the Outstanding Contribution to Music award at this year’s ceremony, taking place at Manchester’s Co-op Live on Saturday Feb. 27, 2027.",
@@ -1954,18 +2046,6 @@
     "Author": "NME Music",
     "Date": 1796979887,
     "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_019c96289fbc2a809386",
-    "Title": "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade",
-    "Description": "The BRIT Awards has announced the first winner for its 2027 edition on Friday (Dec. 11): pop legends Take That.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796976000,
-    "SourceURL": "https://www.billboard.com/music/awards/take-that-brit-awards-2027-outstanding-contribution-prize-1236401931/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2411,20 +2491,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_18522b0b43c71411d381",
-    "Title": "Olivia Dean Performs Enchanting Tiny Desk Concert: Watch",
-    "Description": "Olivia Dean stopped by the NPR headquarters to perform her debut Tiny Desk Concert. Backed by a full band, horn players, and background vocalists, Dean provided an enchanting, soulful selection of songs, mostly from her 2025 album The Art of Loving. She started with a lovely rendition of “Lady Lady,” followed…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Olivia-Dean-Tiny-Desk-Concert-Watch.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796925121,
-    "SourceURL": "https://consequence.net/2026/12/olivia-dean-tiny-desk-concert-watch/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_d735de04378251b969eb",
     "Title": "Philip Glass & Friends Headline 40th And Final Tibet House U.S. Benefit Concert At Carnegie Hall",
     "Description": "After four decades, the Tibet House U.S. Annual Benefit Concert: Philip Glass & Friends will take its final bow on March 4, 2027, returning to the Stern Auditorium/Perelman Stage at Carnegie Hall for a landmark 40th Anniversary Celebration.",
@@ -2434,20 +2500,6 @@
     "Date": 1796924964,
     "SourceURL": "https://news.pollstar.com/2026/12/10/philip-glass-friends-headline-40th-and-final-tibet-house-u-s-benefit-concert-at-carnegie-hall/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8827cc19bb38ba063862",
-    "Title": "David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: “She’s Going With What She Believes”",
-    "Description": "In a new Rolling Stone interview with Olivia Rodrigo, Talking Heads legend David Byrne praised the pop superstar for standing by her convictions by founding her Daisy Chain Fields festival and for serving as an example to young women to make change themselves. “It’s a time where pop stars at that…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/david-byrne-olivia-rodrigo-activism-daisy-chain-fields.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796922123,
-    "SourceURL": "https://consequence.net/2026/12/david-byrne-praises-olivia-rodrigo-activism-daisy-chain-fields/",
-    "Category": "Discovery",
     "MusicRelevant": true
   },
   {
@@ -2759,60 +2811,6 @@
     "Date": 1796884143,
     "SourceURL": "https://pophariini.com/news/pixy-plum-hadirkan-konsep-jurnal-perjalanan-dalam-marigold-crafters-trails-et-voyage-journals/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b89ceed4b5875c5f5237",
-    "Title": "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
-    "Description": "Throughout their careers, McCartney collaborated with the 10cc co-founder, who also directed music videos for other musicians",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796883827,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/paul-mccartney-kevin-godley-tribute-1235673319/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d8c92a4da50de6cd674d",
-    "Title": "FSTVLST Perdana Tampil di Malaysia pada 2027 bersama The Adams",
-    "Description": "FSTVLST akan tampil untuk pertama kalinya di Malaysia pada 22 Januari 2027, berbagi panggung dengan The Adams di Zepp Kuala Lumpur, Bukit Bintang City Centre (BBCC). Konser yang digelar Neptunes Presents bersama demajors ini juga menjadi kunjungan kembali The Adams setelah tujuh tahun gak tampil di negara tersebut, menurut siaran pers penyelenggara.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/FSTVLST-The-Adams.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796878801,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/fstvlst-perdana-tampil-di-malaysia-pada-2027-bersama-the-adams/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8eb26ddffddca8f4d8ce",
-    "Title": "Staffroom 214 Luncurkan Singel Perdana Shaky Moves tentang Nerdy Boy",
-    "Description": "Band power pop asal Jakarta, Staffroom 214, resmi menandai kemunculan mereka melalui singlel perdana berjudul “Shaky Moves” (06/10). Lagu ini mengangkat cerita tentang sosok nerdy boy yang kerap kehilangan keberanian ketika berhadapan dengan perempuan yang dikaguminya. Selain menggambarkan kisah cinta sebagai usaha untuk mendapatkan seseorang, Staffroom 214 justru menyoroti perasaan kagum yang terkadang lebih nyaman disimpan dari kejauhan.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-48.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796877138,
-    "SourceURL": "https://pophariini.com/news/staffroom-214-luncurkan-singel-perdana-shaky-moves-tentang-nerdy-boy/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ff93d980c157a1c3b8d4",
-    "Title": "Cinta dan Harapan di EP Terbaru Pillhs Castle Berjudul Age of Decay",
-    "Description": "Band post-punk asal Malang, Pillhs Castle merilis EP terbaru Age of Decay pada 20 November 2026. Melalui rilisan ini, mereka menghadirkan sejumlah cerita tentang cinta dan harapan yang dibalut dengan pendekatan musik post-punk bernuansa gelap. Pillhs Castle diperkuat oleh Torkis Waladan pada gitar, Nando Septian (vokal), dan Daniel Leo (drum).",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-49.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796877082,
-    "SourceURL": "https://pophariini.com/news/cinta-dan-harapan-di-ep-terbaru-pillhs-castle-berjudul-age-of-decay/",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
