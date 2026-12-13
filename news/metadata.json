@@ -20,6 +20,81 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_4e3900f54d2459048cee",
+    "Title": "Dinosaur Jr. 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-01-16. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dinosaurjr-oBi88rz/DJR27hb65f_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797125050,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dinosaurjr",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-01-16",
+      "2027-01-19",
+      "2027-01-21",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-26"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_447ea1f1151cf5fda450",
+    "Title": "Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61",
+    "Description": "Early supporter and Kurt Cobain's ex-girlfriend inspired band's pivotal song \"About a Girl\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797119892,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ff855fdf87fecd8f96d6",
+    "Title": "The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside",
+    "Description": "The Los Angeles home of The Killers guitarist Dave Keuning was burglarized while a woman and a baby were inside the residence.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797110025,
+    "SourceURL": "https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dc23541b0b6a13801bb",
+    "Title": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
+    "Description": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797109767,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c6c53c1c3a53e0af7f0b",
+    "Title": "The Killers Guitarist Dave Keuning’s Home Burglarized, Wife and Child Flee",
+    "Description": "The Brentwood home of The Killers guitarist Dave Keuning was targeted by burglars on Friday night, forcing his wife and infant child who were inside the residence at the time to jump from a second-floor balcony to escape. At least two intruders reportedly broke into Keuning’s home shortly after 9:30…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Emilie-Keuning-statement-scaled.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/11/Dave-Keuning-of-The-Killers.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Emilie-Keuning-statement-scaled.jpg?quality=80&w=666"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797109401,
+    "SourceURL": "https://consequence.net/2026/12/dave-keuning-home-burglarized/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_17b1e127dc2f67400350",
     "Title": "Craig David 2027",
     "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-22. Check the official page for latest status.",
@@ -1522,18 +1597,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_b9fbff0211bf71c65329",
-    "Title": "Olivia Rodrigo Extends Chart Reign In Australia With ‘You Seem Pretty Sad’",
-    "Description": "It’s a happy week for Olivia Rodrigo, as You Seem Pretty Sad For A Gil So In Love (via Geffen/Universal) enters unchartered territory on the ARIA Albums Chart.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796970602,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8044863a02690d8787cc",
     "Title": "Musik Indonesia 2026: Fenomena dan Perubahan",
     "Description": "Tahun 2026 memperlihatkan bagaimana musik Indonesia terus bergerak mengikuti perubahan zaman. Perkembangan ini tidak hanya terlihat dari karya-karya baru yang dirilis para musisi, tetapi juga dari cara musik ditemukan, didistribusikan, dinikmati, dan dibicarakan. Di tengah perubahan tersebut, berbagai pihak di dalam ekosistem musik turut mencari cara untuk tetap relevan sekaligus membuka kemungkinan baru.",
@@ -2104,20 +2167,6 @@
     "Date": 1796916840,
     "SourceURL": "https://consequence.net/2026/12/thomas-bangalter-kyotophonie-curator-2027/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6332600c9860cb7e6a28",
-    "Title": "Rosalía Brings LUX to Life with Spellbinding Performance at The New York Times Newsroom: Watch",
-    "Description": "The New York Times’ newsroom played host to a rather extraordinary musical interlude as Rosalía stopped by for a surprise concert featuring songs from her acclaimed fourth album, LUX. The spellbinding performance, unveiled on Thursday, inaugurates “Popcast: Encore,” the newspaper’s new live music series. Trading the arenas of her recently…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-The-New-York-Times-Popcast-Encore.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796914757,
-    "SourceURL": "https://consequence.net/2026/12/rosalia-lux-the-new-york-times-performance/",
-    "Category": "Discovery",
     "MusicRelevant": true
   },
   {
@@ -2749,51 +2798,5 @@
       "2027-03-23"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_6be8f447e0ad6a8966bd",
-    "Title": "Jonah Kagen 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/jonah-kagen-jc1kbqt/0olp7627_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/jonahkagen",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-09",
-      "2027-04-13",
-      "2027-04-14",
-      "2027-04-20",
-      "2027-04-23"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_af868fc939a058fd9923",
-    "Title": "Live Nation Announces Return Of Lawn Pass",
-    "Description": "Live Nation is bringing back its Lawn Pass in 2027, offering fans the chance to see shows throughout the summer season at their chosen amphitheater while saving hundreds. Previous passholders will get the first opportunity to buy passes – and pay the same all-in price of $239 they paid in 2024.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796848175,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/live-nation-announces-return-of-lawn-pass/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_eca73066211ace0288ea",
-    "Title": "Hurray For The Riff Raff Sets 40-Show Global Tour for New Year",
-    "Description": "The Alynda Segarra-fronted alt-roots band Hurray for the Riff Raff returns to the road in the spring of 2027 to headline nearly 40 shows across North America, Europe and the U.K. as part of its Utopian Impulse Tour.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796848053,
-    "SourceURL": "https://news.pollstar.com/2026/12/09/hurray-for-the-riff-raff-sets-40-show-global-tour-for-new-year/",
-    "Category": "Live News",
-    "MusicRelevant": true
   }
 ]
