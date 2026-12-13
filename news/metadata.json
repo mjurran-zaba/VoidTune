@@ -20,6 +20,85 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_5c15bfedc446110b39f1",
+    "Title": "This Is Lorelei 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797154737,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-14",
+      "2027-07-15",
+      "2027-07-17"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_18fda5ca0ffa5678b5f7",
+    "Title": "Beth Orton 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beth-orton-QYdzywN/Beth Orton 27_1080x1080_No Datesjpg.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797154737,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bethorton",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-17",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_da3c2d2867a1420a2280",
+    "Title": "The Killers’ Dave Keuning’s wife jumps from window with baby to escape armed burglars",
+    "Description": "The Killers guitarist Dave Keuning’s wife has revealed that she jumped from a second-floor window with their baby daughter to escape armed burglars at the family’s Los Angeles home.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/dave_keuning_killers.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797151516,
+    "SourceURL": "https://www.nme.com/news/music/the-killers-dave-keuning-wife-jumps-window-with-baby-escape-armed-burglars-3978706",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_19203b62d8b5f8933942",
+    "Title": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+    "Description": "The singer-songwriter debuts on SNL with tracks from the two albums she released this year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797151100,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_43a4209c78e752348b4f",
+    "Title": "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
+    "Description": "Ten years after Melbourne’s Cherry Bar opened its doors on a Sunday morning so fans could watch Lemmy Kilmister’s funeral, the rock venue is becoming a permanent home for part of his ashes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797146210,
+    "SourceURL": "https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_6be8f447e0ad6a8966bd",
     "Title": "Jonah Kagen 2027",
     "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
@@ -964,7 +1043,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797010384,
     "SourceURL": "https://www.nme.com/news/music/fyre-festival-to-return-in-2027-with-andy-king-but-not-billy-mcfarland-3978657",
     "Category": "Live News",
@@ -1618,18 +1697,6 @@
     "Date": 1796973981,
     "SourceURL": "https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_29e3d816a63d379e926d",
-    "Title": "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
-    "Description": "John Mayer has paid tribute to his late father and inspiration, Richard Mayer, who died Wednesday, Dec. 9 at the age of 99.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796973666,
-    "SourceURL": "https://www.billboard.com/music/music-news/john-mayer-mourns-death-father-richard-mayer-1236403010/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2716,81 +2783,6 @@
     "EventDates": [
       "2027-03-04",
       "2027-03-08"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_f214bba3df8507597e44",
-    "Title": "Beck 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/beck",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-18"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_191480a5a9970ecf0b07",
-    "Title": "Gavin Adcock 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-03",
-      "2027-03-09",
-      "2027-03-14"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_d5ee36b1d3a0dc4e851b",
-    "Title": "Rico Nasty 2027",
-    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/riconasty",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-09",
-      "2027-02-14"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_5a91656c21646543e975",
-    "Title": "MUNA 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/muna",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-15"
     ],
     "SourceKind": "Official promoter"
   }
