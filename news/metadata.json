@@ -20,6 +20,42 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_6be8f447e0ad6a8966bd",
+    "Title": "Jonah Kagen 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/jonah-kagen-jc1kbqt/0olp7627_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797141306,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/jonahkagen",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-09",
+      "2027-04-13",
+      "2027-04-14",
+      "2027-04-20",
+      "2027-04-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_e2783e473ab7e6fda2db",
+    "Title": "Harga tiket konser L'Arc-en-Ciel Jakarta 2027, mulai Rp1,75 juta",
+    "Description": "Kabar gembira bagi penggemar musik rock Jepang, L'Arc-en-Ciel atau yang akrab disapa Laruku, dipastikan akan...",
+    "ImageURL": [
+      "https://img.antaranews.com/cache/800x533/2026/12/13/larc-en-ciel.jpg"
+    ],
+    "Important": false,
+    "Author": "ANTARA Hiburan",
+    "Date": 1797135708,
+    "SourceURL": "https://www.antaranews.com/berita/5917983/harga-tiket-konser-larc-en-ciel-jakarta-2027-mulai-rp175-juta",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_4e3900f54d2459048cee",
     "Title": "Dinosaur Jr. 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-01-16. Check the official page for latest status.",
@@ -2755,47 +2791,6 @@
     "Category": "Upcoming Tours",
     "EventDates": [
       "2027-02-15"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_5c15bfedc446110b39f1",
-    "Title": "This Is Lorelei 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-07-14",
-      "2027-07-15",
-      "2027-07-17"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_18fda5ca0ffa5678b5f7",
-    "Title": "Beth Orton 2027",
-    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/beth-orton-QYdzywN/Beth Orton 27_1080x1080_No Datesjpg.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1796850046,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/bethorton",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-17",
-      "2027-03-19",
-      "2027-03-20",
-      "2027-03-23"
     ],
     "SourceKind": "Official promoter"
   }
