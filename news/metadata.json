@@ -20,6 +20,145 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_390ea3588541ac127f96",
+    "Title": "Macklemore 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797181098,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/macklemore",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-06",
+      "2027-06-08",
+      "2027-06-09",
+      "2027-06-11",
+      "2027-06-14",
+      "2027-06-18",
+      "2027-06-20",
+      "2027-06-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_e510f4ca1a4ea79611e7",
+    "Title": "Pitbull 2027",
+    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797181098,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/pitbull",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-09-11",
+      "2027-09-14",
+      "2027-09-15",
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-24",
+      "2027-09-25"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_c1e957a5b465848dd30a",
+    "Title": "Gracie Abrams 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797181098,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-27",
+      "2027-07-28",
+      "2027-07-30",
+      "2027-08-03",
+      "2027-08-04",
+      "2027-08-06"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_3e6a72f4f773d7c0f624",
+    "Title": "Dylan 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797181098,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dylan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-04",
+      "2027-05-06",
+      "2027-05-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_0336159502e5182248cd",
+    "Title": "Dove Ellis 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797181098,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/doveellis",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-04",
+      "2027-03-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_0e503606079605acc4a7",
+    "Title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+    "Description": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b1eae94657d0c9eba1af827/master/pass/Screenshot%202026-12-13%20at%209.26.02%E2%80%AFAM.png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797173101,
+    "SourceURL": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_74924e63068700c00b60",
+    "Title": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
+    "Description": "\"Gerry Roslie was one of rock and roll's greatest ever vocalists,\" Primal Scream writes of influential singer beloved by Dave Grohl, the Cramps, and LCD Soundsystem",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797172740,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_f214bba3df8507597e44",
     "Title": "Beck 2027",
     "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
@@ -93,6 +232,18 @@
       "2027-02-15"
     ],
     "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_a772c77ee1d56db23ff3",
+    "Title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+    "Description": "We’re not sure what Taylor Swift wished for as she blew out the candles on her birthday cake on Dec. 13, 2025, but it sure seems like all her wishes came true. The past 12 months may have been among the best she’s ever had, both personally and professionally.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797166800,
+    "SourceURL": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
+    "Category": "News",
+    "MusicRelevant": true
   },
   {
     "id": "news_4f8a3185a73e9c59fd99",
@@ -1819,18 +1970,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_2b064fe9ab5f06cc9675",
-    "Title": "Glastonbury Festival’s Michael Eavis Honored by U.K.’s Music Publishers Association",
-    "Description": "Glastonbury Festival founder Sir Michael Eavis was honored with the outstanding lifetime achievement award at the Music Publishers Association’s (MPA) annual Christmas lunch on Thursday (Dec. 10).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1796973981,
-    "SourceURL": "https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8044863a02690d8787cc",
     "Title": "Musik Indonesia 2026: Fenomena dan Perubahan",
     "Description": "Tahun 2026 memperlihatkan bagaimana musik Indonesia terus bergerak mengikuti perubahan zaman. Perkembangan ini tidak hanya terlihat dari karya-karya baru yang dirilis para musisi, tetapi juga dari cara musik ditemukan, didistribusikan, dinikmati, dan dibicarakan. Di tengah perubahan tersebut, berbagai pihak di dalam ekosistem musik turut mencari cara untuk tetap relevan sekaligus membuka kemungkinan baru.",
@@ -2674,96 +2813,6 @@
     "Date": 1796877082,
     "SourceURL": "https://pophariini.com/news/cinta-dan-harapan-di-ep-terbaru-pillhs-castle-berjudul-age-of-decay/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_06f56c842068c977fa18",
-    "Title": "Rapper Asal Jogja, ZeckoZICK Rilis Singel Terbaru Biar Berlalu",
-    "Description": "Rapper asal Yogyakarta, ZeckoZICK, yang memiliki nama asli Alfian Arroisi, kembali memperkenalkan karya terbaru “Biar Berlalu”. Dirilis 20 November 2026, singel ini mengangkat pengalaman masa lalu yang tak selalu mudah untuk dilewati. Sang lagu tak hanya berkutat pada kenangan buruk, ZeckoZICK coba mengolahnya menjadi sebuah cerita tentang pembelajaran dan proses menerima apa yang sudah terjadi.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/IMG_3316-e1796805328639.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796876442,
-    "SourceURL": "https://pophariini.com/news/rapper-asal-jogja-zeckozick-rilis-singel-terbaru-biar-berlalu/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e45331ebf5ba8cb9df68",
-    "Title": "Olivia Dean Copyright Battle With Bill Withers Publisher Reaches Tentative Settlement",
-    "Description": "The parties are nearing a deal for the “amicable resolution of the case in its entirety,\"”according to a new filing",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796868074,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-dean-copyright-battle-bill-withers-publisher-1235673257/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1b05c947b96f71e7321b",
-    "Title": "Ellie Goulding Drops Lawsuit Against Ex-Managers Over Live Nation Ties",
-    "Description": "Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b19f2e5af08b8b22f6f0c3a/master/pass/GettyImages-2283748308.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796867156,
-    "SourceURL": "https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2db0dfbe5e9f76682b04",
-    "Title": "Randy Newman Performs a Song About Taylor Swift at Secret Show in Los Angeles",
-    "Description": "Newman later revealed that Swift was in attendance that night as he unveiled his song about her",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796865088,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/randy-newman-taylor-swift-song-secret-show-los-angeles-1235673220/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d851301e4ed37fa97404",
-    "Title": "Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions",
-    "Description": "The settlements with a psychiatrist and two pharmacies were revealed as the wrongful death case against the remaining defendant, a dentist, is set to go to trial next month",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796864930,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/aaron-carter-son-princeton-settlement-xanax-prescriptions-1235673116/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_678c3b05650357393335",
-    "Title": "A Twin Peaks Video Game Is Coming",
-    "Description": "With the blessing of David Lynch’s estate",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796860560,
-    "SourceURL": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_12555c35195860db6b42",
-    "Title": "Billy Strings, Julie Andrews Documentaries Set to Premiere at Sundance Film Festival",
-    "Description": "Bruce Springsteen doc and film inspired by R.E.M. also set to premiere at first Boulder iteration of festival",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796856927,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/sundance-music-docs-bruce-julie-billy-strings-film-1235673200/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
