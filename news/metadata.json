@@ -20,6 +20,304 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_69b95df85380f0edec44",
+    "Title": "Bella Kay 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797282447,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bellakay",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-26",
+      "2027-04-28",
+      "2027-04-30",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-05"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_b27b0ed67c55dba09dd6",
+    "Title": "Mrs. GREEN APPLE Look Back on a Landmark Year: Billboard Japan 2026 Year-End Chart-Topper Interview",
+    "Description": "Billboard Japan has announced its 2026 year-end charts, with Mrs. GREEN APPLE claiming the No. 1 spot on the Artist 100 for the third consecutive year, a first in chart history. Motoki Ohmori also topped the Top Lyricists and Top Composers charts for a fourth straight year, and his solo work OITOMA led the Download Albums chart.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797281276,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/mrs-green-apple-2026-year-end-chart-topper-interview-1236406470/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a67e4580122cf3e2a858",
+    "Title": "Watch Snoop Dogg Show Off His Gold Card at McDonald’s: ‘I’m Paying for Everybody’s Food Tonight’",
+    "Description": "Ain’t no fun if the homies can’t have none. Snoop Dogg proved to be a man of the people when he whipped out his McDonald’s Gold Card and paid for everyone’s meals during a recent trip to the fast-food giant.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797280983,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-gold-card-mcdonalds-1236406127/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e6883344fb6b568b92bc",
+    "Title": "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
+    "Description": "Wham!’s “Last Christmas” snowballs to a fifth week at No. 1 on the Billboard Global 200 chart and a fourth week atop Billboard Global Excl. U.S.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797280545,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_be3bb286d2203a3667f2",
+    "Title": "Walt Disney Still Holds These 5 Oscar Records, 60 Years After His Death",
+    "Description": "Before Disney was a brand – one that Billboard saluted with this list of The 100 Greatest Disneyverse Songs of All Time – Walt Disney was a man, one of the most successful entrepreneurs in entertainment history. 60 years after his death on Dec. 15, 1966, he continues to hold five key records in the Oscar record book.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797279637,
+    "SourceURL": "https://www.billboard.com/lists/walt-disney-still-holds-these-5-oscar-records-nearly-60-years-after-his-death/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3801104492433d3449ad",
+    "Title": "Billboard’s Best Photography of 2026, From Mariah Carey to Noah Kahan, Shakira & More",
+    "Description": "As we do every year, Billboard spent 2026 bringing stories about the biggest stars, songs, industry developments and the people making them happen behind the scenes to life — but none of it would’ve been remotely as powerful without the magnetic photography that paired with and added visual depth to each piece.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797278644,
+    "SourceURL": "https://www.billboard.com/photos/2026-billboard-best-photography-1236402097/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e9bfa2a626fc84eba186",
+    "Title": "The 25 Best K-Pop Songs of 2026: Staff Picks",
+    "Description": "Irreplaceable. That’s what every song on this year’s list has in common.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797278120,
+    "SourceURL": "https://www.billboard.com/lists/best-k-pop-songs-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2d24becd1006d8e51d36",
+    "Title": "Live Nation, DG Medios Unveil Plans For Bci Music Hall In Chile",
+    "Description": "Live Nation and Chilean promoter DG Medios are teaming up to develop Bci Music Hall, a mid-size, 4,800-capacity venue in Santiago that fills a major void in the South American market.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797277223,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/live-nation-dg-medios-unveil-plans-for-bci-music-hall-in-chile/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_14419c94911ae2376f9a",
+    "Title": "Nominations Open For Pollstar’s Women Of Live 2027",
+    "Description": "Nominations are now open for Pollstar’s Women Of Live 2027, celebrating the exceptional women shaping the future of live entertainment. The awards honor leadership, achievement, innovation, strategic vision, integrity, and the power to inspire.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797277023,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/nominations-open-for-pollstars-women-of-live-2027/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c4cb2422190dbbffc44b",
+    "Title": "The B-52s’ Fred Schneider on Fruitcake, the Origins of Love Shack, and the Rock & Roll Hall of Fame: Podcast",
+    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms Fred Schneider would like you to know that fruitcake is perfectly acceptable any time of year. The B-52s frontman spoke with Kyle Meredith about the new Dave Audé remix of “Fruitcake,” the gloriously ridiculous holiday staple from The Superions’ 2010 album Destination… Christmas! The…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/the-b-52s-fred-schneider-kyle-meredith-with-podcast-interview.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797276738,
+    "SourceURL": "https://consequence.net/2026/12/the-b-52s-fred-schneider-fruitcake-mesopotamia/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6568702204b9c92be5db",
+    "Title": "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
+    "Description": "Lady Gaga is giving fans another reason to call her Mother Monster, stepping into the role of Aurelia — a bloodthirsty shape-shifting woman-creature — in The Witcher 4 video game.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797276249,
+    "SourceURL": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b3d4f0da53982eef6243",
+    "Title": "Gigi Perez Talks Opening On Tour For Noah Kahan: ‘I See The Way That the Universe or God Did a 180 In My Life’",
+    "Description": "Below, Gigi Perez reflects on how early online support from Noah Kahan led her to an opening slot on the folk-pop star’s biggest tour yet.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797275601,
+    "SourceURL": "https://www.billboard.com/music/rock/gigi-perez-noah-kahan-the-great-divide-tour-interview-1236401833/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_49da1c85a840aaf3077b",
+    "Title": "Joan Jett and the Blackhearts Announce 2027 Las Vegas Residency",
+    "Description": "Joan Jett and the Blackhearts have announced a 2027 Las Vegas residency set to take place at the House of Blues inside Mandalay Bay Resort and Casino in June. Get Joan Jett Tickets Here The five-night run is scheduled for June 11th, 12th, 16th, 18th, and 19th, with a Citi…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Joan-Jett-and-the-Blackhearts-2023-Press-Photo.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Static_Social-Instagram_1080x1080_JoanJett_2027_Regional_HouseofBluesLasVegas_0611.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Static_Social-Instagram_1080x1080_JoanJett_2027_Regional_HouseofBluesLasVegas_0611.jpg?quality=80&w=1024"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797273957,
+    "SourceURL": "https://consequence.net/2026/12/joan-jett-and-the-blackhearts-2027-las-vegas-residency/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e46225ec355335608cfe",
+    "Title": "Earth, Wind & Fire Announces Live In Concert Summer Tour",
+    "Description": "Following a busy year on the road for the hit-makers, Earth, Wind & Fire have announced a 2027 North American summer tour with dates from June to September.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797273498,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/earth-wind-fire-announces-live-in-concert-summer-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_783f681472413e0f10d5",
+    "Title": "Shygirl Lands First Film Score",
+    "Description": "Peaches, from Hong Kong director Jenny Suen, co-stars Sophie Thatcher and Havana Rose Liu",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b202d2a484a09329b235a1e/master/pass/Shygirl.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797272966,
+    "SourceURL": "https://pitchfork.com/story/shygirl-lands-first-film-score/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0b944d9547b61130f0fe",
+    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Expansion; 2026 Charts; Qs With WME’s Kirk Sommer; Money Quotes, Way More",
+    "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion. Also here, write-ups on this year’s Top Ten Tours; an Executive Profile with Kirk Sommer, Global Head of Music at WME, home to clients including Bruno Mars, Shakira, The ",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271260,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/pollstars-2026-year-end-hub/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d3209c56b1194e4c7fea",
+    "Title": "Latin Music on Its Own Terms: Consequence Latino Looks Toward 2027",
+    "Description": "Much of our work laying the foundations for Consequence Latino since August has revolved around a deceptively simple question: What should a space dedicated to Latin music look like today? As we unveil our first year-end albums list and celebrate CA7RIEL & Paco Amoroso as our inaugural Latin Artists of the…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/consequecne-laitno-announcement-post.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Consequence-Latino-Logo-Editorial.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797271212,
+    "SourceURL": "https://consequence.net/2026/12/latin-music-consequence-latino-editorial/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_208be5a3a53abaa61edb",
+    "Title": "The Year In The Biz: Amongst Economic Uncertainly, Regulatory & Legal Challenges, The Shows Go On",
+    "Description": "There’s no argument what the biggest story in the live events industry was in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-the-biz-amongst-economic-uncertainly-regulatory-legal-challenges-the-shows-go-on/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0b66ed3845f620b8b069",
+    "Title": "Top Tours Of 2026: No. 2, Bruno Mars",
+    "Description": "Average Ticket Price: $176.79",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/top-tours-of-2026-no-2-bruno-mars/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3addb7dd8cf05b118241",
+    "Title": "The Year In Ticketing: Face Value, Fan-Friendly & All-In, As Artists Lead The Way",
+    "Description": "Tickets for hot shows have been hard to snag as long as there have been hot shows, but fans — including politicians, celebrities and even friends and family – are demanding a fair shot at snagging them, and artists are publicly doing their best to help it happen.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-ticketing-face-value-fan-friendly-all-in-as-artists-lead-the-way/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ed4c0aa925e3ae104ac0",
+    "Title": "The Year In New Headliners: Not Skipping Steps But Flying High",
+    "Description": "Every year, a new crop of headliners emerges, seemingly from out of nowhere.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-new-headliners-not-skipping-steps-but-flying-high/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2183fd3085bb5acf67fe",
+    "Title": "The Year In Rock: Classic Rockers Reach New Heights, Festivals Thrive & New Headliners Emerge",
+    "Description": "It’s hard to have a comeback if it never really went away, but rock music – and especially its heavier stylings — had more than a moment in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-rock-classic-rockers-reach-new-heights-festivals-thrive-new-headliners-emerge/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cb868937dd459a63f102",
+    "Title": "The Year In Country: It’s Ella’s Year, We’re Just Happy To Be Choosin’",
+    "Description": "When friends tell me they can’t believe Ella Langley’s “Choosin’ Texas,” the lamenting two-step friendly song, which spent 30 weeks on Billboard’s Hot 100 besting Mariah Carey’s evergreen “All I Want For Christmas” by eight weeks, I say, “Talk about ubiquity. And snobbery.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797271200,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-country-its-ellas-year-were-just-happy-to-be-choosin/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_68c085b74bf37128fcbd",
     "Title": "Phoebe Bridgers Postpones Acoustic U.K. Shows: ‘I’ve Never Been Sicker in My Life’",
     "Description": "The singer-songwriter revealed she had a \"viral infection\" and postponed her set at Circuit Kingston in England",
@@ -1560,30 +1858,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1add9b4566dc3b5017c6",
-    "Title": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
-    "Description": "Boston Calling Music Festival is taking another year off.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797098853,
-    "SourceURL": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0346d22e01bced7c5bd0",
-    "Title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
-    "Description": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797093514,
-    "SourceURL": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_76d06fa76fec3c6df6a1",
     "Title": "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
     "Description": "Nearly five months after going public with her Parkinson’s disease diagnosis, Carly Simon has offered insight into how the neurological disorder has affected her everyday life physically and psychologically. During an interview with Diane Sawyer on Good Morning America this week, the Grammy-winning singer-songwriter recalled experiencing occasional tremors before her…",
@@ -1749,18 +2023,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_96a4885e6432950133ed",
-    "Title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
-    "Description": "It took Guns N’ Roses three goes to get their Melbourne show off the ground.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797055100,
-    "SourceURL": "https://www.billboard.com/music/rock/guns-n-roses-melbourne-marvel-stadium-sound-failure-welcome-to-the-jungle-1236404306/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_b0ba943c3d322430b7f9",
     "Title": "Rapper 8Ball Rilis Singel Terbaru Roman Tirani",
     "Description": "Rapper 8Ball kembali menghadirkan karya terbaru melalui singel berjudul “Roman Tirani”. Kali ini, ia menawarkan pendekatan musikal yang berbeda dari karya-karya sebelumnya dengan meninggalkan format rap beat 16 bar yang selama ini lekat dengan musiknya. Diproduseri Benjamin, “Roman Tirani” hadir dengan komposisi yang lebih organik melalui permainan gitar, bas, dan drum, tanpa menghilangkan karakter liar yang telah menjadi identitas 8Ball.",
@@ -1772,18 +2034,6 @@
     "Date": 1797051653,
     "SourceURL": "https://pophariini.com/sehidup-semusik/rapper-8ball-rilis-singel-terbaru-roman-tirani/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dc2c7afcb2588439573d",
-    "Title": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
-    "Description": "2026 has been a jam-packed year for Charli xcx. The pop star released a pair of albums, starred in multiple films (including her own The Moment mockumentary), and is set to put a bow on the campaign with a Saturday Night Live performance on Dec. 19.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797042585,
-    "SourceURL": "https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1799,18 +2049,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_86e13a3f85eb1b5f8f8d",
-    "Title": "8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
-    "Description": "When the curtain dropped to kick off the Eternal Sunshine Tour in Oakland on June 6, Arianators were blown away by the polished final product, but didn’t have any clue as to the blood, sweat and tears that went into turning Ariana Grande‘s vision into a reality.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797034691,
-    "SourceURL": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_d10fb2127a0e82b4daba",
     "Title": "Yo La Tengo Detail Spring 2027 Tour",
     "Description": "Experience “An Evening With Yo La Tengo” across North America in May and June",
@@ -1821,42 +2059,6 @@
     "Author": "Pitchfork News",
     "Date": 1797031230,
     "SourceURL": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_70b942d1c3c24cab0a3e",
-    "Title": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
-    "Description": "A federal judge has refused to block Washington, D.C.’s new cap on concert ticket resale prices, clearing a key hurdle for the law to go into effect in 2027.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797030983,
-    "SourceURL": "https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f4d134a368ded5719432",
-    "Title": "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
-    "Description": "TOMORROW X TOGETHER is working with UNICEF to fight for a better tomorrow on behalf of young people.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797029447,
-    "SourceURL": "https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_01ea9e561d999e88eb8d",
-    "Title": "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797028645,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/u2-2027-the-greatest-show-on-earth-tour-tickets-shop-online-1236403516/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -2613,204 +2815,6 @@
     "Date": 1796965233,
     "SourceURL": "https://pophariini.com/kaleidospop-2026/musik-indonesia-2026-fenomena-dan-perubahan/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8a7adf472a1602818996",
-    "Title": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
-    "Description": "Three weeks after gamers were welcomed back to Vice City, Justice have released their sprawling score for Grand Theft Auto VI via Ed Banger Records and Because Music. Stream it below. Clocking in at approximately three hours across 50-plus tracks, the album marks the French electronic duo’s first foray into…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_-Original-Score.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Justice-Grand-Theft-Auto-VI-Original-Score-Album.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_-Original-Score.jpg?quality=80&w=1000"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796965231,
-    "SourceURL": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_764743121faefbe91ff7",
-    "Title": "CAT POWER 当日券のお知らせ",
-    "Description": "2026/12/14(月) EX THEATER ROPPONGI 公演の当日券を18:00～会場の当日券売場において スタンディング ￥13,000（税込） にて販売いたします。 公演詳細はこちら",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796960019,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/11/110096/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d0b9d60ce0d3cc1fa5fc",
-    "Title": "SIX60 当日券のお知らせ",
-    "Description": "2026/12/14(月) 代官山 UNIT 公演の当日券を18:00～会場の当日券売場において オールスタンディング ￥9,800-(税込/1Drink別)にて販売いたします。 公演詳細はこちら",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796959805,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/11/110094/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c3f152321e87530682b0",
-    "Title": "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
-    "Description": "Jackson refused to discuss the controversial \"wardrobe malfunction\" directly in new Apple TV+ documentary series Timberlake",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796959561,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-janet-jackson-super-bowl-timberlake-doc-1235673827/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6e6f2a179b6bb2661797",
-    "Title": "5周年を迎え⼤盛況のうちに幕を閉じた東北最⼤級の⾳楽フェスティバル 「LIVE AZUMA 2026」 興奮のダイジェスト映像公開！12/15には特別番組の放送も そして「LIVE AZUMA 2027」最速 “福テレ割” チケットの販売も決定！",
-    "Description": "福島市で開催され、今年5周年を迎え、⼤盛況で2⽇間の幕を閉じた⾳楽フェス「LIVE AZUMA 2026」のアフターダイジェストムーヴィーが公開となった。",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1796959412,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/11/110084/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b63d323ad695fe81fb6",
-    "Title": "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
-    "Description": "Mogwai have dug into their archives to unveil “If Not Destroyed: True,” a previously unreleased song dating back to 2002. The track offers another preview of the Scottish post-rock band’s career-spanning compilation, Happy Tears, set to release on January 8th. Stream it below. Surfacing more than two decades after it…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Mogwai-Previously-Unreleased-Song-If-Not-Destroyed-True.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796959304,
-    "SourceURL": "https://consequence.net/2026/12/mogwai-if-not-destroyed-true-release/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_112359e9734d3741bcda",
-    "Title": "Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him",
-    "Description": "Timberlake and Spears famously dated from 1999 to 2002",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796957967,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_29605f7420fde5a25435",
-    "Title": "John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’",
-    "Description": "In a moving tribute to Richard Mayer, the singer wrote, “the greatest honor I’ll ever know is that I was able to help take care of my father in his later years, along with my siblings”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796957934,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/john-mayer-father-richard-mayer-death-1235674113/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1ebd030ca7999efc879b",
-    "Title": "SIENNA SPIRO \"Mono No Aware\" | Vevo DSCVR Artist of the Year",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/Y_SCQ0pnfoY/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1796948738,
-    "SourceURL": "https://www.youtube.com/shorts/Y_SCQ0pnfoY",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_19715c9ca789dd73c052",
-    "Title": "Slash to Auction Guitars From His Vault for Mental Health Charities",
-    "Description": "Proceeds from the auction will benefit American Foundation for Suicide Prevention, the National Alliance on Mental Illness, and MusiCares",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796946815,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/slash-auction-guitars-mental-health-charities-1235673993/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_116b7ac17e9c3fdd5b81",
-    "Title": "Faith No More Announce First Show in 10 Years",
-    "Description": "Faith No More have announced a hometown show in Oakland, California, and it’s happening this month. The concert is set for the Fox Theater on December 18th. The gig will mark Faith No More’s first show in more than a decade, having last performed in August 2016. Tickets can only…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Faith-No-More-Oakland-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/11/Faith-No-More-2027.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Faith-No-More-Oakland-poster.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796945372,
-    "SourceURL": "https://consequence.net/2026/12/faith-no-more-first-show-10-years/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a20f37cb586f894ce754",
-    "Title": "Don McLean, Who Immortalized ‘The Day The Music Died’ In ‘American Pie’ Dies at 81",
-    "Description": "Don McLean, the singer-songwriter who turned the deaths of Buddy Holly, Ritchie Valens and the Big Bopper (disc jockey J.P. Richardson) into “the day the music died” in the 1971 hit “American Pie,” has passed from cardiac arrest brought on by complications of heart disease at the Desert Regional Medical Center in Palm Springs, CA.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796940953,
-    "SourceURL": "https://news.pollstar.com/2026/12/10/don-mclean-who-immortalized-the-day-the-music-died-in-american-pie-dies-at-81/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9efc9e57042f7e3993bc",
-    "Title": "Don McLean, “American Pie” Singer-Songwriter, Dead at 81",
-    "Description": "The artist, who also penned the hits “Vincent\" and \"And I Love You So,\" died of cardiac arrest brought on by complications of heart disease.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Don-McLean-Dead-at-81.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796939921,
-    "SourceURL": "https://consequence.net/2026/12/don-mclean-dead/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_db204e37c7ba58732c12",
-    "Title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
-    "Description": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1b1b04f88b51af71467dc6/master/pass/Don-Mclean.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796939767,
-    "SourceURL": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6cc151b6f98b08faffa2",
-    "Title": "goat (jp) Plot 2027 North American Tour",
-    "Description": "The Osaka band will make stops in New York, Los Angeles, Toronto, and more",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1b15d1be1ad41f0e4e2c47/master/pass/111%20photo%20by%20Yoshikazu%20Inoue.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1796939501,
-    "SourceURL": "https://pitchfork.com/story/goat-jp-plot-2027-north-american-tour/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
