@@ -20,6 +20,32 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_102c620df42e8b1193e9",
+    "Title": "FATHER OF PEACE 東京追加公演決定！",
+    "Description": "2027年2月の東京2公演がSOLD OUT！ さらに、東京追加公演の開催が決定！ 京都公演のチケットも残りわずか。 ライブならではの灼熱のパフォーマンスをお見逃しなく！ 公演ページはこちら",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797210047,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/14/110066/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7a7d49b09dc7da791788",
+    "Title": "Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event",
+    "Description": "Longtime Journey drummer Deen Castronovo died Saturday after collapsing during a private event in Scottsdale, Arizona. He was 62 years old. Per TMZ, Scottsdale police and fire personnel responded to a medical emergency involving Castronovo at the Scottsdale Stadium clubhouse at approximately 8:55 p.m. local time. First responders administered CPR…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Deen-Castronovo.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797202185,
+    "SourceURL": "https://consequence.net/2026/12/journey-drummer-deen-castronovo-dead-at-62/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_a5cbb88e4d61700bceb3",
     "Title": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
     "Description": "The music community is remembering Journey drummer Deen Castronovo following his death at 62.",
@@ -86,6 +112,7 @@
     "Title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
     "Description": "Gerry Roslie, the singer of garage rock exemplars and punk forebears the Sonics, has died. Roslie was 82 years old, and his death was confirmed by Jordan Albertsen, the director of Boom: A Film About the Sonics, to Rolling Stone. “The world just got a lot quieter,” Albertsen said in…",
     "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Gerry-Roslie.jpeg?quality=80",
       "https://consequence.net/wp-content/uploads/2026/12/The-Sonics.jpg?quality=80"
     ],
     "Important": false,
@@ -147,7 +174,7 @@
   },
   {
     "id": "news_c6161a2a1978639d7255",
-    "Title": "Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Debut, Dies at 61",
+    "Title": "Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61",
     "Description": "Tracy Marander, the former girlfriend of Kurt Cobain whose photograph of Nirvana graced the cover of their debut album Bleach, has died after a fight with cancer. Marander was 61 years old, and her husband, Matt Estrada, confirmed her death on a social media post, saying, “Our hearts are broken,…",
     "ImageURL": [
       "https://consequence.net/wp-content/uploads/2026/12/Bleach-cover.jpg?quality=80"
@@ -156,7 +183,7 @@
     "Author": "Consequence",
     "Date": 1797181461,
     "SourceURL": "https://consequence.net/2026/12/tracy-marander-dies/",
-    "Category": "Releases News",
+    "Category": "Discovery",
     "MusicRelevant": true
   },
   {
@@ -390,6 +417,7 @@
     "Title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
     "Description": "For the second time in the past week, super producer Andrew Watt and Red Hot Chili Peppers drummer Chad Smith took the stage to anchor an all-star jam session in New York. But whereas the first gig was bankrolled by Eldridge Industries founder Todd Boehly for his company’s annual holiday…",
     "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Springsteen-Jagger-Stipe.jpeg?quality=80",
       "https://consequence.net/wp-content/uploads/2026/12/Mick-Jagger-and-Bruce-Springsteen.jpeg?quality=80"
     ],
     "Important": false,
@@ -2475,22 +2503,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_efe05f3f83d66c0e9e84",
-    "Title": "Laura Itandehui Captivates Brooklyn With Boleros, Rancheras and Love Songs in Her NY Debut: Review",
-    "Description": "This past Sunday, December 6th, Mexican singer-songwriter Laura Itandehui took the stage at Public Records in Brooklyn. Presented as part of the World Music Series, the show was originally scheduled for September but ultimately postponed due to visa delays. Three months later, Itandehui finally made her New York debut with…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-and-Augusto-Bracho.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-talks-to-the-crowd-at-Public-Records.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Laura-Itandehui-at-Public-Records.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796925934,
-    "SourceURL": "https://consequence.net/2026/12/laura-itandehui-brooklyn-show-review/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_d735de04378251b969eb",
     "Title": "Philip Glass & Friends Headline 40th And Final Tibet House U.S. Benefit Concert At Carnegie Hall",
     "Description": "After four decades, the Tibet House U.S. Annual Benefit Concert: Philip Glass & Friends will take its final bow on March 4, 2027, returning to the Stern Auditorium/Perelman Stage at Carnegie Hall for a landmark 40th Anniversary Celebration.",
@@ -2797,20 +2809,6 @@
     "Date": 1796889304,
     "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_74c64f56eae25a507d9b",
-    "Title": "Pixy Plum Hadirkan Konsep Jurnal Perjalanan dalam Marigold Crafters: Trails et Voyage Journals",
-    "Description": "Band alternatif asal Surabaya, Pixy Plum, resmi merilis EP bertajuk Marigold Crafters: Trails et Voyage Journals pada 21 November 2026. Melalui empat lagu di dalamnya, mereka menghadirkan sebuah konsep musikal yang terinspirasi dari perjalanan dan catatan jurnal. Menariknya, materi dalam EP ini berasal dari dua periode rekaman berbeda, yakni dua lagu yang dikerjakan pada 2022 dan dua lainnya pada 2025.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-50.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796884143,
-    "SourceURL": "https://pophariini.com/news/pixy-plum-hadirkan-konsep-jurnal-perjalanan-dalam-marigold-crafters-trails-et-voyage-journals/",
-    "Category": "Indonesia",
     "MusicRelevant": true
   }
 ]
