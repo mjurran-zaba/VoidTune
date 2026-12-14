@@ -20,6 +20,117 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797243513,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_981acb3dd6fed6fffbaa",
+    "Title": "DOMi&JD BECK グッズ販売・サイン会のお知らせ！",
+    "Description": "12/15(火) 豊洲PIT：16:00〜17:30",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797243044,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/14/110190/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ff7d2b586c32ee317b91",
+    "Title": "“The unsung hero of Nirvana”, ‘Bleach’ photographer and Kurt Cobain’s ex-girlfriend Tracy Marander dies, age 61",
+    "Description": "Tracy Marander, the “unsung hero of Nirvana” and ex-girlfriend of Kurt Cobain, has died aged 61 following a battle with cancer.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/bleach-nirvana@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797241564,
+    "SourceURL": "https://www.nme.com/news/music/nirvana-bleach-photographer-and-kurt-cobains-ex-tracy-marander-dies-age-61-3978763",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e210e4acdd0e0b54fcd0",
+    "Title": "No Na show us ‘Life On The Island’ in exclusive playlist to accompany The Cover",
+    "Description": "NME’s latest stars of The Cover, No Na, have created an exclusive playlist to accompany the story’s launch – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/NO-NA-NME-COVER-CREDIT-TOSHIO-OHNO@2000X1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797240632,
+    "SourceURL": "https://www.nme.com/news/music/no-na-nme-the-cover-playlist-life-on-the-island-3978738",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9772050d4bb7d5103746",
+    "Title": "A Perfect Circle公演にお越しのお客様へ注意事項のご案内",
+    "Description": "安全にコンサートを行うために、ご来場の皆様にご協力をお願いいたします。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797237636,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/14/110156/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d9093d532733e2cc19af",
+    "Title": "Tomorrowland Hails Successful Thailand Debut",
+    "Description": "The first edition of Tomorrowland Thailand welcomed 150,000 People of Tomorrow (50,000 per day) from more than 180 nationalities at Wisdom Valley in Pattaya, Dec. 11-13.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797237275,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/tomorrowland-hails-successful-thailand-debut/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_50dd2c27c846d52b89ac",
+    "Title": "Live Nation Measures 2026 Economic Impact In Singapore",
+    "Description": "From The Weeknd to BTS – a study commissioned by Live Nation and conducted by Oxford Economics shows that “concerts and events promoted by Live Nation in 2026 contributed SGD 215 million [$166 million] to Singapore’s GDP and supported around 2,140 jobs.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797236108,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/live-nation-measures-2026-economic-impact-in-singapore/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2215859897ae81aa93c9",
+    "Title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
+    "Description": "Frankie Valli is recovering in a Los Angeles hospital, and his team expects him to be discharged soon.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797228013,
+    "SourceURL": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_796e3c0d95c466bef093",
     "Title": "Warren Hue Gandeng NIKI Kenang Kawasan Tempat Mereka Tumbuh lewat SENAYAN",
     "Description": "Warren Hue menggandeng NIKI dalam singel “SENAYAN”, sebuah penghormatan untuk kawasan Jakarta tempat keduanya tumbuh besar. Lagu ini disiapkan sebagai pembuka album WARREN yang dijadwalkan hadir pada 2027, sekaligus melanjutkan eksplorasi Warren menuju musik R&B dan elektronik.",
@@ -511,7 +622,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/slayyyter_live_2024.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797158187,
     "SourceURL": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
     "Category": "Releases News",
@@ -578,7 +689,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/boston_calling_festival.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797154720,
     "SourceURL": "https://www.nme.com/news/music/boston-calling-festival-postponed-second-consecutive-year-return-planned-2028-3978710",
     "Category": "Live News",
@@ -592,10 +703,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/dave_keuning_killers.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797151516,
     "SourceURL": "https://www.nme.com/news/music/the-killers-dave-keuning-wife-jumps-window-with-baby-escape-armed-burglars-3978706",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1006,10 +1117,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/madonna_photo_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797075511,
     "SourceURL": "https://www.nme.com/news/music/check-out-madonnas-huge-35-minute-confessions-ii-megamix-3978698",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1034,10 +1145,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/phoebe_bridgers_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797072095,
     "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-57-minutes-lost-weekend-demos-usb-fans-berlin-3978693",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1638,18 +1749,6 @@
     "Author": "Pitchfork News",
     "Date": 1797008559,
     "SourceURL": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b84f8a0297f6e20008d3",
-    "Title": "Romeo Santos and Prince Royce Finally Collaborated — And The Results Were Massive: ‘Everything Has Been A Blessing’",
-    "Description": "The surprise collaborative album that Romeo Santos and Prince Royce dropped last holiday season has turned out to be the gift that keeps on giving for the bachata superstars. Released in November 2025 by I Love Amiguita/Sony Latin Music and aptly titled Better Late Than Never — after years of speculation about a possible team-up between the King and the Prince of Bachata — the set debuted at Nos. 1 and 2 on Billboard’s Top Tropical Albums and Top Latin Albums charts, respectively.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797008417,
-    "SourceURL": "https://www.billboard.com/music/latin/romeo-santos-prince-royce-collaborative-album-tour-setlist-1236401222/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2709,100 +2808,6 @@
     "Author": "NME Music",
     "Date": 1796907002,
     "SourceURL": "https://www.nme.com/news/music/taylor-swift-attends-secret-randy-newman-show-in-la-where-he-debuts-new-song-about-her-3978463",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a93fdb56bc2f7f6ac3b0",
-    "Title": "Scottish Event Campus Records Highest Ever Annual Turnover",
-    "Description": "The Scottish Event Campus (SEC) increased its turnover year-on-year by 10% to a record level of £59.6 million ($124.6 million).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796906296,
-    "SourceURL": "https://news.pollstar.com/2026/12/10/scottish-event-campus-records-highest-ever-annual-turnover/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cab2c2faf0c570b864cd",
-    "Title": "Guns N’ Roses’ Slash auctions personal guitars for mental health and suicide charities",
-    "Description": "Slash is auctioning off guitars from his personal collection to raise funds and awareness for mental health and suicide-prevention charities.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Slashpersonalguitarauctionmentalhealthcharities-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796905063,
-    "SourceURL": "https://www.nme.com/news/music/guns-n-roses-slash-guitar-auction-mental-health-charities-3978438",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0ec928c8673c79e1ef8e",
-    "Title": "‘Like A Fair Trade Label For Artists’ Liveurope Surpasses 6,500 Concerts Since 2014",
-    "Description": "Since Liveurope was launched in 2014 as part of the European Union’s Creative Europe program, and has since been helping the European grassroots music scene with a financial incentive system designed to take out some of the risk when booking new acts into small venues.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796904744,
-    "SourceURL": "https://news.pollstar.com/2026/12/10/like-a-fair-trade-label-for-artists-liveurope-surpasses-6500-concerts-since-2014/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_047ac0132a110fb32146",
-    "Title": "Victim’s family drop wrongful death lawsuit against D4vd to “focus solely on criminal case”",
-    "Description": "The family of a teenage girl who was found dead in the trunk of D4vd’s car have dropped their wrongful death lawsuit, and will be focusing “solely on the criminal case”.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/d4vd@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796902873,
-    "SourceURL": "https://www.nme.com/news/music/victims-family-drop-wrongful-death-lawsuit-against-d4vd-to-focus-solely-on-criminal-case-3978439",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d34db24fb0993e7f9f71",
-    "Title": "Indro Warkop, Datuk Awie, dan Orkes Nunung Cs di Malam Penutupan Nongkrong di Warung Kopi",
-    "Description": "Gelaran Nongkrong di Warung Kopi resmi menutup rangkaian acaranya pada Minggu, 6 Desember 2026, di peers, M Bloc Space, Jakarta. Salah satu momen yang menjadi perhatian dalam malam penutupan tersebut adalah pertemuan Indro Warkop dan Datuk Awie bersama Orkes Nunung Cs di atas panggung. Ketiganya menghadirkan kembali suasana hiburan yang lekat dengan perjalanan Warkop DKI melalui sejumlah lagu yang pernah menjadi bagian dari sejarah kelompok komedi legendaris tersebut.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/1.-Main-Photo-e1796883694820.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796900452,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/indro-warkop-datuk-awie-dan-orkes-nunung-cs-di-malam-penutupan-nongkrong-di-warung-kopi/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fb5a88b4f330dad173c4",
-    "Title": "Bring Me The Horizon team up with Sega Bodega on intense new single ‘PROTOTYPE’ from ‘Sonic 4’",
-    "Description": "Bring Me The Horizon have joined forces with Sega Bodega for the immense new song ‘PROTOTYPE’ – written for Sonic The Hedgehog 4.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/09/NMEAR_NME-READING-2025-BMTH-LIVE-DEREK-BREMNER-14@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796899629,
-    "SourceURL": "https://www.nme.com/news/bring-me-the-horizon-team-up-with-sega-bodega-on-intense-new-single-prototype-from-sonic-4-3978427",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1423a40dc1950540fbd",
-    "Title": "Carl Craig joins class action lawsuit against AI software Suno",
-    "Description": "Carl Craig is the latest artist to join a class action lawsuit against the AI software company Suno, claiming that it has used his name without consent.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/carl-craig@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796897094,
-    "SourceURL": "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
     "Category": "News",
     "MusicRelevant": true
   }
