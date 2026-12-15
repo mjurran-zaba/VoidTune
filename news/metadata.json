@@ -20,6 +20,238 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_45fbcad4e464d4a7adf7",
+    "Title": "Grand Ole Opry And Austin City Limits Partner For ACL On Tour At The Grand Ole Opry On Feb. 25",
+    "Description": "The Grand Ole Opry, the longest-running show in radio history, and Austin City Limits, the longest-running music program in television history, announce a first-ever partnership: “ACL On Tour at the Grand Ole Opry” taking place Feb. 25 at the Grand Ole Opry House in Nashville.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797296325,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/grand-ole-opry-and-austin-city-limits-partner-for-acl-on-tour-at-the-grand-ole-opry-on-feb-25/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_56c29282fa1cfc1ce9dd",
+    "Title": "Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797294592,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/where-to-buy-ella-langley-2027-dandelion-tour-tickets-1236399635/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_99011002ea5a230f5659",
+    "Title": "YNW Melly ‘Greatly Relieved’ as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+    "Description": "\"While this is a significant development, our position remains unchanged: [Melly] is innocent,\" the rapper's lawyers say",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797294494,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6c1f7a96331348e199a0",
+    "Title": "David Bowie Named UN’s Inaugural Global Limelight Award Honoree",
+    "Description": "David Bowie has been named the inaugural recipient of the Global Limelight Award, an international cultural honor intended to “celebrate artists whose influence transcends boundaries, expands human expression and inspires future generations.” The award will be presented in Bowie’s adopted home of New York City on Jan. 8, 2027, on what would have been the rock legend’s 80th birthday.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797293922,
+    "SourceURL": "https://www.billboard.com/music/awards/david-bowie-united-nations-global-limelight-award-honoree-1236406669/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7384e19e13502121cd73",
+    "Title": "Dionne Warwick Appears to Announce Retirement, Thanks Fans for the ‘Love, the Care, and the Attention’",
+    "Description": "\"I want you to know how much I've loved you and I hope that I've given back all the joy and tenderness and care that you've given me,\" singer says",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797293367,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/dionne-warwick-announces-retirement-1235676077/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b1185e233379dd9af0a7",
+    "Title": "Dionne Warwick Announces Retirement After 66 Years",
+    "Description": "Dionne Warwick has announced her retirement at the age of 86, bringing an illustrious 66-year career to a close. The legendary singer announced the news in a statement posted to social media on Monday, writing, “I’m getting ready to make a statement that I never knew when or how to…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Dionne-Warwick.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797292760,
+    "SourceURL": "https://consequence.net/2026/12/dionne-warwick-announces-retirement/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_457af3ebdaa06ab9ce8c",
+    "Title": "‘The Breakdown’: Ashe Details The Making of Her Breakthrough Hit ‘Stop The Wedding!’",
+    "Description": "Ashe's global smash came to her shortly before she married her second husband: \"I just thought, 'Gosh, I really should have stopped that first wedding,\" she says.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797292681,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/the-breakdown-ashe-stop-the-wedding-1235676048/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dace06dd545d36b5f75",
+    "Title": "Billboard’s Music Industry Events Calendar",
+    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797291420,
+    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2dcf84538b39f72e3684",
+    "Title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
+    "Description": "The complaint alleged that Yes used a composition by fellow prog-rock musician Riz Story without permission for their 2021 single “Dare to Know”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797291200,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_912840326aeee50202df",
+    "Title": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
+    "Description": "A year and a half after President Donald Trump first attempted to fire Register of Copyrights Shira Perlmutter, Congress has given him new power to choose the influential leader in U.S. intellectual property policy.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797290821,
+    "SourceURL": "https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3479343c1697dabdcf58",
+    "Title": "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
+    "Description": "Phoebe Bridgers has been forced to postpone her U.K. acoustic shows for a second time after contracting a viral infection, the singer announced Monday (Dec. 14).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797288873,
+    "SourceURL": "https://www.billboard.com/music/music-news/phoebe-bridgers-postpones-uk-sick-1236406627/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_87baf7cebfb8c8e18a0e",
+    "Title": "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
+    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2028b32a044feee2cc3592/master/pass/P4K26-1214_Selects_2x1.gif"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797287320,
+    "SourceURL": "https://pitchfork.com/story/oklou-mike-and-more-this-weeks-pitchfork-selects-playlist/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8bb410207070465ae606",
+    "Title": "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
+    "Description": "Breakaway, the multi-city dance music festival and entertainment company, has named Piper Heitzler its chief revenue officer.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797286192,
+    "SourceURL": "https://www.billboard.com/pro/dance-festival-breakaway-piper-heitzler-chief-revenue/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_aced8851e80e2fb2a3f6",
+    "Title": "‘WWE Raw’ (2027): Here’s How to Shop Affordable Tour Tickets Online",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797285623,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/wwe-raw-2027-tour-shop-buy-tickets-online-1236404129/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_73d32e4d8ad771131289",
+    "Title": "Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill",
+    "Description": "Over 250 artists have signed their support for the Great Divide Act, including Billie Eilish, Mitski, Public Enemy, and Tears for Fears",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797285283,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dbd89b06eb0b74230cad",
+    "Title": "The Best K-Pop Holiday Gifts, According to a Fan Who’s Attended More Than 100 Concerts Over the Years",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797285129,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/best-k-pop-gifts-official-fan-merch-collabs-buy-online-2026-1236406427/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_67088b877c317033b135",
+    "Title": "From Tickets to Tech, Here Are the Best Last-Minute Christmas Gifts for Music Lovers to Shop Online",
+    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797284948,
+    "SourceURL": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-music-lovers-shop-online-2026-1236360927/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_96757b208b782783c687",
+    "Title": "Everything We Know About Gotye Versus Doechii",
+    "Description": "The Australian musician's team has brought a copyright infringement claim against the rapper's 2025 hit \"Anxiety\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797283786,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0400c6f46fcf81296897",
+    "Title": "YNW Melly No Longer Facing Death Penalty as Second Murder Trial Approaches",
+    "Description": "After years spent pursuing capital punishment against YNW Melly, prosecutors have abruptly reversed course just weeks before the Florida rapper’s long-awaited second murder trial.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797283295,
+    "SourceURL": "https://www.billboard.com/pro/ynw-melly-no-longer-facing-death-penalty-murder-trial/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_69b95df85380f0edec44",
     "Title": "Bella Kay 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
@@ -41,6 +273,20 @@
       "2027-05-05"
     ],
     "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_4c69b8e5370c8c2ede63",
+    "Title": "Watch Elias Rønnenfelt Cover “Fairytale of New York”",
+    "Description": "The Iceage frontman channeled Shane MacGowan on Danish national televition",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b204f4ae424d788a3d6a570/master/pass/Elias-R%C3%B8nnenfelt-Shane-MacGowan.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797282442,
+    "SourceURL": "https://pitchfork.com/story/watch-elias-ronnenfelt-cover-fairytale-of-new-york/",
+    "Category": "News",
+    "MusicRelevant": true
   },
   {
     "id": "news_b27b0ed67c55dba09dd6",
@@ -784,10 +1030,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/gerry-roslie@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797249744,
     "SourceURL": "https://www.nme.com/news/music/tributes-proto-punk-icon-gerry-roslie-the-sonics-dies-age-82-3978785",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -852,10 +1098,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/watt-smith-irving-centre4@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797246884,
     "SourceURL": "https://www.nme.com/news/music/watch-mick-jagger-bruce-springsteen-michael-stipe-patti-smith-perform-tiny-show-3978776",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1072,54 +1318,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_a5cbb88e4d61700bceb3",
-    "Title": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
-    "Description": "The music community is remembering Journey drummer Deen Castronovo following his death at 62.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797194089,
-    "SourceURL": "https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1bcc61c5cf21011fa863",
-    "Title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
-    "Description": "Don Toliver captures his second No. 1 on the Billboard 200 albums chart as NITROUS debuts atop the list dated Dec. 19. It follows the No. 1 bow of OCTANE in February. He’s the second act, and first soloist, to land two No. 1s in 2026, following pop group ATEEZ.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797192023,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b43b1ac6ebb5f126ea97",
-    "Title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
-    "Description": "Lee Majors, who starred in The Six Million Dollar Man and The Fall Guy and became one of the biggest stars in American television and pop culture in the 1970s and ’80s, has died. He was 87.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797189656,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e243f5fcb0dc9c2f6bbf",
-    "Title": "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
-    "Description": "The wife of The Killers guitarist Dave Keuning is sharing details of how she escaped a burglary at the couple’s Los Angeles home with their infant daughter.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797188264,
-    "SourceURL": "https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_a056de34d5783875a9b4",
     "Title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
     "Description": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
@@ -1158,18 +1356,6 @@
     "Date": 1797186313,
     "SourceURL": "https://news.pollstar.com/2026/12/13/api-test-article/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4f52a88784c0614a3aff",
-    "Title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
-    "Description": "Deen Castronovo, the longtime drummer for Journey, has died. He was 62.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797183747,
-    "SourceURL": "https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1427,18 +1613,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_a772c77ee1d56db23ff3",
-    "Title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
-    "Description": "We’re not sure what Taylor Swift wished for as she blew out the candles on her birthday cake on Dec. 13, 2025, but it sure seems like all her wishes came true. The past 12 months may have been among the best she’s ever had, both personally and professionally.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797166800,
-    "SourceURL": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_4f8a3185a73e9c59fd99",
     "Title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
     "Description": "For the second time in the past week, super producer Andrew Watt and Red Hot Chili Peppers drummer Chad Smith took the stage to anchor an all-star jam session in New York. But whereas the first gig was bankrolled by Eldridge Industries founder Todd Boehly for his company’s annual holiday…",
@@ -1478,18 +1652,6 @@
     "Author": "NME Music",
     "Date": 1797158187,
     "SourceURL": "https://www.nme.com/news/music/watch-slayyyter-play-brand-new-chanel-and-crank-on-saturday-night-live-debut-3978713",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e4b764dd6e70abdc53f8",
-    "Title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
-    "Description": "Slayyyter capped her breakout year with her Saturday Night Live debut.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797156300,
-    "SourceURL": "https://www.billboard.com/music/pop/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
     "Category": "Releases News",
     "MusicRelevant": true
   },
@@ -1575,18 +1737,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_43a4209c78e752348b4f",
-    "Title": "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
-    "Description": "Ten years after Melbourne’s Cherry Bar opened its doors on a Sunday morning so fans could watch Lemmy Kilmister’s funeral, the rock venue is becoming a permanent home for part of his ashes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797146210,
-    "SourceURL": "https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_6be8f447e0ad6a8966bd",
     "Title": "Jonah Kagen 2027",
     "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
@@ -1654,18 +1804,6 @@
     "Author": "Rolling Stone",
     "Date": 1797119892,
     "SourceURL": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ff855fdf87fecd8f96d6",
-    "Title": "The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside",
-    "Description": "The Los Angeles home of The Killers guitarist Dave Keuning was burglarized while a woman and a baby were inside the residence.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797110025,
-    "SourceURL": "https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1844,18 +1982,6 @@
       "2027-05-25"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_ce1a26f9b5d02a8ee54d",
-    "Title": "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
-    "Description": "Britney Spears is seemingly responding to comments Justin Timberlake made about their past relationship in his new docuseries.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797104835,
-    "SourceURL": "https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
-    "Category": "News",
-    "MusicRelevant": true
   },
   {
     "id": "news_76d06fa76fec3c6df6a1",
@@ -2681,140 +2807,6 @@
     "Date": 1796997600,
     "SourceURL": "https://news.pollstar.com/2026/12/11/the-gold-standard-how-marshall-arts-has-thrived-for-50-years-in-the-live-business/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b25ac4bd8ddd1d07210",
-    "Title": "Take That Unveiled As 2027 Recipients Of The Brit Award For Outstanding Contribution To Music",
-    "Description": "The BRIT Awards announced today that Take That, one of the UK’s most successful bands ever, will be honored with the Outstanding Contribution to Music award at this year’s ceremony, taking place at Manchester’s Co-op Live on Saturday Feb. 27, 2027.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796993121,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/take-that-unveiled-as-2027-recipients-of-the-brit-award-for-outstanding-contribution-to-music/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_adceef9292dfc5bd46b1",
-    "Title": "Charli XCX says Madonna collab “inspired me to start getting back into the studio with other artists again”",
-    "Description": "Charli XCX has said her recent collaboration with Madonna “inspired [her] to start getting back into the studio with other artists again”, while hinting at upcoming new music.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/05/charli_xcx_press.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796992971,
-    "SourceURL": "https://www.nme.com/news/charli-xcx-says-madonna-collab-inspired-her-to-get-in-studio-with-other-artists-3978606",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_17b6dfec783ee01c44de",
-    "Title": "BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award",
-    "Description": "Take That are set to be honoured with the Outstanding Contribution To Music award at the BRITs 2027.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/09/TakeThatTheCircusLive-tour-news.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796988685,
-    "SourceURL": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e9b3354b4a8e5bd56a3c",
-    "Title": "Hindia Lanjutkan Post Order Set di Jakarta dan Yogyakarta",
-    "Description": "Hindia akan membawa Post Order Set ke rangkaian Post Order Party di Jakarta pada 27 Januari 2027 dan Yogyakarta pada 29 Januari 2027. Acara yang berfokus pada musik dance dan elektronik ini dipersembahkan Sepuluh Dua Empat bersama Seraya Live dan Letralive Indonesia, dengan susunan penampil berbeda di setiap kota. Hal ini diumumkan pertama kali lewat unggahan di Instagram @sepuluh2empat.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Hindia-Doves-_25-Publicity-Photo-02-oleh-Meidiana-Tahir-e1796884398498.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796986802,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/hindia-lanjutkan-post-order-set-di-jakarta-dan-yogyakarta/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f01a30ec3bd1c314fc74",
-    "Title": "Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for the first time since 2011",
-    "Description": "Queens Of The Stone Age played ‘I Was A Teenage Hand Model’ live for the first time in 15 years last night (Thursday December 10). Watch the footage below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2023-QUEENS-OF-THE-STONE-AGE-LIVE-6-PHOTO-CREDIT-ANDY-FORD@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796985717,
-    "SourceURL": "https://www.nme.com/news/music/watch-queens-of-the-stone-age-play-i-was-a-teenage-hand-model-for-first-time-since-2011-3978568",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1a81fc40be4deb02b8c5",
-    "Title": "Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis",
-    "Description": "Lady Gaga has joined the cast of The Witcher 4, playing the bloodthirsty Aurelia in the hit video game series.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796985543,
-    "SourceURL": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6288421327f2004cd0fd",
-    "Title": "Watch Sam Fender join Aaron Rowe on stage in London",
-    "Description": "Sam Fender made a surprise appearance on stage with Aaron Rowe in London last night (Thursday December 10). Watch the footage below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/01/NMEAR_NME-READING-2023-SAM-FENDER-LIVE-ANDY-FORD-8@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796983585,
-    "SourceURL": "https://www.nme.com/news/music/watch-sam-fender-join-aaron-rowe-on-stage-in-london-3978557",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dccad3bb41f635314d62",
-    "Title": "Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’",
-    "Description": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1796980566,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ba6db65e0194d62daed0",
-    "Title": "Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent”",
-    "Description": "Don McLean, the US folk singer best known for ‘American Pie’, has died aged 81.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/DonMcLean-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796979887,
-    "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8044863a02690d8787cc",
-    "Title": "Musik Indonesia 2026: Fenomena dan Perubahan",
-    "Description": "Tahun 2026 memperlihatkan bagaimana musik Indonesia terus bergerak mengikuti perubahan zaman. Perkembangan ini tidak hanya terlihat dari karya-karya baru yang dirilis para musisi, tetapi juga dari cara musik ditemukan, didistribusikan, dinikmati, dan dibicarakan. Di tengah perubahan tersebut, berbagai pihak di dalam ekosistem musik turut mencari cara untuk tetap relevan sekaligus membuka kemungkinan baru.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1796965233,
-    "SourceURL": "https://pophariini.com/kaleidospop-2026/musik-indonesia-2026-fenomena-dan-perubahan/",
-    "Category": "Indonesia",
     "MusicRelevant": true
   }
 ]
