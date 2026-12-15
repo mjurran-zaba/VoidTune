@@ -20,13 +20,327 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_ea43f892682634c1f988",
+    "Title": "The 30 Best Dance Tracks of 2026: Staff Picks",
+    "Description": "Ask 10 people about the state of dance music in 2026 and you’ll likely get 10 different answers. The scene has never been worse; it’s never been better. AI is making the music generic; AI is providing exciting new ways to create. Dance is too pop; pop and dance belong together. Club culture has never been more mainstream; the mainstream doesn’t understand dance and never will.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797368253,
+    "SourceURL": "https://www.billboard.com/lists/best-dance-songs-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7547c98c353e2eda3a12",
+    "Title": "Sonesta International Hotels and Rolling Stone Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
+    "Description": "Sonesta International Hotels and Rolling Stone brought the 2026 Musicians on Musicians satellite series to a memorable close in San Juan, Puerto Rico, with an intimate evening of music and conversation at The Royal Sonesta San Juan. Featuring two of the island’s hottest música urbana stars, Álvaro Díaz and Melodie, the event celebrated Puerto Rico’s […]",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797368074,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_033c1b3485cb7c7a1fff",
+    "Title": "Jelly Roll’s Daughter Bailee Ann Reveals Rare Health Condition: ‘I Look Like a Little Bit of a Cutting Board’",
+    "Description": "Jelly Roll’s daughter, Bailee Ann DeFord, is opening up about her health after months of medical complications.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797367763,
+    "SourceURL": "https://www.billboard.com/music/music-news/jelly-roll-daughter-bailee-ann-reveals-rare-health-condition-1236407096/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4ef423db794e53aadb3b",
+    "Title": "Gotye Doechii Lawsuit, Olivia Dean Settlement, Johnny Gill Ruling & More Top Music Law News",
+    "Description": "THE BIG STORY: What’s the saying? When you assume, you make an a** out of you and me?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797366768,
+    "SourceURL": "https://www.billboard.com/pro/legal-beat-doechii-gotye-olivia-dean-johnny-gill/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7cae9bae3338a8c14b2c",
+    "Title": "2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists",
+    "Description": "Christmas came early for those lucky enough to make the Oscar shortlists in 12 categories, including best original song and best original score. For everybody else, they can get the disappointment out of the way early and avoid going into nominations morning (Jan. 21) with false hopes.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797366703,
+    "SourceURL": "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3ef95ea6933c6e4f1d01",
+    "Title": "Queen Latifah Will Return to Host the 2027 American Music Awards",
+    "Description": "The rapper and actress hosted this year's show, and first helmed the ceremony in 1995",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797366653,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dde358542b8113f7c4a4",
+    "Title": "10 Best Country Albums of 2026: Staff Picks",
+    "Description": "Country music was a towering part of the greater music scene in 2026. Of course, that’s largely thanks to Ella Langley’s 30-week Hot 100 No. 1 “Choosin’ Texas,” but also partly due to songs from Langley, Morgan Wallen, Stella Lefty, Taylor Swift, Luke Combs and Cody Johnson, all of whom landed on Billboard’s 2026 Year-End Hot 100 Songs chart.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797366610,
+    "SourceURL": "https://www.billboard.com/lists/best-country-albums-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_88421e5d27f6e394f178",
+    "Title": "How Sting Became CA7RIEL & Paco Amoroso’s Wellness Guru (Sort Of): ‘It’s Only a Conceptual Space’",
+    "Description": "People keep reaching out to Sting to ask if they can join his wellness center. There’s just one problem: It doesn’t exist.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797366207,
+    "SourceURL": "https://www.billboard.com/music/latin/sting-ca7riel-paco-guru-jesus-tuvo-mal-dia-grammy-interview-1236406859/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6520bf26b79e4f459132",
+    "Title": "Sheryl Crow, Lyle Lovett, Chris Isaak to Make Opry Debuts As Grand Ole Opry & ‘Austin City Limits’ Team-Up",
+    "Description": "Three music legends will make their Grand Ole Opry debuts in 2027, when the Opry teams up with Austin City Limits for “ACL on Tour at the Grand Ole Opry,” to be held Feb. 25 at Nashville’s Grand Ole Opry House.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797366050,
+    "SourceURL": "https://www.billboard.com/music/country/sheryl-crow-lyle-lovett-grand-ol-opry-debut-acl-partnership-1236407099/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_84ae6ac9d4f2e396b8b0",
+    "Title": "David Bowie, Dolly Parton, and Prince Are Apparently Wizards in HBO’s Harry Potter Series",
+    "Description": "HBO’s upcoming Harry Potter series is taking its 1990s setting very seriously — enough to make David Bowie, Dolly Parton, and Prince part of the Wizarding World. According to a new Variety feature, showrunner Francesca Gardiner conceived the reboot as a full-fledged period piece, with the art department describing its…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Harry-Dolly-Bowie.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/new-harry-potter-grounded-in-the-90s.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797364782,
+    "SourceURL": "https://consequence.net/2026/12/harry-potter-hbo-david-bowie-dolly-parton-prince-wizards/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5b0365969ef3083cf0a7",
+    "Title": "Alabama Shakes Announce Spring 2027 Tour",
+    "Description": "Alabama Shakes is continuing to support I Must Be Dreaming, the band’s first album in more than a decade, with a spring tour scheduled across the South.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797364579,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/alabama-shakes-announce-spring-2027-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f9d527b8465899ff6e1f",
+    "Title": "Dua Lipa Reveals the Only Things She Wanted When She Attended Her First Baseball Game This Year",
+    "Description": "Take Dua Lipa out to the ball game. With the artist calling New York one of her second homes, the always-on-the-move pop star got the authentic NYC experience when attending a Yankees playoff game in October, which also happened to be her first-ever baseball game.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797364546,
+    "SourceURL": "https://www.billboard.com/music/music-news/dua-lipa-first-baseball-game-what-she-wanted-1236407111/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a2bdad94eaaa06e5eb28",
+    "Title": "Mastodon’s Brann Dailor on Recent Heart Surgery: “I’m Not One of Those People That Wants to Die Onstage”",
+    "Description": "Last month, Mastodon singer-drummer Brann Dailor revealed that he underwent open-heart surgery after doctors found that he had a potential life-threatening aortic aneurysm. As it turned out, the surgery was an elective one, and not an emergency procedure. The metal musician spoke with Metal Hammer in an interview conducted between the…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/11/Brann-Dailor.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797364249,
+    "SourceURL": "https://consequence.net/2026/12/mastodon-brann-dailor-elective-heart-surgery/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dfdc94c1143b225da380",
+    "Title": "2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Albarn, Charli XCX, Noah Kahan & More",
+    "Description": "The shortlists for Best Original Song and Original Score also include names like Lady Gaga, Hans Zimmer, Randy Newman, and Colin Meloy.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Damon-Taylor-Charli.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797362978,
+    "SourceURL": "https://consequence.net/2026/12/2027-oscars-shortlist-song-taylor-swift-damon-albarn/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c870ca5521f2fbf9ad5e",
+    "Title": "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
+    "Description": "Mexican fans of Gorillaz will soon have the opportunity to step inside the elaborate fictional universe of the pioneering virtual band. “House of Kong,” an immersive exhibition celebrating 25 years of Damon Albarn and Jamie Hewlett’s musical and artistic endeavors, will make its Latin American debut with a two-month residency…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Gorillaz-House-of-Kong-Mexico.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797362026,
+    "SourceURL": "https://consequence.net/2026/12/gorillaz-house-of-kong-mexico-residency/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7a0a744c631ae530a164",
+    "Title": "Nine Composers of the Year Came Together for a Behemoth! of a Score",
+    "Description": "As Consequence’s 2026 Annual Report continues, we celebrate the nine Composers of the Year behind Behemoth! See where the movie landed on our list of the Best Movies of 2026, and also check out our interviews with Film Performer of the Year John Leguizamo and Filmmakers of the Year Chris…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/behemoth-collective-composers-of-the-year-pedro-pascal.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/behemoth-bts-tony-gilroy.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/behemoth-bts-james-newton-howard.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797361538,
+    "SourceURL": "https://consequence.net/2026/12/behemoth-collective-composers-of-the-year/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_da2790c3f2ad880418b5",
+    "Title": "Loew’s Jersey Theatre Announces Winter/Spring Lineup: Larry David, Lake Street Dive, Jeff Dunham, & More",
+    "Description": "Loew’s Jersey Theatre has announced its initial winter and spring lineup with a host of live music and comedy shows. Acts like Jeff Dunham, Lake Street Dive, Larry David, Gary Owen and more are set to stop by the reborn venue.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797360489,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/loews-jersey-theatre-announces-winter-spring-lineup-larry-david-lake-street-dive-jeff-dunham-more/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_04dcf8b26623cf675188",
+    "Title": "August Burns Red Announce Spring 2027 North American Tour",
+    "Description": "August Burns Red have announced a North American tour for Spring 2027 featuring support from Currents, Malevolence, and Synestia. The “Season of Surrender” tour kicks off on April 2nd in Norfolk, Virginia, passing through Nashville, Kansas City, Cincinnati, Ottawa, and more cities before the final show in Sayreville, New Jersey,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/august-burns-red-band-photo.png",
+      "https://consequence.net/wp-content/uploads/2026/12/august-burns-red-tour-poster.png"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797360223,
+    "SourceURL": "https://consequence.net/2026/12/august-burns-red-spring-2027-north-american-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0b7ffd5dd3c592c9dafe",
+    "Title": "Top Tours: Stevie Wonder Charts With Ticket Sales From World Tour",
+    "Description": "Stevie Wonder makes a top 10 debut on LIVE75 after ticket sales were reported from three concerts on the arena tour celebrating the 50th anniversary of his 1976 Grammy Award-winning album Songs in the Key of Life. Between Oct. 13 and Nov. 11, the legendary artist performed at 12 arenas in Europe for the opening leg of the tour, then headlined concerts at three U.S. venues in late November. Los Angeles will host the tour’s finale, planned for Dec. 19 at Intuit Dome in Inglewood.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797359096,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/top-tours-stevie-wonder-charts-with-ticket-sales-from-world-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_646976d188be3a592cad",
+    "Title": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
+    "Description": "The band debuted eight new covers over its two annual holiday shows, including classics by Eurythmics, Blue Öyster Cult, Pixies, and Steve Miller Band",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797357052,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e019a1706f018b48a6b8",
+    "Title": "Primus Announce Spring 2027 US Tour",
+    "Description": "Primus have announced a Spring 2027 US tour featuring Amigo the Devil as support. The tour kicks off May 8th in San Antonio, and hits Houston, Milwaukee, and other cities along the way before the final show in Sandy, Utah, on May 29th. Among the stops is a May 28th…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/primus-tour-poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/05/primus-band-photo.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/primus-tour-poster.jpg?quality=80&w=819"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797356657,
+    "SourceURL": "https://consequence.net/2026/12/primus-spring-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dbedfd6ee4cc46a2f425",
+    "Title": "Billy Joel Returns to the Stage to Perform Classics in Rare Performance",
+    "Description": "The Piano Man also answered fans’ questions during his appearance on Monday at Florida Atlantic University",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797356271,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-1235676328/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_34fb30cc9bb21b97b4d9",
+    "Title": "Judas Priest Announce Spring 2027 US Tour",
+    "Description": "Judas Priest have announced a Spring 2027 US tour featuring support from In This Moment. The legendary metal band’s outing, dubbed the “Only the Strong Survive Tour,” kicks off April 29th in Boston, and runs through a May 30th show in Las Vegas, hitting Atlantic City, St. Louis, Indianapolis, Salt…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest-2027-tour-poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest-2027-tour-poster.jpg?quality=80&w=1022"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797356005,
+    "SourceURL": "https://consequence.net/2026/12/judas-priest-spring-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b4ab5d07f51674290993",
+    "Title": "Sex Pistols’ former London flat to open as new Pistol House recording studio – with their graffiti intact",
+    "Description": "The Sex Pistols old London flat has been transformed into a new recording studio – and it still comes with the original graffiti by Johnny Lydon.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/pistol-house-studios-main@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797355574,
+    "SourceURL": "https://www.nme.com/news/music/sex-pistols-former-london-flat-to-open-as-new-pistol-house-recording-studio-3978967",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_0edb7f44d95a0b121824",
     "Title": "Modest Mouse’s Isaac Brock Announces Solo Tour with Kevin Morby",
     "Description": "Modest Mouse frontman Isaac Brock has announced a 2027 US solo tour. The 13-date run will see Brock — billed as “Mr. Brock” — performing songs from across his 30-year career with Modest Mouse and Ugly Casanova along with new and unreleased tracks. He’ll rework songs into stripped-back arrangements and,…",
     "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-scaled.jpg?quality=80",
       "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby-1.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Tour-Poster-scaled.jpg?quality=80"
+      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby.jpg?quality=80"
     ],
     "Important": false,
     "Author": "Consequence",
@@ -310,6 +624,18 @@
     "MusicRelevant": true
   },
   {
+    "id": "news_9bf63546aae244e27285",
+    "Title": "Tinashe: Voices of the Year",
+    "Description": "She’s long been one of pop’s most innovative stars. Now, after the triumph of her latest album, she looks back at her journey and celebrates doing it her way",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797346800,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/tinashe-voices-of-the-year-shell-1235676049/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_df1e94ac42bc3b24682c",
     "Title": "Garbage announce 2027 UK headline tour around Foo Fighters support dates",
     "Description": "Garbage have announced a UK headline tour in 2027 around their forthcoming support dates with the Foo Fighters – find all details below.",
@@ -326,7 +652,7 @@
   {
     "id": "news_94a62cf05c1f07c78a96",
     "Title": "Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine",
-    "Description": "The Darkness have also joined the lineup for the show, which will take place in Manchester, England next year",
+    "Description": "The Darkness have also joined the lineup for the show, which will take place in Manchester, England, next year",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -425,10 +751,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/dave-keuning@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797333038,
     "SourceURL": "https://www.nme.com/news/music/dave-keuning-the-killers-shares-update-home-burglary-wife-injuries-3978919",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -560,7 +886,7 @@
   {
     "id": "news_62f6ea29548e14087feb",
     "Title": "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
-    "Description": "Emilie Keuning fled from a second-floor balcony while holding their 3-month-old, who was not injured in the fall",
+    "Description": "Emilie Keuning fled from a second-floor window while holding their three-month-old, who was not injured in the fall",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -585,7 +911,7 @@
   },
   {
     "id": "news_01c0a33691afae7116be",
-    "Title": "Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
+    "Title": "Watch JC Chasez Sing ’NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
     "Description": "Chasez joined this year’s finalists to deliver “Merry Christmas, Happy Holidays” to the stage",
     "ImageURL": [],
     "Important": false,
@@ -939,56 +1265,8 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_a67e4580122cf3e2a858",
-    "Title": "Watch Snoop Dogg Show Off His Gold Card at McDonald’s: ‘I’m Paying for Everybody’s Food Tonight’",
-    "Description": "Ain’t no fun if the homies can’t have none. Snoop Dogg proved to be a man of the people when he whipped out his McDonald’s Gold Card and paid for everyone’s meals during a recent trip to the fast-food giant.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797280983,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-gold-card-mcdonalds-1236406127/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e6883344fb6b568b92bc",
-    "Title": "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
-    "Description": "Wham!’s “Last Christmas” snowballs to a fifth week at No. 1 on the Billboard Global 200 chart and a fourth week atop Billboard Global Excl. U.S.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797280545,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_be3bb286d2203a3667f2",
-    "Title": "Walt Disney Still Holds These 5 Oscar Records, 60 Years After His Death",
-    "Description": "Before Disney was a brand – one that Billboard saluted with this list of The 100 Greatest Disneyverse Songs of All Time – Walt Disney was a man, one of the most successful entrepreneurs in entertainment history. 60 years after his death on Dec. 15, 1966, he continues to hold five key records in the Oscar record book.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797279637,
-    "SourceURL": "https://www.billboard.com/lists/walt-disney-still-holds-these-5-oscar-records-nearly-60-years-after-his-death/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3801104492433d3449ad",
-    "Title": "Billboard’s Best Photography of 2026, From Mariah Carey to Noah Kahan, Shakira & More",
-    "Description": "As we do every year, Billboard spent 2026 bringing stories about the biggest stars, songs, industry developments and the people making them happen behind the scenes to life — but none of it would’ve been remotely as powerful without the magnetic photography that paired with and added visual depth to each piece.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797278644,
-    "SourceURL": "https://www.billboard.com/photos/2026-billboard-best-photography-1236402097/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_0b944d9547b61130f0fe",
-    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Touring, Stadium Plays Increase; Charts; Qs With WME’s Kirk Sommer; Top Artists On Smaller Stages; Way More",
+    "Title": "Pollstar’s 2026 Year-End Hub: BTS, Bruno Mars Lead Record-Smashing Year; Int’l Touring, Stadium Plays Increase; Charts; Qs With WME’s Kirk Sommer; Top Artists On Smaller Stages; Way More",
     "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows why 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion driven, in part by blockbuster stadium shows and more greater international revenue (In the last year, a K-pop group sold out three stadium shows in Brazil, a Puerto R",
     "ImageURL": [],
     "Important": false,
@@ -996,18 +1274,6 @@
     "Date": 1797278460,
     "SourceURL": "https://news.pollstar.com/2026/12/14/pollstars-2026-year-end-hub/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e9bfa2a626fc84eba186",
-    "Title": "The 25 Best K-Pop Songs of 2026: Staff Picks",
-    "Description": "Irreplaceable. That’s what every song on this year’s list has in common.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797278120,
-    "SourceURL": "https://www.billboard.com/lists/best-k-pop-songs-2026/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1046,30 +1312,6 @@
     "Date": 1797276738,
     "SourceURL": "https://consequence.net/2026/12/the-b-52s-fred-schneider-fruitcake-mesopotamia/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6568702204b9c92be5db",
-    "Title": "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
-    "Description": "Lady Gaga is giving fans another reason to call her Mother Monster, stepping into the role of Aurelia — a bloodthirsty shape-shifting woman-creature — in The Witcher 4 video game.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797276249,
-    "SourceURL": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b3d4f0da53982eef6243",
-    "Title": "Gigi Perez Talks Opening On Tour For Noah Kahan: ‘I See The Way That the Universe or God Did a 180 In My Life’",
-    "Description": "Below, Gigi Perez reflects on how early online support from Noah Kahan led her to an opening slot on the folk-pop star’s biggest tour yet.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797275601,
-    "SourceURL": "https://www.billboard.com/music/rock/gigi-perez-noah-kahan-the-great-divide-tour-interview-1236401833/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -1225,18 +1467,6 @@
     "Date": 1797268954,
     "SourceURL": "https://consequence.net/2026/12/slash-standalone-singles-disposable/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_eba905e889d2feae1252",
-    "Title": "London’s Drumsheds to End Music Program With Final Shows From Carl Cox & Kaytranada",
-    "Description": "Drumsheds, the Tottenham superclub that has become one of London’s leading rave destinations, is bringing its music program to a close following its winter season.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797268915,
-    "SourceURL": "https://www.billboard.com/pro/londons-drumsheds-venue-to-end-music-program/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2578,245 +2808,6 @@
     "Date": 1797064741,
     "SourceURL": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_79239967aea04049576d",
-    "Title": "Cuts could be hitting the BBC – but what will it mean for new music?",
-    "Description": "With the BBC facing devastating cuts, artists, DJs and industry insiders have spoken to NME about what’s at stake if the broadcaster’s music coverage takes a significant hit.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/lambrini_bbc_intro.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797062418,
-    "SourceURL": "https://www.nme.com/news/music/cuts-could-be-hitting-the-bbc-but-what-will-it-mean-for-new-music-3978622",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b0ba943c3d322430b7f9",
-    "Title": "Rapper 8Ball Rilis Singel Terbaru Roman Tirani",
-    "Description": "Rapper 8Ball kembali menghadirkan karya terbaru melalui singel berjudul “Roman Tirani”. Kali ini, ia menawarkan pendekatan musikal yang berbeda dari karya-karya sebelumnya dengan meninggalkan format rap beat 16 bar yang selama ini lekat dengan musiknya. Diproduseri Benjamin, “Roman Tirani” hadir dengan komposisi yang lebih organik melalui permainan gitar, bas, dan drum, tanpa menghilangkan karakter liar yang telah menjadi identitas 8Ball.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-51.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797051653,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/rapper-8ball-rilis-singel-terbaru-roman-tirani/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7d4d97097b6d27aa39a0",
-    "Title": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
-    "Description": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797040876,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d10fb2127a0e82b4daba",
-    "Title": "Yo La Tengo Detail Spring 2027 Tour",
-    "Description": "Experience “An Evening With Yo La Tengo” across North America in May and June",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c34b68011902d23248d41/master/pass/Yo-La-Tengo-Ira-Kaplan.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797031230,
-    "SourceURL": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6f0a5223e614c3ff280f",
-    "Title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
-    "Description": "In a new lawsuit, the singer claims he has “not received a single dollar” from Doechii’s hit",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c6dc2d958d1a7f97d8e73/master/pass/MixCollage-11-Dec-2026-04-39-PM-407.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797027478,
-    "SourceURL": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_180aaf5294ef3e282203",
-    "Title": "Mastodon Fly Superfan to 100th Show, Play Soundcheck Just for Him: Watch",
-    "Description": "Mastodon rolled out the proverbial red carpet for a superfan from Belgium, flying him out to his 100th show, and playing a private soundcheck just for him. Tom Evrard, whom the band calls “Happy Tom,” has been a fan of the Atlanta metal band since their early days, and had…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Mastodon-Fan-100th-show.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797026679,
-    "SourceURL": "https://consequence.net/2026/12/mastodon-superfan-100th-show-private-soundcheck/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4efd965fccff6c9cabc4",
-    "Title": "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
-    "Description": "Eldridge Industries founder Todd Boehly once again flexed his $9 billion net worth for his company’s holiday party at Capitol Theatre in Port Chester, New York, on Thursday night, December 10th. According to SPIN, he followed up last year’s bash with a returning Eddie Vedder and sets from Mick Jagger, Michael Stipe, Derek…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/eddie-vedder-mick-jagger-michael-stipe.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797024465,
-    "SourceURL": "https://consequence.net/2026/12/eddie-vedder-mick-jagger-eldridge-industries-holiday-party/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_d57b433f7af6060c824b",
-    "Title": "Caamp 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797022736,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/caamp",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-01",
-      "2027-04-03",
-      "2027-04-06",
-      "2027-04-07",
-      "2027-04-09",
-      "2027-04-11"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_ce0d7a77068cd1b3e196",
-    "Title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
-    "Description": "The lawsuit claims Doechii and her label haven’t paid for the “extensive” use of “Somebody That I Used to Know” in her 2025 smash hit",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797022646,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46ffe03da158743ff63a",
-    "Title": "MusiCares Expands Resilience On The Road Initiative; Supporters Include Bruno Mars, DMB, Karol G",
-    "Description": "MusiCares is expanding its Resilience on the Road national initiative, which is “designed to increase access to health care, financial support and wellness resources for the touring professionals who make live music possible.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797021887,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/musicares-expands-resilience-on-the-road-initiative-supporters-include-bruno-mars-dmb-karol-g/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_faff028422bd796f069d",
-    "Title": "Hollywood Bowl To Host ‘Star Wars In Concert: The Skywalker Saga,’ Celebrating 50 Years Of Star Wars",
-    "Description": "The Hollywood Bowl will take fans to a galaxy far, far away in April. The iconic Los Angeles venue is teaming up with Lucasfilm, AMP Worldwide and Disney Concerts to host “Star Wars in Concert: The Skywalker Saga,” celebrating the 50th anniversary of the beloved film franchise.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797020342,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/hollywood-bowl-to-host-star-wars-in-concert-the-skywalker-saga-celebrating-50-years-of-star-wars/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c448f2188041686aa317",
-    "Title": "Sharon Osbourne Calls John Legend the “Biggest Piece of S**t” for Apparent Ozzy Diss",
-    "Description": "John Legend seems like one of the nicest guys in music, but leave it up to Sharon Osbourne to call the R&B singer ‘the biggest piece of shit” and an “asshole” for apparently dissing Ozzy Osbourne at the 2020 Grammys She also ripped into DJ Khaled, but that vitriol may…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Ozzy-Sharon-DJ-Khaled-John-Legend.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797018673,
-    "SourceURL": "https://consequence.net/2026/12/sharon-osbourne-john-legend-biggest-piece-of-s-t/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2819738b1070c044680c",
-    "Title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
-    "Description": "Elijah’s half-brothers, Chaz Bono and Devon Allman, previously were nominated to act as his co-guardians in New Hampshire, where Elijah is facing criminal charges",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797017853,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_36d2ce406f333860a032",
-    "Title": "Gotye Sues Doechii Over “Anxiety”",
-    "Description": "Gotye is suing Doechii over her hit “Anxiety,” claiming that he has never been compensated for the sample of “Somebody That I Used to Know” featured in the hit song. In a lawsuit filed on Friday, December 11th (via Billboard), Gotye alleges he has “not received a single dollar from…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Doechii-Goyte.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797017573,
-    "SourceURL": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_da619cfc79d040f130cd",
-    "Title": "Candlemass Announce Black Diamonds 8-LP Box Set of ’80s Material",
-    "Description": "Candlemass have announced a massive 8-LP box set titled Black Diamonds celebrating 40 years of their iconic debut Epicus Doomicus Metallicus, as well as the breadth of their ’80s material, due out February 26th via Peaceville. The box covers their first four albums in their entirety, plus demos and rough mixes…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/black-diamond-box-set.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/candlemass-black-diamonds.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2022/08/candlemass.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797016358,
-    "SourceURL": "https://consequence.net/2026/12/candlemass-black-diamonds-box-set/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5ffd8b25d53aed38dec7",
-    "Title": "Watch MIKE Reflect on One-Sided Relationships in “Mt. Misery” Video",
-    "Description": "It’s the New York rapper’s first solo track since last year’s Showbiz!",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c3aba08fb65d82be4296b/master/pass/unnamed%20(75).jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797014728,
-    "SourceURL": "https://pitchfork.com/story/watch-mike-reflect-on-one-sided-relationships-in-mt-misery-video/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a55cff2093314902c3c0",
-    "Title": "MJ Lenderman Releases Joyless Charity Single “J. Christmas”: Stream",
-    "Description": "MJ Lenderman isn’t exactly in a holiday mood on his new single, “J. Christmas,” available now exclusively via Bandcamp, but at least it’s for a good cause. The moody acoustic track reflects on the capitalism and depression associated with the holiday season. “Santa and the mall cops/ All said goodbye…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/MJ-Lenderman-charity-holiday-single-photo-by-Lance-Bangs.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797014662,
-    "SourceURL": "https://consequence.net/2026/12/mj-lenderman-charity-single-j-christmas/",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
