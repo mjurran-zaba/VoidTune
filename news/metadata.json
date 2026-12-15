@@ -20,6 +20,350 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_0edb7f44d95a0b121824",
+    "Title": "Modest Mouse’s Isaac Brock Announces Solo Tour with Kevin Morby",
+    "Description": "Modest Mouse frontman Isaac Brock has announced a 2027 US solo tour. The 13-date run will see Brock — billed as “Mr. Brock” — performing songs from across his 30-year career with Modest Mouse and Ugly Casanova along with new and unreleased tracks. He’ll rework songs into stripped-back arrangements and,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby-1.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Tour-Poster-scaled.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797354676,
+    "SourceURL": "https://consequence.net/2026/12/modest-mouse-isaac-brock-announces-solo-tour-with-kevin-morby/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_29bb3e670d55b42e965e",
+    "Title": "David Bowie named first winner of The United Nations’ Global Limelight Award",
+    "Description": "David Bowie is to be posthumously honoured as the first winner of The United Nations’ Global Limelight Award.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/10/david-bowie@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797354672,
+    "SourceURL": "https://www.nme.com/news/music/david-bowie-named-first-winner-of-the-united-nations-global-limelight-award-3978970",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8619f3bf37d565eed5e1",
+    "Title": "‘The Voice’ Winners: Which Coach & Singer Won Each Season?",
+    "Description": "The Voice wrapped its 30th season on Dec. 14, with new coach Riley Green taking the crown in his inaugural season with his lone remaining contestant, Joe Henley.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797354639,
+    "SourceURL": "https://www.billboard.com/lists/the-voice-winners-every-season/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_63e807e15cc8f5f00eda",
+    "Title": "Ex-Bon Jovi Guitarist Richie Sambora Inks Record Deal, Preps New Music",
+    "Description": "Former Bon Jovi guitarist Richie Sambora has inked a new record deal with Frontiers Music Srl, and has assembled a group of notable musicians for an upcoming solo release. Sambora, a classic member of Bon Jovi for 30 years before his departure in 2013, is currently recording at his Los…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Richie-Sambora.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797353247,
+    "SourceURL": "https://consequence.net/2026/12/richie-sambora-record-deal/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_09623e341b68e8bd323b",
+    "Title": "New Kid On The Block Tommy Merrill Leads Marshall Arts U.S. Team, Inspired By Barrie’s Cool-Headed Leadership",
+    "Description": "After five decades, there are lots of Barrie Marshall stories. But Tommy Merrill, who heads Marshall Arts’ USA office and acts as chief talent developer, says that there’s two which speak to who Marshall is.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797352922,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/new-kid-on-the-block-tommy-merrill-leads-marshall-arts-u-s-team-inspired-by-barries-cool-headed-leadership/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7c13b2d199ea5647c886",
+    "Title": "Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408",
+    "Description": "Emily Eavis has spoken out about Glastonbury ticket prices being hiked up to £408 for its 2027 edition",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2025/07/NMEAR_NME-GLASTO-2025-WOLF-ALICE-LIVE-ANDY-FORD-22@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797352282,
+    "SourceURL": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e958f1e864d6b103bba4",
+    "Title": "RAYE Reveals How Tying Beyoncé’s Grammy Nominations Record Made Her Feel",
+    "Description": "RAYE may not have found her husband, but she has done something that only one woman ever has before: earn 11 Grammy nominations in a single year, tying a record set by Beyoncé.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797352199,
+    "SourceURL": "https://www.billboard.com/music/awards/raye-ties-beyonce-grammy-record-how-it-made-her-feel-1236406815/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0b764792e53fd62b9beb",
+    "Title": "Andrea Bocelli Defends Performing at Gala For Pres. Trump and G20 Leaders in Florida: ‘Donald Trump Was Also Elected by the Americans’",
+    "Description": "Italian tenor Andrea Bocelli has responded to criticism about his performance for Donald Trump and G20 world leaders at the President’s Mar-a-Lago resort and residence in Florida on Monday night (Dec. 14). After folk icon Joan Baez blasted Bocelli for giving a private concert for Trump in the White House East Room last December, criticizing the opera star for his “terrible political views” and telling the Italian news outlet Corriere della Sera that Bocelli’s visit to see the president “made me ",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797351621,
+    "SourceURL": "https://www.billboard.com/music/music-news/andrea-bocelli-defends-performance-gala-trump-g20-leaders-1236406824/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_47f585a68274b327ff7b",
+    "Title": "Meet the Superfans Who Attended All 30 Nights of Harry Styles’ Madison Square Garden Residency",
+    "Description": "Three fans who attended every show of Harry Styles’ historic Together, Together residency at Madison Square Garden in New York open up about the highlights, the challenges and how they pulled it off.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797350762,
+    "SourceURL": "https://www.billboard.com/music/pop/harry-styles-madison-square-garden-residency-fans-30-nights-1236402783/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3f297822be34d81cdd9b",
+    "Title": "Harry Styles’ ‘Together, Together’ MSG Residency: Photos of the Exclusive Merch",
+    "Description": "Three fans (Emily Ramsubir, 26; Madelyn Llanes, 24; Isabella Amato, 23) who attended every show of Harry Styles’ historic Together, Together residency at Madison Square Garden in New York open up about the highlights, the challenges and how they pulled it off. Read an excerpt from the full interview here — and check out photos of exclusive merch from the residency below.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797350727,
+    "SourceURL": "https://www.billboard.com/photos/harry-styles-together-together-msg-residency-merch-photos-1236399286/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_50850ed8ecd91f4328d6",
+    "Title": "Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA",
+    "Description": "Keke Palmer is set to host The 33rd Annual Actor Awards Presented by SAG-AFTRA. The show will stream live on Netflix on Sunday, Feb. 28, at 8 p.m. ET/5 p.m. PT.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797350572,
+    "SourceURL": "https://www.billboard.com/music/awards/keke-palmer-host-2027-actor-awards-sag-aftra-1236406816/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fad7ca62e1e70380245e",
+    "Title": "Stanley Donwood to revisit Thom Yorke’s ‘The Eraser’ artwork for BBC Radio 4’s Reith Lectures",
+    "Description": "Radiohead artist Stanley Donwood has revisited the artwork for Thom Yorke‘s debut album ‘Eraser’ for BBC Radio 4’s Reith Lectures.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/2026_hope_eraser_stanleydonwood_2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797350509,
+    "SourceURL": "https://www.nme.com/news/music/stanley-donwood-to-revisit-thom-yorkes-the-eraser-artwork-for-bbc-radio-4s-reith-lectures-3978953",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1589ec176a472d768e63",
+    "Title": "Carly Rae Jepsen to Perform at ‘Dick Clark’s New Year’s Rockin’ Eve’",
+    "Description": "The singer’s track “Run Away With Me” recently experienced a major streaming bump due to its inclusion in GTA VI",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797350400,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_66e1fcbd1bdebe078fcf",
+    "Title": "Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award",
+    "Description": "UPDATE: Dec. 15: The Golden Globes have announced presenters and special appearances set for Golden Eve: The Golden Globes Honor Melissa McCarthy & Sylvester Stallone. Al Pacino, Anthony Ippolito, Ben Falcone, Carol Burnett, Clive Owen, Henry Winkler, Kathryn Hahn, Octavia Spencer, Samuel L. Jackson and Talia Shire are set to appear on the show.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797349786,
+    "SourceURL": "https://www.billboard.com/music/awards/melissa-mccarthy-golden-globes-carol-burnett-award-2027-1236399521/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_46ff6ee5d05753eb2606",
+    "Title": "Top 10 Highest Grossing R&B Tours of the Year",
+    "Description": "Billboard revealed its year-end Boxscore charts earlier this month, ranking the top tours, venues and promoters of 2026. We’re breaking it down further, looking at the biggest live acts, genre by genre. Here, we continue with the highest grossing R&B tours of the year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797349483,
+    "SourceURL": "https://www.billboard.com/lists/top-10-rb-tours-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_755277ad6c50831fabdf",
+    "Title": "Get Last-Minute Christmas Deals on Music Instruments and Gear at Amazon",
+    "Description": "Amazon is rolling out some excellent gear and instrument deals as we approach the final stretch toward Christmas, with plenty of savings for those looking for a last-minute present for the musicians in the family or for those looking to start their musical journey. For the best holiday shopping experience…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/AeroBand-Air-Drum-2.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Fender-Electric-Amazon.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Christmas-Gift-Guide-Instruments-and-Gear.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797349426,
+    "SourceURL": "https://consequence.net/2026/12/last-minute-christmas-deals-music-instruments-gear-amazon/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c3d0ee3c7a3bb7986f9b",
+    "Title": "Don Toliver, Mariah Carey, Wham! & More: Highlights of This Week’s Billboard Charts",
+    "Description": "Tuesday is new Billboard chart day each week! As all charts update each Tuesday, here’s a look at highlights of the latest rankings, dated Dec. 19 and reflecting the Dec. 4-10 measurement week, according to data tracker Luminate.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797349124,
+    "SourceURL": "https://www.billboard.com/lists/don-toliver-mariah-carey-wham-chart-highlights-dec-19-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_29a85b775cec791d793b",
+    "Title": "Alabama Shakes Line Up 2027 Tour",
+    "Description": "Their jaunt across the American South comes with support from Riley Downing",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b215c24c518f6311874ce34/master/pass/alabama-shakes-tour-2027.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797348681,
+    "SourceURL": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b4a8d5cd5ac390bd62a",
+    "Title": "Billy Joel Plays Classics During Rare Florida Stage Appearance",
+    "Description": "Billy Joel returned to the stage on Monday, December 14th, performing at the one-night-only event “An Evening of Questions & Answers … And a Little Music” at Florida Atlantic University in Boca Raton. As reported by The Boca Raton Tribune, Joel sat down at the piano for partial performances of…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Billy-Joel-returns-stage-Florida-Atlantic-University-resized-cropped.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797348664,
+    "SourceURL": "https://consequence.net/2026/12/billy-joel-plays-classics-rare-performance-florida/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9e71d0c49f609950e374",
+    "Title": "Slayyyter’s ‘Wor$t Girl in America’ Returns to No. 1 on Top Dance Albums Chart After Deluxe ‘Wor$t Man in America’ Release",
+    "Description": "Slayyyter’s Wor$t Girl in America rebounds 10-1 on Billboard‘s Top Dance Albums chart (dated Dec. 19), returning to the summit thanks to the arrival of its deluxe counterpart, dubbed Wor$t Man in America, which adds nine additional tracks.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797348123,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/slayyyter-worst-girl-in-america-number-1-top-dance-albums-2-1236406801/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_41d6729fe8bee13753be",
+    "Title": "Axl Rose Irked by Fan During Photo Op: “Don’t F**kin’ Do That S**t”",
+    "Description": "Axl Rose took the time to pose with a fan outside a hotel on Tuesday in Australia, where Guns N’ Roses were wrapping up a tour, but something happened that caused the singer to lash out at the fan. TMZ has obtained video of the encounter, where it first shows…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Axl-Rose.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797347270,
+    "SourceURL": "https://consequence.net/2026/12/axl-rose-fan-photo-op/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4a730eba561b8dda03a5",
+    "Title": "Alabama Shakes Announce 2027 US Tour Dates",
+    "Description": "Alabama Shakes have announced a new slate of 2027 US tour dates. The eight-date run takes place across the Southern US in spring 2027 and arrives in support of I Must Be Dreaming, Alabama Shakes’ comeback album and their first effort in 11 years. The tour kicks off in Fort…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-2027-US-Tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-Spring-2027-US-Tour-Poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-Spring-2027-US-Tour-Poster.jpg?quality=80&w=819"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797347139,
+    "SourceURL": "https://consequence.net/2026/12/alabama-shakes-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_df1e94ac42bc3b24682c",
+    "Title": "Garbage announce 2027 UK headline tour around Foo Fighters support dates",
+    "Description": "Garbage have announced a UK headline tour in 2027 around their forthcoming support dates with the Foo Fighters – find all details below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/03/Garbage-at-Teenage-Cancer-Trust-at-the-Royal-Albert-Hall-CREDIT-John-Stead_Teenage-Cancer-Trust-7J0A4106_main.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797346324,
+    "SourceURL": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_94a62cf05c1f07c78a96",
+    "Title": "Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine",
+    "Description": "The Darkness have also joined the lineup for the show, which will take place in Manchester, England next year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797346163,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_87ce7674c5b6fa1c8015",
+    "Title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
+    "Description": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2150601c1defcc9cba2182/master/pass/Sophia-Stel.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797346092,
+    "SourceURL": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b8dd23da416c099b55da",
+    "Title": "Faye Wong Surprise Releases First Record in 23 Years",
+    "Description": "The Cantopop singer and Chungking Express star is back with a new EP",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b214dc84e5fe2f14344f19e/master/pass/faye-wong-new-music-album-ep.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797345027,
+    "SourceURL": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_c62c7de42e8af7a24c4d",
     "Title": "Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates",
     "Description": "Two months after reassuring their Latin American fans that they hadn’t forgotten about them, Wu-Tang Clan have made good on their promise. The legendary New York hip-hop collective has announced four dates across the region as part of their farewell tour, “Wu-Tang Forever: The Final Chamber.” The Latin American leg…",
@@ -109,10 +453,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/the-darkness-rod-stewart.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797330457,
     "SourceURL": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -123,10 +467,10 @@
       "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2025-SKEPTA-LIVE-ANDY-FORD-3@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797328444,
     "SourceURL": "https://www.nme.com/news/music/glastonbury-2027-changes-expansion-new-stage-some-huge-surprises-3978895",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -179,7 +523,7 @@
   },
   {
     "id": "news_0616198d6e72cb73d845",
-    "Title": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
+    "Title": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her for Taking Fall",
     "Description": "Morissette previously sued the woman, claiming she was “the victim of a calculated blackmail campaign”",
     "ImageURL": [],
     "Important": false,
@@ -242,7 +586,7 @@
   {
     "id": "news_01c0a33691afae7116be",
     "Title": "Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
-    "Description": "Chasez joined this year's finalists to deliver \"Merry Christmas, Happy Holidays\" to the stage",
+    "Description": "Chasez joined this year’s finalists to deliver “Merry Christmas, Happy Holidays” to the stage",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -266,7 +610,7 @@
   {
     "id": "news_18e1a30e69046c733247",
     "Title": "Frankie Valli in ICU After Being Hospitalized",
-    "Description": "\"While we had hoped he would be home by now, his medical needs require intensive care,\" a rep told Rolling Stone",
+    "Description": "“While we had hoped he would be home by now, his medical needs require intensive care,” a rep told Rolling Stone",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -340,7 +684,7 @@
   {
     "id": "news_99011002ea5a230f5659",
     "Title": "YNW Melly ‘Greatly Relieved’ as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
-    "Description": "\"While this is a significant development, our position remains unchanged: [Melly] is innocent,\" the rapper's lawyers say",
+    "Description": "“While this is a significant development, our position remains unchanged: [Melly] is innocent,” the rapper’s lawyers say",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -364,7 +708,7 @@
   {
     "id": "news_7384e19e13502121cd73",
     "Title": "Dionne Warwick Appears to Announce Retirement, Thanks Fans for the ‘Love, the Care, and the Attention’",
-    "Description": "\"I want you to know how much I've loved you and I hope that I've given back all the joy and tenderness and care that you've given me,\" singer says",
+    "Description": "“I want you to know how much I’ve loved you and I hope that I’ve given back all the joy and tenderness and care that you’ve given me,” singer says",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -390,7 +734,7 @@
   {
     "id": "news_457af3ebdaa06ab9ce8c",
     "Title": "‘The Breakdown’: Ashe Details The Making of Her Breakthrough Hit ‘Stop The Wedding!’",
-    "Description": "Ashe's global smash came to her shortly before she married her second husband: \"I just thought, 'Gosh, I really should have stopped that first wedding,\" she says.",
+    "Description": "Ashe’s global smash came to her shortly before she married her second husband: “I just thought, ‘Gosh, I really should have stopped that first wedding,’” she says.",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -644,7 +988,7 @@
   },
   {
     "id": "news_0b944d9547b61130f0fe",
-    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Touring Explodes; 2026 Charts; Qs With WME’s Kirk Sommer; Top Artists On Smaller Stages; Way More",
+    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Touring, Stadium Plays Increase; Charts; Qs With WME’s Kirk Sommer; Top Artists On Smaller Stages; Way More",
     "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows why 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion driven, in part by blockbuster stadium shows and more greater international revenue (In the last year, a K-pop group sold out three stadium shows in Brazil, a Puerto R",
     "ImageURL": [],
     "Important": false,
@@ -896,18 +1240,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9bc543eb487c1a6f25af",
-    "Title": "‘We Needed to Lift It Back Up’: How The Womack Sisters Went From Day Jobs to Rekindling the Family’s Musical Spark",
-    "Description": "Just three months after The Womack Sisters released their earthy self-titled debut album, the soul group celebrated another first: two Grammy nominations. Only the fifth all-women trio to be nominated for best new artist, Zeimani, Zekkujcha (who goes by “Kucha”) and Zekuumba Womack (“BG”) will also contend for best traditional R&B performance with “If I Let You.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797268291,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/the-womack-sisters-if-i-let-you-december-2026-chartbreaker-1236401947/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3163bd8d499556ec20b4",
     "Title": "Bring Me The Horizon’s Oli Sykes says rock music is “more exciting and more alive than ever”",
     "Description": "Bring Me The Horizon frontman Oli Sykes has shared his faith in the current state of rock music and how it feels “more exciting and more alive than ever”.",
@@ -922,18 +1254,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_ea26d58e324e41d60d9d",
-    "Title": "Belle Frantz Talks Working With Reba and Wynonna, Blending Country & Gospel on Debut Album: ‘Many of My Heroes Have Done Gospel Albums’",
-    "Description": "Country singer Belle Frantz never intended for her recent project, the Nov. 6-released Hymns From a Barstool, to be a full-fledged album — until she met Country Music Hall of Famer Wynonna.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797267797,
-    "SourceURL": "https://www.billboard.com/music/country/belle-frantz-billboard-country-up-and-comer-december-1236402239/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_459da267e3e9b40046ea",
     "Title": "Rosalía ‘Lux’ Concert Film to Premiere on Amazon Prime",
     "Description": "The concert footage was captured at Rosalía’s sold-out Sept. 16 show at Miami’s Kaseya Center",
@@ -943,42 +1263,6 @@
     "Date": 1797264426,
     "SourceURL": "https://www.rollingstone.com/music/music-news/rosalia-lux-concert-film-amazon-prime-1235675575/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2878e746a4c98223eda7",
-    "Title": "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-    "Description": "NBC announced the all-star lineup for the upcoming debut of The Voice: Celebrity on Monday morning (Dec. 14). The upcoming spin-off of The Voice will premiere on Feb. 1 at 8 p.m. ET on NBC and stream the next day on Peacock.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797264398,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/the-voice-celebrity-edition-eclectic-cast-1236405833/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_300d47c512bccf6b1dca",
-    "Title": "Olivia Rodrigo On Why Her 2026 Was ‘Defined By Daisy Chain Fields’",
-    "Description": "Amid a huge 2026 that featured her biggest No. 1 album debut, multiple top 10 smashes and an arena run, Olivia Rodrigo also launched Daisy Chain Fields, a one-day festival benefiting women and girls’ organizations and showcasing women artists across genres and generations. The superstar looks back on a life-changing day in a jam-packed year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797264330,
-    "SourceURL": "https://www.billboard.com/music/pop/olivia-rodrigo-daisy-chain-fields-festival-interview-1236402152/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bf11c4831e6c06a539af",
-    "Title": "Don Toliver, 2Pac, Jay-Z & More Rappers With Two or More No. 1 Billboard 200 Albums in a Calendar Year",
-    "Description": "Don Toliver this week joins an elite group of rappers who landed two or more No. 1 albums on the Billboard 200 in a calendar year. As Billboard reported on Sunday (Dec. 13), Toliver debuts at No. 1 on the chart dated Dec. 19 with his latest, NITROUS. He debuted at No. 1 in February with OCTANE.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797264155,
-    "SourceURL": "https://www.billboard.com/lists/rappers-multiple-number-one-albums-calendar-year-billboard/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1008,30 +1292,6 @@
     "Date": 1797263871,
     "SourceURL": "https://consequence.net/2026/12/beastie-boys-ad-rock-sade-live-concert/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5e78f9efa3e60a84ff66",
-    "Title": "Top 10 Highest Grossing Rap Tours of the Year",
-    "Description": "Billboard revealed its year-end Boxscore charts earlier this month, ranking the top tours, venues and promoters of 2026. We’re breaking it down further, looking at the biggest live acts, genre by genre. Here, we continue with the highest grossing rap tours of the year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797263713,
-    "SourceURL": "https://www.billboard.com/lists/top-10-rap-tours-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ef04a0259f9d125a53d0",
-    "Title": "‘We Can’t Leave’: Sin Bandera Reflects on 25 Years of Music and Connection",
-    "Description": "Twenty-five years ago, Sin Bandera debuted with a self-titled album that generated romantic pop classics like “Entra En Mi Vida” and won the Latin Grammy for best pop vocal album by a duo or group. Today, the duo comprised of Mexican Leonel García and Argentine Noel Schajris continues to demonstrate its ability to connect emotionally with fans through their current world tour, Escenas.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797263153,
-    "SourceURL": "https://www.billboard.com/music/latin/sin-bandera-25-aniversary-escenas-tour-interview-1236405789/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1088,30 +1348,6 @@
     "Date": 1797260457,
     "SourceURL": "https://pophariini.com/sehidup-semusik/majelis-lidah-berduri-rilis-ulang-sepasang-kekasih-yang-pertama-bercinta-di-luar-angkasa/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ca49c35e5567bcc38595",
-    "Title": "The 10 Biggest Latin Music Stories of 2026",
-    "Description": "A week after becoming the first artist to win the Grammy for album of the year with an entirely Spanish-language album, Bad Bunny performed for more than 128 million viewers at the Super Bowl. It was a remarkable start to 2026 for Latin music, whose influence would reach unexpected places throughout the year — reaching even the language-learning industry.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797260400,
-    "SourceURL": "https://www.billboard.com/lists/biggest-latin-music-stories-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2f7fed10451e483cd7d4",
-    "Title": "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
-    "Description": "Camilo joins Cafecito Con at Starbucks Wynwood to talk coffee rituals, family life, and touring — plus the stories behind ‘Para Cuando Sean Mayores.’ From his go-to order and why coffee feels like a grounding daily ritual, to life with Evaluna, fatherhood lessons about staying present, and the childhood memories that still shape him, Camilo keeps it real throughout. He also opens up about emotional moments he’s witnessed from the stage (including a powerful story from Chile), reflects on the cre",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797260400,
-    "SourceURL": "https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1223,18 +1459,6 @@
     "Author": "NME Music",
     "Date": 1797255073,
     "SourceURL": "https://www.nme.com/news/gaming-news/slayer-kerry-king-avenged-sevenfold-grand-theft-auto-6-chamber-radio-3978800",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46e16c2f1614faa870c2",
-    "Title": "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
-    "Description": "Taylor Swift shared a special, loving message with Swifties on Sunday (Dec. 13) in celebration of her 37th birthday. “Thank you so much for the birthday wishes!!,” Swift wrote on her Instagram Story alongside an adorable throwback pic of her as a toddler rocking a pink jacket, wild, curly blonde hair and a mischievous grin.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797255026,
-    "SourceURL": "https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2593,225 +2817,6 @@
     "Date": 1797014662,
     "SourceURL": "https://consequence.net/2026/12/mj-lenderman-charity-single-j-christmas/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_164a451c47529c282ac3",
-    "Title": "Judge Denies Motion To Block DC’s RESALE Act",
-    "Description": "A federal judge denied a motion that would have halted Washington, D.C.’s ticketing reform law.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797011472,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/judge-denies-motion-to-block-dcs-resale-act/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8b1840ca10ec03a5319e",
-    "Title": "Journey Tap Brian Tichy as New Drummer to Replace Deen Castronovo",
-    "Description": "Journey have named Brian Tichy their new drummer following the departure of the band’s longtime stickman Deen Castronovo. Founding Journey guitarist Neal Schon broke the news via social media, writing, “Brian Tichy is coming on board to take over drum duties. He’s an amazing musician.” Get Journey Tickets Here Tichy…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Brian-Tichy.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Brian-Tichy.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797011114,
-    "SourceURL": "https://consequence.net/2026/12/journey-brian-tichy-new-drummer/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_917f270a4aa534ceb153",
-    "Title": "Fyre Festival to return in 2027 with Andy King but not Billy McFarland",
-    "Description": "Fyre Festival is set to make a return in 2027, a decade on from the disastrous inaugural event in 2017.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797010384,
-    "SourceURL": "https://www.nme.com/news/music/fyre-festival-to-return-in-2027-with-andy-king-but-not-billy-mcfarland-3978657",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dda3c401f921486e5dfa",
-    "Title": "Janet Jackson Says Justin Timberlake Was Treated “Very Unfairly” Following Super Bowl Incident",
-    "Description": "In the second episode of TIMBERLAKE, a new docuseries about Justin Timberlake now streaming on Apple TV, Janet Jackson says the *NSYNC singer was treated “very unfairly” during the fallout from her 2004 Super Bowl halftime show “wardrobe malfunction.” Jackson began her interview by saying she didn’t want to address…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/janet-jackson-justin-timberlake-treated-unfairly-super-bowl-cropped.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797009863,
-    "SourceURL": "https://consequence.net/2026/12/janet-jackson-justin-timberlake-super-bowl-treated-unfairly/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6ae9d0b0d02b99a8cdbf",
-    "Title": "Hear Dead Man’s Bones’ New Song “Blue Light”",
-    "Description": "The second comeback single from Ryan Gosling and Zach Shields’ ooky-spooky folk duo",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c1733b28193d84b62e8e8/master/pass/Dead-Mans-Bones.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797009733,
-    "SourceURL": "https://pitchfork.com/story/hear-dead-mans-bones-new-song-blue-light/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b32fd40513099d63a8f",
-    "Title": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
-    "Description": "Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797009701,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ddf42f6602af5c5f39a6",
-    "Title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
-    "Description": "An animated Abel Tesfaye rematerialises IRL to duet with Michael McDonald in an elaborate Game Awards performance",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c2be5b23187570a204fa9/master/pass/justice-weeknd-gta-vi-new-song-vice.JPG"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797008559,
-    "SourceURL": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_571b740472fe0fc2df40",
-    "Title": "Justice – ‘Grand Theft Auto 6: Original Score’ review: vibey ’80s escapism and massive dance bangers",
-    "Description": "Everything about Grand Theft Auto 6 is absolutely massive. The game took 13 years to make and cost developers Rockstar Games an estimated $1billion. The end result is a vast open-world experience that’s so personalised that it can be a daring crime thriller, a relaxing life simulator or a masterclass in being the perfect partner, depending on how you want to play it. It’s been out for less than a month and already sold more than 58.5million copies.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Reviews",
-    "Date": 1797007641,
-    "SourceURL": "https://www.nme.com/reviews/album/justice-grand-theft-auto-6-original-score-review-weeknd-djo-tame-impala-3978639",
-    "Category": "Reviews",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8d8b3ae840c8695cfdf1",
-    "Title": "Opeth Announce 10th Anniversary Reissue of Sorceress",
-    "Description": "Opeth have announced a 10th anniversary reissue of their album Sorceress, due out March 12th, 2027, via Reigning Phoenix Music and Moderbolaget Records. The reissue features a new mix by Stefan Boman, who worked with the band on their last two albums In Cauda Venenum and The Last Will and…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Opeth-Sorceress.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2020/07/Opeth-Mikael-Akerfeldt.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Opeth-Sorceress.jpeg?quality=80&w=1024"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797007288,
-    "SourceURL": "https://consequence.net/2026/12/opeth-10th-anniversary-reissue-sorceress/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a759c3a6df365004ee4b",
-    "Title": "Janet Jackson says Justin Timberlake was “treated very unfairly” after Super Bowl controversy",
-    "Description": "Janet Jackson has defended Justin Timberlake, arguing that he was “treated very unfairly” following the Super Bowl controversy over 20 years ago.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/JustinTimberlakeJanetJacksonSuperBowlHalftimeshow-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797006992,
-    "SourceURL": "https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f6e0e274754760f761c6",
-    "Title": "Executive Profile: Kirk Sommer Global Head of Music, WME",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797006600,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/executive-profile-kirk-sommer-global-head-of-music-wme/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_73e077cdfa079b81cf9a",
-    "Title": "Lyle Lovett Announces 2027 ‘The Lyle Lovett And His Small Large Band Tour’",
-    "Description": "Lyle Lovett has announced the dates for his “Lyle Lovett and his Small Large Band Tour” in 2027. The run kicks off April 15 in Savannah, GA and wraps May 8 in Montclair, NJ.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797006020,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/lyle-lovett-announces-2027-the-lyle-lovett-and-his-small-large-band-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b03e4466f917c60ea30f",
-    "Title": "Ryan Gosling’s Dead Man’s Bones Unveil New Song “Blue Light”: Stream",
-    "Description": "The new ballad follows October's \"Lost in the Night,\" which served as Ryan Gosling and Zach Shields' first new song as Dead Man's Bones in 17 years.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Dead-Mans-Bones-New-Song-Blue-Light-Stream.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797005889,
-    "SourceURL": "https://consequence.net/2026/12/dead-mans-bones-blue-light-ryan-gosling-stream/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a7cc9f119ea1c01b5751",
-    "Title": "Pink Floyd Bootleg Cassette Available to Stream Ahead of Animals 50 Release",
-    "Description": "A live Pink Floyd bootleg cassette packaged with the recently announced Animals 50 box set is temporarily available to stream ahead of the reissue’s January 22nd release. The two-hour-long unearthed concert cassette captures a May 12th, 1977, show at the Memorial Coliseum in Portland, Oregon. It is available to stream for just…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Pink-Floyd-1.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797005804,
-    "SourceURL": "https://consequence.net/2026/12/pink-floyd-live-bootleg-cassette-animals-box-stream/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_603de77027146ce83d1c",
-    "Title": "Angine de Poitrine Set South American Headlining Debut with Lollapalooza Chile Sideshow",
-    "Description": "After a remarkable breakout year that has seen them become one of rock’s most unlikely international sensations, Angine de Poitrine are setting their sights on South America. The Quebec math rock duo will perform at Santiago’s Teatro Coliseo on March 15th as part of Lollapalooza Chile’s sideshow program, marking what…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Angine-de-Poitrine-Lollapalooza-Santiago-de-Chile.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Angine-de-Poitrine-Lollapalooza-Santiago-de-Chile-Poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Angine-de-Poitrine-Lollapalooza-Santiago-de-Chile-Poster.jpg?quality=80&w=768"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797005192,
-    "SourceURL": "https://consequence.net/2026/12/angine-de-poitrine-lollapalooza-chile-sideshow/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c0717b8ae838b2320d80",
-    "Title": "2026 Year End Business Analysis: BTS, Bruno Mars Top Touring Charts As Concert Biz Hits Record-Smashing Highs",
-    "Description": "By Bob Allen and Andy Gensler",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797004500,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/year-end-business-analysis-2026/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
