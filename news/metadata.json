@@ -20,6 +20,94 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_5761e721d1660d83ef6a",
+    "Title": "Rei Naldy Padukan Bossa Nova dan Drama Telenovela di Gladi Kasih",
+    "Description": "Rei Naldy memadukan aransemen bossa nova dengan kisah asmara bernuansa telenovela lewat singel “Gladi Kasih” yang dirilis pada 11 Desember 2026. Lagu ini menjadi singel pertama menuju album debutnya yang dijadwalkan rilis pada Mei 2027.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/2-e1797233878388.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797310806,
+    "SourceURL": "https://pophariini.com/news/rei-naldy-padukan-bossa-nova-dan-drama-telenovela-di-gladi-kasih/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_01c0a33691afae7116be",
+    "Title": "Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
+    "Description": "Chasez joined this year's finalists to deliver \"Merry Christmas, Happy Holidays\" to the stage",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797307726,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jc-chasez-nsync-the-voice-finale-performance-1235676066/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d535916d877af49b1635",
+    "Title": "KIM GORDONの単独公演にサポートアクトが決定！",
+    "Description": "rockin’on sonic で来日するキム・ゴードンの単独公演のサポートアクトに後期ソニック・ユースのメンバーであり現代音楽や映画音楽など幅広いフィールドで活動を続けてきた音楽家ジム・オルークの出演が決定！ 詳しくは […]",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797303858,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/15/110204/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_18e1a30e69046c733247",
+    "Title": "Frankie Valli in ICU After Being Hospitalized",
+    "Description": "\"While we had hoped he would be home by now, his medical needs require intensive care,\" a rep told Rolling Stone",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797299919,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-hospitalized-icu-1235676135/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2596cdc36a22e7318880",
+    "Title": "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
+    "Description": "Usher and Chris Brown wrapped up their sprawling 53-date R&B Tour on Saturday night with a final show at Raymond James Stadium in Tampa Bay, Florida.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797299267,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/usher-chris-brown-kings-rb-tour-ends-tampa-bay-concert-1236406465/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5c7d7387744bc5bfdf31",
+    "Title": "The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House",
+    "Description": "The Killers guitarist Dave Keuning is seeking the public’s help in identifying the armed intruders who broke into his Brentwood home over the weekend, which forced his wife to jump from a second-floor balcony with their infant child to escape. In an Instagram post on Monday, Keuning shared security footage…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Dave-Keuning.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797297995,
+    "SourceURL": "https://consequence.net/2026/12/the-killers-dave-keuning-seeks-publics-help-armed-intruders/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fe81b410736898e2ce59",
+    "Title": "Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’",
+    "Description": "Dionne Warwick is saying goodbye to the stage.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797297763,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_45fbcad4e464d4a7adf7",
     "Title": "Grand Ole Opry And Austin City Limits Partner For ACL On Tour At The Grand Ole Opry On Feb. 25",
     "Description": "The Grand Ole Opry, the longest-running show in radio history, and Austin City Limits, the longest-running music program in television history, announce a first-ever partnership: “ACL On Tour at the Grand Ole Opry” taking place Feb. 25 at the Grand Ole Opry House in Nashville.",
@@ -349,6 +437,18 @@
     "MusicRelevant": true
   },
   {
+    "id": "news_0b944d9547b61130f0fe",
+    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Explodes; 2026 Charts; Qs With WME’s Kirk Sommer; Money Quotes, Way More",
+    "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows why 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion driven, in part by blockbuster stadium shows and more greater international revenue (In the last year, a K-pop group sold out three stadium shows in Brazil, a Puerto R",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797278460,
+    "SourceURL": "https://news.pollstar.com/2026/12/14/pollstars-2026-year-end-hub/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_e9bfa2a626fc84eba186",
     "Title": "The 25 Best K-Pop Songs of 2026: Staff Picks",
     "Description": "Irreplaceable. That’s what every song on this year’s list has in common.",
@@ -462,18 +562,6 @@
     "Date": 1797272966,
     "SourceURL": "https://pitchfork.com/story/shygirl-lands-first-film-score/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0b944d9547b61130f0fe",
-    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Expansion; 2026 Charts; Qs With WME’s Kirk Sommer; Money Quotes, Way More",
-    "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion. Also here, write-ups on this year’s Top Ten Tours; an Executive Profile with Kirk Sommer, Global Head of Music at WME, home to clients including Bruno Mars, Shakira, The ",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271260,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/pollstars-2026-year-end-hub/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   },
   {
@@ -1241,30 +1329,6 @@
     "Date": 1797224446,
     "SourceURL": "https://pophariini.com/sehidup-semusik/warren-hue-gandeng-niki-kenang-kawasan-tempat-mereka-tumbuh-lewat-senayan/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0d0cc3757317ab1685df",
-    "Title": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-    "Description": "Mick Jagger and Bruce Springsteen shared a microphone for the Rolling Stones’ “Beast of Burden” on Saturday night (Dec. 12).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797224284,
-    "SourceURL": "https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a8c8418fafd52f9a8553",
-    "Title": "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
-    "Description": "JADE’s “Angel of My Dreams 222,” featuring KATSEYE’s Lara Raj, tops this week’s new music poll.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797223658,
-    "SourceURL": "https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2233,7 +2297,7 @@
   {
     "id": "event_d57b433f7af6060c824b",
     "Title": "Caamp 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
     "ImageURL": [
       "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
     ],
@@ -2247,6 +2311,7 @@
       "2027-04-01",
       "2027-04-03",
       "2027-04-06",
+      "2027-04-07",
       "2027-04-09",
       "2027-04-11"
     ],
@@ -2743,70 +2808,6 @@
     "Date": 1797000763,
     "SourceURL": "https://consequence.net/2026/12/jack-osbourne-top-three-actors-ozzy-osbourne-biopic/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_00a9793470bac55cb965",
-    "Title": "Rawayana Are Dropping Hints of the Homecoming Venezuela Has Long Been Waiting For",
-    "Description": "The Grammy-winning outfit have directed Venezuelan fans to an official WhatsApp channel and unveiled their new concert promoter in the country.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Rawayana-Hint-Venezuela-Homecoming.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1796999298,
-    "SourceURL": "https://consequence.net/2026/12/rawayana-hints-homecoming-shows-venezuela/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bdc1a9866c39499b448a",
-    "Title": "Weekly Signings: Maxi Priest To Big Wave; ‘Real Housewife’ Gets Label Deal",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796999280,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/weekly-signings-maxi-priest-to-big-wave-real-housewife-gets-label-deal/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_aba3121195b097bc57f4",
-    "Title": "The Biz: The Trends In Live; YouTube’s AI Fight; Drake’s Fortnite Record",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796998800,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/the-biz-the-biz-the-trends-in-live-youtubes-ai-fight-drakes-fortnite-record/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7bfc80c13590c2b75dcd",
-    "Title": "Olivia Rodrigo on her friendship with The Cure’s Robert Smith: “He sends me pictures of his sheep”",
-    "Description": "Olivia Rodrigo has spoken about her friendship with her recent collaborator Robert Smith, revealing that he sends her “pictures of his sheep”.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/12/TheCureRobertSmith-Olivia-Rodrigo.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1796998040,
-    "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-on-friendship-with-the-cures-robert-smith-sheep-pictures-3978620",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dba72cfdd2bc7b763055",
-    "Title": "The Gold Standard: How Marshall Arts Has Thrived For 50 Years In The Live Business",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1796997600,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/the-gold-standard-how-marshall-arts-has-thrived-for-50-years-in-the-live-business/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   }
 ]
