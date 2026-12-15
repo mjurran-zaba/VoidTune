@@ -20,6 +20,116 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_c62c7de42e8af7a24c4d",
+    "Title": "Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates",
+    "Description": "Two months after reassuring their Latin American fans that they hadn’t forgotten about them, Wu-Tang Clan have made good on their promise. The legendary New York hip-hop collective has announced four dates across the region as part of their farewell tour, “Wu-Tang Forever: The Final Chamber.” The Latin American leg…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Shows-Poster.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Farewell-Shows.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Shows-Poster.jpg?quality=80&w=819"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797339784,
+    "SourceURL": "https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9aac1a9bb64dd3b3e65",
+    "Title": "Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’",
+    "Description": "Four days after being admitted to Cedars-Sinai Medical Center in Los Angeles, Frankie Valli has been moved to the intensive care unit. The 92-year-old “Walk Like a Man” singer was admitted to the hospital on Dec. 10, and on Monday (Dec. 14) a spokesperson told Variety that the Four Seasons leader had been transferred to the ICU for further intervention.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797338553,
+    "SourceURL": "https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4c7bbb3bef741a1e6def",
+    "Title": "Live Nation To Build 20,000-Cap Arena In Goyang, South Korea",
+    "Description": "Live Nation announced that it will build a 20,000-capacity arena in Goyang, South Korea, targeted to open in 2032.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797337212,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/live-nation-to-build-20000-cap-arena-in-goyang-south-korea/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_019c64736ce671dc1659",
+    "Title": "Phoebe Bridgers postpones intimate UK acoustic shows for second time: “I’ve never been sicker in my life”",
+    "Description": "Phoebe Bridgers has postponed her intimate UK acoustic shows for the second time, apologising to fans and sharing that she has “never been sicker in my life”.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270-3.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797334333,
+    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-postpones-intimate-uk-acoustic-shows-again-never-been-sicker-3978924",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b2adaadbb5a1ff31d830",
+    "Title": "The Killers’ Dave Keuning shares update and footage after wife breaks both feet and fractures knee while rescuing baby from burglary – asks for public’s help identifying intruders",
+    "Description": "The Killers’ Dave Keuning has shared updates about his home burglary, and shared footage of the perpetrators after his wife broke both feet while rescuing their baby from the incident.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/dave-keuning@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797333038,
+    "SourceURL": "https://www.nme.com/news/music/dave-keuning-the-killers-shares-update-home-burglary-wife-injuries-3978919",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_deafb91aabfee8b03329",
+    "Title": "Ykha Amelz, WD Willy, dan Liunic Ajak Stitch Jajan di Pasar Tradisional Indonesia",
+    "Description": "Ykha Amelz, WD Willy, dan Liunic berkolaborasi dengan Disney untuk menggambarkan Stitch, Angel, dan Scrump di tengah budaya jajan masyarakat Indonesia. Lewat kampanye Disney Jajan, ketiga ilustrator Indonesia tersebut membawa karakter-karakter Disney ke suasana pedagang kaki lima, pasar malam, hingga pasar tradisional.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Ki-Ka-WD-Willy-Ykha-Amelz-Liunic-Agung-Gunawan-Tan-Wee-Maria-Moryn-Raden-Riski-e1797237455478.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797332453,
+    "SourceURL": "https://pophariini.com/papparappop/ykha-amelz-wd-willy-dan-liunic-ajak-stitch-jajan-di-pasar-tradisional-indonesia/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7a140d56740cd9b752de",
+    "Title": "Rod Stewart, The Darkness, The Lottery Winners added to line-up for ‘Songs Of Freedom’ Ukraine benefit show",
+    "Description": "Rod Stewart, The Lottery Winners, The Darkness and more are among the new names leading the line-up for a ‘Songs Of Freedom’ show, raising money for Ukraine.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/the-darkness-rod-stewart.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797330457,
+    "SourceURL": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_403dee4f9b7dcd18aa8e",
+    "Title": "Glastonbury 2027 set for changes, expansion, a new stage and “some huge surprises”",
+    "Description": "Emily Eavis has shared more details about Glastonbury 2027, saying that it is set for changes, expansion, a new stage and “some huge surprises”.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2025-SKEPTA-LIVE-ANDY-FORD-3@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797328444,
+    "SourceURL": "https://www.nme.com/news/music/glastonbury-2027-changes-expansion-new-stage-some-huge-surprises-3978895",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_f73fcdb4ef2b816ad3fb",
     "Title": "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester",
     "Description": "Rod Stewart will lead an all-star lineup at Songs of Freedom, a benefit concert raising funds for communities affected by the war in Ukraine, at Manchester’s Co-op Live early next year.",
@@ -805,10 +915,10 @@
       "https://www.nme.com/wp-content/uploads/2025/09/NMEAR_NME-READING-2025-BMTH-LIVE-DEREK-BREMNER-33@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797268056,
     "SourceURL": "https://www.nme.com/news/music/bring-me-the-horizon-oli-sykes-says-rock-music-more-exciting-than-ever-3978828",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -879,10 +989,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/sharon-ozzy-osbourne-john-legend@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797264108,
     "SourceURL": "https://www.nme.com/news/music/sharon-osbourne-calls-john-legend-fucking-asshole-for-apparent-ozzy-diss-3978812",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1024,10 +1134,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/azealia-banks-live@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797260270,
     "SourceURL": "https://www.nme.com/news/music/azealia-banks-nyc-gig-cancelled-racist-remarks-about-chef-killed-in-subway-attack-3978802",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1110,10 +1220,10 @@
       "https://www.nme.com/wp-content/uploads/2026/11/Grand-Theft-Auto-6-Launch-Gallery.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797255073,
     "SourceURL": "https://www.nme.com/news/gaming-news/slayer-kerry-king-avenged-sevenfold-grand-theft-auto-6-chamber-radio-3978800",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1139,18 +1249,6 @@
     "Author": "NME Music",
     "Date": 1797253395,
     "SourceURL": "https://www.nme.com/news/tv/watch-mick-jagger-play-jesus-grandma-with-robert-de-niro-on-snl-3978796",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f2d1ae4f6e22b00b787c",
-    "Title": "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
-    "Description": "On Friday, Feb. 5, 2027, the Recording Academy Entertainment Law Initiative (ELI) will host its 29th annual Grammy Week luncheon at the Beverly Wilshire Hotel in Beverly Hills, honoring Louise C. West, Esq., CEO of West Entertainment Services. West will be recognized with the 2027 Entertainment Law Initiative Service Award, presented each year to an attorney who demonstrates dedication to supporting and advancing the music community through their service.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797253200,
-    "SourceURL": "https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2713,96 +2811,6 @@
     "Author": "Pollstar",
     "Date": 1797004500,
     "SourceURL": "https://news.pollstar.com/2026/12/11/year-end-business-analysis-2026/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d1be30a0c0d094f0bf18",
-    "Title": "See Brandi Carlile Cover the ‘Friends’ Theme Song on ‘NBC 100’ Special",
-    "Description": "Carlile, alongside bandmates Tim and Phil Hanseroth, performed a harmony-laden cover of “I’ll Be There for You” at the network’s centennial celebration",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797004232,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_046196fa0203564dbba5",
-    "Title": "The Weeknd and Michael McDonald Perform Their GTA 6 Songs at The Game Awards: Watch",
-    "Description": "The Weeknd and Michael McDonald brought Justice’s massive Grand Theft Auto VI original score to life at The Game Awards on Thursday evening, December 10th, performing “My Only Vice” and “Starting From Zero.” Watch a replay below. The performance opened with a cinematic from the Grand Theft Auto 6 scene soundtracked by “My Only…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/the-weeknd-michael-mcdonald-gta-6-performance-game-awards-2026.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797003957,
-    "SourceURL": "https://consequence.net/2026/12/gta-6-performance-the-game-awards-the-weeknd-michael-mcdonald/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a4f3b8ec6d11a954a54c",
-    "Title": "In 2026 Going Global Goes Big: Acts From All Genres Thriving In International Markets",
-    "Description": "Over the past 12 months, a K-pop group sold out three stadium shows in Brazil, a Puerto Rican moved 65,039 tickets in Poland, a hip-hop star played to 35,000 South Koreans at Goyang Stadium and a Colombian had a temporary 50,000-capacity stadium built for a 13-night residency in Madrid. Welcome to 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797003900,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/going-global-acts-from-all-genres-thriving-in-international-markets/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_802be6fef7615b856cf3",
-    "Title": "MJ Lenderman Shares Holiday Song “J. Christmas”",
-    "Description": "“Santa and the mall cops/All said goodbye to joy”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b1c1800a5f0cc196d39400a/master/pass/mj-lenderman-christmas-song.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797003313,
-    "SourceURL": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_de952eadecca27651210",
-    "Title": "Top Tours: Stevie Wonder Charts With Ticket Sales From World Tour",
-    "Description": "Stevie Wonder makes a top 10 debut on LIVE75 after ticket sales were reported from three concerts on the arena tour celebrating the 50th anniversary of his 1976 Grammy Award-winning album Songs in the Key of Life. Between Oct. 13 and Nov. 11, the legendary artist performed at 12 arenas in Europe for the opening leg of the tour, then headlined concerts at three U.S. venues in late November. Los Angeles will host the tour’s finale, planned for Dec. 19 at Intuit Dome in Inglewood.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797003000,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/top-tours-stevie-wonder-charts-with-ticket-sales-from-world-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d32eb992c4b98426a94c",
-    "Title": "Harris Blitzer Restores Loew’s Jersey Theatre To Its Former Grandeur With Stunning $130M Revamp",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797002926,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/harris-blitzer-restores-loews-jersey-theatre-to-its-former-grandeur-with-stunning-130m-revamp/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_225b5a8d516eff57052b",
-    "Title": "Phoebe Bridgers Is Handing Out USB Drives of Lost Weekend Demos on Tour",
-    "Description": "Phoebe Bridgers has been handing out mysterious USB drives to fans during the European leg of her “Lost Tour.” As fans who’ve received them have since confirmed, the drives contain demos from her acclaimed 2026 album, Lost Weekend. Per Bridgers’ subreddit, several attendees received the USB drive from venue staff…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-Lost-Demos-USB-Drives.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797002772,
-    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-usb-drives/",
     "Category": "Live News",
     "MusicRelevant": true
   }
