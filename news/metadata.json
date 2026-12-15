@@ -20,6 +20,102 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_f73fcdb4ef2b816ad3fb",
+    "Title": "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester",
+    "Description": "Rod Stewart will lead an all-star lineup at Songs of Freedom, a benefit concert raising funds for communities affected by the war in Ukraine, at Manchester’s Co-op Live early next year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797325200,
+    "SourceURL": "https://www.billboard.com/music/music-news/rod-stewart-ukraine-benefit-concert-songs-of-freedom-lineup-1236405835/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_db0b512ec0746cec6e53",
+    "Title": "オペレーター対応業務に関するご案内",
+    "Description": "いつも当サイトをご利用いただき、誠にありがとうございます。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797325193,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/15/110233/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_45d2605a046cef913047",
+    "Title": "Cuffe & Taylor And Depot Live Inject £70 Million Into UK Economy With Live Music Series",
+    "Description": "Live Nation promoters Cuffe & Taylor and Wales-based events company Depot Live generated £70 million ($90 million) for the UK economy through their concert series in South Wales this summer.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797324109,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/cuffe-taylor-and-depot-live-inject-70-million-into-uk-economy-with-live-music-series/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_63658a0f8adef0e60878",
+    "Title": "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026",
+    "Description": "DMA’S were the most-played artist on Australian youth broadcaster triple j in 2026, capping a year that saw the Sydney indie-rock trio release their fifth studio album and take home two ARIA Awards.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797320551,
+    "SourceURL": "https://www.billboard.com/music/music-news/dmas-triple-j-most-played-artists-2026-1236406772/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0616198d6e72cb73d845",
+    "Title": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
+    "Description": "Morissette previously sued the woman, claiming she was “the victim of a calculated blackmail campaign”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797316058,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8df8bdf7728bf9c5049e",
+    "Title": "‘The Voice’ Crowns Its Season 30 Winner",
+    "Description": "Spoiler alert: This article contains the results of the season 30 finale of The Voice.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797314674,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/the-voice-season-30-winner-1236406765/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ef5d19ec8db0492a4f5b",
+    "Title": "＜LOUDNESS 45th Anniversary Tour 2025-2026 -EXTRA- Nothing is. グッズ・ラインナップが公開！＞",
+    "Description": "いよいよ今週末より開催！Nothing is. 公演のグッズ・ラインナップが公開！",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797314437,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/15/110185/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_62f6ea29548e14087feb",
+    "Title": "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
+    "Description": "Emilie Keuning fled from a second-floor balcony while holding their 3-month-old, who was not injured in the fall",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797314174,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-wife-jumped-window-burglars-1235676156/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_5761e721d1660d83ef6a",
     "Title": "Rei Naldy Padukan Bossa Nova dan Drama Telenovela di Gladi Kasih",
     "Description": "Rei Naldy memadukan aransemen bossa nova dengan kisah asmara bernuansa telenovela lewat singel “Gladi Kasih” yang dirilis pada 11 Desember 2026. Lagu ini menjadi singel pertama menuju album debutnya yang dijadwalkan rilis pada Mei 2027.",
@@ -438,7 +534,7 @@
   },
   {
     "id": "news_0b944d9547b61130f0fe",
-    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Explodes; 2026 Charts; Qs With WME’s Kirk Sommer; Money Quotes, Way More",
+    "Title": "Pollstar’s 2026 Year-End Hub: BTS & Bruno Mars Lead Record-Smashing Year; International Touring Explodes; 2026 Charts; Qs With WME’s Kirk Sommer; Top Artists On Smaller Stages; Way More",
     "Description": "Welcome to our 2026 Year End Special featuring Pollstar’s industry-leading charts and data and our Year End Business Analysis, which shows why 2026 was record-smashing following 2025’s “return to earth,” as worldwide box-office grosses for the year’s Top 100 Worldwide Touring Artists, for the first time ever, surpassed $10 billion driven, in part by blockbuster stadium shows and more greater international revenue (In the last year, a K-pop group sold out three stadium shows in Brazil, a Puerto R",
     "ImageURL": [],
     "Important": false,
@@ -1040,10 +1136,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Mick-Jagger-SNL.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797253395,
     "SourceURL": "https://www.nme.com/news/tv/watch-mick-jagger-play-jesus-grandma-with-robert-de-niro-on-snl-3978796",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1055,18 +1151,6 @@
     "Author": "Billboard",
     "Date": 1797253200,
     "SourceURL": "https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cb72bf7eb656a5920fd0",
-    "Title": "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
-    "Description": "Andrew Gold and Ron Miller are the latest songwriters to be posthumously inducted into the Songwriters Hall of Fame. Gold is best known for writing and performing his hits “Lonely Boy” and “Thank You for Being a Friend,” the latter of which achieved immortality when it became the theme song to the smash sitcom The Golden Girls. This year, his 1996 song “Spooky, Scary Skeletons” cracked the Billboard Hot 100 for the first time. It shows signs of becoming a Halloween perennial.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797253200,
-    "SourceURL": "https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1090,10 +1174,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/drumsheds@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797251899,
     "SourceURL": "https://www.nme.com/news/music/london-drumsheds-announces-final-season-with-music-programming-to-end-next-month-3978793",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1137,18 +1221,6 @@
     "Author": "Consequence",
     "Date": 1797249654,
     "SourceURL": "https://consequence.net/2026/12/rosalia-lux-tour-concert-film-premiere/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7ac61742127543fdb1fd",
-    "Title": "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
-    "Description": "Rosalía is making this holiday season a bit brighter with the Christmas Eve release of a LUX Tour concert film streaming on demand on Amazon Music and Prime Video.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797249600,
-    "SourceURL": "https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -1303,18 +1375,6 @@
     "Date": 1797236108,
     "SourceURL": "https://news.pollstar.com/2026/12/14/live-nation-measures-2026-economic-impact-in-singapore/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2215859897ae81aa93c9",
-    "Title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
-    "Description": "Frankie Valli is recovering in a Los Angeles hospital, and his team expects him to be discharged soon.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797228013,
-    "SourceURL": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -2744,70 +2804,6 @@
     "Date": 1797002772,
     "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-usb-drives/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_aa8b963cc3396b6764ca",
-    "Title": "AEG Explores IPO With $20B Valuation: Report",
-    "Description": "Live events giant AEG is exploring an IPO with eyes on a $20 billion valuation, according to a report in the Wall Street Journal.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797001200,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/aeg-explores-ipo-with-20b-valuation-report/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4e6d52164a7239163bd7",
-    "Title": "International News: Bon Jovi Tour Expands To Queensland After Premier Intervenes; AEG’s New Asia Touring Chief",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797001140,
-    "SourceURL": "https://news.pollstar.com/2026/12/11/international-news-bon-jovi-tour-expands-to-queensland-after-premier-intervenes-aegs-new-asia-touring-chief/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d74d0b75ec4ac4940418",
-    "Title": "6 New Albums You Should Listen to Now: Justice, Xaviersobased, and More",
-    "Description": "Stream new releases from Xaviersobased, Baby Osamaa, and Oklou",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b173aac79a9cd9947c7ebf6/master/pass/2H5A3791.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797000906,
-    "SourceURL": "https://pitchfork.com/story/6-new-albums-you-should-listen-to-now-justice-xaviersobased-and-more/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8c733446afdd32e62f79",
-    "Title": "Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of Vice City",
-    "Description": "Singer also duets with Michael McDonald on GTA VI’s “Starting From Zero” at The Game Awards",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797000856,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/the-weeknd-justice-gta-vi-song-my-only-vice-1235674269/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_81a3f323a887adaf59d8",
-    "Title": "Jack Osbourne: “Top Three” Actors Are in Contention to Play Ozzy Osbourne in Biopic",
-    "Description": "Jack Osbourne has offered an update on the long-in-the-works Ozzy Osbourne biopic, revealing that the actors in contention to play the metal icon have been narrowed down to the “top three.” Jack appeared on the podcast The Viall Files, where he discussed the biopic, the planned AI avatar of Ozzy,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Jack-Osbourne-with-Ozzy-Osbourne-inset.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797000763,
-    "SourceURL": "https://consequence.net/2026/12/jack-osbourne-top-three-actors-ozzy-osbourne-biopic/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
