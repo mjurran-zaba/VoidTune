@@ -1,0 +1,9 @@
+> Pollstar · Dan Martin · 16 Dec 2026
+
+We have identified a number of duplicate events within the database that have now been removed.
+
+If necessary, these events can still be retrieved via the API by setting the inludeDeleted option in the request URL for supported endpoints such as Get Updated Events
+
+By default these events will no longer be returned, unless the includeDeleted option is specified.
+
+[Sumber: Pollstar](https://news.pollstar.com/2026/12/16/duplicate-events-removed/)
