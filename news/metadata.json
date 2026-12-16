@@ -20,6 +20,175 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_d57b433f7af6060c824b",
+    "Title": "Caamp 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797382603,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/caamp",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-01",
+      "2027-04-03",
+      "2027-04-06",
+      "2027-04-07",
+      "2027-04-09",
+      "2027-04-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_67def46da1fa216e7296",
+    "Title": "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
+    "Description": "It’s been a pretty great 24 hours for Joe Henley. On Tuesday night, the country crooner was crowned the winner of the 30th season of The Voice. He’s still a little shell-shocked on Wednesday (Dec. 15) when he jumps on a Zoom alongside his coach, Riley Green, who became only the third first-year coach to win in their inaugural year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797381735,
+    "SourceURL": "https://www.billboard.com/music/country/voice-winner-joe-henley-interview-coach-riley-green-1236407651/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_26fc1360b64a46b47130",
+    "Title": "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
+    "Description": "Ellie Goulding signed with Columbia Records UK, Billboard has confirmed. The singer-songwriter alluded to the signing via an Instagram post last week.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797377305,
+    "SourceURL": "https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_083d54ff854193c342fc",
+    "Title": "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
+    "Description": "We’re only halfway through Apple TV’s four-part Justin Timberlake docuseries, and the social media chatter is already at a fever pitch.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797376524,
+    "SourceURL": "https://www.billboard.com/media/podcasts/justin-timberlake-docuseries-reaction-pop-shop-podcast-1236406710/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_565a20ecdc1a6d6db400",
+    "Title": "Taylor Swift Sued Again by Vegas Performer in ‘Life of a Showgirl’ Trademark Dispute",
+    "Description": "Taylor Swift is still battling trademark infringement claims over her Grammy-nominated album The Life of a Showgirl — and now, the same plaintiff has filed a second lawsuit.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797373996,
+    "SourceURL": "https://www.billboard.com/pro/taylor-swift-life-of-a-showgirl-trademark-feud-new-lawsuit/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_edb07a21c81a017e1764",
+    "Title": "Forrest Frank’s ‘The Jesus Generation’ Debuts at No. 1 on Top Christian Albums Chart",
+    "Description": "Forrest Frank’s The Jesus Generation debuts at No. 1 on Billboard’s Top Christian Albums chart (dated Dec. 19), earning 33,000 equivalent album units in the United States Dec. 4-10, according to Luminate.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797373572,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/forrest-frank-number-1-top-christian-albums-chart-1236407603/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1509fac0e26b2f582235",
+    "Title": "Justin Timberlake Speaks Out on Britney Spears’ Abortion, Which He Says Was ‘Misconstrued’ in Her Memoir",
+    "Description": "Justin Timberlake has shared his perspective on the abortion Britney Spears had while they were together.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797373407,
+    "SourceURL": "https://www.billboard.com/music/music-news/justin-timberlake-britney-spears-abortion-misconstrued-book-1236407523/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_04c723f9701baa9f4376",
+    "Title": "Snubs & Surprises in the 2027 Oscar Shortlists: Music Edition",
+    "Description": "Taylor Swift and Jack Antonoff are doubtless pleased that “I Knew It, I Knew You” was on the Oscar shortlist for best original song, announced Tuesday (Dec. 15), but they can’t possibly be surprised. Everyone knew that smash from Toy Story 5 was going to be nominated.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797373217,
+    "SourceURL": "https://www.billboard.com/lists/2027-oscar-shortlists-song-score-music-snubs-surprises/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_16253ed86f4c53f08942",
+    "Title": "Zach John King Gets Positive Creative Results From a Double Negative With ‘How to Not’: ‘I Have This Other Side to Me That I’m Proud Of’",
+    "Description": "When Zach John King reached No. 1 on Billboard’s Country Airplay chart dated Nov. 28 with “Get to Drinkin’,” it wrapped a 39-week run with a bright-sounding track that belied a darker breakup plot.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797372615,
+    "SourceURL": "https://www.billboard.com/music/country/zach-john-king-how-to-not-makin-tracks-1236407394/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b8649e1fd997a7ee532b",
+    "Title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
+    "Description": "The couple’s relationship from 20 years ago is back in the spotlight with new ‘Timberlake’ documentary series",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797369863,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3a66bb256f6080202a78",
+    "Title": "Tinashe Says She ‘Looks at Someone Differently’ If They Use AI in the Studio: ‘The Whole Point Is to Be Creative’",
+    "Description": "She’s a pop star without AI. Tinashe slammed the use of AI in her Rolling Stone cover story on Tuesday (Dec. 15), admitting she looks at people differently if they use the artificial intelligence tools in the studio to create.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797369863,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2eca8e4745ee2a24ce45",
+    "Title": "Judas Priest Maps Out 2027 US Tour",
+    "Description": "Following a successful run through Europe and the U.K., legendary heavy metal band Judas Priest will return to U.S. venues in the spring, with In This Moment as a special guest on select dates.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797369240,
+    "SourceURL": "https://news.pollstar.com/2026/12/15/judas-priest-maps-out-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a6deb062a97693166d73",
+    "Title": "Charli XCX Shortlisted for 2027 Oscars",
+    "Description": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b21935d90c64fc05daac97e/master/pass/Charli-XCX.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797369128,
+    "SourceURL": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_ea43f892682634c1f988",
     "Title": "The 30 Best Dance Tracks of 2026: Staff Picks",
     "Description": "Ask 10 people about the state of dance music in 2026 and you’ll likely get 10 different answers. The scene has never been worse; it’s never been better. AI is making the music generic; AI is providing exciting new ways to create. Dance is too pop; pop and dance belong together. Club culture has never been more mainstream; the mainstream doesn’t understand dance and never will.",
@@ -33,7 +202,7 @@
   },
   {
     "id": "news_7547c98c353e2eda3a12",
-    "Title": "Sonesta International Hotels and Rolling Stone Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
+    "Title": "Sonesta International Hotels and ‘Rolling Stone’ Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
     "Description": "Sonesta International Hotels and Rolling Stone brought the 2026 Musicians on Musicians satellite series to a memorable close in San Juan, Puerto Rico, with an intimate evening of music and conversation at The Royal Sonesta San Juan. Featuring two of the island’s hottest música urbana stars, Álvaro Díaz and Melodie, the event celebrated Puerto Rico’s […]",
     "ImageURL": [],
     "Important": false,
@@ -82,7 +251,7 @@
   {
     "id": "news_3ef95ea6933c6e4f1d01",
     "Title": "Queen Latifah Will Return to Host the 2027 American Music Awards",
-    "Description": "The rapper and actress hosted this year's show, and first helmed the ceremony in 1995",
+    "Description": "The rapper and actress hosted this year’s show, and first helmed the ceremony in 1995",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -171,7 +340,7 @@
     "Title": "Mastodon’s Brann Dailor on Recent Heart Surgery: “I’m Not One of Those People That Wants to Die Onstage”",
     "Description": "Last month, Mastodon singer-drummer Brann Dailor revealed that he underwent open-heart surgery after doctors found that he had a potential life-threatening aortic aneurysm. As it turned out, the surgery was an elective one, and not an emergency procedure. The metal musician spoke with Metal Hammer in an interview conducted between the…",
     "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/11/Brann-Dailor.jpeg?quality=80"
+      "https://consequence.net/wp-content/uploads/2026/12/Brann-Dailor-Mastodon.jpg?quality=80"
     ],
     "Important": false,
     "Author": "Consequence",
@@ -322,7 +491,7 @@
   {
     "id": "news_b4ab5d07f51674290993",
     "Title": "Sex Pistols’ former London flat to open as new Pistol House recording studio – with their graffiti intact",
-    "Description": "The Sex Pistols old London flat has been transformed into a new recording studio – and it still comes with the original graffiti by Johnny Lydon.",
+    "Description": "The Sex Pistols old London flat has been transformed into a new recording studio – and it comes with the original graffiti by John Lydon.",
     "ImageURL": [
       "https://www.nme.com/wp-content/uploads/2026/12/pistol-house-studios-main@2000x1270.jpg"
     ],
@@ -1070,18 +1239,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_7dace06dd545d36b5f75",
-    "Title": "Billboard’s Music Industry Events Calendar",
-    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797291420,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_2dcf84538b39f72e3684",
     "Title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
     "Description": "The complaint alleged that Yes used a composition by fellow prog-rock musician Riz Story without permission for their 2021 single “Dare to Know”",
@@ -1090,30 +1247,6 @@
     "Author": "Rolling Stone",
     "Date": 1797291200,
     "SourceURL": "https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_912840326aeee50202df",
-    "Title": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-    "Description": "A year and a half after President Donald Trump first attempted to fire Register of Copyrights Shira Perlmutter, Congress has given him new power to choose the influential leader in U.S. intellectual property policy.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797290821,
-    "SourceURL": "https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3479343c1697dabdcf58",
-    "Title": "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
-    "Description": "Phoebe Bridgers has been forced to postpone her U.K. acoustic shows for a second time after contracting a viral infection, the singer announced Monday (Dec. 14).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797288873,
-    "SourceURL": "https://www.billboard.com/music/music-news/phoebe-bridgers-postpones-uk-sick-1236406627/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1132,30 +1265,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_8bb410207070465ae606",
-    "Title": "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
-    "Description": "Breakaway, the multi-city dance music festival and entertainment company, has named Piper Heitzler its chief revenue officer.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797286192,
-    "SourceURL": "https://www.billboard.com/pro/dance-festival-breakaway-piper-heitzler-chief-revenue/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_aced8851e80e2fb2a3f6",
-    "Title": "‘WWE Raw’ (2027): Here’s How to Shop Affordable Tour Tickets Online",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797285623,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/wwe-raw-2027-tour-shop-buy-tickets-online-1236404129/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_73d32e4d8ad771131289",
     "Title": "Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill",
     "Description": "Over 250 artists have signed their support for the Great Divide Act, including Billie Eilish, Mitski, Public Enemy, and Tears for Fears",
@@ -1168,30 +1277,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_dbd89b06eb0b74230cad",
-    "Title": "The Best K-Pop Holiday Gifts, According to a Fan Who’s Attended More Than 100 Concerts Over the Years",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797285129,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/best-k-pop-gifts-official-fan-merch-collabs-buy-online-2026-1236406427/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_67088b877c317033b135",
-    "Title": "From Tickets to Tech, Here Are the Best Last-Minute Christmas Gifts for Music Lovers to Shop Online",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797284948,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-music-lovers-shop-online-2026-1236360927/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_96757b208b782783c687",
     "Title": "Everything We Know About Gotye Versus Doechii",
     "Description": "The Australian musician's team has brought a copyright infringement claim against the rapper's 2025 hit \"Anxiety\"",
@@ -1200,18 +1285,6 @@
     "Author": "Rolling Stone",
     "Date": 1797283786,
     "SourceURL": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0400c6f46fcf81296897",
-    "Title": "YNW Melly No Longer Facing Death Penalty as Second Murder Trial Approaches",
-    "Description": "After years spent pursuing capital punishment against YNW Melly, prosecutors have abruptly reversed course just weeks before the Florida rapper’s long-awaited second murder trial.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797283295,
-    "SourceURL": "https://www.billboard.com/pro/ynw-melly-no-longer-facing-death-penalty-murder-trial/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1249,18 +1322,6 @@
     "Author": "Pitchfork News",
     "Date": 1797282442,
     "SourceURL": "https://pitchfork.com/story/watch-elias-ronnenfelt-cover-fairytale-of-new-york/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b27b0ed67c55dba09dd6",
-    "Title": "Mrs. GREEN APPLE Look Back on a Landmark Year: Billboard Japan 2026 Year-End Chart-Topper Interview",
-    "Description": "Billboard Japan has announced its 2026 year-end charts, with Mrs. GREEN APPLE claiming the No. 1 spot on the Artist 100 for the third consecutive year, a first in chart history. Motoki Ohmori also topped the Top Lyricists and Top Composers charts for a fourth straight year, and his solo work OITOMA led the Download Albums chart.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797281276,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/mrs-green-apple-2026-year-end-chart-topper-interview-1236406470/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2751,62 +2812,6 @@
     "Author": "NME Music",
     "Date": 1797075511,
     "SourceURL": "https://www.nme.com/news/music/check-out-madonnas-huge-35-minute-confessions-ii-megamix-3978698",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_48c8e8d2b956ffd051bb",
-    "Title": "lovlaine Kolaborasi dengan Musisi Singapura teem dalam Singel gift store",
-    "Description": "Musisi dan produser asal Singapura, teem menggandeng musisi kelahiran Indonesia, lovlaine, dalam singel “gift store” yang dirilis pada 9 Desember 2026. Lagu folk-pop ini mempertemukan cerita pribadi keduanya tentang kenangan bersama seseorang dan masa lalu yang gak bisa diulang. Mereka menyusunnya layaknya percakapan, dengan masing-masing membawa pengalaman sendiri ke dalam lirik.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/GIFTSTORE-2-e1796885093102.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797073256,
-    "SourceURL": "https://pophariini.com/news/lovlaine-kolaborasi-dengan-musisi-singapura-teem-dalam-singel-gift-store/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_901692b354662eb664e7",
-    "Title": "Phoebe Bridgers shares 57 minutes of ‘Lost Weekend’ demos via USB with fans in Berlin",
-    "Description": "Phoebe Bridgers has shared 57 minutes of demos from her latest album ‘Lost Weekend’ on USB sticks with fans in Berlin – check them out below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/phoebe_bridgers_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797072095,
-    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-57-minutes-lost-weekend-demos-usb-fans-berlin-3978693",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6b6da6a0d777bb66c306",
-    "Title": "Charli XCX reflects on 2026 and takes dig at John Summit",
-    "Description": "Charli XCX has reflected on her experiences in 2026, taking another dig at John Summit following their recent disagreement over the Grammys.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/charli_xcx_live.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797068258,
-    "SourceURL": "https://www.nme.com/news/music/charli-xcx-reflects-on-2026-and-takes-dig-at-john-summit-3978689",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ddc8965cd943004ed778",
-    "Title": "Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’",
-    "Description": "Gotye is suing Doechii for at least $10million (£7.5million), claiming that she never secured permission to sample his hit ‘Somebody That I Used To Know’ on ‘Anxiety’.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Rick_Diamond_Kevin_Mazur.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797064741,
-    "SourceURL": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685",
     "Category": "News",
     "MusicRelevant": true
   }
