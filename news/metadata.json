@@ -20,6 +20,185 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797482493,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_95f93231773c25f82564",
+    "Title": "Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
+    "Description": "The 17-minute film, titled Summer of Jennie, chronicles the artist's summer performances across the globe",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797480135,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_62ac16ba26b1dda45dfc",
+    "Title": "JAPAN JAM 2027 第1弾出演アーティスト発表！出演日も決定！",
+    "Description": "第1弾出演アーティスト発表！ 出演日も決定！ 詳細はコチラ",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797478617,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/17/110347/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_649749ac1a44b03f2694",
+    "Title": "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
+    "Description": "Two of Prince’s half-sisters are once again asking a judge to kick estate managers L. Londell McMillan and Charles Spicer Jr. out of their posts.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797472509,
+    "SourceURL": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_35258f442616446270e6",
+    "Title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
+    "Description": "The Music Sustainability Alliance (MSA) has announced the first wave of programming for its annual Music Sustainability Summit happening April 13 in Los Angeles.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797469919,
+    "SourceURL": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dace06dd545d36b5f75",
+    "Title": "Billboard’s Music Industry Events Calendar",
+    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797468060,
+    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d29faa657e91bcfdac4d",
+    "Title": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
+    "Description": "hrtz.wav never stopped building its wave throughout its debut year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797465655,
+    "SourceURL": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_682bcda8243f9c97a58f",
+    "Title": "50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posting Boxer’s Passport on Instagram",
+    "Description": "The rapper allegedly shared the unredacted passport and a private letter from the IRS on his account with 38.7 million followers last week",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797464313,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e57e8b40e0e14da138f3",
+    "Title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
+    "Description": "Ultra has expanded the bill for its 2027 event Wednesday (Dec. 16) with the announcement of its phase two lineup.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797464053,
+    "SourceURL": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8b486c8aa9deba1e866b",
+    "Title": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
+    "Description": "Winter is coming for Atlanta.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797463963,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2a6365193f241d29aff3",
+    "Title": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
+    "Description": "Jahlil Beats, the hip-hop producer best known for his work with Meek Mill, is facing a lawsuit for allegedly breaching the terms of a $900,000 catalog sale.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797463723,
+    "SourceURL": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_accd94f7f7228ee7d5db",
+    "Title": "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
+    "Description": "Olivia Rodrigo fans might just drop dead when they hear how many songs she wrote for you seem pretty sad for a girl so in love — especially after they find out she has no intention of ever letting them hear them.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797463112,
+    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-wrote-250-songs-album-never-release-1236408525/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9bf57c59b8bc545dd2bf",
+    "Title": "Olivia Rodrigo Drops ‘Cathartic’ Live Version of ‘Cigarette Smoke’ Capturing the ‘Bitter End’ of Her Relationship",
+    "Description": "Olivia Rodrigo is giving fans one more release to puff on before the end of the year, unfurling the live version of “Cigarette Smoke” on Wednesday (Dec. 16).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797462630,
+    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-cigarette-smoke-live-version-1236408390/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4fb81ef2a4d39c07d8e0",
+    "Title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+    "Description": "The label helped define the glitzy, maximalist sound of the Seventies with artists like Kiss, Cher, and Donna Summer",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797462084,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_390ea3588541ac127f96",
     "Title": "Macklemore 2027",
     "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
@@ -273,7 +452,7 @@
   {
     "id": "event_4e3900f54d2459048cee",
     "Title": "Dinosaur Jr. 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-01-16. Check the official page for latest status.",
+    "Description": "Frontier Touring · 7 upcoming listed date(s). First listed: 2027-09-16. Check the official page for latest status.",
     "ImageURL": [
       "https://frontiertouringcom.coredna.site/files/images/pages/dinosaurjr-oBi88rz/DJR27hb65f_1080x1080.jpg"
     ],
@@ -284,12 +463,13 @@
     "SourceURL": "https://www.frontiertouring.com/dinosaurjr",
     "Category": "Upcoming Tours",
     "EventDates": [
-      "2027-01-16",
-      "2027-01-19",
-      "2027-01-21",
-      "2027-01-23",
-      "2027-01-24",
-      "2027-01-26"
+      "2027-09-16",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-25",
+      "2027-09-28",
+      "2027-09-30"
     ],
     "SourceKind": "Official promoter"
   },
@@ -503,6 +683,18 @@
     "Date": 1797458442,
     "SourceURL": "https://www.billboard.com/photos/billboard-no1s-spain-starlite-madrid-photos-1236408029/",
     "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dce553f9dbaae6865254",
+    "Title": "TAIT Hires Keith Carr As Chief Executive, Destinations & Experience",
+    "Description": "TAIT has appointed Keith Carr as Chief Executive, Destinations & Experiences, with an announcement noting that Carr will lead the next chapter of growth for the department, covering “business across attractions, theme parks, entertainment destinations, cruise, venues, and immersive environments.” The global producing platform has also named Gemma Hodgson as Chief Growth Officer, Destinations & Experiences.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797458040,
+    "SourceURL": "https://news.pollstar.com/2026/12/16/tait-hires-keith-carr-as-chief-executive-destinations-experience/",
+    "Category": "Live Industry",
     "MusicRelevant": true
   },
   {
@@ -1315,10 +1507,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/slipknot@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797421660,
     "SourceURL": "https://www.nme.com/news/music/slipknot-embrace-samples-nickname-for-craig-jones-replacement-member-3979071",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1621,30 +1813,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_04c723f9701baa9f4376",
-    "Title": "Snubs & Surprises in the 2027 Oscar Shortlists: Music Edition",
-    "Description": "Taylor Swift and Jack Antonoff are doubtless pleased that “I Knew It, I Knew You” was on the Oscar shortlist for best original song, announced Tuesday (Dec. 15), but they can’t possibly be surprised. Everyone knew that smash from Toy Story 5 was going to be nominated.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797373217,
-    "SourceURL": "https://www.billboard.com/lists/2027-oscar-shortlists-song-score-music-snubs-surprises/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_16253ed86f4c53f08942",
-    "Title": "Zach John King Gets Positive Creative Results From a Double Negative With ‘How to Not’: ‘I Have This Other Side to Me That I’m Proud Of’",
-    "Description": "When Zach John King reached No. 1 on Billboard’s Country Airplay chart dated Nov. 28 with “Get to Drinkin’,” it wrapped a 39-week run with a bright-sounding track that belied a darker breakup plot.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797372615,
-    "SourceURL": "https://www.billboard.com/music/country/zach-john-king-how-to-not-makin-tracks-1236407394/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_b8649e1fd997a7ee532b",
     "Title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
     "Description": "The couple’s relationship from 20 years ago is back in the spotlight with new ‘Timberlake’ documentary series",
@@ -1653,18 +1821,6 @@
     "Author": "Rolling Stone",
     "Date": 1797369863,
     "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3a66bb256f6080202a78",
-    "Title": "Tinashe Says She ‘Looks at Someone Differently’ If They Use AI in the Studio: ‘The Whole Point Is to Be Creative’",
-    "Description": "She’s a pop star without AI. Tinashe slammed the use of AI in her Rolling Stone cover story on Tuesday (Dec. 15), admitting she looks at people differently if they use the artificial intelligence tools in the studio to create.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797369863,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1695,18 +1851,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_ea43f892682634c1f988",
-    "Title": "The 30 Best Dance Tracks of 2026: Staff Picks",
-    "Description": "Ask 10 people about the state of dance music in 2026 and you’ll likely get 10 different answers. The scene has never been worse; it’s never been better. AI is making the music generic; AI is providing exciting new ways to create. Dance is too pop; pop and dance belong together. Club culture has never been more mainstream; the mainstream doesn’t understand dance and never will.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797368253,
-    "SourceURL": "https://www.billboard.com/lists/best-dance-songs-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_7547c98c353e2eda3a12",
     "Title": "Sonesta International Hotels and ‘Rolling Stone’ Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
     "Description": "Sonesta International Hotels and Rolling Stone brought the 2026 Musicians on Musicians satellite series to a memorable close in San Juan, Puerto Rico, with an intimate evening of music and conversation at The Royal Sonesta San Juan. Featuring two of the island’s hottest música urbana stars, Álvaro Díaz and Melodie, the event celebrated Puerto Rico’s […]",
@@ -1719,42 +1863,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_033c1b3485cb7c7a1fff",
-    "Title": "Jelly Roll’s Daughter Bailee Ann Reveals Rare Health Condition: ‘I Look Like a Little Bit of a Cutting Board’",
-    "Description": "Jelly Roll’s daughter, Bailee Ann DeFord, is opening up about her health after months of medical complications.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797367763,
-    "SourceURL": "https://www.billboard.com/music/music-news/jelly-roll-daughter-bailee-ann-reveals-rare-health-condition-1236407096/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4ef423db794e53aadb3b",
-    "Title": "Gotye Doechii Lawsuit, Olivia Dean Settlement, Johnny Gill Ruling & More Top Music Law News",
-    "Description": "THE BIG STORY: What’s the saying? When you assume, you make an a** out of you and me?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797366768,
-    "SourceURL": "https://www.billboard.com/pro/legal-beat-doechii-gotye-olivia-dean-johnny-gill/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7cae9bae3338a8c14b2c",
-    "Title": "2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists",
-    "Description": "Christmas came early for those lucky enough to make the Oscar shortlists in 12 categories, including best original song and best original score. For everybody else, they can get the disappointment out of the way early and avoid going into nominations morning (Jan. 21) with false hopes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797366703,
-    "SourceURL": "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3ef95ea6933c6e4f1d01",
     "Title": "Queen Latifah Will Return to Host the 2027 American Music Awards",
     "Description": "The rapper and actress hosted this year’s show, and first helmed the ceremony in 1995",
@@ -1763,30 +1871,6 @@
     "Author": "Rolling Stone",
     "Date": 1797366653,
     "SourceURL": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dde358542b8113f7c4a4",
-    "Title": "10 Best Country Albums of 2026: Staff Picks",
-    "Description": "Country music was a towering part of the greater music scene in 2026. Of course, that’s largely thanks to Ella Langley’s 30-week Hot 100 No. 1 “Choosin’ Texas,” but also partly due to songs from Langley, Morgan Wallen, Stella Lefty, Taylor Swift, Luke Combs and Cody Johnson, all of whom landed on Billboard’s 2026 Year-End Hot 100 Songs chart.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797366610,
-    "SourceURL": "https://www.billboard.com/lists/best-country-albums-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_88421e5d27f6e394f178",
-    "Title": "How Sting Became CA7RIEL & Paco Amoroso’s Wellness Guru (Sort Of): ‘It’s Only a Conceptual Space’",
-    "Description": "People keep reaching out to Sting to ask if they can join his wellness center. There’s just one problem: It doesn’t exist.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797366207,
-    "SourceURL": "https://www.billboard.com/music/latin/sting-ca7riel-paco-guru-jesus-tuvo-mal-dia-grammy-interview-1236406859/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2708,78 +2792,6 @@
     "Date": 1797271200,
     "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-the-biz-amongst-economic-uncertainly-regulatory-legal-challenges-the-shows-go-on/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0b66ed3845f620b8b069",
-    "Title": "Top Tours Of 2026: No. 2, Bruno Mars",
-    "Description": "Average Ticket Price: $176.79",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271200,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/top-tours-of-2026-no-2-bruno-mars/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3addb7dd8cf05b118241",
-    "Title": "The Year In Ticketing: Face Value, Fan-Friendly & All-In, As Artists Lead The Way",
-    "Description": "Tickets for hot shows have been hard to snag as long as there have been hot shows, but fans — including politicians, celebrities and even friends and family – are demanding a fair shot at snagging them, and artists are publicly doing their best to help it happen.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271200,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-ticketing-face-value-fan-friendly-all-in-as-artists-lead-the-way/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ed4c0aa925e3ae104ac0",
-    "Title": "The Year In New Headliners: Not Skipping Steps But Flying High",
-    "Description": "Every year, a new crop of headliners emerges, seemingly from out of nowhere.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271200,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-new-headliners-not-skipping-steps-but-flying-high/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2183fd3085bb5acf67fe",
-    "Title": "The Year In Rock: Classic Rockers Reach New Heights, Festivals Thrive & New Headliners Emerge",
-    "Description": "It’s hard to have a comeback if it never really went away, but rock music – and especially its heavier stylings — had more than a moment in 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271200,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-rock-classic-rockers-reach-new-heights-festivals-thrive-new-headliners-emerge/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cb868937dd459a63f102",
-    "Title": "The Year In Country: It’s Ella’s Year, We’re Just Happy To Be Choosin’",
-    "Description": "When friends tell me they can’t believe Ella Langley’s “Choosin’ Texas,” the lamenting two-step friendly song, which spent 30 weeks on Billboard’s Hot 100 besting Mariah Carey’s evergreen “All I Want For Christmas” by eight weeks, I say, “Talk about ubiquity. And snobbery.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797271200,
-    "SourceURL": "https://news.pollstar.com/2026/12/14/the-year-in-country-its-ellas-year-were-just-happy-to-be-choosin/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_68c085b74bf37128fcbd",
-    "Title": "Phoebe Bridgers Postpones Acoustic U.K. Shows: ‘I’ve Never Been Sicker in My Life’",
-    "Description": "The singer-songwriter revealed she had a \"viral infection\" and postponed her set at Circuit Kingston in England",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797269200,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-postpones-acoustic-uk-show-infection-1235675667/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
