@@ -20,6 +20,402 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_69b95df85380f0edec44",
+    "Title": "Bella Kay 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797538629,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bellakay",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-26",
+      "2027-04-28",
+      "2027-04-30",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-05"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_f16ed51df8277070ff01",
+    "Title": "Olivia Rodrigo, Hilary Duff, RAYE & More Light Up the 2026 Jingle Ball in L.A. | All Access",
+    "Description": "Jingle Ball 2026 in L.A. was star studded with RAYE, Hilary Duff, Olivia Rodrigo, 82MAJOR and more taking the stage for the night. Watch JYT fanboy over 82MAJOR, Stella Lefty bring the jolly to the holiday season and more! Presented by Capital One.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797537600,
+    "SourceURL": "https://www.billboard.com/video/olivia-rodrigo-hilary-duff-raye-light-up-2026-jingle-ball/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_862c94cc51cae5a74c09",
+    "Title": "The 25 Best R&B Albums of 2026: Staff Picks",
+    "Description": "This time last year, we declared that 2025 was a very good year for R&B. But in looking back over the last 12 months, there’s even stronger proof that R&B’s creative pulse beat louder than ever in 2026. The genre delivered a masterclass in artistic scope, ranging from long-awaited homecomings from revered trailblazers to striking creative statements from the next-gen vanguard.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797537516,
+    "SourceURL": "https://www.billboard.com/lists/best-rb-albums-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_88e77a5b382e6e9a2a5a",
+    "Title": "Kneecap Bring Out Macklemore in Ireland for Surprise Performance: Watch",
+    "Description": "Kneecap brought Macklemore onstage for a surprise appearance during their December 16th show at Dublin’s 3Arena, introducing him as “another artist who has been steadfast” in speaking out for a free Palestine. As captured in fan-shot footage, Kneecap frontman Mo Chara reflected on how they were “absolutely privileged” to share the stage with…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/kneecap-macklemore-surprise-performance.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797537277,
+    "SourceURL": "https://consequence.net/2026/12/kneecap-macklemore-surprise-performance-dublin-ireland/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_74f8c1b36d7976624bf7",
+    "Title": "Ella Langley, Dolly Parton: Country’s Two Biggest Stories Of 2026",
+    "Description": "As 2026 winds to its inevitable conclusion, the year’s two biggest stories in country music celebrated two different women, who commanded attention for events that occurred in distinctly different life stages.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797536638,
+    "SourceURL": "https://www.billboard.com/music/country/country-music-biggest-stories-2026-1236409559/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7389fbb44e9e43f3edcb",
+    "Title": "Stevie Wonder’s Fight to Establish Martin Luther King Jr. Day to Be New Documentary",
+    "Description": "The film chronicles how the Motown legend turned his 1980 song “Happy Birthday” into a civil rights anthem",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797536555,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_45ec9d87d3db4e600161",
+    "Title": "Jack Black Pitches “Heavy Metal Rock Opera” to Celine Dion After Headbanging with Her at Metallica Show",
+    "Description": "Last month, Jack Black and Celine Dion and were seen headbanging to Metallica’s “Life Burns Faster” performance at Las Vegas’ Sphere while sitting a couple seats away from each other. Now, Black wants to turn that experience into a “full-on heavy metal rock opera” with Dion. While appearing on Jimmy Kimmel…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Jack-Black-Celine-Dion.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797536554,
+    "SourceURL": "https://consequence.net/2026/12/jack-black-heavy-metal-rock-opera-celine-dion/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fccf57667d69154a75fe",
+    "Title": "Harvey Goldsmith, British Music Promoter Behind Live Aid Concert, Dead At 80",
+    "Description": "(Associated Press) Harvey Goldsmith, the British music promoter who played a major role in organizing the 1985 Live Aid charity concert in London, has died. He was 80. In a statement Thursday, his publicist said Goldsmith died after a brief illness and that his death came as a “profound shock” to his family and friends, as he was in the midst of organizing his latest project, the “Songs of Freedom” concert for Ukraine. Goldsmith will perhaps be best known for his work alongside musicians Midge U",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797535792,
+    "SourceURL": "https://news.pollstar.com/2026/12/17/harvey-goldsmith-british-music-promoter-behind-live-aid-concert-dead-at-80/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8ad92e954595dadc3c50",
+    "Title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
+    "Description": "\"Tony, you must now stick to your guns!\" Rolling Stones guitarist wrote to then-British prime minister in 2003, hours after band's Tokyo concert. \"Someone has to do it!\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797535098,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_16b500ce129a703f2b9e",
+    "Title": "Phoebe Bridgers Releases Live at Electric Lady Three-Song Performance: Watch",
+    "Description": "Phoebe Bridgers has released Live at Electric Lady, three new live videos featuring reimagined renditions of tracks from her new album Lost Weekend taped at NYC’s Electric Lady Studios. Bridgers performed three songs at the iconic West Village studio, where much of Lost Weekend was helmed: “The Governor’s Waltz,” “Bobby,” and…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-Live-at-Electric-Lady-Studios-Watch.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797533086,
+    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-live-at-electric-lady-watch/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7dace06dd545d36b5f75",
+    "Title": "Billboard’s Music Industry Events Calendar",
+    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797533040,
+    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dd3194372afa23c05838",
+    "Title": "2026 Game Awards Sets a Record With More Than 200 Million Global Livestreams",
+    "Description": "The 2026 Game Awards set a new record for the show with 205 million global livestreams of the full broadcast, up 20% over 2025’s record-setting showcase.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797532699,
+    "SourceURL": "https://www.billboard.com/music/awards/2026-game-awards-viewership-record-global-livestreams-1236409306/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f18f30572874b785e44b",
+    "Title": "Watch Phoebe Bridgers Take Over Electric Lady Studios for Cinematic 3-Song ‘Lost Weekend’ Live Set",
+    "Description": "Videos of Phoebe Bridgers performing songs from her new album, Lost Weekend, are rarer now that she’s banned phones at her shows, but the indie-rock artist just gifted fans with three ahead of the holidays.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797532334,
+    "SourceURL": "https://www.billboard.com/music/music-news/phoebe-bridgers-lost-weekend-electric-lady-live-set-videos-1236409295/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0af1f36ce3fb51593281",
+    "Title": "Jack Black Didn’t Go See Metallica With Celine Dion, But Man Did They Both Rock Out: ‘She’s Headbangin’ So Hard!’",
+    "Description": "Perhaps you saw some footage last month of Celine Dion banging her head at a Metallica show at Las Vegas’ Sphere. If you did, you probably also noticed that Jumanji: The Next Level star Jack Black was right next to her, rocking out with his typically hurricane-force energy. Which begged the question: “Wait, what?”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797530945,
+    "SourceURL": "https://www.billboard.com/music/reviews/jack-black-talks-metallica-sphere-celine-dion-kimmel-watch-1236409212/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_aaacc809ba42bac19672",
+    "Title": "Testament’s Chuck Billy on His Remarkable Upbringing, Difficult Times in Metal, and S**ting Out Cancer",
+    "Description": "Testament singer Chuck Billy recently released his memoir Holding My Breath: The Two Testaments of Chuck Billy, chronicling his incredibly fascinating life and career. Get Testament & Meshuggah Tickets Here The book (available via Amazon) details his upbringing as one of five brothers raised by a Native American father and…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2025/03/Testament.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/04/chuck-billy-memoir-cover.png"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797529644,
+    "SourceURL": "https://consequence.net/2026/12/testament-chuck-billy-memoir-interview/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a87e34ff79feed79fe4d",
+    "Title": "Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set",
+    "Description": "Joined by Caroline Shaw, Christian Lee Hutson, and the Brooklyn Youth Chorus, the singer-songwriter stripped back three songs from the Grammy-nominated album she recorded there",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797529641,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_17e111be0d6dbb1f90fc",
+    "Title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+    "Description": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797528716,
+    "SourceURL": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fbb2565fd5707bdc5d6e",
+    "Title": "Frost Children \"Satellites\" (Vevo DSCVR Artists to Watch 2027)",
+    "Description": "",
+    "ImageURL": [
+      "https://i2.ytimg.com/vi/ux_1rzJQE7I/hqdefault.jpg"
+    ],
+    "Important": false,
+    "Author": "Vevo",
+    "Date": 1797528639,
+    "SourceURL": "https://www.youtube.com/shorts/ux_1rzJQE7I",
+    "Category": "Videos",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3ed6f7898306392312e5",
+    "Title": "Aphex Twin’s Authorized Biography Coming Next Year",
+    "Description": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b24179568e9dd4e6e39a2f2/master/pass/aphex-twin-biography-book.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797527869,
+    "SourceURL": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_47190b620234156d9119",
+    "Title": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
+    "Description": "Macklemore joined Kneecap on stage for a surprise concert cameo at 3Arena in Dublin, just weeks after they were there together for the rapper’s Free Palestine Tour.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797527865,
+    "SourceURL": "https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_70063ac30eb8aeac0ba0",
+    "Title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes",
+    "Description": "A judge has ruled that Dua Lipa is allowed to pursue her $15million lawsuit against Samsung, after the electronics company put her face on millions of TV boxes.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/dua-lipa@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797527044,
+    "SourceURL": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b2d6770dcc260309cf86",
+    "Title": "What Makes ‘George Michael: The Faith Tour’ Such a Powerful Document of the Icon’s Pop Star Apex? (Greatest Pop Stars Podcast)",
+    "Description": "If you’ve had any conversation with a pop fan who’s particularly fond of the ’80s and ’90s in the last week, chances are good that George Michael: The Faith Tour has come up at some point. As implied by the title of the concert film, which officially saw release on Friday (Dec. 10), it showcases the pop icon at one stop on his 1988 global trek — having just released the accompanying solo album that catapulted him to the center of top 40 and MTV, and very much at the peak of his powers as a perfo",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797526940,
+    "SourceURL": "https://www.billboard.com/music/pop/george-michael-faith-tour-greatest-pop-stars-podcast-1236409208/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_16d810e2f6b740cfeebf",
+    "Title": "Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week",
+    "Description": "The hitmaking duo, up for a Grammy for their work with Busta Rhymes and J Dilla, will be celebrated for more than four decades of shaping pop and R&B",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797526647,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_59e457559dd16901b2c0",
+    "Title": "VenuesNow Charts Reflect The Best of Live In A Record-Setting 2026",
+    "Description": "With box-office grosses and ticket sales for live entertainment reaching all-time highs during the past year, the VenuesNow year-end rankings highlight some of the top performers in 2026, along with the venues around the world that hosted them. The year-end charts reflect a broad international reach as five continents are represented in the top 10 for Top Shows and Top Venues.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797525793,
+    "SourceURL": "https://news.pollstar.com/2026/12/17/venuesnow-charts-reflect-the-best-of-live-in-a-record-setting-2026/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_98538433fd340d98a188",
+    "Title": "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
+    "Description": "“Harvey was one of the cornerstones of the U.K. music scene, working with some of the greatest British rock bands of all time,” rep says after pioneering promoter dies following brief illness",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797524503,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_941eb1da7c128480a1f2",
+    "Title": "Tributes paid after death of Live Aid promoter and concert giant Harvey Goldsmith: “His instinct was extraordinary and his generosity of spirit a thing of joy”",
+    "Description": "Tributes have come in following the “unexpected” death of Harvey Goldsmith, with artists and fans celebrating the concert giant for his “extraordinary instinct” and “generous spirit”.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/harvey-goldsmith@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797523319,
+    "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-death-of-live-aid-promoter-concert-giant-harvey-goldsmith-3979208",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f15f2697d450267b8983",
+    "Title": "Scorpions’ Story Comes to Life in Wind of Change: Watch the Trailer",
+    "Description": "Wind of Change is more than just your ordinary look at artists finding their voice. The German hard rock band the Scorpions came together during the Cold War, and thus (as seen in this first teaser trailer) the only thing they wanted was to play in East Germany, during a…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/wind-of-change-scorpions-cast.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797523264,
+    "SourceURL": "https://consequence.net/2026/12/wind-of-change-trailer-scorpions-biopic/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7ff1cf751f1980ed2ee9",
+    "Title": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
+    "Description": "After guitarist’s “health issue” forced the cancellation of two of final four shows with Frank Carter, punk band will play tour’s last two gigs in London this weekend",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797521656,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1c776a33c94daff5dc36",
+    "Title": "Promoter Dispute Threatens Shakira’s New Year’s Eve Show and Brazilian Tour Dates",
+    "Description": "Shakira’s plans to ring in the new year in Brazil are in jeopardy after two of the companies involved in the local production of her “Las Mujeres Ya No Lloran World Tour” announced their withdrawal from the project, casting doubt over all four of her upcoming concerts in the country.…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Shakira-Brazil-Concerts-at-Risk.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797519897,
+    "SourceURL": "https://consequence.net/2026/12/shakira-brazil-tour-dates-promoter-dispute/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5fd1345de837cf17ad6d",
+    "Title": "Steve Jones “Raring to Go” After Hospitalization, Will Play Final Two Sex Pistols Featuring Frank Carter Shows",
+    "Description": "After missing two shows earlier this week due to a sudden hospitalization, guitarist Steve Jones is resting and “raring to go” for Sex Pistols’ final two concerts with Frank Carter as frontman. Sex Pistols Featuring Frank Carter canceled their Tuesday gig in Portsmouth, England, just minutes before showtime, with Carter…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/11/Sex-Pistols-Featuring-Frank-Carter.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797519268,
+    "SourceURL": "https://consequence.net/2026/12/steve-jones-final-two-sex-pistols-frank-carter-shows/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_7e5b3602720c16bb44b0",
     "Title": "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
     "Description": "Legendary music promoter and Live Aid organizer Harvey Goldsmith CBE has died following a “brief illness.” He was 80 years old.",
@@ -245,10 +641,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Dune-cast-X-NME.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797504760,
     "SourceURL": "https://www.nme.com/news/film/zendaya-dune-part-three-interview-hans-zimmer-beyonce-ida-brooke-nakoa-wolf-momo-3979167",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -259,10 +655,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/bbc-introducing@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797502887,
     "SourceURL": "https://www.nme.com/news/music/industry-responds-government-bbc-white-paper-pledge-expand-music-coverage-3979159",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -549,18 +945,6 @@
     "Author": "Billboard",
     "Date": 1797469919,
     "SourceURL": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7dace06dd545d36b5f75",
-    "Title": "Billboard’s Music Industry Events Calendar",
-    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797468060,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1309,18 +1693,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1a1312a586a496ea2bea",
-    "Title": "10 Best Country Songs of 2026: Staff Picks",
-    "Description": "Just when it seemed like country music couldn’t soar any higher after last year’s stellar results, in walked 2026. Ella Langley extended her amazing, record-breaking run, as other artists, including Megan Moroney and Riley Green, continuing building on their great 2025s.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797449267,
-    "SourceURL": "https://www.billboard.com/lists/best-country-songs-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_45e64dd2d0734d167727",
     "Title": "Mar De Grises Announce First New Album in 16 Years, Unleash “The Source of Will”: Stream",
     "Description": "Chilean progressive death-doom band Mar de Grises have announced The Shapes of Meaning, their first new album in 16 years, out February 26th via Seasons of Mist. Alongside the announcement, Mar de Grises have released the new single and music video “The Source of Will.” Get Mar de Grises Tickets…",
@@ -1566,30 +1938,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0fcf460be6695c82856c",
-    "Title": "The Music Industry Is Finally Asking the Right Questions About AI Music (Guest Column)",
-    "Description": "In what might be one of the more unexpected developments in the music business in 2026, Suno, the company most responsible for the proliferation of AI-generated music, has backed YouTube’s decision to exclude fully AI-generated recordings from its subscription royalty pool. In a Dec. 7 blog post, CEO Mikey Shulman also proposed a system for documenting human creative contributions and an optional badge identifying human-authored music.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797433200,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-ai-asking-right-questions/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6299e6f8ea3493296377",
-    "Title": "Popcaan’s & Chronixx’s Returns, Bad Bunny’s Super Bowl Halftime Show & Masicka’s Barclays Blowout: 15 Caribbean Music Moments That Defined 2026",
-    "Description": "With inescapable riddims, landmark lawsuits and long-awaited stage comebacks, 2026 has been quite the year for Caribbean music.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797433200,
-    "SourceURL": "https://www.billboard.com/lists/15-caribbean-music-moments-defined-2026-cardi-bad-bunny/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_7a2b64797dcc61ce5388",
     "Title": "2026 Year End: Clubs Punch Way Above Their Weight",
     "Description": "They may yield lower grosses and ticket sales, but clubs can and do punch way above their weight in terms of both fan experience and their importance to the live ecosystem.",
@@ -1680,18 +2028,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_3eb1c1f315e3e746ac20",
-    "Title": "Sara Bareilles Announces $1 Million Donation to Mental Health Organizations from Good Grief Tour: ‘It Feels Incredible’",
-    "Description": "Sara Bareilles announced on Tuesday (Dec. 15) that she has donated $1 million in proceeds from her fall 2026 Good Grief tour to a pair of organizations supporting mental Health. The funds will go to support suicide prevention at The Jed Foundation (JED) and to protect mental health at the National Alliance on Mental Illness (NAMI).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797431409,
-    "SourceURL": "https://www.billboard.com/music/pop/sara-bareilles-1-million-donation-mental-health-orgs-1236407789/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_fc51003178a29f5addcf",
     "Title": "Soulection Rings In New Year With Apple Music Livestream, 12 DJ Set",
     "Description": "Soulection and Apple Music are dancing into 2027 with a livestream special and the return of its annual New Year’s Eve DJ mix series. The 2026 iteration, dubbed “New Year’s Eve 2027: Soulection,” features 12 exclusive mixes, now available on Apple Music, and marks the collective’s 15th anniversary. The livestream portion begins Dec. 31 at 12:00 AM PT / 3:00 AM ET and runs through January 1 at 12:00 AM PT / 3:00 AM ET with hosting duties from Joe Kay, Anastazja and Annabelle Klin.",
@@ -1730,18 +2066,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1ba60ff77bac427d4b2d",
-    "Title": "Sheryl Crow, Emmylou Harris and Jason Isbell Ask Tennessee Governor to Commute Death Sentences of Tony Carruthers and Christa Pike",
-    "Description": "Sheryl Crow, Trisha Yearwood, Jason Isbell and Little Big Town’s Karen Fairchild and Jimi Westbrook are among the more than 30 Nashville-area artists who have signed a letter that will be sent to Tennessee Governor Bill Lee urging him to commute the death sentences of Tony Carruthers and Christa Pike to life in prison.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797429885,
-    "SourceURL": "https://www.billboard.com/music/country/sheryl-crow-artists-ask-governor-commute-death-sentences-1236407741/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_5056b9d33280ada4b605",
     "Title": "Rookie of the Year Westside Cowboy Don’t Need a Second Take",
     "Description": "With their excellent debut album It Goes On, the Manchester quartet captured the restless spirit of indie rock's past and present.",
@@ -1769,18 +2093,6 @@
     "Date": 1797429613,
     "SourceURL": "https://pophariini.com/sehidup-semusik/inara-gandeng-atlesta-untuk-eksplorasi-alternative-pop-di-singel-terbaru-fling/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_554ebcb6d0e4ae4bbb6f",
-    "Title": "Gen Z vs. Gen Alpha: How Teenagers & Young Adults Listen to Music Now | On the Record",
-    "Description": "With more entertainment than ever competing for our attention, how are Gen Z and Gen Alpha changing the way we experience music? On this week’s episode of Billboard On the Record, Tatiana Cirisano, vp of music strategy at MIDiA Research, joins host Kristin Robinson to break down her report The Gen Zalpha Reset: Rewiring Entertainment for the Next Generation, which explores the entertainment habits of younger generations, particularly those ages 16 to 19. From algorithm-driven music discovery and",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797429600,
-    "SourceURL": "https://www.billboard.com/video/gen-z-vs-gen-alpha-how-young-adults-listen-to-music-now/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1870,18 +2182,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_9641165125bd7a62c0b6",
-    "Title": "Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour",
-    "Description": "Judas Priest announced the dates for a 2027 North American tour on Tuesday (Dec. 15). The 18-show Only the Strong Survive outing will be the legendary British metal band’s first in 50 years without longtime bassist Ian Hill, 75, who retired from Priest in October due to what he said was the “onset of the evil arthritis.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797428670,
-    "SourceURL": "https://www.billboard.com/music/rock/judas-priest-2027-only-strong-survive-north-american-tour-1236407779/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_550f084d636b64cfef01",
     "Title": "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
     "Description": "The three-day festival will also feature performances by Pitbull and Kany García, alongside a celebration of the 10th anniversary of Luis Fonsi's “Despacito.”",
@@ -1895,18 +2195,6 @@
     "Date": 1797427017,
     "SourceURL": "https://consequence.net/2026/12/granca-live-fest-2027-milo-j-morat-bad-gyal/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_19092bd4351b0c70eada",
-    "Title": "The 10 Biggest U.K. Music Stories in 2026",
-    "Description": "After the cautious optimism of 2025, the past 12 months has seen British music return to the top of the pile with international breakouts and industry-leading initiatives.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797426944,
-    "SourceURL": "https://www.billboard.com/lists/2026-10-biggest-uk-music-stories/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2516,292 +2804,6 @@
     "Date": 1797350400,
     "SourceURL": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_755277ad6c50831fabdf",
-    "Title": "Get Last-Minute Christmas Deals on Music Instruments and Gear at Amazon",
-    "Description": "Amazon is rolling out some excellent gear and instrument deals as we approach the final stretch toward Christmas, with plenty of savings for those looking for a last-minute present for the musicians in the family or for those looking to start their musical journey. For the best holiday shopping experience…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/AeroBand-Air-Drum-2.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Fender-Electric-Amazon.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Christmas-Gift-Guide-Instruments-and-Gear.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797349426,
-    "SourceURL": "https://consequence.net/2026/12/last-minute-christmas-deals-music-instruments-gear-amazon/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_29a85b775cec791d793b",
-    "Title": "Alabama Shakes Line Up 2027 Tour",
-    "Description": "Their jaunt across the American South comes with support from Riley Downing",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b215c24c518f6311874ce34/master/pass/alabama-shakes-tour-2027.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797348681,
-    "SourceURL": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b4a8d5cd5ac390bd62a",
-    "Title": "Billy Joel Plays Classics During Rare Florida Stage Appearance",
-    "Description": "Billy Joel returned to the stage on Monday, December 14th, performing at the one-night-only event “An Evening of Questions & Answers … And a Little Music” at Florida Atlantic University in Boca Raton. As reported by The Boca Raton Tribune, Joel sat down at the piano for partial performances of…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Billy-Joel-returns-stage-Florida-Atlantic-University-resized-cropped.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797348664,
-    "SourceURL": "https://consequence.net/2026/12/billy-joel-plays-classics-rare-performance-florida/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_41d6729fe8bee13753be",
-    "Title": "Axl Rose Irked by Fan During Photo Op: “Don’t F**kin’ Do That S**t”",
-    "Description": "Axl Rose took the time to pose with a fan outside a hotel on Tuesday in Australia, where Guns N’ Roses were wrapping up a tour, but something happened that caused the singer to lash out at the fan. TMZ has obtained video of the encounter, where it first shows…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Axl-Rose.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797347270,
-    "SourceURL": "https://consequence.net/2026/12/axl-rose-fan-photo-op/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4a730eba561b8dda03a5",
-    "Title": "Alabama Shakes Announce 2027 US Tour Dates",
-    "Description": "Alabama Shakes have announced a new slate of 2027 US tour dates. The eight-date run takes place across the Southern US in spring 2027 and arrives in support of I Must Be Dreaming, Alabama Shakes’ comeback album and their first effort in 11 years. The tour kicks off in Fort…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-2027-US-Tour.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-Spring-2027-US-Tour-Poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Alabama-Shakes-Spring-2027-US-Tour-Poster.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797347139,
-    "SourceURL": "https://consequence.net/2026/12/alabama-shakes-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9bf63546aae244e27285",
-    "Title": "Tinashe: Voices of the Year",
-    "Description": "She’s long been one of pop’s most innovative stars. Now, after the triumph of her latest album, she looks back at her journey and celebrates doing it her way",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797346800,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/tinashe-voices-of-the-year-shell-1235676049/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_df1e94ac42bc3b24682c",
-    "Title": "Garbage announce 2027 UK headline tour around Foo Fighters support dates",
-    "Description": "Garbage have announced a UK headline tour in 2027 around their forthcoming support dates with the Foo Fighters – find all details below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/03/Garbage-at-Teenage-Cancer-Trust-at-the-Royal-Albert-Hall-CREDIT-John-Stead_Teenage-Cancer-Trust-7J0A4106_main.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797346324,
-    "SourceURL": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_94a62cf05c1f07c78a96",
-    "Title": "Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine",
-    "Description": "The Darkness have also joined the lineup for the show, which will take place in Manchester, England, next year",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797346163,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_87ce7674c5b6fa1c8015",
-    "Title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
-    "Description": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2150601c1defcc9cba2182/master/pass/Sophia-Stel.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797346092,
-    "SourceURL": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b8dd23da416c099b55da",
-    "Title": "Faye Wong Surprise Releases First Record in 23 Years",
-    "Description": "The Cantopop singer and Chungking Express star is back with a new EP",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b214dc84e5fe2f14344f19e/master/pass/faye-wong-new-music-album-ep.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797345027,
-    "SourceURL": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c62c7de42e8af7a24c4d",
-    "Title": "Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates",
-    "Description": "Two months after reassuring their Latin American fans that they hadn’t forgotten about them, Wu-Tang Clan have made good on their promise. The legendary New York hip-hop collective has announced four dates across the region as part of their farewell tour, “Wu-Tang Forever: The Final Chamber.” The Latin American leg…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Shows-Poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Farewell-Shows.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Shows-Poster.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797339784,
-    "SourceURL": "https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4c7bbb3bef741a1e6def",
-    "Title": "Live Nation To Build 20,000-Cap Arena In Goyang, South Korea",
-    "Description": "Live Nation announced that it will build a 20,000-capacity arena in Goyang, South Korea, targeted to open in 2032.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797337212,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/live-nation-to-build-20000-cap-arena-in-goyang-south-korea/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_019c64736ce671dc1659",
-    "Title": "Phoebe Bridgers postpones intimate UK acoustic shows for second time: “I’ve never been sicker in my life”",
-    "Description": "Phoebe Bridgers has postponed her intimate UK acoustic shows for the second time, apologising to fans and sharing that she has “never been sicker in my life”.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/phoebe-bridgers@2000x1270-3.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797334333,
-    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-postpones-intimate-uk-acoustic-shows-again-never-been-sicker-3978924",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b2adaadbb5a1ff31d830",
-    "Title": "The Killers’ Dave Keuning shares update and footage after wife breaks both feet and fractures knee while rescuing baby from burglary – asks for public’s help identifying intruders",
-    "Description": "The Killers’ Dave Keuning has shared updates about his home burglary, and shared footage of the perpetrators after his wife broke both feet while rescuing their baby from the incident.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/dave-keuning@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797333038,
-    "SourceURL": "https://www.nme.com/news/music/dave-keuning-the-killers-shares-update-home-burglary-wife-injuries-3978919",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_deafb91aabfee8b03329",
-    "Title": "Ykha Amelz, WD Willy, dan Liunic Ajak Stitch Jajan di Pasar Tradisional Indonesia",
-    "Description": "Ykha Amelz, WD Willy, dan Liunic berkolaborasi dengan Disney untuk menggambarkan Stitch, Angel, dan Scrump di tengah budaya jajan masyarakat Indonesia. Lewat kampanye Disney Jajan, ketiga ilustrator Indonesia tersebut membawa karakter-karakter Disney ke suasana pedagang kaki lima, pasar malam, hingga pasar tradisional.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Ki-Ka-WD-Willy-Ykha-Amelz-Liunic-Agung-Gunawan-Tan-Wee-Maria-Moryn-Raden-Riski-e1797237455478.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797332453,
-    "SourceURL": "https://pophariini.com/papparappop/ykha-amelz-wd-willy-dan-liunic-ajak-stitch-jajan-di-pasar-tradisional-indonesia/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7a140d56740cd9b752de",
-    "Title": "Rod Stewart, The Darkness, The Lottery Winners added to line-up for ‘Songs Of Freedom’ Ukraine benefit show",
-    "Description": "Rod Stewart, The Lottery Winners, The Darkness and more are among the new names leading the line-up for a ‘Songs Of Freedom’ show, raising money for Ukraine.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/the-darkness-rod-stewart.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797330457,
-    "SourceURL": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_403dee4f9b7dcd18aa8e",
-    "Title": "Glastonbury 2027 set for changes, expansion, a new stage and “some huge surprises”",
-    "Description": "Emily Eavis has shared more details about Glastonbury 2027, saying that it is set for changes, expansion, a new stage and “some huge surprises”.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2025-SKEPTA-LIVE-ANDY-FORD-3@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797328444,
-    "SourceURL": "https://www.nme.com/news/music/glastonbury-2027-changes-expansion-new-stage-some-huge-surprises-3978895",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_db0b512ec0746cec6e53",
-    "Title": "オペレーター対応業務に関するご案内",
-    "Description": "いつも当サイトをご利用いただき、誠にありがとうございます。",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797325193,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/15/110233/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_45d2605a046cef913047",
-    "Title": "Cuffe & Taylor And Depot Live Inject £70 Million Into UK Economy With Live Music Series",
-    "Description": "Live Nation promoters Cuffe & Taylor and Wales-based events company Depot Live generated £70 million ($90 million) for the UK economy through their concert series in South Wales this summer.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797324109,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/cuffe-taylor-and-depot-live-inject-70-million-into-uk-economy-with-live-music-series/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0616198d6e72cb73d845",
-    "Title": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her for Taking Fall",
-    "Description": "Morissette previously sued the woman, claiming she was “the victim of a calculated blackmail campaign”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797316058,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ef5d19ec8db0492a4f5b",
-    "Title": "＜LOUDNESS 45th Anniversary Tour 2025-2026 -EXTRA- Nothing is. グッズ・ラインナップが公開！＞",
-    "Description": "いよいよ今週末より開催！Nothing is. 公演のグッズ・ラインナップが公開！",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797314437,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/15/110185/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
