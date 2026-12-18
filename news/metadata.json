@@ -20,6 +20,296 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_ad94973fb35f403bcbe5",
+    "Title": "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
+    "Description": "Michael Stipe is offering another glimpse into his long-anticipated debut solo album with a preview of a new track titled “I’m the Charge.” The song dates back to at least 2023, when a New York Times profile revealed that LCD Soundsystem drummer Pat Mahoney had been enlisted to play on…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Michael-Stipe-New-Song-Im-the-Charge-Solo-Website.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797565466,
+    "SourceURL": "https://consequence.net/2026/12/michael-stipe-preview-song-im-the-charge/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_61981e31606d9cfd0a51",
+    "Title": "Counter-Strike Major Headed To Las Vegas A’s Stadium In 2028 As Largest-Ever Esports Event In North America",
+    "Description": "Entertainment company BLAST, the Las Vegas Convention and Visitors Authority, MGM Resorts International, Major League Baseball’s Athletics and Live Nation have announced that esports contest Counter-Strike Major will come to the Las Vegas Strip in late 2028 at the new A’s stadium, expected to be the largest esports event in North America to date.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797564600,
+    "SourceURL": "https://news.pollstar.com/2026/12/17/counter-strike-major-headed-to-las-vegas-as-stadium-in-2028-as-largest-ever-esports-event-in-north-america/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7557d5793c1e18c5134e",
+    "Title": "Justin Timberlake Says He Was Sexually Abused As a Toddler",
+    "Description": "The pop singer says he was sexually abused while in the care of a Baptist daycare center in Frayser, Tennessee, at the age of three.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Justin-Timberlake.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797563544,
+    "SourceURL": "https://consequence.net/2026/12/justin-timberlake-revealed-he-was-sexually-abused-as-a-toddler/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_88c906f4b12ff5f14821",
+    "Title": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
+    "Description": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and the New Orleans artist's voice without permission",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797561835,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0f17fd3eb104360b3772",
+    "Title": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
+    "Description": "\"This is something that we both agreed we'd never talk about,\" the musician said in the latest episode of Apple TV+ docuseries Timberlake",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797559200,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_de9eaa029adf0b1cf16e",
+    "Title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process’ It",
+    "Description": "In the latest episode of Apple TV+ docuseries Timberlake, the musician alleges that he was the victim of abuse when he was three",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797559200,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_101ae7707323db4c2e5d",
+    "Title": "7 Biggest Revelations From ‘Timberlake’ Episode 3",
+    "Description": "Did you hear that there’s a new Justin Timberlake docuseries on Apple TV?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797559200,
+    "SourceURL": "https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b39ee072d1a9d529b37c",
+    "Title": "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
+    "Description": "James Taylor is speaking out after a massive fire destroyed his family’s home in western Massachusetts earlier this month.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797554893,
+    "SourceURL": "https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_70281f6c731defac6221",
+    "Title": "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
+    "Description": "Elton John turned up the festive sparkle in London with a special Spotify Billions Club show on Thursday (Dec. 17), performing a selection of his biggest streaming hits for an audience of invite-only guests and an array of starry music names.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797554273,
+    "SourceURL": "https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e3cab9ce047c5d0a6147",
+    "Title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
+    "Description": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797551231,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b4522e1feb2ea846b68b",
+    "Title": "How Many Times Has Ye Been Sued Over Samples? Here’s Every Single Lawsuit He’s Faced.",
+    "Description": "Ye (formerly Kanye West) has been sued many, many times for allegedly sampling copyrighted music without permission. Here’s a breakdown of every lawsuit he’s faced, what songs it involved, and how each case ended.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797550983,
+    "SourceURL": "https://www.billboard.com/lists/kanye-west-ye-sampling-lawsuits-full-list/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e3b86bbfa9b552f0a20d",
+    "Title": "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’",
+    "Description": "Ye (formerly Kanye West) has reached a legal settlement with house label Trax Records over a Marshall Jefferson sample on his 2022 album Donda 2.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797550781,
+    "SourceURL": "https://www.billboard.com/pro/kanye-west-settles-lawsuit-marshall-jefferson-sample-donda/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6e01eca97d90f02075d2",
+    "Title": "Rihanna Recounts Harrowing Shooting in Grand Jury Testimony: ‘My Spirit Just Fell Out of My Body’",
+    "Description": "The newly unsealed testimony gives the singer's most detailed account yet of the terrifying shooting at her house last March",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797549981,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/rihanna-testimony-shooting-grand-jury-1235678612/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1d2005324e937f0c17dd",
+    "Title": "Memo Rex Revisitado Takes Zoé’s Seminal Album Into New Orbits 20 Years Later: Review",
+    "Description": "Guitarist Sergio Acosta assembled an eclectic cast of musicians, including Fontaine D.C.'s Carlos O'Connell, to reimagine the retrofuturistic record that saved the Mexican band from breaking up.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Original-Memo-Rex-Cover-and-Memo-Rex-Rivisited-Cover.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Zoe-Memo-Rex-Revisitado-Album-Review.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Original-Memo-Rex-Cover-and-Memo-Rex-Rivisited-Cover.jpg?quality=80&w=1024"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797548467,
+    "SourceURL": "https://consequence.net/2026/12/zoe-memo-rex-revisitado-review/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b64c9970126afdb27e3d",
+    "Title": "Jung Kook of BTS Reveals Which Music Video Look ‘Is the Closest’ to His ‘Actual Style’ in Real Life",
+    "Description": "Jung Kook of BTS has had a lot of iconic looks, but as the band gets ready for another crazy year in 2027, he chose a handful of his favorites to look back on in a video for Vogue.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797547683,
+    "SourceURL": "https://www.billboard.com/music/music-news/bts-jung-kook-video-look-closest-to-actual-style-1236409679/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a7a72e021dccf0edc5b3",
+    "Title": "Travis Scott Surprises USC Students During Finals Week",
+    "Description": "Travis Scott gave a group of University of Southern California (USC) students a surprise during finals week.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797547281,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/travis-scott-surprises-usc-students-finals-week-1236409668/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ca60c66250391634f198",
+    "Title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+    "Description": "Cecil Holmes, a co-founder of Casablanca Records whose estimable career also included executive tenures with Chocolate City Records, Mercury Records and Columbia/CBS Records, died of heart failure at his home in Southern California on Dec. 9. He was 89 years old.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797545680,
+    "SourceURL": "https://www.billboard.com/pro/cecil-holmes-death-casablanca-records-co-founder-dead-89/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cde8daffbf3dda889f52",
+    "Title": "5 Things We Learned From Drake’s Christmas Stake Livestream",
+    "Description": "With the holiday season here, Drake is continuing his tradition of giveaways. He teamed up with Stake for a Christmas livestream on Wednesday night (Dec. 16), which saw five fans win a total of $500,000.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797545616,
+    "SourceURL": "https://www.billboard.com/lists/drake-christmas-stream-future/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e97ffc582e204d4c2583",
+    "Title": "Olivia Rodrigo Announces Third Man Records Live Album",
+    "Description": "Singer also shares moving \"The Book of Love\" video with footage shot by children living in war zones across Gaza, Sudan, Ukraine, and Yemen",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797545041,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_96c8a7b4eaca7c77602d",
+    "Title": "Olivia Rodrigo Announces Live at Third Man Records Vinyl",
+    "Description": "Olivia Rodrigo has announced a special limited-edition vinyl release of her recent surprise pop-up performance at Jack White’s Third Man Records. Only 300 copies of Olivia Rodrigo – Live at Third Man Records will be available exclusively at each Third Man location in Nashville, Detroit, and London. It goes on…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/olivia-rodrigo-live-at-third-man-records-vinyl.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/olivia-rodrigo-live-at-third-man-records-artwork.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/olivia-rodrigo-live-at-third-man-records-artwork.jpg?quality=80&w=1000"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797543841,
+    "SourceURL": "https://consequence.net/2026/12/olivia-rodrigo-live-at-third-man-records-vinyl/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_09b57c65daf6b0848533",
+    "Title": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
+    "Description": "The former R.E.M. singer says he's still adding to his debut solo album and cancels a New Year's Eve single release",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797541909,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_10ed73c6848eff9abe92",
+    "Title": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
+    "Description": "\"We are so grateful that no one was injured,\" singer-songwriter wrote Thursday. \"What felt like such a loss is also a gift and a blessing\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797541659,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a74f394d5dea8fb768d4",
+    "Title": "Funko Immortalizes Ozzy Osbourne’s Final Gig with Back to the Beginning Pop! Figure",
+    "Description": "Funko has announced a new Ozzy Osbourne “Birmingham 2025” Pop! figure commemorating the metal legend’s performance at the “Back to the Beginning” concert, his final gig before passing away just 17 days after the show. Get Ozzy Osbourne Albums at the Consequence Shop The vinyl figure from the popular toy…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Ozzy-BTTB-Funko-Pop.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797539022,
+    "SourceURL": "https://consequence.net/2026/12/ozzy-osbourne-funko-pop-back-to-the-beginning-figure/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_69b95df85380f0edec44",
     "Title": "Bella Kay 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
@@ -69,7 +359,7 @@
   {
     "id": "news_88e77a5b382e6e9a2a5a",
     "Title": "Kneecap Bring Out Macklemore in Ireland for Surprise Performance: Watch",
-    "Description": "Kneecap brought Macklemore onstage for a surprise appearance during their December 16th show at Dublin’s 3Arena, introducing him as “another artist who has been steadfast” in speaking out for a free Palestine. As captured in fan-shot footage, Kneecap frontman Mo Chara reflected on how they were “absolutely privileged” to share the stage with…",
+    "Description": "Kneecap brought Macklemore onstage for a surprise appearance during their Wednesday, December 16th, show at Dublin’s 3Arena, introducing him as “another artist who has been steadfast” in speaking out for a free Palestine. As captured in fan-shot footage, Kneecap frontman Mo Chara reflected on how they were “absolutely privileged” to share…",
     "ImageURL": [
       "https://consequence.net/wp-content/uploads/2026/12/kneecap-macklemore-surprise-performance.jpg?quality=80"
     ],
@@ -599,10 +889,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/doechii@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797507640,
     "SourceURL": "https://www.nme.com/news/music/doechii-responds-to-gotyes-anxiety-sample-copyright-lawsuit-and-blames-capitol-records-3979177",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -613,10 +903,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/clown-slipknot@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797506170,
     "SourceURL": "https://www.nme.com/news/music/slipknots-clown-shares-mysterious-clips-of-new-music-lets-start-with-this-3979174",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1029,18 +1319,6 @@
     "Author": "Billboard",
     "Date": 1797462630,
     "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-cigarette-smoke-live-version-1236408390/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4fb81ef2a4d39c07d8e0",
-    "Title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
-    "Description": "The label helped define the glitzy, maximalist sound of the Seventies with artists like Kiss, Cher, and Donna Summer",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797462084,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1508,30 +1786,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_008318ea48fa20003ffb",
-    "Title": "Big Loud Names Kevin Lipson COO",
-    "Description": "Big Loud has named Kevin Lipson COO.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797459280,
-    "SourceURL": "https://www.billboard.com/pro/big-loud-kevin-lipson-coo/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e7f66c940e00d71621d7",
-    "Title": "Billboard No. 1s Spain Celebrates Abraham Mateo, Juan Magán and More at Starlite Madrid: Photos",
-    "Description": "The second edition of Billboard No. 1s Spain brought together Antonio Orozco, Abraham Mateo, Leire Martínez, Juan Magán, Gale, Antoñito Molina, Antonio José and Álvaro de Luna on Tuesday (Dec. 15) for an unforgettable night of multigenerational live music.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797458442,
-    "SourceURL": "https://www.billboard.com/photos/billboard-no1s-spain-starlite-madrid-photos-1236408029/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_dce553f9dbaae6865254",
     "Title": "TAIT Hires Keith Carr As Chief Executive, Destinations & Experience",
     "Description": "TAIT has appointed Keith Carr as Chief Executive, Destinations & Experiences, with an announcement noting that Carr will lead the next chapter of growth for the department, covering “business across attractions, theme parks, entertainment destinations, cruise, venues, and immersive environments.” The global producing platform has also named Gemma Hodgson as Chief Growth Officer, Destinations & Experiences.",
@@ -1556,66 +1810,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_44bacbe15d509db7d196",
-    "Title": "Bad Bunny & Karol G Lead Billboard’s Hot Latin Songs Chart in 2026 | Billboard News",
-    "Description": "A look back at an eventful year in music, celebrating the artists and songs that reached No. 1 on Billboard’s Hot Latin chart in 2026, presented by Lexus.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797454910,
-    "SourceURL": "https://www.billboard.com/video/bad-bunny-karol-g-lead-billboards-hot-latin-songs-chart/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7ca347847a30c455ff84",
-    "Title": "Jennifer Hudson Talks Singing With Pope Leo XIV at the Vatican: ‘He’s My Fellow Chicagoan’",
-    "Description": "Jennifer Hudson is still in disbelief after performing for Pope Leo XIV at the Vatican.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797454676,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/jennifer-hudson-pope-leo-xiv-vatican-singing-1236408159/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_efb974986683f7d482e8",
-    "Title": "Mariah Carey Retakes Sole Possession of Streaming Songs Chart Record",
-    "Description": "Mariah Carey’s “All I Want for Christmas Is You” retakes sole possession of the record for most weeks at No. 1 on Billboard’s Streaming Songs chart, holding the top spot on the ranking dated Dec. 19.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797454037,
-    "SourceURL": "https://www.billboard.com/pro/mariah-carey-streaming-songs-chart-record/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_15dc6e977dd9e9d34754",
-    "Title": "Morgan Wallen Teases New Song, ‘Don’t Let Me,’ While Sitting on a Staircase: Listen",
-    "Description": "It’s been more than a year and a half since Morgan Wallen put out a new album, but the country superstar is gearing up for his first set since 2025’s I’m the Problem and he teased fans with a new song on his socials Wednesday (Dec. 16).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797453858,
-    "SourceURL": "https://www.billboard.com/music/country/morgan-wallen-new-song-dont-let-me-1236408273/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_abdeffae154513250327",
-    "Title": "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
-    "Description": "Doja Cat’s Tour Ma Vie World Tour wrapped on Dec. 1 with a show at New York City’s Madison Square Garden, and now she has a message for her fans.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797452453,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/doja-cat-thanks-fans-team-hard-year-1236408137/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_b04d6c6eff13e7ba385f",
     "Title": "Duplicate Events Removed",
     "Description": "We have identified a number of duplicate events within the database that have now been removed.",
@@ -1625,18 +1819,6 @@
     "Date": 1797451675,
     "SourceURL": "https://news.pollstar.com/2026/12/16/duplicate-events-removed/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c49d5f06422b244dc4a2",
-    "Title": "Dua Lipa Can Sue Samsung for Putting Her Face on Millions of TV Boxes, Judge Rules",
-    "Description": "A federal judge ruled that Dua Lipa can move ahead with a lawsuit accusing Samsung of plastering her face on millions of TV boxes without permission.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797451658,
-    "SourceURL": "https://www.billboard.com/pro/dua-lipa-samsung-lawsuit-star-sue-face-tv-boxes/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1678,18 +1860,6 @@
     "Date": 1797450425,
     "SourceURL": "https://news.pollstar.com/2026/12/16/theyre-the-absolute-best-artists-friends-partners-on-what-makes-marshall-arts-magic/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3862e4a501d53375cb78",
-    "Title": "Magnus Ferrell Achieves His First Billboard No. 1 as ‘Asleep Talking’ Tops Adult R&B Airplay",
-    "Description": "Magnus Ferrell claims his first No. 1 on any Billboard chart as “Asleep Talking” caps the Adult R&B Airplay chart dated Dec. 19. The single, released and promoted through Visva/Republic, ascends from the runner-up rank to reflect its status as the most played song on the adult R&B radio panel in the United States for the Dec. 4-10 tracking week, according to Luminate.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797449544,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/magnus-ferrell-asleep-talking-number-1-adult-rb-radio-chart-1236408158/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2626,184 +2796,6 @@
     "Date": 1797360223,
     "SourceURL": "https://consequence.net/2026/12/august-burns-red-spring-2027-north-american-tour/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0b7ffd5dd3c592c9dafe",
-    "Title": "Top Tours: Stevie Wonder Charts With Ticket Sales From World Tour",
-    "Description": "Stevie Wonder makes a top 10 debut on LIVE75 after ticket sales were reported from three concerts on the arena tour celebrating the 50th anniversary of his 1976 Grammy Award-winning album Songs in the Key of Life. Between Oct. 13 and Nov. 11, the legendary artist performed at 12 arenas in Europe for the opening leg of the tour, then headlined concerts at three U.S. venues in late November. Los Angeles will host the tour’s finale, planned for Dec. 19 at Intuit Dome in Inglewood.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797359096,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/top-tours-stevie-wonder-charts-with-ticket-sales-from-world-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_646976d188be3a592cad",
-    "Title": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
-    "Description": "The band debuted eight new covers over its two annual holiday shows, including classics by Eurythmics, Blue Öyster Cult, Pixies, and Steve Miller Band",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797357052,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e019a1706f018b48a6b8",
-    "Title": "Primus Announce Spring 2027 US Tour",
-    "Description": "Primus have announced a Spring 2027 US tour featuring Amigo the Devil as support. The tour kicks off May 8th in San Antonio, and hits Houston, Milwaukee, and other cities along the way before the final show in Sandy, Utah, on May 29th. Among the stops is a May 28th…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/primus-tour-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/05/primus-band-photo.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/primus-tour-poster.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797356657,
-    "SourceURL": "https://consequence.net/2026/12/primus-spring-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dbedfd6ee4cc46a2f425",
-    "Title": "Billy Joel Returns to the Stage to Perform Classics in Rare Performance",
-    "Description": "The Piano Man also answered fans’ questions during his appearance on Monday at Florida Atlantic University",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797356271,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-1235676328/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_34fb30cc9bb21b97b4d9",
-    "Title": "Judas Priest Announce Spring 2027 US Tour",
-    "Description": "Judas Priest have announced a Spring 2027 US tour featuring support from In This Moment. The legendary metal band’s outing, dubbed the “Only the Strong Survive Tour,” kicks off April 29th in Boston, and runs through a May 30th show in Las Vegas, hitting Atlantic City, St. Louis, Indianapolis, Salt…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest-2027-tour-poster.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Judas-Priest-2027-tour-poster.jpg?quality=80&w=1022"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797356005,
-    "SourceURL": "https://consequence.net/2026/12/judas-priest-spring-2027-us-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b4ab5d07f51674290993",
-    "Title": "Sex Pistols’ former London flat to open as new Pistol House recording studio – with their graffiti intact",
-    "Description": "The Sex Pistols old London flat has been transformed into a new recording studio – and it comes with the original graffiti by John Lydon.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/pistol-house-studios-main@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797355574,
-    "SourceURL": "https://www.nme.com/news/music/sex-pistols-former-london-flat-to-open-as-new-pistol-house-recording-studio-3978967",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0edb7f44d95a0b121824",
-    "Title": "Modest Mouse’s Isaac Brock Announces Solo Tour with Kevin Morby",
-    "Description": "Modest Mouse frontman Isaac Brock has announced a 2027 US solo tour. The 13-date run will see Brock — billed as “Mr. Brock” — performing songs from across his 30-year career with Modest Mouse and Ugly Casanova along with new and unreleased tracks. He’ll rework songs into stripped-back arrangements and,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-scaled.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby-1.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Isaac-Brock-2027-Solo-Tour-US-Tour-Kevin-Morby.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797354676,
-    "SourceURL": "https://consequence.net/2026/12/modest-mouse-isaac-brock-announces-solo-tour-with-kevin-morby/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_29bb3e670d55b42e965e",
-    "Title": "David Bowie named first winner of The United Nations’ Global Limelight Award",
-    "Description": "David Bowie is to be posthumously honoured as the first winner of The United Nations’ Global Limelight Award.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/10/david-bowie@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797354672,
-    "SourceURL": "https://www.nme.com/news/music/david-bowie-named-first-winner-of-the-united-nations-global-limelight-award-3978970",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_63e807e15cc8f5f00eda",
-    "Title": "Ex-Bon Jovi Guitarist Richie Sambora Inks Record Deal, Preps New Music",
-    "Description": "Former Bon Jovi guitarist Richie Sambora has inked a new record deal with Frontiers Music Srl, and has assembled a group of notable musicians for an upcoming solo release. Sambora, a classic member of Bon Jovi for 30 years before his departure in 2013, is currently recording at his Los…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Richie-Sambora.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797353247,
-    "SourceURL": "https://consequence.net/2026/12/richie-sambora-record-deal/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_09623e341b68e8bd323b",
-    "Title": "New Kid On The Block Tommy Merrill Leads Marshall Arts U.S. Team, Inspired By Barrie’s Cool-Headed Leadership",
-    "Description": "After five decades, there are lots of Barrie Marshall stories. But Tommy Merrill, who heads Marshall Arts’ USA office and acts as chief talent developer, says that there’s two which speak to who Marshall is.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797352922,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/new-kid-on-the-block-tommy-merrill-leads-marshall-arts-u-s-team-inspired-by-barries-cool-headed-leadership/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7c13b2d199ea5647c886",
-    "Title": "Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408",
-    "Description": "Emily Eavis has spoken out about Glastonbury ticket prices being hiked up to £408 for its 2027 edition",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2025/07/NMEAR_NME-GLASTO-2025-WOLF-ALICE-LIVE-ANDY-FORD-22@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797352282,
-    "SourceURL": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fad7ca62e1e70380245e",
-    "Title": "Stanley Donwood to revisit Thom Yorke’s ‘The Eraser’ artwork for BBC Radio 4’s Reith Lectures",
-    "Description": "Radiohead artist Stanley Donwood has revisited the artwork for Thom Yorke‘s debut album ‘Eraser’ for BBC Radio 4’s Reith Lectures.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/2026_hope_eraser_stanleydonwood_2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797350509,
-    "SourceURL": "https://www.nme.com/news/music/stanley-donwood-to-revisit-thom-yorkes-the-eraser-artwork-for-bbc-radio-4s-reith-lectures-3978953",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1589ec176a472d768e63",
-    "Title": "Carly Rae Jepsen to Perform at ‘Dick Clark’s New Year’s Rockin’ Eve’",
-    "Description": "The singer’s track “Run Away With Me” recently experienced a major streaming bump due to its inclusion in GTA VI",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797350400,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
