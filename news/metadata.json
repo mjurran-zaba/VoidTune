@@ -20,6 +20,186 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_813262cdca0fa56e7d4c",
+    "Title": "Watch Elton John bring out Lola Young for intimate Spotify Billions show in London",
+    "Description": "Elton John played an intimate, one-off show in London last night (Thursday December 17) as part of the Spotify Billions Live series, bringing out Lola Young as a surprise guest.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/elton-john-spotify-billions-lola-young@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797589252,
+    "SourceURL": "https://www.nme.com/news/music/watch-elton-john-bring-out-lola-young-intimate-spotify-billions-show-london-setlist-footage-3979256",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ab4003cb2930a99f7b27",
+    "Title": "Michael Stipe previews new song ‘I’m The Charge’ as R.E.M. icon launches website for debut solo album",
+    "Description": "Michael Stipe has previewed a new song, ‘I’m The Charge’, while launching a website for his highly anticipated debut solo album.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/MichaelStipepreviewsnewsolosongImTheChargewebsite-news-story.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797587778,
+    "SourceURL": "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_71c2e1864d2d426d8724",
+    "Title": "Go behind-the-scenes of Paul McCartney’s fab and nostalgic ‘Chelsea Boots’ video",
+    "Description": "Paul McCartney has shared an exclusive behind-the-scenes look at the making of his new video for ‘Chelsea Boots’. Watch it first on NME above, and check out our interview with directors The Reids below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/10/paul-mccartney@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797585302,
+    "SourceURL": "https://www.nme.com/news/music/go-behind-the-scenes-of-paul-mccartneys-fab-and-nostalgic-chelsea-boots-video-3979213",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_383a4369572ee6a2f8f7",
+    "Title": "2027年も【ORANGE SONIC】の開催が決定！",
+    "Description": "『さん、に、いち、国立(ここ)は静岡！』 明治安田生命 J1リーグ 第27節 清水エスパルス VS 鹿島アントラーズ 【ORANGE SONIC】 2027年3月21日(日) 18:00 KICK OFF 会場: MU […]",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797583413,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/18/110408/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c56c3cb3267fa7b2b2e5",
+    "Title": "The 50 best albums of 2026",
+    "Description": "2026 was a year of breakthroughs for young artists, hard-won success from acts who’ve been knocking at the door for a while, and big comebacks from others who’ve been out of the picture. The thing that earned all three camps a place on our list of the best albums of 2026? Trusting their instincts and leaning into the music they want to make. As a result, you’ll find a range of uncompromising, singular albums here, all of which helped make the last 12 months an unpredictable, exciting year for mu",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/BEST-ALBUMS-NEW-2026-HERO.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797582654,
+    "SourceURL": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a682fe83255104d924e5",
+    "Title": "Can artists really afford to take their music off Spotify?",
+    "Description": "Artists and industry figures have spoken to NME about what it really takes to pull music from Spotify, and what it could spell for the future of streaming.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/can_Artists_afford_to_live_without_spotify_getty.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797580850,
+    "SourceURL": "https://www.nme.com/news/music/can-artists-afford-to-live-without-spotify-income-reach-benefits-3978973",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5ae669a5de377f0daae0",
+    "Title": "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
+    "Description": "Justice is served on the ARIA Albums Chart, as the French electronic music duo nab the week’s best debut with Grand Theft Auto VI. It’s new at No. 4, and the week’s best seller on vinyl.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797578009,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_41d05865c7eb7e3e2ea2",
+    "Title": "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
+    "Description": "Morgan Wallen and Ashton Kutcher are engaged in a friendly rivalry, and sick children will benefit from their good-natured feud.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797575766,
+    "SourceURL": "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_675debe9d90a1f4af2c8",
+    "Title": "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
+    "Description": "Billboard’s Friday Music Guide serves as a handy guide to New Music Friday’s most essential releases each week — the key music that everyone will be talking about today, and that will be dominating playlists this weekend and beyond.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797572883,
+    "SourceURL": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_40829d6bddc16e0111c6",
+    "Title": "LOUDNESS 香川・広島公演 当日券のお知らせ",
+    "Description": "・12/19(土) 香川公演の当日券を17:00より会場当日券窓口にて販売いたします。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797571952,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/18/110381/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dfec479a9edc2d23a064",
+    "Title": "Madonna Releases ‘School’ Remix With a Little Help From Kaytranada",
+    "Description": "The Confessions II single was teased as a \"taste of what’s to come\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797571912,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5a90ef72c65172691117",
+    "Title": "Sourmilk Ceritakan Rasa Rindu yang Berubah Jadi Kesal lewat Inside Out / Pining",
+    "Description": "Sourmilk merilis maxi singel Inside Out / Pining pada 15 Desember 2026 melalui Kolibri Rekords. Lewat dua lagu ini, kuartet alternative rock asal Bali tersebut membicarakan dua perasaan yang bisa muncul bersamaan setelah berpisah, yakni keinginan untuk kembali bersama dan rasa kesal karena belum bisa melupakan seseorang.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/IMG_0300-e1797396767904.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797570022,
+    "SourceURL": "https://pophariini.com/news/sourmilk-ceritakan-rasa-rindu-yang-berubah-jadi-kesal-lewat-inside-out-pining/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9fcc559587596c86194",
+    "Title": "Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut",
+    "Description": "Alan Jackson’s new live album, The Last Show: One More for the Road – The Finale (Live From Nashville), makes a top 10 start on Billboard’s Top Album Sales chart. On the ranking dated Dec. 19, the set — which celebrates the final show of Jackson’s touring career — debuts at No. 7, scoring the country superstar his 17th top 10 on the tally.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797567182,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5363b9dbdc6970600959",
+    "Title": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
+    "Description": "The LOX continues to step up in giving back to the community. Jadakiss, Sheek Louch and Styles P reunited to spread some holiday cheer on Thursday afternoon (Dec. 17), hosting a luncheon for 50 individuals impacted by the criminal justice system at NYC hotspot restaurant Sei Less.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797566883,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_ad94973fb35f403bcbe5",
     "Title": "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
     "Description": "Michael Stipe is offering another glimpse into his long-anticipated debut solo album with a preview of a new track titled “I’m the Charge.” The song dates back to at least 2023, when a New York Times profile revealed that LCD Soundsystem drummer Pat Mahoney had been enlisted to play on…",
@@ -62,7 +242,7 @@
   {
     "id": "news_88c906f4b12ff5f14821",
     "Title": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
-    "Description": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and the New Orleans artist's voice without permission",
+    "Description": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and her voice without permission",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -583,10 +763,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/dua-lipa@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797527044,
     "SourceURL": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -645,7 +825,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/harvey-goldsmith@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797523319,
     "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-death-of-live-aid-promoter-concert-giant-harvey-goldsmith-3979208",
     "Category": "Live News",
@@ -793,10 +973,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/sex-pistols-frank-carter@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797515978,
     "SourceURL": "https://www.nme.com/news/music/sex-pistols-frank-carter-final-shows-to-go-ahead-after-steve-jones-hospitalisation-3979197",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -861,10 +1041,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/macklemore-kneecap@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797511419,
     "SourceURL": "https://www.nme.com/news/music/watch-kneecap-bring-out-macklemore-hinds-hall-cant-hold-us-in-dublin-3979190",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1259,66 +1439,6 @@
     "Author": "Rolling Stone",
     "Date": 1797464313,
     "SourceURL": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e57e8b40e0e14da138f3",
-    "Title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
-    "Description": "Ultra has expanded the bill for its 2027 event Wednesday (Dec. 16) with the announcement of its phase two lineup.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797464053,
-    "SourceURL": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8b486c8aa9deba1e866b",
-    "Title": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
-    "Description": "Winter is coming for Atlanta.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797463963,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2a6365193f241d29aff3",
-    "Title": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
-    "Description": "Jahlil Beats, the hip-hop producer best known for his work with Meek Mill, is facing a lawsuit for allegedly breaching the terms of a $900,000 catalog sale.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797463723,
-    "SourceURL": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_accd94f7f7228ee7d5db",
-    "Title": "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
-    "Description": "Olivia Rodrigo fans might just drop dead when they hear how many songs she wrote for you seem pretty sad for a girl so in love — especially after they find out she has no intention of ever letting them hear them.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797463112,
-    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-wrote-250-songs-album-never-release-1236408525/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9bf57c59b8bc545dd2bf",
-    "Title": "Olivia Rodrigo Drops ‘Cathartic’ Live Version of ‘Cigarette Smoke’ Capturing the ‘Bitter End’ of Her Relationship",
-    "Description": "Olivia Rodrigo is giving fans one more release to puff on before the end of the year, unfurling the live version of “Cigarette Smoke” on Wednesday (Dec. 16).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797462630,
-    "SourceURL": "https://www.billboard.com/music/music-news/olivia-rodrigo-cigarette-smoke-live-version-1236408390/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2672,130 +2792,6 @@
     "Date": 1797368074,
     "SourceURL": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3ef95ea6933c6e4f1d01",
-    "Title": "Queen Latifah Will Return to Host the 2027 American Music Awards",
-    "Description": "The rapper and actress hosted this year’s show, and first helmed the ceremony in 1995",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797366653,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_84ae6ac9d4f2e396b8b0",
-    "Title": "David Bowie, Dolly Parton, and Prince Are Apparently Wizards in HBO’s Harry Potter Series",
-    "Description": "HBO’s upcoming Harry Potter series is taking its 1990s setting very seriously — enough to make David Bowie, Dolly Parton, and Prince part of the Wizarding World. According to a new Variety feature, showrunner Francesca Gardiner conceived the reboot as a full-fledged period piece, with the art department describing its…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Harry-Dolly-Bowie.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/new-harry-potter-grounded-in-the-90s.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797364782,
-    "SourceURL": "https://consequence.net/2026/12/harry-potter-hbo-david-bowie-dolly-parton-prince-wizards/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5b0365969ef3083cf0a7",
-    "Title": "Alabama Shakes Announce Spring 2027 Tour",
-    "Description": "Alabama Shakes is continuing to support I Must Be Dreaming, the band’s first album in more than a decade, with a spring tour scheduled across the South.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797364579,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/alabama-shakes-announce-spring-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a2bdad94eaaa06e5eb28",
-    "Title": "Mastodon’s Brann Dailor on Recent Heart Surgery: “I’m Not One of Those People That Wants to Die Onstage”",
-    "Description": "Last month, Mastodon singer-drummer Brann Dailor revealed that he underwent open-heart surgery after doctors found that he had a potential life-threatening aortic aneurysm. As it turned out, the surgery was an elective one, and not an emergency procedure. The metal musician spoke with Metal Hammer in an interview conducted between the…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Brann-Dailor-Mastodon.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797364249,
-    "SourceURL": "https://consequence.net/2026/12/mastodon-brann-dailor-elective-heart-surgery/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dfdc94c1143b225da380",
-    "Title": "2027 Oscars Song Shortlist Revealed: Taylor Swift, Damon Albarn, Charli XCX, Noah Kahan & More",
-    "Description": "The shortlists for Best Original Song and Original Score also include names like Lady Gaga, Hans Zimmer, Randy Newman, and Colin Meloy.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Damon-Taylor-Charli.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797362978,
-    "SourceURL": "https://consequence.net/2026/12/2027-oscars-shortlist-song-taylor-swift-damon-albarn/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c870ca5521f2fbf9ad5e",
-    "Title": "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
-    "Description": "Mexican fans of Gorillaz will soon have the opportunity to step inside the elaborate fictional universe of the pioneering virtual band. “House of Kong,” an immersive exhibition celebrating 25 years of Damon Albarn and Jamie Hewlett’s musical and artistic endeavors, will make its Latin American debut with a two-month residency…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Gorillaz-House-of-Kong-Mexico.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797362026,
-    "SourceURL": "https://consequence.net/2026/12/gorillaz-house-of-kong-mexico-residency/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7a0a744c631ae530a164",
-    "Title": "Nine Composers of the Year Came Together for a Behemoth! of a Score",
-    "Description": "As Consequence’s 2026 Annual Report continues, we celebrate the nine Composers of the Year behind Behemoth! See where the movie landed on our list of the Best Movies of 2026, and also check out our interviews with Film Performer of the Year John Leguizamo and Filmmakers of the Year Chris…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/behemoth-collective-composers-of-the-year-pedro-pascal.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/behemoth-bts-tony-gilroy.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/behemoth-bts-james-newton-howard.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797361538,
-    "SourceURL": "https://consequence.net/2026/12/behemoth-collective-composers-of-the-year/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_da2790c3f2ad880418b5",
-    "Title": "Loew’s Jersey Theatre Announces Winter/Spring Lineup: Larry David, Lake Street Dive, Jeff Dunham, & More",
-    "Description": "Loew’s Jersey Theatre has announced its initial winter and spring lineup with a host of live music and comedy shows. Acts like Jeff Dunham, Lake Street Dive, Larry David, Gary Owen and more are set to stop by the reborn venue.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797360489,
-    "SourceURL": "https://news.pollstar.com/2026/12/15/loews-jersey-theatre-announces-winter-spring-lineup-larry-david-lake-street-dive-jeff-dunham-more/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_04dcf8b26623cf675188",
-    "Title": "August Burns Red Announce Spring 2027 North American Tour",
-    "Description": "August Burns Red have announced a North American tour for Spring 2027 featuring support from Currents, Malevolence, and Synestia. The “Season of Surrender” tour kicks off on April 2nd in Norfolk, Virginia, passing through Nashville, Kansas City, Cincinnati, Ottawa, and more cities before the final show in Sayreville, New Jersey,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/august-burns-red-band-photo.png",
-      "https://consequence.net/wp-content/uploads/2026/12/august-burns-red-tour-poster.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797360223,
-    "SourceURL": "https://consequence.net/2026/12/august-burns-red-spring-2027-north-american-tour/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
