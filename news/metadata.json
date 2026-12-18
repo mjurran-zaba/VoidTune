@@ -20,6 +20,302 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_d57b433f7af6060c824b",
+    "Title": "Caamp 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797636020,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/caamp",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-01",
+      "2027-04-03",
+      "2027-04-06",
+      "2027-04-07",
+      "2027-04-09",
+      "2027-04-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_c0b5ee9963400281b6ae",
+    "Title": "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
+    "Description": "Nick Cannon is giving fans an inside look at all of his relationships — he has 12 children with six women — including his co-parenting relationship with his ex-wife, Mariah Carey, with whom he shares 15-year-old twins Moroccan and Monroe Cannon.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797635645,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/nick-cannon-mariah-carey-divorce-ego-split-raising-cannons-1236410521/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e7170270a69ae5fb2158",
+    "Title": "Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’",
+    "Description": "Mexico’s President Claudia Sheinbaum announced Friday (Dec. 18) a national tribute to Los Tigres del Norte in 2027, when the legendary Mexican group will celebrate 50 years of their career. The announcement was made during her regular morning press conference at the National Palace, the presidential headquarters, where the band members were present.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797634171,
+    "SourceURL": "https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5a121fe77801de88b392",
+    "Title": "Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays",
+    "Description": "Kendrick Lamar and Dave Free have walked away from the film dubbed Whitney Springs, which the rapper and former Top Dawg Entertainment president were set to produce alongside South Park creators Trey Parker and Matt Stone.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797633941,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fbfc8ea38709f62ea2e6",
+    "Title": "NEK! × SAIKI & KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’",
+    "Description": "Japan’s four-member girl band NEK! released a digital single called “GOLD” on Dec. 16. It marks the first time members of BAND-MAID have written a song for another act. NEK! also performed the track at the finale of BAND-MAID’s world tour, a two-day Okyuji (concert) at Tokyo’s Nippon Budokan. The four members of NEK! — Hika,Natsu,Kanade and Cocoro — sat down with the song’s producers, SAIKI and KANAMI, to talk about how the collaboration came about and the song’s creative process.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797632854,
+    "SourceURL": "https://www.billboard.com/music/music-news/nek-saiki-kanami-band-maid-interview-gold-1236410557/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3913a0ad23fc174c5275",
+    "Title": "Eiichiro Oda’s ‘ONE PIECE’ Vol. 116 Holds at No. 1, ‘The Apothecary Diaries’ Titles Follow on Billboard Japan Book Hot 100",
+    "Description": "Eiichiro Oda’s ONE PIECE Vol. 116 stays atop the Billboard Japan Book Hot 100 for a second week, on the chart released Dec. 17.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797632191,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/eiichiro-oda-one-piece-116-billboard-japan-book-hot-100-1236410548/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0a5e5fb12e6530f3dc96",
+    "Title": "Interpol Announce New North American Tour Dates",
+    "Description": "Interpol have expanded their 2027 North American tour with a run of west coast dates running up to their massive stadium gig at BMO Stadium in Los Angeles in May 2027. The newly announced dates include shows in Seattle, Vancouver, and Reno. Get Interpol Tickets Here The band’s North American…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Interpol.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797630256,
+    "SourceURL": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4c14a90c2c3ce78bd970",
+    "Title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
+    "Description": "EMPIRE is suing Create Music Group over streaming distribution rights to four albums by the rapper Lucki.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797629713,
+    "SourceURL": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1d8f0a4dc85024faa14f",
+    "Title": "Christmas Returns to Top Gabb Music Songs Chart While Malcolm Todd Remains No. 1",
+    "Description": "Malcolm Todd’s “Earrings” continues to rack up months at No. 1 on the Top Gabb Music Songs chart, but it’ll be a battle to get a fifth month atop the tally, because holiday music has landed on the November 2026 survey.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797629522,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/christmas-top-gabb-music-songs-chart-malcolm-todd-number-1-1236410480/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4b63105243ca5c62c06d",
+    "Title": "SZA Teases Joint Album With Don Toliver in the Works Following ‘NITROUS’ Collab",
+    "Description": "SZA and Don Toliver’s mix of atmospheric R&B and psychedelic trap has made them dynamic collaborators when joining forces, most recently teaming up for the sexy, drill-inspired “MSG” on Toliver’s NITROUS album earlier in December.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797629251,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_80c776f37e2bf9ee2fa9",
+    "Title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+    "Description": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797626763,
+    "SourceURL": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_74585025d4aefbcb9f40",
+    "Title": "Music Sustainability Alliance Announces First Sessions For 2027 Summit",
+    "Description": "As the Music Sustainability Alliance gears up for its fourth annual Music Sustainability Summit, the nonprofit has unveiled a first look at its 2027 programming.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797626299,
+    "SourceURL": "https://news.pollstar.com/2026/12/18/music-sustainability-alliance-announces-first-sessions-for-2027-summit/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ded90c072072fd764eaa",
+    "Title": "Rammstein Drummer Christoph Schneider Plays Shinedown Hit as He Hears It for First Time",
+    "Description": "Rammstein’s Christoph Schneider is the latest drummer to take on Drumeo’s “For the First Time” challenge, being tasked with playing Shinedown’s No. 1 rock hit “Sound of Madness.” The series asks drummers to listen to a song they never heard before, minus the drum track, and come up with their…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Christoph-Schneider.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797624926,
+    "SourceURL": "https://consequence.net/2026/12/rammstein-christoph-schneider-shinedown-drumeo/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f3dd0dcda63504531fd3",
+    "Title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
+    "Description": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797624754,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3f35097c3cd78f6b1853",
+    "Title": "Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders”",
+    "Description": "The Puerto Rican icon reflects on decades of professional sacrifice, his struggles with mental health, and finding a renewed sense of purpose in music.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Daddy-Yankee-Toll-Taking-Reggaeton-Global.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797623949,
+    "SourceURL": "https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c23746bb35e3be03612d",
+    "Title": "Kappa FuturFestival Unveils Phase One Lineup For 2027 Edition",
+    "Description": "On the heels of its international debut in Mexico, Kappa FuturFestival announced Phase One of its lineup for the 2027 edition of the popular three-day electronic music festival.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797622498,
+    "SourceURL": "https://news.pollstar.com/2026/12/18/kappa-futurfestival-unveils-phase-one-lineup-for-2027-edition/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1065216e5c453cb9efd8",
+    "Title": "Man Pleads Guilty to Urinating on Family at Morgan Wallen Concert",
+    "Description": "A man who urinated on several concertgoers, including an eight-year-old girl, during a Morgan Wallen show in Baltimore this summer has pleaded guilty to disorderly conduct and public urination. Jayson Reed of North Carolina entered his guilty plea on December 17th in Baltimore Circuit Court. According to court records obtained…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Morgan-Wallen.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Morgan-Wallen-Concert-Man-Urinating-Family-Guilty-Plea.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797621153,
+    "SourceURL": "https://consequence.net/2026/12/morgan-wallen-concert-urinate-guilty/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1e9636a221def8ba50ff",
+    "Title": "Anitta and Los Tigres del Norte Join Star-Studded Soundtrack to Mexican Boxing Film Campeón Gabacho",
+    "Description": "- Overseen by Grammy-winning producer Edgar Barrera, the soundtrack also features contributions from Rawayana, Grupo Frontera, Bomba Estéreo, and Arcángel.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Anitta-Tigres-del-Norte-Campeon-Gabacho-Soundtrack.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797621151,
+    "SourceURL": "https://consequence.net/2026/12/anitta-los-tigres-del-norte-campeon-gabacho/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a449259030ebc34c7d19",
+    "Title": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
+    "Description": "Lou Reed will be posthumously inducted into the Songwriters Hall of Fame in 2027. The Velvet Underground frontman will be honored during a ceremony early next year. Reed is one of four posthumous inductees for the Songwriters Hall of Fame’s Class of 2027, alongside Roger Miller, Andrew Gold, and Ron…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Lou-Reed.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797619380,
+    "SourceURL": "https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cc6a3268dbf22ec2b6fd",
+    "Title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
+    "Description": "The two-time Rock & Roll Hall of Fame inductee, who died in 2013, will be honored at a Songwriters Hall of Fame ceremony in 2027",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797618186,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_94e931d624d51f3b9a2a",
+    "Title": "Shakira Enlists Howard G. Buffett in Effort to Build 33 Schools in Earthquake-Hit Colombia",
+    "Description": "Shakira is expanding her efforts to rebuild the educational infrastructure of Colombia’s earthquake-hit Chocó region, securing additional commitments from American philanthropist Howard G. Buffett and the Development Bank of Latin America and the Caribbean (CAF) to bring the total number of planned schools to 33. Speaking at the America Business…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Shakira-Warren-G-Buffett-Colombia-Earthquakes-Aid.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797617523,
+    "SourceURL": "https://consequence.net/2026/12/shakira-warren-g-buffett-colombia-earthquakes/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_47c413459f26dda7302f",
+    "Title": "Soulfly Announce Spring 2027 US Tour with Nailbomb and Incite",
+    "Description": "Soulfly have announced a Spring 2027 US tour with Nailbomb and Incite, replicating the same bill that toured the States this past September and October. The new tour kicks off April 11th in Santa Ana, California, hitting cities like Seattle, Pittsburgh, and Nashville on the way to a final show…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/soulfly-spring-2027-tour-scaled.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/07/soulfly-band.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/soulfly-spring-2027-tour-scaled.jpg?quality=80&w=662"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797617109,
+    "SourceURL": "https://consequence.net/2026/12/soulfly-spring-2027-us-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cc3bcc53ea5c275e84c9",
     "Title": "Executive Turntable: Warner Music China Names Vivian Xu President, Nicolas Pinault Promoted to Virgin France GM",
     "Description": "Warner Music China named Vivian Xu president of, reporting to Lo Ting-Fai, president of Warner Music APAC. Based in Beijing, Xu will lead the company’s recorded music business in China.",
@@ -1090,54 +1386,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_7dace06dd545d36b5f75",
-    "Title": "Billboard’s Music Industry Events Calendar",
-    "Description": "As part of our continuing efforts to serve the music industry and its creators, Billboard Pro now features a music industry events calendar for readers.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797533040,
-    "SourceURL": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dd3194372afa23c05838",
-    "Title": "2026 Game Awards Sets a Record With More Than 200 Million Global Livestreams",
-    "Description": "The 2026 Game Awards set a new record for the show with 205 million global livestreams of the full broadcast, up 20% over 2025’s record-setting showcase.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797532699,
-    "SourceURL": "https://www.billboard.com/music/awards/2026-game-awards-viewership-record-global-livestreams-1236409306/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f18f30572874b785e44b",
-    "Title": "Watch Phoebe Bridgers Take Over Electric Lady Studios for Cinematic 3-Song ‘Lost Weekend’ Live Set",
-    "Description": "Videos of Phoebe Bridgers performing songs from her new album, Lost Weekend, are rarer now that she’s banned phones at her shows, but the indie-rock artist just gifted fans with three ahead of the holidays.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797532334,
-    "SourceURL": "https://www.billboard.com/music/music-news/phoebe-bridgers-lost-weekend-electric-lady-live-set-videos-1236409295/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0af1f36ce3fb51593281",
-    "Title": "Jack Black Didn’t Go See Metallica With Celine Dion, But Man Did They Both Rock Out: ‘She’s Headbangin’ So Hard!’",
-    "Description": "Perhaps you saw some footage last month of Celine Dion banging her head at a Metallica show at Las Vegas’ Sphere. If you did, you probably also noticed that Jumanji: The Next Level star Jack Black was right next to her, rocking out with his typically hurricane-force energy. Which begged the question: “Wait, what?”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797530945,
-    "SourceURL": "https://www.billboard.com/music/reviews/jack-black-talks-metallica-sphere-celine-dion-kimmel-watch-1236409212/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_aaacc809ba42bac19672",
     "Title": "Testament’s Chuck Billy on His Remarkable Upbringing, Difficult Times in Metal, and S**ting Out Cancer",
     "Description": "Testament singer Chuck Billy recently released his memoir Holding My Breath: The Two Testaments of Chuck Billy, chronicling his incredibly fascinating life and career. Get Testament & Meshuggah Tickets Here The book (available via Amazon) details his upbringing as one of five brothers raised by a Native American father and…",
@@ -1207,18 +1455,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_47190b620234156d9119",
-    "Title": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
-    "Description": "Macklemore joined Kneecap on stage for a surprise concert cameo at 3Arena in Dublin, just weeks after they were there together for the rapper’s Free Palestine Tour.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797527865,
-    "SourceURL": "https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_70063ac30eb8aeac0ba0",
     "Title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes",
     "Description": "A judge has ruled that Dua Lipa is allowed to pursue her $15million lawsuit against Samsung, after the electronics company put her face on millions of TV boxes.",
@@ -1230,18 +1466,6 @@
     "Date": 1797527044,
     "SourceURL": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b2d6770dcc260309cf86",
-    "Title": "What Makes ‘George Michael: The Faith Tour’ Such a Powerful Document of the Icon’s Pop Star Apex? (Greatest Pop Stars Podcast)",
-    "Description": "If you’ve had any conversation with a pop fan who’s particularly fond of the ’80s and ’90s in the last week, chances are good that George Michael: The Faith Tour has come up at some point. As implied by the title of the concert film, which officially saw release on Friday (Dec. 10), it showcases the pop icon at one stop on his 1988 global trek — having just released the accompanying solo album that catapulted him to the center of top 40 and MTV, and very much at the peak of his powers as a perfo",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797526940,
-    "SourceURL": "https://www.billboard.com/music/pop/george-michael-faith-tour-greatest-pop-stars-podcast-1236409208/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -1346,30 +1570,6 @@
     "Date": 1797519268,
     "SourceURL": "https://consequence.net/2026/12/steve-jones-final-two-sex-pistols-frank-carter-shows/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7e5b3602720c16bb44b0",
-    "Title": "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
-    "Description": "Legendary music promoter and Live Aid organizer Harvey Goldsmith CBE has died following a “brief illness.” He was 80 years old.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797517832,
-    "SourceURL": "https://www.billboard.com/pro/harvey-goldsmith-obituary-live-aid/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d6796677a46ddb8b18c0",
-    "Title": "Dolly Parton to Receive Posthumous Tom Hanks Caregiver Champion Award For Her Career-Long Dedication to Military Veterans",
-    "Description": "Dolly Parton will be posthumously honored with the Tom Hanks Caregiver Champion Award at next year’s Heroes & History Makers Gala in Washington, D.C. on Jan. 11 for her longtime support for the U.S. military and veterans.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797517376,
-    "SourceURL": "https://www.billboard.com/music/music-news/dolly-parton-posthumous-award-dedication-military-veterans-1236408999/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2543,34 +2743,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_5cb656fe90490b668641",
-    "Title": "New Full-Size Sphere to Be Built at Universal Orlando Resort",
-    "Description": "The Spheres — they’re multiplying! With plans already underway for a mini-Sphere at National Harbor outside Washington, DC, Sphere Entertainment has now announced another Sphere located at Universal Orlando Resort’s newest theme park, Epic Universe, in Orlando, Florida. Get Sphere Tickets Here Like the OG Sphere in Las Vegas, this…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Sphere-at-Universal-Orlando-Rendering-1.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797433926,
-    "SourceURL": "https://consequence.net/2026/12/sphere-universal-orlando-resort/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0201eae1511fd79a20ad",
-    "Title": "Phoebe Bridgers Releases lost demos Collection on DSPs: Stream",
-    "Description": "Phoebe Bridgers has released lost demos, a 47-track collection of early versions, outtakes, and alternates from her new album Lost Weekend. The lost demos originally existed in the form of USB drives that Bridgers had venue staff place in a handful of Yondr pouches for fans attending her “The Lost Tour” shows…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Phoebe-Bridgers-Lost-Demos-Stream.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797433602,
-    "SourceURL": "https://consequence.net/2026/12/phoebe-bridgers-lost-demos-stream/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_7a2b64797dcc61ce5388",
     "Title": "2026 Year End: Clubs Punch Way Above Their Weight",
     "Description": "They may yield lower grosses and ticket sales, but clubs can and do punch way above their weight in terms of both fan experience and their importance to the live ecosystem.",
@@ -2621,20 +2793,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_b6da5bf4ee30917000b5",
-    "Title": "Jorge Drexler on his Remarkable 2026 and the Perils of Standing Still: “I Fear Becoming a Statue of Myself”",
-    "Description": "Three Latin Grammy wins, two Grammy nominations, and a world tour later, Drexler reflects on the personal and musical discoveries behind Taracá.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Jorge-Drexler-Taraca-2026-Interview.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797432005,
-    "SourceURL": "https://consequence.net/2026/12/jorge-drexler-remarkable-2026-interview/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_1bb8084a73a1f6618711",
     "Title": "Sex Pistols Cancel Shows After Guitarist Steve Jones Hospitalized",
     "Description": "The band has called off two of its final four shows on what’s set to be its last tour with singer Frank Carter",
@@ -2644,148 +2802,6 @@
     "Date": 1797431997,
     "SourceURL": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ecb34bbe59a07fa6895f",
-    "Title": "Sex Pistols’ Steve Jones Rushed to Hospital Minutes Before Show",
-    "Description": "Sex Pistols guitarist Steve Jones was rushed to a hospital just minutes before the band’s show in Portsmouth, England, on Tuesday night, leading to the cancellation of that gig and Wednesday night’s show in Bristol. According to The Independent, Frank Carter, who’s been fronting the Sex Pistols for the past…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Steve-Jones.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797431578,
-    "SourceURL": "https://consequence.net/2026/12/sex-pistols-steve-jones-rushed-to-hospital/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fc51003178a29f5addcf",
-    "Title": "Soulection Rings In New Year With Apple Music Livestream, 12 DJ Set",
-    "Description": "Soulection and Apple Music are dancing into 2027 with a livestream special and the return of its annual New Year’s Eve DJ mix series. The 2026 iteration, dubbed “New Year’s Eve 2027: Soulection,” features 12 exclusive mixes, now available on Apple Music, and marks the collective’s 15th anniversary. The livestream portion begins Dec. 31 at 12:00 AM PT / 3:00 AM ET and runs through January 1 at 12:00 AM PT / 3:00 AM ET with hosting duties from Joe Kay, Anastazja and Annabelle Klin.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797430984,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/soulection-rings-in-new-year-with-apple-music-livestream-12-dj-set/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cf6678c076eda3c1324f",
-    "Title": "Everton Football Club Partners With Live Nation To Bring Concerts To Hill Dickinson Stadium In The UK",
-    "Description": "Everton Football Club has announced a multi-year partnership with Live Nation “to bring some of the biggest names in music to Hill Dickinson Stadium from 2027,” according to today’s press announcement.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797430165,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/everton-partners-with-live-nation-to-bring-concerts-to-hill-dickinson-stadium/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9cbb2d135fdff95e40e1",
-    "Title": "Milton Keynes National Bowl sold to football club",
-    "Description": "Milton Keynes National Bowl, which has hosted legendary shows from David Bowie, Queen, Oasis, Michael Jackson and more, has been sold to a football club.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/david-bowie-milton-keynes@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797430019,
-    "SourceURL": "https://www.nme.com/news/music/milton-keynes-national-bowl-sold-to-football-club-3979100",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5056b9d33280ada4b605",
-    "Title": "Rookie of the Year Westside Cowboy Don’t Need a Second Take",
-    "Description": "With their excellent debut album It Goes On, the Manchester quartet captured the restless spirit of indie rock's past and present.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Hi-Res-Image-Westside-Cowboy-by-Clementine-Schneidermann-3-1.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Hi-Res-Image-Westside-Cowboy-by-Clementine-Schneidermann-3.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/westside-cowboy-interview-rookie-of-the-year-Clementine-Schneidermann-scaled.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797429638,
-    "SourceURL": "https://consequence.net/2026/12/westside-cowboy-interview-rookie-of-the-year/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bf0cb13ca883dfe51198",
-    "Title": "Inara Gandeng Atlesta untuk Eksplorasi Alternative Pop di Singel Terbaru FLING",
-    "Description": "Penyanyi sekaligus penulis lagu asal Indonesia, Inara, kembali memperkenalkan karya terbarunya melalui singel ketiga berjudul “FLING”. Dirilis pada 9 Desember 2026, lagu ini menjadi langkah baru Inara dalam mengeksplorasi ranah alternative pop melalui kolaborasi bersama musisi elektronik Atlesta yang bertindak sebagai produser.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-53.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797429613,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/inara-gandeng-atlesta-untuk-eksplorasi-alternative-pop-di-singel-terbaru-fling/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c874192575142c3f2287",
-    "Title": "Theatrical Events Are Top Draws At Atlanta And Las Vegas Venues",
-    "Description": "Atlanta’s Fox Theatre and the Smith Center’s Reynolds Hall in Las Vegas both score top rankings on the Venue Pulse chart in their respective venue categories based largely on recent theatrical engagements. The Fox ranks highest among venues in the 2,501-5,000-capacity category based on tickets sold during the chart eligibility timeframe of Nov. 21 through Dec. 4, while the Las Vegas theater is No. 1 in the 1,501-2,500 category.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797429600,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/theatrical-events-are-top-draws-at-atlanta-and-las-vegas-venues/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5ce1213b71f10b31580f",
-    "Title": "Karol G Tour Earns Costa Rica Stadium Top Ranking",
-    "Description": "Ticket sales on Karol G’s “Viajando Por El Mundo Tropitour” earns the No. 1 ranking on the Venue Pulse charts for Estadio Nacional in San José, Costa Rica, the best-attended stadium in the category for venues with capacities topping 30,000. The Colombian artist performed there on Nov. 27 and 28 during the chart eligibility timeframe of Nov. 21 through Dec. 4. A crowd of 45,698 came to the first show, and 43,982 more were in attendance the next evening. Together, the shows added $8,531,134 to the",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797429600,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/karol-g-tour-earns-costa-rica-stadium-top-ranking/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3fdfa92eeb67f05f8382",
-    "Title": "Built To Last: Pro And College Venues Go Big On Renovations In 2026",
-    "Description": "Renovation – not just new construction – has become one of the sports and live entertainment industry’s most important ways of extending the life of a venue and keeping it competitive.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797429600,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/built-to-last-pro-and-college-venues-go-big-on-renovations-in-2026/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f1c2c0ff963a0613ccaa",
-    "Title": "A Global Venue Boom: Stadiums And Arenas On the Rise Abroad",
-    "Description": "Rampant venue development isn’t limited to the U.S. A surge in international stadium and arena construction and renovation reflects a shift in how countries and developers view sports and entertainment facilities abroad.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797429600,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/a-global-venue-boom-stadiums-and-arenas-on-the-rise-abroad/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_eb1210c51d1ecc90509b",
-    "Title": "2026 New Venue Openings: Less Stadium Boom More Outdoor Stages",
-    "Description": "For new venue construction, 2026 was less a year of mass openings than a jumping-off point for future development.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797429600,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/2026-new-venue-openings-less-stadium-boom-more-outdoor-stages/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   }
 ]
