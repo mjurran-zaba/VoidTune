@@ -20,6 +20,74 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_c49c3894b766ea0ba4f4",
+    "Title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+    "Description": "A Lil Wayne biopic is in the works for A24, and it’s being produced by Jonah Hill, according to a recent interview with the rapper’s agent. Mike G, Lil Wayne’s agent at UTA, revealed on entertainment series AvA LIVE that the biopic on the New Orleans rapper has been in…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-and-Jonah-Hill-scaled.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797693746,
+    "SourceURL": "https://consequence.net/2026/12/lil-wayne-biopic/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_acc5bf4b62e24f791abf",
+    "Title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+    "Description": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797692400,
+    "SourceURL": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a532d5a5ae5a7464de16",
+    "Title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
+    "Description": "Olivia Rodrigo brings “The Unraveled Tour” to Las Vegas’ T-Mobile Arena — just ahead of the holidays — for back-to-back shows on Saturday, December 19th and Sunday, December 20th, 2026. Both Las Vegas dates sold out quickly at the primary box office, a reflection of the tour’s demand as Rodrigo…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Olivia-Rodrigo-Last-minute-Vegas.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797686051,
+    "SourceURL": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_532a3b7ca9e9f4b9497f",
+    "Title": "Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water",
+    "Description": "Andy King has opened up about his plans for the revival of Fyre Festival and reflected on the infamous Evian water incident that made him a viral sensation.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797680336,
+    "SourceURL": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_17c12ad3920395370a21",
+    "Title": "Niall Horan cancels five dates on 2027 US tour",
+    "Description": "Niall Horan has cancelled five dates on the upcoming North American leg of his ‘Dinner Party’ tour.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/niall_horan_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797675894,
+    "SourceURL": "https://www.nme.com/news/music/niall-horan-cancels-five-dates-on-2027-us-tour-3979391",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_1055deccd756e87767e0",
     "Title": "Man pleads guilty to peeing on family at Morgan Wallen concert",
     "Description": "A man has pleaded guilty to public urination and disorderly conduct after peeing on a family at a Morgan Wallen concert this summer.",
@@ -672,10 +740,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/AxlRoseGunsNRosesfanaltercationSydneystatement-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797608280,
     "SourceURL": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -798,10 +866,10 @@
       "https://www.nme.com/wp-content/uploads/2025/05/NMEAR_NME-GLASTO-2024-COLDPLAY-LIVE-11-CREDIT-ANDY-FORD@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797605623,
     "SourceURL": "https://www.nme.com/news/music/chris-martin-debuts-unreleased-coldplay-song-every-day-i-fall-in-love-with-you-teases-new-albums-3979309",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1233,18 +1301,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_b39ee072d1a9d529b37c",
-    "Title": "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
-    "Description": "James Taylor is speaking out after a massive fire destroyed his family’s home in western Massachusetts earlier this month.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797554893,
-    "SourceURL": "https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_e3cab9ce047c5d0a6147",
     "Title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
     "Description": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
@@ -1635,20 +1691,6 @@
     "Author": "Consequence",
     "Date": 1797519268,
     "SourceURL": "https://consequence.net/2026/12/steve-jones-final-two-sex-pistols-frank-carter-shows/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a532d5a5ae5a7464de16",
-    "Title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
-    "Description": "Olivia Rodrigo brings “The Unraveled Tour” to Las Vegas’ T-Mobile Arena — just ahead of the holidays — for back-to-back shows on Saturday, December 19th and Sunday, December 20th, 2026. Both Las Vegas dates sold out quickly at the primary box office, a reflection of the tour’s demand as Rodrigo…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Olivia-Rodrigo-Last-minute-Vegas.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797517211,
-    "SourceURL": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
     "Category": "Discovery",
     "MusicRelevant": true
   },
@@ -2766,46 +2808,6 @@
     "Date": 1797437186,
     "SourceURL": "https://consequence.net/2026/12/deryck-whibley-sum-41-fat-lip-acoustic/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_af626e8ae7ef8a4a8920",
-    "Title": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
-    "Description": "Parton’s niece, who formerly served as an Air National Guard lieutenant colonel, will accept the honor on her behalf at a Washington, D.C., ceremony next month",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797436494,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a59815570c10145905c9",
-    "Title": "Hans Zimmer Leads Epic Performance of “Desert Chant” from Dune: Part Three on Fallon: Watch",
-    "Description": "Hans Zimmer brought his Dune: Part Three score to The Tonight Show Starring Jimmy Fallon on Tuesday night, December 15th, thrilling attendees with a commanding performance of “Desert Chant.” Watch a replay below. Stationed at the keyboard, the legendary composer was joined by thundering percussion and a killer violinist and cellist, but…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/hans-zimmer-dune-part-three-tonight-show-fallon.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797436069,
-    "SourceURL": "https://consequence.net/2026/12/hans-zimmer-desert-chant-dune-part-three-tonight-show-fallon/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0fba1344e4d2c1a16e80",
-    "Title": "‘Stage Tour’ review: the rebirth of the guitar hero is here to dominate house parties once more",
-    "Description": "“Millennials don’t know how good they had it. For a few glorious years, they could get together with their mates and rock out on plastic instruments to some of the greatest guitar anthems of all time without having to worry about going viral for an over-enthusiastic living room performance.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Stage-Tour-2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797435163,
-    "SourceURL": "https://www.nme.com/reviews/game-reviews/stage-tour-review-guitar-hero-rebirth-rock-band-solo-multiplayer-tracklist-3979108",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
