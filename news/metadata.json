@@ -20,6 +20,114 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_65d594303af7c7741a77",
+    "Title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
+    "Description": "Christmas came a week early for some members of the BeyHive.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797645404,
+    "SourceURL": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_57fd5a6b22215c707f08",
+    "Title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+    "Description": "The April and May performances were nixed from the Dinner Party tour",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797645064,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_aaa89ff3fa6c399b6a92",
+    "Title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+    "Description": "Taylor Swift’s “Patient Zero” is the most-searched song in Canada on Google in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797644964,
+    "SourceURL": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_518989dcdedf656d01e4",
+    "Title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
+    "Description": "Survivor‘s Sia Prize has returned.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797644569,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_364b0a20892b25ab099c",
+    "Title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
+    "Description": "Christmas is just one week away, but there’s still plenty of new music to unwrap before the holidays.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797641127,
+    "SourceURL": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_35bfbbdf37ac4d105caf",
+    "Title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
+    "Description": "Lizzo is facing a new lawsuit for allegedly interpolating a Big Freedia song without clearance on her 2025 rap mixtape My Face Hurts from Smiling.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797640546,
+    "SourceURL": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_58ad4d17fe917d0b90c6",
+    "Title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
+    "Description": "Jeremy Erlich made a choice that some would call difficult: leaving one of the most influential jobs in streaming to start from scratch by creating his own company, ALTA Music Group.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797638654,
+    "SourceURL": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5104062475481f62b16c",
+    "Title": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
+    "Description": "Snoop Dogg is decking the halls with plenty of smoke. Thirty years after the Christmas on Death Row compilation, Snoop released his Oh Christmas Trees! EP on Friday (Dec. 18).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797638491,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ac03faf07a9da8900e8b",
+    "Title": "BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Billboard News Special",
+    "Description": "ARMY is turning the “BTS pilgrimage” into a real-life journey — visiting the places tied to BTS’ story across Korea. In this Billboard News Special, fans from around the world share what it means to walk through BTS history ahead of the group’s long-awaited return to the stage.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797638395,
+    "SourceURL": "https://www.billboard.com/video/bts-pilgrimage-army-visits-iconic-bts-spots-in-korea/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_d57b433f7af6060c824b",
     "Title": "Caamp 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
@@ -758,10 +866,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/TheRollingStonesKeithRichardsTonyBlairIraqinavasionletter-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797595234,
     "SourceURL": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -772,10 +880,10 @@
       "https://www.nme.com/wp-content/uploads/2024/01/Justin-Timberlake-Everything_21_PR_SHOT4_2742_SRGB-1.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797590796,
     "SourceURL": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1095,18 +1203,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_e3b86bbfa9b552f0a20d",
-    "Title": "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’",
-    "Description": "Ye (formerly Kanye West) has reached a legal settlement with house label Trax Records over a Marshall Jefferson sample on his 2022 album Donda 2.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797550781,
-    "SourceURL": "https://www.billboard.com/pro/kanye-west-settles-lawsuit-marshall-jefferson-sample-donda/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_6e01eca97d90f02075d2",
     "Title": "Rihanna’s Grand Jury Testimony Revealed: ‘My Spirit Just Fell Out of My Body’",
     "Description": "The newly unsealed testimony gives the singer’s most detailed account yet of the terrifying shooting at her house last March",
@@ -1132,54 +1228,6 @@
     "Date": 1797548467,
     "SourceURL": "https://consequence.net/2026/12/zoe-memo-rex-revisitado-review/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b64c9970126afdb27e3d",
-    "Title": "Jung Kook of BTS Reveals Which Music Video Look ‘Is the Closest’ to His ‘Actual Style’ in Real Life",
-    "Description": "Jung Kook of BTS has had a lot of iconic looks, but as the band gets ready for another crazy year in 2027, he chose a handful of his favorites to look back on in a video for Vogue.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797547683,
-    "SourceURL": "https://www.billboard.com/music/music-news/bts-jung-kook-video-look-closest-to-actual-style-1236409679/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a7a72e021dccf0edc5b3",
-    "Title": "Travis Scott Surprises USC Students During Finals Week",
-    "Description": "Travis Scott gave a group of University of Southern California (USC) students a surprise during finals week.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797547281,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/travis-scott-surprises-usc-students-finals-week-1236409668/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ca60c66250391634f198",
-    "Title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
-    "Description": "Cecil Holmes, a co-founder of Casablanca Records whose estimable career also included executive tenures with Chocolate City Records, Mercury Records and Columbia/CBS Records, died of heart failure at his home in Southern California on Dec. 9. He was 89 years old.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797545680,
-    "SourceURL": "https://www.billboard.com/pro/cecil-holmes-death-casablanca-records-co-founder-dead-89/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cde8daffbf3dda889f52",
-    "Title": "5 Things We Learned From Drake’s Christmas Stake Livestream",
-    "Description": "With the holiday season here, Drake is continuing his tradition of giveaways. He teamed up with Stake for a Christmas livestream on Wednesday night (Dec. 16), which saw five fans win a total of $500,000.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797545616,
-    "SourceURL": "https://www.billboard.com/lists/drake-christmas-stream-future/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1272,30 +1320,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_f16ed51df8277070ff01",
-    "Title": "Olivia Rodrigo, Hilary Duff, RAYE & More Light Up the 2026 Jingle Ball in L.A. | All Access",
-    "Description": "Jingle Ball 2026 in L.A. was star studded with RAYE, Hilary Duff, Olivia Rodrigo, 82MAJOR and more taking the stage for the night. Watch JYT fanboy over 82MAJOR, Stella Lefty bring the jolly to the holiday season and more! Presented by Capital One.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797537600,
-    "SourceURL": "https://www.billboard.com/video/olivia-rodrigo-hilary-duff-raye-light-up-2026-jingle-ball/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_862c94cc51cae5a74c09",
-    "Title": "The 25 Best R&B Albums of 2026: Staff Picks",
-    "Description": "This time last year, we declared that 2025 was a very good year for R&B. But in looking back over the last 12 months, there’s even stronger proof that R&B’s creative pulse beat louder than ever in 2026. The genre delivered a masterclass in artistic scope, ranging from long-awaited homecomings from revered trailblazers to striking creative statements from the next-gen vanguard.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797537516,
-    "SourceURL": "https://www.billboard.com/lists/best-rb-albums-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_88e77a5b382e6e9a2a5a",
     "Title": "Kneecap Bring Out Macklemore in Ireland for Surprise Performance: Watch",
     "Description": "Kneecap brought Macklemore onstage for a surprise appearance during their Wednesday, December 16th, show at Dublin’s 3Arena, introducing him as “another artist who has been steadfast” in speaking out for a free Palestine. As captured in fan-shot footage, Kneecap frontman Mo Chara reflected on how they were “absolutely privileged” to share…",
@@ -1307,18 +1331,6 @@
     "Date": 1797537277,
     "SourceURL": "https://consequence.net/2026/12/kneecap-macklemore-surprise-performance-dublin-ireland/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_74f8c1b36d7976624bf7",
-    "Title": "Ella Langley, Dolly Parton: Country’s Two Biggest Stories Of 2026",
-    "Description": "As 2026 winds to its inevitable conclusion, the year’s two biggest stories in country music celebrated two different women, who commanded attention for events that occurred in distinctly different life stages.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797536638,
-    "SourceURL": "https://www.billboard.com/music/country/country-music-biggest-stories-2026-1236409559/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2789,18 +2801,6 @@
     "Author": "Pitchfork News",
     "Date": 1797432485,
     "SourceURL": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1bb8084a73a1f6618711",
-    "Title": "Sex Pistols Cancel Shows After Guitarist Steve Jones Hospitalized",
-    "Description": "The band has called off two of its final four shows on what’s set to be its last tour with singer Frank Carter",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797431997,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
     "Category": "News",
     "MusicRelevant": true
   }
