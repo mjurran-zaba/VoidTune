@@ -20,6 +20,84 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_1055deccd756e87767e0",
+    "Title": "Man pleads guilty to peeing on family at Morgan Wallen concert",
+    "Description": "A man has pleaded guilty to public urination and disorderly conduct after peeing on a family at a Morgan Wallen concert this summer.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/morgan_wallen_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797672677,
+    "SourceURL": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_22b16019a862d834fa90",
+    "Title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+    "Description": "Elton John and CMAT have made UK chart history with ‘Step Into Christmas’ reaching Number One for the first time, 53 years after its original release.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/elton_cmat_officialcharts.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797669218,
+    "SourceURL": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f90f1e3c0ca42117f1be",
+    "Title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
+    "Description": "Niall Horan has scrapped five dates from the North American leg of his Dinner Party Live on Tour.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797665072,
+    "SourceURL": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c3fb19964abda8a78bcf",
+    "Title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
+    "Description": "Guns N’ Roses frontman Axl Rose’s camp has given its side of the story behind a viral clip of the singer snapping at a fan outside a Sydney hotel.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797664887,
+    "SourceURL": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ccd1303cc505747f96d7",
+    "Title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
+    "Description": "The duo played Chuck Berry's \"Beautiful Delilah\" over footage from their nearly eight-decade friendship",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797656740,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6e49391d89535dee3db6",
+    "Title": "Lulu: “When John Lennon played me ‘Sgt. Pepper’s Lonely Hearts Club Band’, I was frozen with terror”",
+    "Description": "You won two NME Awards (for World Female Singer and British Female Singer) in 1968. Which actor hosted the ceremony that year?",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/11/Lulu_PRESS_SHOT-2-1-1-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797656426,
+    "SourceURL": "https://www.nme.com/features/music-interviews/lulu-when-john-lennon-played-me-sgt-peppers-lonely-hearts-club-band-i-was-frozen-with-terror-3976552",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_65d594303af7c7741a77",
     "Title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
     "Description": "Christmas came a week early for some members of the BeyHive.",
@@ -824,10 +902,10 @@
       "https://www.nme.com/wp-content/uploads/2025/09/sex_pistols_carter.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797598071,
     "SourceURL": "https://www.nme.com/news/music/heartbroken-sex-pistols-and-frank-carter-now-cancel-final-shows-together-under-doctors-orders-for-steve-jones-3979322",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -838,10 +916,10 @@
       "https://www.nme.com/wp-content/uploads/2026/05/Babymetal-MEtal-Morth-press.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797597741,
     "SourceURL": "https://www.nme.com/news/gaming-news/babymetal-perform-live-in-fortnite-metal-nite-experience-3979323",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1167,18 +1245,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_70281f6c731defac6221",
-    "Title": "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
-    "Description": "Elton John turned up the festive sparkle in London with a special Spotify Billions Club show on Thursday (Dec. 17), performing a selection of his biggest streaming hits for an audience of invite-only guests and an array of starry music names.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797554273,
-    "SourceURL": "https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_e3cab9ce047c5d0a6147",
     "Title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
     "Description": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
@@ -1188,18 +1254,6 @@
     "Date": 1797551231,
     "SourceURL": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b4522e1feb2ea846b68b",
-    "Title": "How Many Times Has Ye Been Sued Over Samples? Here’s Every Single Lawsuit He’s Faced.",
-    "Description": "Ye (formerly Kanye West) has been sued many, many times for allegedly sampling copyrighted music without permission. Here’s a breakdown of every lawsuit he’s faced, what songs it involved, and how each case ended.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797550983,
-    "SourceURL": "https://www.billboard.com/lists/kanye-west-ye-sampling-lawsuits-full-list/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -2752,56 +2806,6 @@
     "Date": 1797435163,
     "SourceURL": "https://www.nme.com/reviews/game-reviews/stage-tour-review-guitar-hero-rebirth-rock-band-solo-multiplayer-tracklist-3979108",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7a2b64797dcc61ce5388",
-    "Title": "2026 Year End: Clubs Punch Way Above Their Weight",
-    "Description": "They may yield lower grosses and ticket sales, but clubs can and do punch way above their weight in terms of both fan experience and their importance to the live ecosystem.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797432999,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/2026-year-end-clubs-remain-most-popular-among-live-entertainment-venues/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_801349d709093d746537",
-    "Title": "THE SWEET SPOT: Mid-Sized Indoor Venues Proliferate Across U.S.",
-    "Description": "While arena tours and major amphitheater productions tend to dominate the headlines, some of the industry’s most meaningful development is happening much farther down the capacity ladder.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797432940,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/the-sweet-spot-mid-sized-indoor-venues-proliferate-across-u-s/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a5a456d982cc5e0eaf14",
-    "Title": "Doechii’s Label TDE Responds in Gotye Suit, Says Capitol Records Was ‘Responsible’ For Payments",
-    "Description": "Capitol Records has also issued a statement: “Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797432731,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5cbc04cd8a5251e20e16",
-    "Title": "Sex Pistols Guitarist Steve Jones Hospitalized",
-    "Description": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b22a1968b80b1c3f5f966be/master/pass/sex-pistols-steve-jones.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797432485,
-    "SourceURL": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
