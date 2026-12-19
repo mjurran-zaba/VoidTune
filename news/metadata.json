@@ -20,10 +20,62 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cbdc37b60309a36491b0",
+    "Title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+    "Description": "Alex Isley was asleep in Los Angeles at 4:45 a.m. when the 2027 Grammy Award nominations rollout began. So she didn’t learn about her nomination for best R&B album (When the City Sleeps) until she was awakened by a stream of text messages.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797716790,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3a37370c5da0743346e7",
+    "Title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
+    "Description": "The Grand Ole Opry and the Opry’s original Nashville home, the Ryman Auditorium — both part of the Opry Entertainment Group (OEG) — are no longer for sale, Ryman Hospitality Properties (RHP) announced in a business update on Friday (Dec. 18).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797703861,
+    "SourceURL": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3c282715f51055b61838",
+    "Title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
+    "Description": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797703322,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_af5974dee7cfe547e97a",
+    "Title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
+    "Description": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo-scaled.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797700516,
+    "SourceURL": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_c49c3894b766ea0ba4f4",
     "Title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
     "Description": "A Lil Wayne biopic is in the works for A24, and it’s being produced by Jonah Hill, according to a recent interview with the rapper’s agent. Mike G, Lil Wayne’s agent at UTA, revealed on entertainment series AvA LIVE that the biopic on the New Orleans rapper has been in…",
     "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-Press-Photo.jpeg?quality=80",
       "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-and-Jonah-Hill-scaled.jpg?quality=80"
     ],
     "Important": false,
@@ -1201,18 +1253,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_5363b9dbdc6970600959",
-    "Title": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
-    "Description": "The LOX continues to step up in giving back to the community. Jadakiss, Sheek Louch and Styles P reunited to spread some holiday cheer on Thursday afternoon (Dec. 17), hosting a luncheon for 50 individuals impacted by the criminal justice system at NYC hotspot restaurant Sei Less.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797566883,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ad94973fb35f403bcbe5",
     "Title": "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
     "Description": "Michael Stipe is offering another glimpse into his long-anticipated debut solo album with a preview of a new track titled “I’m the Charge.” The song dates back to at least 2023, when a New York Times profile revealed that LCD Soundsystem drummer Pat Mahoney had been enlisted to play on…",
@@ -1285,18 +1325,6 @@
     "Author": "Rolling Stone",
     "Date": 1797559200,
     "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_101ae7707323db4c2e5d",
-    "Title": "7 Biggest Revelations From ‘Timberlake’ Episode 3",
-    "Description": "Did you hear that there’s a new Justin Timberlake docuseries on Apple TV?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797559200,
-    "SourceURL": "https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2780,34 +2808,6 @@
     "Date": 1797437789,
     "SourceURL": "https://www.nme.com/news/music/justin-timberlake-addresses-britney-spears-abortion-says-he-was-misconstrued-in-memoir-3979130",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f0277b58ecc518d92cce",
-    "Title": "Deftones Get Sacramento’s Key to the City… Again",
-    "Description": "Deftones received a key to the city from Sacramento mayor Kevin McCarty on Tuesday, December 15th, in recognition of the band’s near-forty-year career and their staunch representation of their hometown. Interestingly, this is the second time they have received a key to Sacramento, with the first time having occurred in…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/deftones-mayor.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797437759,
-    "SourceURL": "https://consequence.net/2026/12/deftones-sacramento-key-to-city-again/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_690f6a405925c0b8eecc",
-    "Title": "Deryck Whibley Turns Sum 41’s “Fat Lip” Into Acoustic Anthem for Debut Solo Album: Stream",
-    "Description": "Sum 41 frontman Deryck Whibley has reimagined his band’s signature hit “Fat Lip” for his upcoming debut solo album, Diamonds of the Night: Vol. 1, set for release March 19th via Rise Records. Get Deryck Whibley's Diamonds of the Night Album The album features Whibley reworking 12 of Sum 41’s…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Deryck-Whibley.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797437186,
-    "SourceURL": "https://consequence.net/2026/12/deryck-whibley-sum-41-fat-lip-acoustic/",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
