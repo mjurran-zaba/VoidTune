@@ -20,6 +20,96 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_48f46d07b0401c6f36d0",
+    "Title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+    "Description": "You could learn a great deal about the appeal of Argentine club music sensation Six Sex just by looking at the audience assembled at Buenos Aires’ C Art Media on Saturday night. The overwhelmingly young crowd was dressed to the nines: harnesses, latex, glitter, a dazzling confluence of wildly divergent…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-on-stage-C-Art-Media-01.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-on-stage-C-Art-Media-02.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-C-Art-Media-Buenos-Aires-Review.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797803760,
+    "SourceURL": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bcc43fb0277e2cb044c0",
+    "Title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+    "Description": "“Irreplaceable,” the latest single from Stray Kids, tops this week’s new music poll.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797802459,
+    "SourceURL": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a8c0c36b203dfbdacf3d",
+    "Title": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
+    "Description": "Olivia Rodrigo’s you seem pretty sad for a girl so in love returns to No. 1 on the Billboard 200 chart (dated Dec. 26), as the set steps 3-1 with 80,000 equivalent album units earned in the United States in the week ending Dec. 17 (up 1%), according to Luminate. With a sixth week atop the chart, it becomes her longest-leading No. 1 album, surpassing the five-week run of her debut album, SOUR, in 2021.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797796808,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cdeeee1bd8f2aa207a97",
+    "Title": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
+    "Description": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797795989,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ec80adada369207207f9",
+    "Title": "Kendrick Lamar’s Movie with the South Park Guys Is No More",
+    "Description": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b27fb00c106c762156ed6b6/master/pass/MixCollage-20-Dec-2026-10-57-AM-806.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797788536,
+    "SourceURL": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_13a4a11c167a1cf71ff0",
+    "Title": "Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
+    "Description": "$mokecheddathaassgetta returned to SNL for Saturday night’s Timothée Chalamet-hosted episode — and rap partner Guap Lord even made a surprise appearance.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797786857,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c4a05f6b7e0636d96257",
+    "Title": "Pollstar’s 2026 Year-End Hub: Record-Smashing Year Led By BTS, Bruno Mars, Int’l Touring, Stadiums, Residencies",
+    "Description": "Welcome to Pollstar’s 2026 Year End Special featuring our industry-leading charts, data and analysis which shows why 2026 was a “Record-Smashing” year following 2025’s “Return to Earth.” For the first time ever box-office grosses for the Top 100 Worldwide Touring Artists, surpassed $10 billion as the touring industry’s key indicators all increased driven in part by blockbuster stadium shows and record-setting international revenue. Here, too, are write-ups on the year’s Top Ten Tours; an Executi",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797786855,
+    "SourceURL": "https://news.pollstar.com/2026/12/20/pollstars-2026-year-end-hub/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_3b0358697731b1d1a729",
     "Title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
     "Description": "A rogue drone struck The Chainsmokers’ Drew Taggart in the head during the group’s performance at the Indian Sneaker Festival on Saturday. The Chainsmokers shared footage of the drone strike on social media. While Taggart initially appeared to laugh it off, he later acknowledged that the incident had left him…",
@@ -30,6 +120,18 @@
     "Author": "Consequence",
     "Date": 1797783121,
     "SourceURL": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_693f5a1d14226e9ce790",
+    "Title": "2026 Year End Business Analysis: BTS, Bruno Mars Top Touring Charts As Concert Biz Hits Record-Smashing Highs",
+    "Description": "By Bob Allen and Andy Gensler",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797778800,
+    "SourceURL": "https://news.pollstar.com/2026/12/20/year-end-business-analysis-2026/",
     "Category": "Live News",
     "MusicRelevant": true
   },
@@ -215,6 +317,18 @@
     "Date": 1797692400,
     "SourceURL": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
     "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cf9e38f620235437e11f",
+    "Title": "Marshall Arts Ltd. 50th Anniversary Hub",
+    "Description": "Pollstar’s Year-End issue features one of the most well-respected promoters on earth on its cover, Marshall Art Ltd., which celebrates 50 years at the top of this industry this year. To make sure you don’t miss any of its rich history, we’ve gathered all stories in on place, from the main feature to well-wishes from friends and parters to a photographic trip down memory lane.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797687418,
+    "SourceURL": "https://news.pollstar.com/2026/12/19/marshall-arts-ltd-50th-anniversary-hub/",
+    "Category": "Live Industry",
     "MusicRelevant": true
   },
   {
@@ -795,7 +909,7 @@
   },
   {
     "id": "news_897933e86681edae699e",
-    "Title": "One Last Look: Sweet Judy Blue Eyes Says Goodbye To The Road",
+    "Title": "One Last Look: Sweet Judy Blue Eyes Says Goodbye To The Road (Subscribers Only)",
     "Description": "Please login to your Pollstar subscriber account to view this content.",
     "ImageURL": [],
     "Important": false,
@@ -889,6 +1003,18 @@
     "Author": "Pollstar",
     "Date": 1797608700,
     "SourceURL": "https://news.pollstar.com/2026/12/18/concerted-founder-sarah-murray-on-how-fans-can-give-back-get-tickets-the-whole-goal-is-joy-and-connection/",
+    "Category": "Live Industry",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_07b6533617dcbba89841",
+    "Title": "In 2026 Global Goes Big: Acts From All Genres Thriving In International Markets",
+    "Description": "Over the past 12 months, a K-pop group sold out three stadium shows in Brazil, a Puerto Rican moved 65,039 tickets in Poland, a hip-hop star played to 35,000 South Koreans at Goyang Stadium and a Colombian had a temporary 50,000-capacity stadium built for a 13-night residency in Madrid. Welcome to 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Pollstar",
+    "Date": 1797608700,
+    "SourceURL": "https://news.pollstar.com/2026/12/18/going-global-acts-from-all-genres-thriving-in-international-markets/",
     "Category": "Live Industry",
     "MusicRelevant": true
   },
@@ -1109,18 +1235,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_62138a678ef64352ac2f",
-    "Title": "Will 21 Savage Match Frank Sinatra’s Grammy Feat?",
-    "Description": "The Recording Academy has added 21 Savage and Slawn as nominated art directors on 21 Savage’s What Happened to the Streets? When the Grammy nominations for best album cover were announced last month, only Tina Ibañez was credited as an art director on the album, but in the academy’s ongoing adjustments to the nominations, these two names were added.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797602400,
-    "SourceURL": "https://www.billboard.com/music/awards/21-savage-2027-grammy-nod-best-album-cover-frank-sinatra-1236409861/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_80596170e0faa215792d",
     "Title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
     "Description": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
@@ -1284,30 +1398,6 @@
     "Date": 1797580850,
     "SourceURL": "https://www.nme.com/news/music/can-artists-afford-to-live-without-spotify-income-reach-benefits-3978973",
     "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5ae669a5de377f0daae0",
-    "Title": "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
-    "Description": "Justice is served on the ARIA Albums Chart, as the French electronic music duo nab the week’s best debut with Grand Theft Auto VI. It’s new at No. 4, and the week’s best seller on vinyl.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797578009,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_41d05865c7eb7e3e2ea2",
-    "Title": "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
-    "Description": "Morgan Wallen and Ashton Kutcher are engaged in a friendly rivalry, and sick children will benefit from their good-natured feud.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797575766,
-    "SourceURL": "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2713,101 +2803,6 @@
     "Author": "Pollstar",
     "Date": 1797451675,
     "SourceURL": "https://news.pollstar.com/2026/12/16/duplicate-events-removed/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_894c6323314accc53d8c",
-    "Title": "We May Live to See a Grimes Album Called Easy Listening",
-    "Description": "She says it’s “100% lo fi euphoria” as an “apology” for the “tech horror” of her forthcoming Psy Opera",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b22e08704db838271158772/master/pass/Grimes.jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797451305,
-    "SourceURL": "https://pitchfork.com/story/we-may-live-to-see-a-grimes-album-called-easy-listening/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9f77d11db707a362df65",
-    "Title": "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
-    "Description": "40 years after Ferris Bueller’s Day Off hit theaters, the film is finally getting the complete soundtrack John Hughes never released. Arriving April 16th, 2027, the 40th anniversary edition of the film’s soundtrack brings together every song featured in Ferris Bueller’s Day Off, including The Beatles’ “Twist and Shout,” Yello’s…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/ferris-day-off-40th-soundtrack.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/unnamed-2026-12-16T121517.934.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797450997,
-    "SourceURL": "https://consequence.net/2026/12/ferris-buellers-day-off-complete-soundtrack-40th-anniversary/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_80e4fc78c7390b194f0d",
-    "Title": "‘They’re The Absolute Best:’ Artists, Friends & Partners On What Makes Marshall Arts Magic",
-    "Description": "One is hard-pressed to come across a business that enjoys the reputation Marshall Arts does among clients, partners and colleagues – let alone a business that’s managed to maintain and build on that reputation over more than half a century, operating at the highest of levels in an industry where you’re only ever as good as your last show. What the team has achieved is worth celebrating, and what follows is a small selection of well-wishes from some of the artists and business partners that have ",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797450425,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/theyre-the-absolute-best-artists-friends-partners-on-what-makes-marshall-arts-magic/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_45e64dd2d0734d167727",
-    "Title": "Mar De Grises Announce First New Album in 16 Years, Unleash “The Source of Will”: Stream",
-    "Description": "Chilean progressive death-doom band Mar de Grises have announced The Shapes of Meaning, their first new album in 16 years, out February 26th via Seasons of Mist. Alongside the announcement, Mar de Grises have released the new single and music video “The Source of Will.” Get Mar de Grises Tickets…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Mar-de-Grises-photo-by-Sebastian-Dominguez-scaled.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/mar-de-grises-shape-of-meaning.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/mar-de-grises-shape-of-meaning.jpg?quality=80&w=1024"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797447030,
-    "SourceURL": "https://consequence.net/2026/12/mar-de-grises-first-album-in-16-years/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46bfb54a35283c0d90f2",
-    "Title": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
-    "Description": "The folk singer and activist reflected on how things have changed since the Sixties and Seventies, and the importance of saving “some fishes” while trying to “turn the tide”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797445751,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_44f4f15c9daf4cf7dac6",
-    "Title": "Mdou Moctar Sets Solo U.S. Tour Dates",
-    "Description": "Shows in the South and Midwest kick off in February",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b22cc128b80b1c3f5f967cc/master/pass/mdou-moctar-us-tour.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797442980,
-    "SourceURL": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5958b9552d369977020a",
-    "Title": "The Gold Standard: Marshall Arts Celebrates 50 Years In The Business",
-    "Description": "As you walk into the offices of Marshall Arts Ltd. in London, you’re engulfed by warmth. It has little to do with temperature. It’s a palpable energy, a welcoming air that makes you feel right at home. After speaking at length with company directors Barrie Marshall, Jenny Marshall and Doris Dixon and receiving a tour of the building, the source of that energy becomes clear: the people. It’s as if the hiring criteria at Marshall Arts were kindness, humility and good humor. Walking through the cor",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797442634,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/the-gold-standard-how-marshall-arts-has-thrived-for-50-years-in-the-live-business/",
     "Category": "Live Industry",
     "MusicRelevant": true
   }
