@@ -20,6 +20,70 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cf69149c59880f30d105",
+    "Title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
+    "Description": "Martin Shkreli’s lawyers reportedly want to withdraw from representing him in a lawsuit over Wu-Tang Clan’s ‘Once Upon A Time In Shaolin’, claiming he has failed to pay his legal fees.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/martin_shkreli_2017.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797759798,
+    "SourceURL": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3f8d08ddaf5a5a9dee35",
+    "Title": "Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album",
+    "Description": "Liam Gallagher has responded to reports that his brother Noel has been working on over 50 songs for a potential new solo album.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/liam_noel_gallagher.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797756231,
+    "SourceURL": "https://www.nme.com/news/music/liam-gallagher-responds-reports-noel-working-over-50-tracks-new-solo-album-3979402",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_163de0fead7ea70ce327",
+    "Title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+    "Description": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797754637,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_addf165532573df7c46f",
+    "Title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+    "Description": "Charli xcx closed out Saturday Night Live’s 2026 run on Saturday (Dec. 19), pulling from both of this year’s releases as musical guest for the show’s Christmas episode.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797752640,
+    "SourceURL": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e31990e9ad113f65468d",
+    "Title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+    "Description": "At this stage in his career, Yelawolf has little interest in being told what a Yelawolf record should sound like.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797745722,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cbdc37b60309a36491b0",
     "Title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
     "Description": "Alex Isley was asleep in Los Angeles at 4:45 a.m. when the 2027 Grammy Award nominations rollout began. So she didn’t learn about her nomination for best R&B album (When the City Sleeps) until she was awakened by a stream of text messages.",
@@ -667,7 +731,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/GrimesteasesnewalbumEasy-Listening-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797611859,
     "SourceURL": "https://www.nme.com/news/music/grimes-teases-easy-listening-another-new-album-of-100-per-cent-lo-fi-euphoria-and-an-apology-for-the-tech-horror-of-psyopera-3979354",
     "Category": "Releases News",
@@ -1191,18 +1255,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_675debe9d90a1f4af2c8",
-    "Title": "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
-    "Description": "Billboard’s Friday Music Guide serves as a handy guide to New Music Friday’s most essential releases each week — the key music that everyone will be talking about today, and that will be dominating playlists this weekend and beyond.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797572883,
-    "SourceURL": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_40829d6bddc16e0111c6",
     "Title": "LOUDNESS 香川・広島公演 当日券のお知らせ",
     "Description": "・12/19(土) 香川公演の当日券を17:00より会場当日券窓口にて販売いたします。",
@@ -1238,18 +1290,6 @@
     "Date": 1797570022,
     "SourceURL": "https://pophariini.com/news/sourmilk-ceritakan-rasa-rindu-yang-berubah-jadi-kesal-lewat-inside-out-pining/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b9fcc559587596c86194",
-    "Title": "Alan Jackson’s ‘Last Show’ Live Album Makes Top 10 Debut",
-    "Description": "Alan Jackson’s new live album, The Last Show: One More for the Road – The Finale (Live From Nashville), makes a top 10 start on Billboard’s Top Album Sales chart. On the ranking dated Dec. 19, the set — which celebrates the final show of Jackson’s touring career — debuts at No. 7, scoring the country superstar his 17th top 10 on the tally.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797567182,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -2768,46 +2808,6 @@
     "Date": 1797440721,
     "SourceURL": "https://consequence.net/2026/12/doechii-statement-gotye-anxiety-sample-lawsuit/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_10fb86b3057fb5f1d9af",
-    "Title": "Weezer follow Geese in teaming up with Sub Sun to design sunglasses",
-    "Description": "Earlier this year Geese teamed up with Sub Sun to design some sunglasses, and now Weezer have done so too – unveiling a new pair of custom frames in collaboration with the company.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/weezer@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797440618,
-    "SourceURL": "https://www.nme.com/news/music/weezer-follow-geese-in-teaming-up-with-sub-sun-to-design-sunglasses-3979136",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9f1918f2a0901d26b460",
-    "Title": "Sphere Planned For Universal Orlando Resort",
-    "Description": "Sphere Entertainment and Universal Destinations & Experiences announced plans for a new Sphere at Universal Orlando Resort.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797439160,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/sphere-planned-for-universal-orlando-resort/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fcc3deb350f867ffb7a3",
-    "Title": "Justin Timberlake addresses Britney Spears’ abortion, claiming he was “misconstrued” in her memoir",
-    "Description": "Justin Timberlake has addressed Britney Spears’ claims that he encouraged her to have an abortion, and said that he was “misconstrued” in her 2023 autobiography.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/britney-spears-justin-timberlake@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797437789,
-    "SourceURL": "https://www.nme.com/news/music/justin-timberlake-addresses-britney-spears-abortion-says-he-was-misconstrued-in-memoir-3979130",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
