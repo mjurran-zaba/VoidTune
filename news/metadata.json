@@ -20,6 +20,62 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_3b0358697731b1d1a729",
+    "Title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+    "Description": "A rogue drone struck The Chainsmokers’ Drew Taggart in the head during the group’s performance at the Indian Sneaker Festival on Saturday. The Chainsmokers shared footage of the drone strike on social media. While Taggart initially appeared to laugh it off, he later acknowledged that the incident had left him…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Chainsmokers-drone.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797783121,
+    "SourceURL": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2fb538e41d0fc7f88472",
+    "Title": "Watch Charli XCX Play the Last SNL of the Year",
+    "Description": "",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b27e7e901c107e3cdd4ea7d/master/pass/1913_Charli_xcx_Wall_Of_Sound_House_WH_0272.JPG"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797777654,
+    "SourceURL": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_94c2778c67c25f239eb1",
+    "Title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
+    "Description": "Charli xcx returned to Saturday Night Live as the musical guest for this weekend’s Christmas episode, showcasing music from her pair of 2026 albums: Music, Fashion, Film and Wuthering Heights. The UK pop star opened with a cool-as-ice rendition of “Camera,” the pop-rocker from Music, Fashion, Film. Backed by a three-piece…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Charli-XCX-on-SNL.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797776478,
+    "SourceURL": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_faf9d7299326730d27c4",
+    "Title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
+    "Description": "Charli XCX has returned to Saturday Night Live to perform tracks from both of her albums released this year – watch footage below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/charli_xcx_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797763113,
+    "SourceURL": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cf69149c59880f30d105",
     "Title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
     "Description": "Martin Shkreli’s lawyers reportedly want to withdraw from representing him in a lawsuit over Wu-Tang Clan’s ‘Once Upon A Time In Shaolin’, claiming he has failed to pay his legal fees.",
@@ -225,10 +281,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/elton_cmat_officialcharts.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797669218,
     "SourceURL": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -565,7 +621,7 @@
   {
     "id": "news_f3dd0dcda63504531fd3",
     "Title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
-    "Description": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
+    "Description": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector’s Box arrived full of vinyl, some of which are signed and have never been pressed before",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -2753,61 +2809,6 @@
     "Date": 1797442634,
     "SourceURL": "https://news.pollstar.com/2026/12/16/the-gold-standard-how-marshall-arts-has-thrived-for-50-years-in-the-live-business/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e6ecaf238b364a61dae2",
-    "Title": "Nicole Atkins on the Beauty of Drama, Finding Her Way Back to Music, and Working with Wilco’s Pat Sansone: Podcast",
-    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms It took six years, a few bouts of sleeping for days at a time, and a night out at a “Weird Al” Yankovic concert to get Nicole Atkins back to the record racks. The New Jersey singer-songwriter spoke with Kyle Meredith about Drama, a…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/nicole-atkins-drama-kyle-meredith-with-interview.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797441653,
-    "SourceURL": "https://consequence.net/2026/12/nicole-atkins-drama-interview-podcast/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a64308f9fe4441d0281d",
-    "Title": "Brian Penix Launches Antelope Management, With Music Clients Including Jerry Douglas, The Earls of Leicester, Tommy Emmanuel, Little Feat, More",
-    "Description": "Music industry veteran Brian Penix has launched Antelope Management, a new artist management company whose clients includes AJ Lee & Blue Summit, Jerry Douglas, The Earls of Leicester, Tommy Emmanuel, Trey Hensley, Andy McKee, Little Feat, and Nitty Gritty Dirt Band.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797441228,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/brian-penix-launches-antelope-management-with-music-clients-including-jerry-douglas-the-earls-of-leicester-tommy-emmanuel-little-feat-more/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_98fec12de1ba09db1af7",
-    "Title": "New Spinal Tap-Inspired Study Reveals Metal Vocalists Die at Higher Rate Than Drummers",
-    "Description": "A new study analyzing nearly 700,000 heavy metal artists debunks the Spinal Tap curse, revealing that vocalists actually face the highest mortality rate.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Spinal-Tap.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Spinal-Tap-Study-Vocalists-Die-at-Higher-Rate.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797440968,
-    "SourceURL": "https://consequence.net/2026/12/spinal-tap-study-metal-vocalists-die-at-higher-rate-than-drummers/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_557e3fbac279c59ed9b0",
-    "Title": "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
-    "Description": "Doechii and Top Dawg Entertainment have shared a statement responding to Gotye’s lawsuit over her biggest hit, “Anxiety,” alleging he has “not received a single dollar” for its “Somebody That I Used to Know” sample. According to the artist and TDE, they cleared the sample, and her co-label Capitol Records…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/doechii-gotye-anxiety-lawsuit-statement.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797440721,
-    "SourceURL": "https://consequence.net/2026/12/doechii-statement-gotye-anxiety-sample-lawsuit/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
