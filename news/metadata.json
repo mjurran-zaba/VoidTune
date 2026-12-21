@@ -20,6 +20,32 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_d058c73ad456d49150da",
+    "Title": "OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！",
+    "Description": "先週末からチケット一般発売となったオリヴィア・ディーン来日公演で、",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797822000,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110425/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b6111e159e9b060f5f28",
+    "Title": "Gallows reunite with Frank Carter for two new singles and Brixton Academy comeback show",
+    "Description": "Gallows have reunited with Frank Carter and released two new singles, ‘CHAOS’ and ‘ROT’, as well as announcing a huge London comeback show.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/GALLOWS_JUDE_HARRISON.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797811214,
+    "SourceURL": "https://www.nme.com/news/music/gallows-reunite-frank-carter-two-new-singles-brixton-academy-comeback-show-3979414",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_48f46d07b0401c6f36d0",
     "Title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
     "Description": "You could learn a great deal about the appeal of Argentine club music sensation Six Sex just by looking at the audience assembled at Buenos Aires’ C Art Media on Saturday night. The overwhelmingly young crowd was dressed to the nines: harnesses, latex, glitter, a dazzling confluence of wildly divergent…",
@@ -381,7 +407,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/morgan_wallen_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797672677,
     "SourceURL": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
     "Category": "Live News",
@@ -2779,30 +2805,6 @@
     "Author": "Pollstar",
     "Date": 1797458040,
     "SourceURL": "https://news.pollstar.com/2026/12/16/tait-hires-keith-carr-as-chief-executive-destinations-experience/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3541849d005bee6f23ae",
-    "Title": "BTS Bring the ‘Fya’ to MetLife Stadium in New Concert-Video Teaser",
-    "Description": "The band is prepping a new release documenting their two-night stand outside of New York City earlier this year",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797458030,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b04d6c6eff13e7ba385f",
-    "Title": "Duplicate Events Removed",
-    "Description": "We have identified a number of duplicate events within the database that have now been removed.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797451675,
-    "SourceURL": "https://news.pollstar.com/2026/12/16/duplicate-events-removed/",
     "Category": "Live Industry",
     "MusicRelevant": true
   }
