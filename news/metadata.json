@@ -20,6 +20,383 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_390ea3588541ac127f96",
+    "Title": "Macklemore 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/macklemore",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-06",
+      "2027-06-08",
+      "2027-06-09",
+      "2027-06-11",
+      "2027-06-14",
+      "2027-06-18",
+      "2027-06-20",
+      "2027-06-23"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_e510f4ca1a4ea79611e7",
+    "Title": "Pitbull 2027",
+    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/pitbull",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-09-11",
+      "2027-09-14",
+      "2027-09-15",
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-24",
+      "2027-09-25"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_c1e957a5b465848dd30a",
+    "Title": "Gracie Abrams 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-27",
+      "2027-07-28",
+      "2027-07-30",
+      "2027-08-03",
+      "2027-08-04",
+      "2027-08-06"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_3e6a72f4f773d7c0f624",
+    "Title": "Dylan 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dylan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-04",
+      "2027-05-06",
+      "2027-05-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_0336159502e5182248cd",
+    "Title": "Dove Ellis 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/doveellis",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-04",
+      "2027-03-08"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_f214bba3df8507597e44",
+    "Title": "Beck 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/beck",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-18"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_191480a5a9970ecf0b07",
+    "Title": "Gavin Adcock 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-03",
+      "2027-03-09",
+      "2027-03-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d5ee36b1d3a0dc4e851b",
+    "Title": "Rico Nasty 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/riconasty",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09",
+      "2027-02-14"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5a91656c21646543e975",
+    "Title": "MUNA 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/muna",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-15"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5c15bfedc446110b39f1",
+    "Title": "This Is Lorelei 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797917761,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-14",
+      "2027-07-15",
+      "2027-07-17"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_c9d601a7be59ae7b28f9",
+    "Title": "Vira Talisa Gandeng Label Jepang untuk Rilis Piringan Hitam Primavera",
+    "Description": "Vira Talisa akan merilis album Primavera dalam format piringan hitam melalui kerja sama demajors dengan Think! Records, label rekaman asal Jepang yang merupakan bagian dari Diskunion. Kolaborasi ini membuka jalur distribusi album tersebut ke pasar internasional, khususnya Jepang, melalui jaringan toko musik Diskunion yang memiliki 46 cabang di enam prefektur.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Vira-Talisa.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1797915627,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/vira-talisa-gandeng-label-jepang-untuk-rilis-piringan-hitam-primavera/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_df4260aabef08954388b",
+    "Title": "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
+    "Description": "The clip begins at Marcy Projects, the public housing complex where Jay-Z grew up",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797913872,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f6fbdb4d377de15d8bfa",
+    "Title": "GREENROOM FESTIVAL’27 第1弾アーティスト発表！",
+    "Description": "YOKOHAMA：2027年5月22日(土)・23日(日) 横浜赤レンガ倉庫",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797908429,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/22/110441/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a5d5cca085a138ac32de",
+    "Title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
+    "Description": "Spears defended her ex after he addressed her abortion and cheating allegations on camera",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797907991,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4bf899cd2ed86fb8b06a",
+    "Title": "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
+    "Description": "Although singer/actress TINI and soccer star Rodrigo De Paul have not shared official images of their wedding, some of their guests have posted pictures of the celebration on social media.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797905152,
+    "SourceURL": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e5b5d252e39352f18eb8",
+    "Title": "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
+    "Description": "After weeks of controversy over Justin Timberlake‘s Apple TV docuseries, Britney Spears took to Instagram on Monday (Dec. 21) to defend her ex-boyfriend, confirm his perspective on their abortion, and express regrets over writing her best-selling 2023 memoir The Woman in Me.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797901244,
+    "SourceURL": "https://www.billboard.com/music/pop/britney-spears-defends-justin-timberlake-memoir-regrets-1236411685/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a133a0982aa63a50994b",
+    "Title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
+    "Description": "After six decades of music, Sergio Dias, founding member of the Brazilian psychedelic rock band Os Mutantes, announced his retirement from the stage following a diagnosis of atypical parkinsonism, according to a press release issued on Monday (Dec. 21).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797897672,
+    "SourceURL": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_444709a88795d8bb3aae",
+    "Title": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
+    "Description": "Stevie Van Zandt and the Four Seasons' Bob Gaudio also paid tribute to the legendary singer",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797895030,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dc2b0a988cae9d4493f1",
+    "Title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
+    "Description": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797892705,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_670f10b749f8f9d671c0",
+    "Title": "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
+    "Description": "The Womack Sisters have joined the lineup for Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest, Billboard can exclusively reveal on Monday (Dec. 21).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797892493,
+    "SourceURL": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b556746d105faaa04512",
+    "Title": "Frankie Valli’s Cause of Death Revealed",
+    "Description": "Frankie Valli‘s cause of death has been revealed following the legendary vocalist and Four Seasons band leader’s death at age 92 on Sunday.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797888321,
+    "SourceURL": "https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_914e9041b68f9a2c2732",
+    "Title": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
+    "Description": "Paulo Londra is a married man. The “Tal Vez” singer and his partner, Martina Quetglas Boj, wed in an intimate ceremony in Córdoba, Argentina, after more than four years together.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797887485,
+    "SourceURL": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_18fda5ca0ffa5678b5f7",
     "Title": "Beth Orton 2027",
     "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
@@ -275,6 +652,20 @@
     "SourceKind": "Official promoter"
   },
   {
+    "id": "news_cf9de32379f28da7568a",
+    "Title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+    "Description": "The artists are currently in the midst of settlement talks around Stefani’s “Shake the Snow Globe”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b298a29517cf966d608c5b9/master/pass/Chris-Butler-Gwen-Stefani.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797885928,
+    "SourceURL": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_1d853f1412943cd8bffd",
     "Title": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
     "Description": "It takes a village to raise children, as the saying goes. And in Nick Cannon‘s case, that village includes not one, not two, but six baby mamas (so far).",
@@ -295,18 +686,6 @@
     "Author": "Rolling Stone",
     "Date": 1797885897,
     "SourceURL": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2ff4f966ee2263951a22",
-    "Title": "Frankie Valli’s Cause of Death Revealed",
-    "Description": "The legendary Four Seasons crooner died from pneumonia, a rep confirms to Rolling Stone",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797885203,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -763,7 +1142,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/TheCureRockEnSeinereleaseshow-news-story.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797857891,
     "SourceURL": "https://www.nme.com/news/music/the-cure-to-release-recut-remixed-remastered-rock-en-seine-2026-concert-film-3979477",
     "Category": "Live News",
@@ -1567,42 +1946,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_5a121fe77801de88b392",
-    "Title": "Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays",
-    "Description": "Kendrick Lamar and Dave Free have walked away from the film dubbed Whitney Springs, which the rapper and former Top Dawg Entertainment president were set to produce alongside South Park creators Trey Parker and Matt Stone.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797633941,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/kendrick-lamar-dave-free-exit-movie-south-park-creators-1236410533/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fbfc8ea38709f62ea2e6",
-    "Title": "NEK! × SAIKI & KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’",
-    "Description": "Japan’s four-member girl band NEK! released a digital single called “GOLD” on Dec. 16. It marks the first time members of BAND-MAID have written a song for another act. NEK! also performed the track at the finale of BAND-MAID’s world tour, a two-day Okyuji (concert) at Tokyo’s Nippon Budokan. The four members of NEK! — Hika,Natsu,Kanade and Cocoro — sat down with the song’s producers, SAIKI and KANAMI, to talk about how the collaboration came about and the song’s creative process.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797632854,
-    "SourceURL": "https://www.billboard.com/music/music-news/nek-saiki-kanami-band-maid-interview-gold-1236410557/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3913a0ad23fc174c5275",
-    "Title": "Eiichiro Oda’s ‘ONE PIECE’ Vol. 116 Holds at No. 1, ‘The Apothecary Diaries’ Titles Follow on Billboard Japan Book Hot 100",
-    "Description": "Eiichiro Oda’s ONE PIECE Vol. 116 stays atop the Billboard Japan Book Hot 100 for a second week, on the chart released Dec. 17.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797632191,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/eiichiro-oda-one-piece-116-billboard-japan-book-hot-100-1236410548/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_0a5e5fb12e6530f3dc96",
     "Title": "Interpol Announce New North American Tour Dates",
     "Description": "Interpol have expanded their 2027 North American tour with a run of west coast dates running up to their massive stadium gig at BMO Stadium in Los Angeles in May 2027. The newly announced dates include shows in Seattle, Vancouver, and Reno. Get Interpol Tickets Here The band’s North American…",
@@ -1614,42 +1957,6 @@
     "Date": 1797630256,
     "SourceURL": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4c14a90c2c3ce78bd970",
-    "Title": "EMPIRE Sues Create Music Group Over Streaming Distribution Rights to Lucki’s Catalog",
-    "Description": "EMPIRE is suing Create Music Group over streaming distribution rights to four albums by the rapper Lucki.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797629713,
-    "SourceURL": "https://www.billboard.com/pro/empire-lawsuit-create-music-group-lucki-catalog/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1d8f0a4dc85024faa14f",
-    "Title": "Christmas Returns to Top Gabb Music Songs Chart While Malcolm Todd Remains No. 1",
-    "Description": "Malcolm Todd’s “Earrings” continues to rack up months at No. 1 on the Top Gabb Music Songs chart, but it’ll be a battle to get a fifth month atop the tally, because holiday music has landed on the November 2026 survey.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797629522,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/christmas-top-gabb-music-songs-chart-malcolm-todd-number-1-1236410480/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4b63105243ca5c62c06d",
-    "Title": "SZA Teases Joint Album With Don Toliver in the Works Following ‘NITROUS’ Collab",
-    "Description": "SZA and Don Toliver’s mix of atmospheric R&B and psychedelic trap has made them dynamic collaborators when joining forces, most recently teaming up for the sexy, drill-inspired “MSG” on Toliver’s NITROUS album earlier in December.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797629251,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -2499,236 +2806,6 @@
     "Date": 1797529641,
     "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_17e111be0d6dbb1f90fc",
-    "Title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
-    "Description": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797528716,
-    "SourceURL": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fbb2565fd5707bdc5d6e",
-    "Title": "Frost Children \"Satellites\" (Vevo DSCVR Artists to Watch 2027)",
-    "Description": "",
-    "ImageURL": [
-      "https://i2.ytimg.com/vi/ux_1rzJQE7I/hqdefault.jpg"
-    ],
-    "Important": false,
-    "Author": "Vevo",
-    "Date": 1797528639,
-    "SourceURL": "https://www.youtube.com/shorts/ux_1rzJQE7I",
-    "Category": "Videos",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3ed6f7898306392312e5",
-    "Title": "Aphex Twin’s Authorized Biography Coming Next Year",
-    "Description": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b24179568e9dd4e6e39a2f2/master/pass/aphex-twin-biography-book.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797527869,
-    "SourceURL": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_70063ac30eb8aeac0ba0",
-    "Title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes",
-    "Description": "A judge has ruled that Dua Lipa is allowed to pursue her $15million lawsuit against Samsung, after the electronics company put her face on millions of TV boxes.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/dua-lipa@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797527044,
-    "SourceURL": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_16d810e2f6b740cfeebf",
-    "Title": "Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week",
-    "Description": "The hitmaking duo, up for a Grammy for their work with Busta Rhymes and J Dilla, will be celebrated for more than four decades of shaping pop and R&B",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797526647,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_59e457559dd16901b2c0",
-    "Title": "VenuesNow Charts Reflect The Best of Live In A Record-Setting 2026",
-    "Description": "With box-office grosses and ticket sales for live entertainment reaching all-time highs during the past year, the VenuesNow year-end rankings highlight some of the top performers in 2026, along with the venues around the world that hosted them. The year-end charts reflect a broad international reach as five continents are represented in the top 10 for Top Shows and Top Venues.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797525793,
-    "SourceURL": "https://news.pollstar.com/2026/12/17/venuesnow-charts-reflect-the-best-of-live-in-a-record-setting-2026/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_98538433fd340d98a188",
-    "Title": "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
-    "Description": "“Harvey was one of the cornerstones of the U.K. music scene, working with some of the greatest British rock bands of all time,” rep says after pioneering promoter dies following brief illness",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797524503,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_941eb1da7c128480a1f2",
-    "Title": "Tributes paid after death of Live Aid promoter and concert giant Harvey Goldsmith: “His instinct was extraordinary and his generosity of spirit a thing of joy”",
-    "Description": "Tributes have come in following the “unexpected” death of Harvey Goldsmith, with artists and fans celebrating the concert giant for his “extraordinary instinct” and “generous spirit”.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/harvey-goldsmith@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797523319,
-    "SourceURL": "https://www.nme.com/news/music/tributes-paid-after-death-of-live-aid-promoter-concert-giant-harvey-goldsmith-3979208",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7ff1cf751f1980ed2ee9",
-    "Title": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
-    "Description": "After guitarist’s “health issue” forced the cancellation of two of final four shows with Frank Carter, punk band will play tour’s last two gigs in London this weekend",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797521656,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9b0130aaab6a3814a5af",
-    "Title": "How Matsuri took over London with eye-popping visuals and killer tunes: “It’s a great event to showcase different talents”",
-    "Description": "In partnership with Matsuri 26: Japanese Music Experience London",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Otoboke-Beaver-Credit_-Pupat-Chenaksara-PC14122026-52.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797516471,
-    "SourceURL": "https://www.nme.com/features/music-features/how-matsuri-took-over-london-with-eye-popping-visuals-and-killer-tunes-its-a-great-event-to-showcase-different-talents-3979113",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2a6c99d6a530a4df46aa",
-    "Title": "Sex Pistols feat. Frank Carter final shows to go ahead with Steve Jones “raring to go” after hospitalisation",
-    "Description": "Sex Pistols featuring Frank Carter have confirmed that their final shows will go ahead as planned, with Steve Jones returning to the stage and “raring to go” after being hospitalised.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/sex-pistols-frank-carter@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797515978,
-    "SourceURL": "https://www.nme.com/news/music/sex-pistols-frank-carter-final-shows-to-go-ahead-after-steve-jones-hospitalisation-3979197",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_052cd21e33207867be5f",
-    "Title": "‘Grand Theft Auto 6’ rap track ‘Fuck These Hoes’ is now available to stream",
-    "Description": "Grand Theft Auto 6 rap track ‘Fuck These Hoes’, performed by fictional duo Real Dimez, is now available to stream.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/GTA-6-Real_Dimez_04.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797512672,
-    "SourceURL": "https://www.nme.com/news/gaming-news/grand-theft-auto-6-rap-track-fuck-these-hoes-is-now-available-to-stream-3979194",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_74add4c63b5f39055c9e",
-    "Title": "Watch Kneecap bring Macklemore on stage for ‘Hind’s Hall’ and ‘Can’t Hold Us’ in Dublin",
-    "Description": "Kneecap brought out Macklemore as a surprise guest for their recent show in Dublin, where he broke out ‘Hind’s Hall’ and ‘Can’t Hold Us’.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/macklemore-kneecap@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797511419,
-    "SourceURL": "https://www.nme.com/news/music/watch-kneecap-bring-out-macklemore-hinds-hall-cant-hold-us-in-dublin-3979190",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fc5435b09aaf96a7d86e",
-    "Title": "Final ‘Undertale: The Determination Symphony’ concerts have been announced",
-    "Description": "The final dates for Undertale concert series ‘The Determination Symphony’ have been announced for 2027 – check out ticket details below:",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/05/Undertale-concert-live.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797510208,
-    "SourceURL": "https://www.nme.com/news/gaming-news/final-undertale-the-determination-symphony-concerts-tickets-dates-3979187",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9ab8f4dce58a92bb0d0a",
-    "Title": "Doechii responds to Gotye’s ‘Anxiety’ sample copyright lawsuit and blames Capitol Records",
-    "Description": "Doechii has responded to Gotye’s $10million lawsuit about her sample of ‘Somebody That I Used To Know’ in ‘Anxiety’, and alleged that Capitol Records is to blame.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/doechii@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797507640,
-    "SourceURL": "https://www.nme.com/news/music/doechii-responds-to-gotyes-anxiety-sample-copyright-lawsuit-and-blames-capitol-records-3979177",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2583215066538421fdad",
-    "Title": "Slipknot’s Clown shares mysterious clips of new music: “Let’s start with this”",
-    "Description": "Slipknot’s Clown has shared two new clips on social media, each featuring brand new music. Check them out below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/clown-slipknot@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797506170,
-    "SourceURL": "https://www.nme.com/news/music/slipknots-clown-shares-mysterious-clips-of-new-music-lets-start-with-this-3979174",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e5d38f5c38ca26fbf4dc",
-    "Title": "The Paps Rayakan Satu Dekade Album Kedua lewat Versi Remastered 2026",
-    "Description": "Sepuluh tahun setelah perilisan album keduanya, The Paps menghadirkan Soul dalam versi Remastered 2026 yang dirilis pada 4 Desember 2026. Album yang pertama kali diperkenalkan pada 2016 ini memuat sejumlah lagu seperti “Dibuai”, “Dingin”, “Tamasya”, hingga “Never”.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/The-Paps.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797505203,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/the-paps-rayakan-satu-dekade-album-kedua-lewat-versi-remastered-2026/",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
