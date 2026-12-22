@@ -20,11 +20,267 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_69b95df85380f0edec44",
+    "Title": "Bella Kay 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1797974058,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bellakay",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-26",
+      "2027-04-28",
+      "2027-04-30",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-05"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_5a80b9331a90663340fd",
+    "Title": "Álvaro De Luna, Prayers, JavyDade, Luisa Almaguer & More Emerging Latin Artists on Our Radar",
+    "Description": "Every month, Billboard Latin and Billboard Español editors spotlight a group of rising artists whose music we love. Think “diamantes en bruto,” or “diamonds in the rough.” These are newcomers who have yet to impact the mainstream — but whose music excites us, and who we believe our readers should make a point to discover.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797973906,
+    "SourceURL": "https://www.billboard.com/music/latin/on-the-radar-latin-emerging-artists-december-2026-1236411962/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3a122d19a77deafa1143",
+    "Title": "Forever No. 1: The Four Seasons’ ‘Big Girls Don’t Cry’",
+    "Description": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No. 1 single — by taking an extended look back at the chart-topping songs that made them part of this exclusive club. Here, we honor Frankie Valli, who died on Sunday (Dec. 20) at 92. The Four Seasons’ leader sang lead on “Big Girls Don’t Cry,” the 1962 smash that became the second of the group’s five No. 1 hits.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797973320,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/four-seasons-big-girls-dont-cry-forever-number-one-1236412150/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e26be8d1a201a751ee94",
+    "Title": "Nick Cannon Says He Pays Roughly $500,000 a Month to Support His Children With 6 Women",
+    "Description": "Nick Cannon got real about what it’s like to be the father of 12 kids on his new Raising the Cannons reality series, and now he’s getting real about how much it all costs him financially.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797972053,
+    "SourceURL": "https://www.billboard.com/music/music-news/nick-cannon-pays-500000-month-support-kids-1236412104/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6ce0d68ce2d2627ad14b",
+    "Title": "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
+    "Description": "There were two main things we knew about Michael, the Michael Jackson biopic: it was not very good, and it made an insane amount of money. If a new report from Deadline is to be believed, the production also made undisclosed use of AI. According to Deadline, Lionsgate and director…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Michael-Jackson-biopic_6eb5a6.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797971567,
+    "SourceURL": "https://consequence.net/2026/12/lionsgate-reportedly-used-ai-dubbing-on-michael-in-secret/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_35555eed192e6f831b0a",
+    "Title": "Natanael Cano Says Sobriety Has Helped Him Feel ‘More at Ease, Happier, More Self-Aware’",
+    "Description": "Natanael Cano has a very personal reason to celebrate. More than two months after postponing his stadium tour in Mexico to focus on his health, the corridos tumbados pioneer opened up about his recovery journey and how his newfound passion for horses has contributed to his well-being.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797970457,
+    "SourceURL": "https://www.billboard.com/music/latin/natanael-cano-sobriety-feeling-happier-more-self-aware-video-1236412062/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ab0dc579368a186d30e2",
+    "Title": "Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance",
+    "Description": "Ye (formerly Kanye West) and his wife, Bianca Censori, are spreading the love this holiday season. The couple hosted a vow renewal ceremony on Sunday (Dec. 20) in Los Angeles, and it was a star-studded affair.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797967574,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/kanye-west-bianca-censori-vow-renewal-ceremony-star-studded-1236411949/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9b4cb5edefecf971c4e7",
+    "Title": "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
+    "Description": "50 Cent is more than just a lil bit happy. On Tuesday (Dec. 22), New York Gov. Kathy Hochul announced that she had granted the G-Unit mogul a pardon for his 32-year-old non-violent drug charges.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797967367,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/50-cent-pardoned-new-york-governor-hochul-pardon-reaction-1236412054/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0ea02f488bab066a8bf9",
+    "Title": "The 10 Best Rap Songs of 2026: Staff Picks",
+    "Description": "The storyline that might ruffle a lot of feathers in the hip-hop community heading into next year is this: Who can we lean on to make hit records? The reality is that Drake was the only rapper to score a top 10 single on the Hot 100 as a lead artist, leading Twitter warriors and music pundits to dismiss the genre as a whole. While that stat is unfortunate, it’s hard to ignore the plethora of ear candy that boomed through our speakers in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797966578,
+    "SourceURL": "https://www.billboard.com/lists/best-rap-songs-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_937b7f2fbb29eee414a8",
+    "Title": "Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’",
+    "Description": "Phoebe Bridgers just said everything without saying anything about Donald Trump.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797966500,
+    "SourceURL": "https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e4327dc4a5d001380011",
+    "Title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Old Songs for Wuthering Heights (Again)[Updated]",
+    "Description": "Editors’ Note: This article has been updated to reflect new posts made by Sky Ferriera. Happy holidays from Sky Ferreira, who took to Instagram earlier today to call out stan culture and subtweet artists who she believes use their dedicated fanbases irresponsibly. While her first posts were vague in regard…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/sky-Ferreira-charli-xcx.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/sky-ferreira-leash.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797965718,
+    "SourceURL": "https://consequence.net/2026/12/sky-ferreira-blasts-stan-culture-in-new-posts/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d3fbaee559f346f9428d",
+    "Title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
+    "Description": "The rapper thanked Kathy Hochul \"for recognizing that mistakes made more than three decades ago do not define the person I am today\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797964596,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2288e2989fcd2b0f14e8",
+    "Title": "“Tangana Did It First”: The Enduring Legacy of El Madrileño in the Eyes of Four Latin American Artists",
+    "Description": "Five years after its release, Jorge Drexler, Gepe, Conociendo Rusia, and Ed Maverick reflect on the album that reconciled musical tradition with contemporary pop.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Ed-Maverick-El-Madrileno-C-Tangana.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Conociendo-Rusia-El-Madrileno-C-Tangana.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Gepe-El-Madrileno-C-Tangana.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797963990,
+    "SourceURL": "https://consequence.net/2026/12/c-tangana-el-madrileno-legacy-latin-america-interview/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_46bfcf9d39ee026f6ce4",
+    "Title": "Metallica’s James Hetfield Has “Perverse” Take on What Elton John’s “Tiny Dancer” Is About",
+    "Description": "Long have we communally puzzled by Bernie Taupin’s evocative lyrics for the Elton John classic “Tiny Dancer.” Well, Metallica frontman James Hetfield has his own NSFW interpretation that he shared recently for CNN Films’ upcoming documentary on Taupin. Actor Gary Oldman, who appears first in the clip, exclusively shared with People,…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/James-Hetfield-Elton-John.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797963838,
+    "SourceURL": "https://consequence.net/2026/12/metallica-james-hetfield-elton-john-tiny-dancer/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_089dfd2535ca72afc029",
+    "Title": "Frost Children and Kim Petras Link Up for New EP",
+    "Description": "The three-track FC vs. KP is out now",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2ab1870e6035ea6002d9e4/master/pass/unnamed%20-%202026-12-22T120459.660.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797960374,
+    "SourceURL": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6f3d428304a4bfb70db4",
+    "Title": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
+    "Description": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797959998,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_df1e4f78c58f2b218a8d",
+    "Title": "Sault Return With Surprise Album Untitled (Courage)",
+    "Description": "It’s the collective’s second release of 2026",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2aa2fe110943d0ec87a781/master/pass/image%20(4).jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797957031,
+    "SourceURL": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4bb9f608682dc0743ba1",
+    "Title": "Phoebe Bridgers says performing her old songs “feels like singing about a kid’s life” as she makes dig at Ryan Adams",
+    "Description": "Phoebe Bridgers has said that performing her old songs can sometimes feel like she is “singing about a kid’s life”, while commenting on Ryan Adams‘ engagement.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/08/Phoebe-Bridgers-Credit-Olof-Grind.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797954012,
+    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-says-performing-her-old-songs-feels-like-im-singing-about-a-kids-life-3979671",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_340083a970690705febc",
+    "Title": "Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey",
+    "Description": "“We love you, Frankie Valli,” Nick shared as the band launched into the hit with an image of the late musician projected behind them",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797953771,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/jonas-brothers-cover-frankie-valli-in-new-jersey-1235681626/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_b3893484dcf29d44d2e1",
     "Title": "Solange Launches A Seat at the Table Archive",
     "Description": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
     "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2a8f6a7e6ad9eef5580be1/master/pass/GettyImages-894715796.jpg"
+      "https://media.pitchfork.com/photos/6b2a979b7e6ad9eef5580c26/master/pass/GettyImages-894715796.jpg"
     ],
     "Important": false,
     "Author": "Pitchfork News",
@@ -187,7 +443,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/chairlift_patrick_wimberly.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797935206,
     "SourceURL": "https://www.nme.com/news/music/chairlift-patrick-wimberly-new-digital-album-format-albm-3979620",
     "Category": "Releases News",
@@ -507,7 +763,7 @@
   {
     "id": "news_df4260aabef08954388b",
     "Title": "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
-    "Description": "The clip begins at Marcy Projects, the public housing complex where Jay-Z grew up",
+    "Description": "The clip begins at Marcy Projects, the public-housing complex where Jay-Z grew up",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1981,18 +2237,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_c3fb19964abda8a78bcf",
-    "Title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-    "Description": "Guns N’ Roses frontman Axl Rose’s camp has given its side of the story behind a viral clip of the singer snapping at a fan outside a Sydney hotel.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797664887,
-    "SourceURL": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ccd1303cc505747f96d7",
     "Title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
     "Description": "The duo played Chuck Berry's \"Beautiful Delilah\" over footage from their nearly eight-decade friendship",
@@ -2019,18 +2263,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_65d594303af7c7741a77",
-    "Title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
-    "Description": "Christmas came a week early for some members of the BeyHive.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797645404,
-    "SourceURL": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_57fd5a6b22215c707f08",
     "Title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
     "Description": "The April and May performances were nixed from the Dinner Party tour",
@@ -2040,78 +2272,6 @@
     "Date": 1797645064,
     "SourceURL": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_aaa89ff3fa6c399b6a92",
-    "Title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-    "Description": "Taylor Swift’s “Patient Zero” is the most-searched song in Canada on Google in 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797644964,
-    "SourceURL": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_518989dcdedf656d01e4",
-    "Title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
-    "Description": "Survivor‘s Sia Prize has returned.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797644569,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_364b0a20892b25ab099c",
-    "Title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
-    "Description": "Christmas is just one week away, but there’s still plenty of new music to unwrap before the holidays.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797641127,
-    "SourceURL": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_35bfbbdf37ac4d105caf",
-    "Title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
-    "Description": "Lizzo is facing a new lawsuit for allegedly interpolating a Big Freedia song without clearance on her 2025 rap mixtape My Face Hurts from Smiling.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797640546,
-    "SourceURL": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_58ad4d17fe917d0b90c6",
-    "Title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
-    "Description": "Jeremy Erlich made a choice that some would call difficult: leaving one of the most influential jobs in streaming to start from scratch by creating his own company, ALTA Music Group.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797638654,
-    "SourceURL": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5104062475481f62b16c",
-    "Title": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
-    "Description": "Snoop Dogg is decking the halls with plenty of smoke. Thirty years after the Christmas on Death Row compilation, Snoop released his Oh Christmas Trees! EP on Friday (Dec. 18).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797638491,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -2456,20 +2616,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0680deee79ac8b03d962",
-    "Title": "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
-    "Description": "Just one day after stating that guitarist Steve Jones was “raring to go” following a hospitalization, Sex Pistols Featuring Frank Carter have now canceled the remaining shows on their final tour. As previously reported, Jones was rushed to the hospital minutes before their Tuesday show in Portsmouth, England, with a…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Sex-Pistols-Featuring-Frank-Carter.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797606636,
-    "SourceURL": "https://consequence.net/2026/12/sex-pistols-featuring-frank-carter-cancel-final-shows/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_a6006bbfc8a5ec1c4d9c",
     "Title": "Refuge NYC Bets On Marathon Format For “Eternia,” Its 63-Hour New Year’s Celebration",
     "Description": "Please login to your Pollstar subscriber account to view this content.",
@@ -2543,20 +2689,6 @@
     "Date": 1797605580,
     "SourceURL": "https://news.pollstar.com/2026/12/18/weekly-signings-lindsey-buckingham-signs-with-indie-secretly-canadian/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a8ac35333eb621244a3f",
-    "Title": "Axl Rose’s Rep Explains Altercation with Fan: “Physical Boundary Was Crossed”",
-    "Description": "Earlier this week, Axl Rose posed for a photo with a fan outside a hotel in Australia but became angered when the fan apparently did something to irritate the singer. Now, the Guns N’ Roses frontman’s rep has issued a statement explaining the situation. As previously reported, after putting his…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Axl-Rose-2.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797603664,
-    "SourceURL": "https://consequence.net/2026/12/axl-rose-rep-explains-fan-altercation/",
-    "Category": "Discovery",
     "MusicRelevant": true
   },
   {
@@ -2697,124 +2829,6 @@
     "Date": 1797585302,
     "SourceURL": "https://www.nme.com/news/music/go-behind-the-scenes-of-paul-mccartneys-fab-and-nostalgic-chelsea-boots-video-3979213",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_383a4369572ee6a2f8f7",
-    "Title": "2027年も【ORANGE SONIC】の開催が決定！",
-    "Description": "『さん、に、いち、国立(ここ)は静岡！』 明治安田生命 J1リーグ 第27節 清水エスパルス VS 鹿島アントラーズ 【ORANGE SONIC】 2027年3月21日(日) 18:00 KICK OFF 会場: MU […]",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797583413,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/18/110408/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c56c3cb3267fa7b2b2e5",
-    "Title": "The 50 best albums of 2026",
-    "Description": "2026 was a year of breakthroughs for young artists, hard-won success from acts who’ve been knocking at the door for a while, and big comebacks from others who’ve been out of the picture. The thing that earned all three camps a place on our list of the best albums of 2026? Trusting their instincts and leaning into the music they want to make. As a result, you’ll find a range of uncompromising, singular albums here, all of which helped make the last 12 months an unpredictable, exciting year for mu",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/BEST-ALBUMS-NEW-2026-HERO.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797582654,
-    "SourceURL": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a682fe83255104d924e5",
-    "Title": "Can artists really afford to take their music off Spotify?",
-    "Description": "Artists and industry figures have spoken to NME about what it really takes to pull music from Spotify, and what it could spell for the future of streaming.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/can_Artists_afford_to_live_without_spotify_getty.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797580850,
-    "SourceURL": "https://www.nme.com/news/music/can-artists-afford-to-live-without-spotify-income-reach-benefits-3978973",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_40829d6bddc16e0111c6",
-    "Title": "LOUDNESS 香川・広島公演 当日券のお知らせ",
-    "Description": "・12/19(土) 香川公演の当日券を17:00より会場当日券窓口にて販売いたします。",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797571952,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/18/110381/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dfec479a9edc2d23a064",
-    "Title": "Madonna Releases ‘School’ Remix With a Little Help From Kaytranada",
-    "Description": "The Confessions II single was teased as a “taste of what’s to come”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797571912,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5a90ef72c65172691117",
-    "Title": "Sourmilk Ceritakan Rasa Rindu yang Berubah Jadi Kesal lewat Inside Out / Pining",
-    "Description": "Sourmilk merilis maxi singel Inside Out / Pining pada 15 Desember 2026 melalui Kolibri Rekords. Lewat dua lagu ini, kuartet alternative rock asal Bali tersebut membicarakan dua perasaan yang bisa muncul bersamaan setelah berpisah, yakni keinginan untuk kembali bersama dan rasa kesal karena belum bisa melupakan seseorang.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/IMG_0300-e1797396767904.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797570022,
-    "SourceURL": "https://pophariini.com/news/sourmilk-ceritakan-rasa-rindu-yang-berubah-jadi-kesal-lewat-inside-out-pining/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ad94973fb35f403bcbe5",
-    "Title": "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
-    "Description": "Michael Stipe is offering another glimpse into his long-anticipated debut solo album with a preview of a new track titled “I’m the Charge.” The song dates back to at least 2023, when a New York Times profile revealed that LCD Soundsystem drummer Pat Mahoney had been enlisted to play on…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Michael-Stipe-New-Song-Im-the-Charge-Solo-Website.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797565466,
-    "SourceURL": "https://consequence.net/2026/12/michael-stipe-preview-song-im-the-charge/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_61981e31606d9cfd0a51",
-    "Title": "Counter-Strike Major Headed To Las Vegas A’s Stadium In 2028 As Largest-Ever Esports Event In North America",
-    "Description": "Entertainment company BLAST, the Las Vegas Convention and Visitors Authority, MGM Resorts International, Major League Baseball’s Athletics and Live Nation have announced that esports contest Counter-Strike Major will come to the Las Vegas Strip in late 2028 at the new A’s stadium, expected to be the largest esports event in North America to date.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797564600,
-    "SourceURL": "https://news.pollstar.com/2026/12/17/counter-strike-major-headed-to-las-vegas-as-stadium-in-2028-as-largest-ever-esports-event-in-north-america/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7557d5793c1e18c5134e",
-    "Title": "Justin Timberlake Says He Was Sexually Abused As a Toddler",
-    "Description": "The pop singer says he was sexually abused while in the care of a Baptist daycare center in Frayser, Tennessee, at the age of three.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Justin-Timberlake.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797563544,
-    "SourceURL": "https://consequence.net/2026/12/justin-timberlake-revealed-he-was-sexually-abused-as-a-toddler/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
