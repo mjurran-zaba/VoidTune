@@ -20,6 +20,246 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_b3893484dcf29d44d2e1",
+    "Title": "Solange Launches A Seat at the Table Archive",
+    "Description": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2a8f6a7e6ad9eef5580be1/master/pass/GettyImages-894715796.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1797952810,
+    "SourceURL": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4710620f627ee362bd6d",
+    "Title": "Jay-Z’s daughter Rumi Carter narrates rapper’s journey to Super Bowl Halftime Show in new trailer: “He made every stop count”",
+    "Description": "Jay-Z’s nine-year-old daughter Rumi Carter has narrated a new trailer for his upcoming Super Bowl Halftime Show – watch it below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/jayz_rumi_superbowl.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797950370,
+    "SourceURL": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ef6f9e58753ab89af3a5",
+    "Title": "Mining Metal: 10 Best Underground Metal Albums of 2026",
+    "Description": "Mining Metal is a monthly column from Heavy Consequence contributing writers Langdon Hickman and Colin Dempsey. The focus is on noteworthy new music emerging from the non-mainstream metal scene, highlighting releases from small and independent labels — or even releases from unsigned acts. I’d rather read every Brandon Sanderson book…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Best-Underground-Metal-Albums-of.png"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797950188,
+    "SourceURL": "https://consequence.net/2026/12/mining-metal-10-best-2026/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_455242352d68c35b774a",
+    "Title": "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’",
+    "Description": "Michael Bolton is feeling very grateful this holiday season. The singer who has been battling the rare and aggressive form of brain cancer glioblastoma since December 2023 posted a snap with his old friend composer David Foster on Facebook on Monday (Dec. 21).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797949133,
+    "SourceURL": "https://www.billboard.com/music/pop/michael-bolton-holiday-pic-david-foster-grateful-music-1236411797/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3b54e96145500115b5c9",
+    "Title": "Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026",
+    "Description": "New York City Mayor Zohran Mamdani has revealed his top 10 songs of 2026. Check out the playlist below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/NewYorkCityMayorZohranMamdanitop10songsoftheyear-news-story.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797949015,
+    "SourceURL": "https://www.nme.com/news/music/check-out-new-york-mayor-zohran-mamdanis-top-10-songs-of-2026-3979643",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cd99c25310519f69823e",
+    "Title": "Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’",
+    "Description": "The Beatles, Cat Stevens, Spice Girls, Eminem, and Notorious B.I.G. are among the artists who made the model/actor/musician’s list",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797948232,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6a6afb5dd16ac465a64b",
+    "Title": "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
+    "Description": "Taylor Momsen was feeling nostalgic on Monday (Dec. 21) as we head into the Christmas holiday. The 33-year-old lead singer of The Pretty Reckless hopped into the way back machine on her Instagram with a throwback photo with her How the Grinch Stole Christmas co-star Jim Carrey.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797947075,
+    "SourceURL": "https://www.billboard.com/music/music-news/taylor-momsen-celebrates-grinch-christmas-memories-carrey-1236411790/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c8b6dc5e2493dbd712cd",
+    "Title": "Olivia Rodrigo says “women had more autonomy and rights over their bodies in America in the ’90s” than they do today",
+    "Description": "Olivia Rodrigo has spoken out about the rollback of reproductive rights in the United States, arguing that women had greater bodily autonomy in the ’90s than they do today.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/olivia_rodrigo_2026-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797945486,
+    "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-women-more-autonomy-rights-bodies-america-90s-than-today-3979650",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_efdbbbb6ff8aeff45f0f",
+    "Title": "Jonas Brothers Pay Tribute to Fellow Jersey Boy Frankie Valli With Sweet ‘Can’t Take My Eyes Off You’ Cover At Newark Show",
+    "Description": "New Jersey-bred siblings the Jonas Brothers paid tribute to another Jersey boy on Monday night (Dec. 21) during their show in late Four Seasons leader Frankie Valli‘s hometown of Newark. During the first of two shows at the Prudential Center to close out their Burning Up Tour All Over Again North American arena tour, Joe, Nick and Kevin honored pop legend Valli by covering one of his most indelible pop hits one day after the “Walk Like a Man” singer died at age 92 on Sunday (Dec. 20) due to resp",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797945238,
+    "SourceURL": "https://www.billboard.com/music/pop/jonas-brothers-tribute-frankie-valli-cant-take-my-eyes-cover-1236411781/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_55211721fac56e4c470a",
+    "Title": "New Spinal Tap-inspired study finds that heavy metal singers are in fact more cursed than drummers",
+    "Description": "A new study inspired by the 1984 mockumentary This Is Spinal Tap has found that heavy metal singers die at a higher rate than their bands’ drummers.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/spinal_tap_1984.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797939017,
+    "SourceURL": "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b119488b1c87c4a9991",
+    "Title": "A24 debunks viral rumour that Frank Ocean is releasing his mystery film project this Christmas",
+    "Description": "A24 have debunked rumours they’re releasing Frank Ocean’s mystery movie project in US cinemas this Christmas day.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Frank-Ocean-2021.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797938337,
+    "SourceURL": "https://www.nme.com/news/film/frank-ocean-a24-directorial-debut-film-christmas-release-rumour-debunked-3979632",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e4c10ed91efb3c631f0d",
+    "Title": "Watch Iceage’s Elias Rønnenfelt cover The Pogues’ ‘Fairytale Of New York’ on Danish TV",
+    "Description": "Iceage frontman Elias Rønnenfelt has covered The Pogues‘ ‘Fairytale Of New York’. Watch below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2024/11/Elias-Ronnenfelt-hero-credit-Jonas-Bang@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797935826,
+    "SourceURL": "https://www.nme.com/news/music/watch-iceages-elias-ronnenfelt-cover-the-pogues-fairytale-of-new-york-3979610",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f4a79b080b6114f5b550",
+    "Title": "Chairlift’s Patrick Wimberly launches new digital album format, ALBM: “We’re solving a creative problem that comes with economic upside”",
+    "Description": "Chairlift’s Patrick Wimberly has announced the launch of a new digital album format named ALBM.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/chairlift_patrick_wimberly.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1797935206,
+    "SourceURL": "https://www.nme.com/news/music/chairlift-patrick-wimberly-new-digital-album-format-albm-3979620",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_13cf787184f91832d55a",
+    "Title": "Frankie Valli’s cause of death revealed",
+    "Description": "Frankie Valli’s cause of death has been confirmed as “pneumonia due to respiratory failure” by a representative for the late singer.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/frankie_valli_rip-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1797932019,
+    "SourceURL": "https://www.nme.com/news/music/frankie-vallis-cause-of-death-revealed-3979605",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_76568f648e6f68f387a9",
+    "Title": "The Waitresses’ Chris Butler reveals copyright dispute with Gwen Stefani over ‘Christmas Wrapping’ similarities",
+    "Description": "The Waitresses’ Chris Butler has revealed that he is in talks with Gwen Stefani over alleged similarities between one of her songs and his band’s classic ‘Christmas Wrapping’.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/the_waitresses_1981.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1797929243,
+    "SourceURL": "https://www.nme.com/news/music/the-waitresses-chris-butler-copyright-dispute-gwen-stefani-christmas-wrapping-similarities-3979601",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_469ba0f0a0239e1ebace",
+    "Title": "Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game",
+    "Description": "The pop star went full Kansas City red with her festive attire as the team took on the New England Patriots",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797928566,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_97addfc6ec56f5f60b16",
+    "Title": "Os Mutantes’ Sérgio Dias announces retirement from performing due to neurological condition",
+    "Description": "Sérgio Dias, guitarist and founding member of influential Brazilian psychedelic rock band Os Mutantes, has announced his retirement from performing.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/sergio_dias_osmutantes.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Music",
+    "Date": 1797927412,
+    "SourceURL": "https://www.nme.com/news/music/os-mutantes-sergio-dias-announces-retirement-performing-neurological-condition-3979597",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d696bc54754edb802d65",
+    "Title": "Jay-Z’s Super Bowl Halftime Trailer Stars Daughter Rumi Carter",
+    "Description": "Rumi Carter has a starring role in the trailer for her father Jay-Z‘s Super Bowl LXI halftime show.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797919443,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_187165c15753fa0fcb8e",
     "Title": "David Kushner 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
@@ -339,7 +579,7 @@
   {
     "id": "news_444709a88795d8bb3aae",
     "Title": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
-    "Description": "Stevie Van Zandt and the Four Seasons' Bob Gaudio also paid tribute to the legendary singer",
+    "Description": "Stevie Van Zandt and the Four Seasons’ Bob Gaudio also paid tribute to the legendary singer",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -351,7 +591,7 @@
   {
     "id": "news_dc2b0a988cae9d4493f1",
     "Title": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-    "Description": "Butler said settlement talks are ongoing after Stefani \"cribbed\" elements of \"Christmas Wrapping\" for her song \"Shake the Snow Globe\"",
+    "Description": "Butler said settlement talks are ongoing after Stefani “cribbed” elements of “Christmas Wrapping” for her song “Shake the Snow Globe”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -369,18 +609,6 @@
     "Author": "Billboard",
     "Date": 1797892493,
     "SourceURL": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b556746d105faaa04512",
-    "Title": "Frankie Valli’s Cause of Death Revealed",
-    "Description": "Frankie Valli‘s cause of death has been revealed following the legendary vocalist and Four Seasons band leader’s death at age 92 on Sunday.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797888321,
-    "SourceURL": "https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1887,18 +2115,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_ac03faf07a9da8900e8b",
-    "Title": "BTS Pilgrimage: ARMY Visits Iconic BTS Spots in Korea | Billboard News Special",
-    "Description": "ARMY is turning the “BTS pilgrimage” into a real-life journey — visiting the places tied to BTS’ story across Korea. In this Billboard News Special, fans from around the world share what it means to walk through BTS history ahead of the group’s long-awaited return to the stage.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797638395,
-    "SourceURL": "https://www.billboard.com/video/bts-pilgrimage-army-visits-iconic-bts-spots-in-korea/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_d57b433f7af6060c824b",
     "Title": "Caamp 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
@@ -1920,30 +2136,6 @@
       "2027-04-11"
     ],
     "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_c0b5ee9963400281b6ae",
-    "Title": "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
-    "Description": "Nick Cannon is giving fans an inside look at all of his relationships — he has 12 children with six women — including his co-parenting relationship with his ex-wife, Mariah Carey, with whom he shares 15-year-old twins Moroccan and Monroe Cannon.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797635645,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/nick-cannon-mariah-carey-divorce-ego-split-raising-cannons-1236410521/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e7170270a69ae5fb2158",
-    "Title": "Mexico’s President Announces Tribute to Los Tigres del Norte: ‘We Haven’t Recognized Them as They Deserve’",
-    "Description": "Mexico’s President Claudia Sheinbaum announced Friday (Dec. 18) a national tribute to Los Tigres del Norte in 2027, when the legendary Mexican group will celebrate 50 years of their career. The announcement was made during her regular morning press conference at the National Palace, the presidential headquarters, where the band members were present.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797634171,
-    "SourceURL": "https://www.billboard.com/music/latin/mexicos-president-announces-tribute-to-los-tigres-del-norte-1236410503/",
-    "Category": "News",
-    "MusicRelevant": true
   },
   {
     "id": "news_0a5e5fb12e6530f3dc96",
@@ -2623,189 +2815,6 @@
     "Date": 1797563544,
     "SourceURL": "https://consequence.net/2026/12/justin-timberlake-revealed-he-was-sexually-abused-as-a-toddler/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_88c906f4b12ff5f14821",
-    "Title": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
-    "Description": "Lizzo is being accused of using the hook from Freedia’s 2003 song “Gin in My System” and her voice without permission",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797561835,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_0f17fd3eb104360b3772",
-    "Title": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
-    "Description": "“This is something that we both agreed we’d never talk about,” the musician said in the latest episode of Apple TV docuseries Timberlake",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797559200,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_de9eaa029adf0b1cf16e",
-    "Title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process’ It",
-    "Description": "In the latest episode of Apple TV docuseries Timberlake, the musician alleges that he was the victim of abuse when he was three",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797559200,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e3cab9ce047c5d0a6147",
-    "Title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
-    "Description": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797551231,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6e01eca97d90f02075d2",
-    "Title": "Rihanna’s Grand Jury Testimony Revealed: ‘My Spirit Just Fell Out of My Body’",
-    "Description": "The newly unsealed testimony gives the singer’s most detailed account yet of the terrifying shooting at her house last March",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797549981,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/rihanna-testimony-shooting-grand-jury-1235678612/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1d2005324e937f0c17dd",
-    "Title": "Memo Rex Revisitado Takes Zoé’s Seminal Album Into New Orbits 20 Years Later: Review",
-    "Description": "Guitarist Sergio Acosta assembled an eclectic cast of musicians, including Fontaine D.C.'s Carlos O'Connell, to reimagine the retrofuturistic record that saved the Mexican band from breaking up.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Original-Memo-Rex-Cover-and-Memo-Rex-Rivisited-Cover.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Zoe-Memo-Rex-Revisitado-Album-Review.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Original-Memo-Rex-Cover-and-Memo-Rex-Rivisited-Cover.jpg?quality=80&w=1024"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797548467,
-    "SourceURL": "https://consequence.net/2026/12/zoe-memo-rex-revisitado-review/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e97ffc582e204d4c2583",
-    "Title": "Olivia Rodrigo Announces Third Man Records Live Album",
-    "Description": "Singer also shares moving “The Book of Love” video with footage shot by children living in war zones across Gaza, Sudan, Ukraine, and Yemen",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797545041,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_09b57c65daf6b0848533",
-    "Title": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
-    "Description": "The former R.E.M. singer says he’s still adding to his debut solo album and cancels a New Year’s Eve single release",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797541909,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_10ed73c6848eff9abe92",
-    "Title": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
-    "Description": "\"We are so grateful that no one was injured,\" singer-songwriter wrote Thursday. \"What felt like such a loss is also a gift and a blessing\"",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797541659,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_69b95df85380f0edec44",
-    "Title": "Bella Kay 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797538629,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/bellakay",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-26",
-      "2027-04-28",
-      "2027-04-30",
-      "2027-05-02",
-      "2027-05-03",
-      "2027-05-05"
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_7389fbb44e9e43f3edcb",
-    "Title": "Stevie Wonder’s Fight to Establish Martin Luther King Jr. Day to Be New Documentary",
-    "Description": "The film chronicles how the Motown legend turned his 1980 song “Happy Birthday” into a civil rights anthem",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797536555,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_fccf57667d69154a75fe",
-    "Title": "Harvey Goldsmith, British Music Promoter Behind Live Aid Concert, Dead At 80",
-    "Description": "(Associated Press) Harvey Goldsmith, the British music promoter who played a major role in organizing the 1985 Live Aid charity concert in London, has died. He was 80. In a statement Thursday, his publicist said Goldsmith died after a brief illness and that his death came as a “profound shock” to his family and friends, as he was in the midst of organizing his latest project, the “Songs of Freedom” concert for Ukraine. Goldsmith will perhaps be best known for his work alongside musicians Midge U",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797535792,
-    "SourceURL": "https://news.pollstar.com/2026/12/17/harvey-goldsmith-british-music-promoter-behind-live-aid-concert-dead-at-80/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8ad92e954595dadc3c50",
-    "Title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-    "Description": "\"Tony, you must now stick to your guns!\" Rolling Stones guitarist wrote to then-British prime minister in 2003, hours after band's Tokyo concert. \"Someone has to do it!\"",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797535098,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a87e34ff79feed79fe4d",
-    "Title": "Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set",
-    "Description": "Joined by Caroline Shaw, Christian Lee Hutson, and the Brooklyn Youth Chorus, the singer-songwriter stripped back three songs from the Grammy-nominated album she recorded there",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797529641,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
