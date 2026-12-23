@@ -20,6 +20,177 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_fe5b77b692f5588df901",
+    "Title": "サマーソニック2027、ソニックマニア2027開催決定！",
+    "Description": "30万人の熱狂の下に、サマーソニック25thは米音楽業界誌「Pollstar」のWorldwide Grossのチャートで3位となり世界を代表するフェスティバルとなりました。そして止まることなく、次の25年に向けての一歩が動き出します。 2027年は通常の2日間開催になり、東京はソニックマニアが戻ってきます。大阪も4年目の万博記念公園となり、もはや聖地に変わったと言えるでしょう。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1797994764,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/23/110470/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a5ca9e94375a40b7c7aa",
+    "Title": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
+    "Description": "Fereirra alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797993904,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cab2922287e3a0ceaa55",
+    "Title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+    "Description": "January 2026 started off with a cold, hard fact: Death is inevitable.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797993549,
+    "SourceURL": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cb64a0f1bc6b73eb17de",
+    "Title": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
+    "Description": "While he was best known as an actor/director, Clint Eastwood — whose death was announced Tuesday (Dec. 22) at age 96 — had a long-running musical career that, while certainly not the focus of his creative efforts, he was deeply passionate about.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797993234,
+    "SourceURL": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7c5c52e2adb82c7fd463",
+    "Title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+    "Description": "Clint Eastwood, the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world, has died. He was 96.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797992454,
+    "SourceURL": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4071a5297cdadf68c655",
+    "Title": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
+    "Description": "The star discussed his June 2024 stop in Apple TV documentary Timberlake",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797991712,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_48ef4f4d27e9c274c7c5",
+    "Title": "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
+    "Description": "Justin Timberlake‘s four-part docuseries Timberlake has reached its conclusion, with the Tuesday night (Dec. 22) arrival of the fourth and final episode on Apple TV.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797991200,
+    "SourceURL": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e740b2fb18bebb6e48fc",
+    "Title": "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
+    "Description": "Shyne has been granted a pardon by New York Governor Kathy Hochul, 25 years after he was sentenced to prison in connection with a 1999 nightclub shooting in Manhattan.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797990702,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_60b11cba9c8d43c8ca40",
+    "Title": "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
+    "Description": "Three days after saying “I do,” TINI and Rodrigo De Paul shared the first official photos from their wedding on Tuesday (Dec. 22).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797987501,
+    "SourceURL": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-shared-1236412244/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4e2aa905b5a6e52412dd",
+    "Title": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
+    "Description": "The former rapper was 23 when he was convicted of firing a gun in a packed New York City nightclub in 1999",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797985362,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cf606be0eb3e344cad1b",
+    "Title": "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
+    "Description": "The Biggest Boss is giving back this holiday season. Rick Ross and his charity foundation hosted a Christmas in the Gardens community event in Miami Gardens, Fla., which saw the MMG mogul spreading some holiday cheer by giving away a brand new Buick on Monday (Dec. 21).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797983331,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/rick-ross-gives-away-buick-christmas-in-the-gardens-event-1236412152/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a9bf2e974f096c687a56",
+    "Title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
+    "Description": "Ferreira renewed allegations that she wasn't properly credited for her Wuthering Heights contributions, and claimed she was \"treated like garbage\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1797979149,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_38d07750b05203299c5d",
+    "Title": "Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: ‘This Love is Forever’",
+    "Description": "After months of speculation on the Internet, Rauw Alejandro officially confirms he’s a dad.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1797979023,
+    "SourceURL": "https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_049a5dc1f998ca4c7e01",
+    "Title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
+    "Description": "Ferriera also posted audio snippets, lyric drafts, and what seem to be private texts between her and Charli XCX to back up her claims.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/sky-Ferreira-charli-xcx.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/sky-ferreira-leash.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1797975438,
+    "SourceURL": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_69b95df85380f0edec44",
     "Title": "Bella Kay 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
@@ -170,7 +341,7 @@
   {
     "id": "news_d3fbaee559f346f9428d",
     "Title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
-    "Description": "The rapper thanked Kathy Hochul \"for recognizing that mistakes made more than three decades ago do not define the person I am today\"",
+    "Description": "The rapper thanked Kathy Hochul “for recognizing that mistakes made more than three decades ago do not define the person I am today”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -401,10 +572,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/spinal_tap_1984.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797939017,
     "SourceURL": "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -415,10 +586,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Frank-Ocean-2021.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797938337,
     "SourceURL": "https://www.nme.com/news/film/frank-ocean-a24-directorial-debut-film-christmas-release-rumour-debunked-3979632",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -429,10 +600,10 @@
       "https://www.nme.com/wp-content/uploads/2024/11/Elias-Ronnenfelt-hero-credit-Jonas-Bang@2000x1270.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1797935826,
     "SourceURL": "https://www.nme.com/news/music/watch-iceages-elias-ronnenfelt-cover-the-pogues-fairytale-of-new-york-3979610",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1871,18 +2042,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_a8c0c36b203dfbdacf3d",
-    "Title": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
-    "Description": "Olivia Rodrigo’s you seem pretty sad for a girl so in love returns to No. 1 on the Billboard 200 chart (dated Dec. 26), as the set steps 3-1 with 80,000 equivalent album units earned in the United States in the week ending Dec. 17 (up 1%), according to Luminate. With a sixth week atop the chart, it becomes her longest-leading No. 1 album, surpassing the five-week run of her debut album, SOUR, in 2021.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797796808,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_cdeeee1bd8f2aa207a97",
     "Title": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
     "Description": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
@@ -1905,18 +2064,6 @@
     "Author": "Pitchfork News",
     "Date": 1797788536,
     "SourceURL": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_13a4a11c167a1cf71ff0",
-    "Title": "Timothée Chalamet & Pete Davidson’s ‘SNL’ Rap Duo Returns",
-    "Description": "$mokecheddathaassgetta returned to SNL for Saturday night’s Timothée Chalamet-hosted episode — and rap partner Guap Lord even made a surprise appearance.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797786857,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2041,54 +2188,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_addf165532573df7c46f",
-    "Title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
-    "Description": "Charli xcx closed out Saturday Night Live’s 2026 run on Saturday (Dec. 19), pulling from both of this year’s releases as musical guest for the show’s Christmas episode.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797752640,
-    "SourceURL": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e31990e9ad113f65468d",
-    "Title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
-    "Description": "At this stage in his career, Yelawolf has little interest in being told what a Yelawolf record should sound like.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797745722,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cbdc37b60309a36491b0",
-    "Title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
-    "Description": "Alex Isley was asleep in Los Angeles at 4:45 a.m. when the 2027 Grammy Award nominations rollout began. So she didn’t learn about her nomination for best R&B album (When the City Sleeps) until she was awakened by a stream of text messages.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797716790,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3a37370c5da0743346e7",
-    "Title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
-    "Description": "The Grand Ole Opry and the Opry’s original Nashville home, the Ryman Auditorium — both part of the Opry Entertainment Group (OEG) — are no longer for sale, Ryman Hospitality Properties (RHP) announced in a business update on Friday (Dec. 18).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797703861,
-    "SourceURL": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3c282715f51055b61838",
     "Title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
     "Description": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday",
@@ -2128,18 +2227,6 @@
     "Date": 1797693746,
     "SourceURL": "https://consequence.net/2026/12/lil-wayne-biopic/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_acc5bf4b62e24f791abf",
-    "Title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
-    "Description": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music. Here’s what happened in the Latin music world this week.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797692400,
-    "SourceURL": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2222,18 +2309,6 @@
     "Date": 1797669218,
     "SourceURL": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f90f1e3c0ca42117f1be",
-    "Title": "Niall Horan Cancels Five Dates on 2027 ‘Dinner Party’ North American Tour",
-    "Description": "Niall Horan has scrapped five dates from the North American leg of his Dinner Party Live on Tour.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797665072,
-    "SourceURL": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -2539,21 +2614,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_adcba0c981358f208f21",
-    "Title": "Randy Newman Releases New Song About Taylor Swift, “Take Me Back (My Night of Glory)”: Stream",
-    "Description": "Randy Newman has revealed “Take Me Back (My Night of Glory),” a new song written about his pal Taylor Swift. The track serves as Newman’s first non-soundtrack release in six years. While some artists pen dedications to other songwriters with extended metaphors and poetic ambiguity, Newman opted for specificity with…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Taylor-Swift-and-Randy-Newman.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Randy-Newman-New-Song-About-Taylor-Swift-Take-Me-Back-My-Night-of-Glory-Stream.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797609658,
-    "SourceURL": "https://consequence.net/2026/12/randy-newman-take-me-back-my-night-of-glory-song-about-taylor-swift-stream/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_5d36882189fc65e9adef",
     "Title": "Jules Belkin: Photos And Tributes Following The Passing Of Cleveland Promoter Titan",
     "Description": "Following the loss of Cleveland concert promoter Jules Belkin on Dec. 7, Pollstar has unearthed some photos and gathered some tributes paying respects to the co-founder of Belkin Productions, which, dating back to 1966, helped launch the touring careers of many artists and was a mainstay in Cleveland and the greater midwest for decades, producing more than 12,000 concerts and shaping the industry as we know it today.",
@@ -2759,76 +2819,6 @@
     "Date": 1797596074,
     "SourceURL": "https://www.nme.com/news/gaming-news/clair-obscur-expedition-33-painted-symphony-tour-dates-tickets-stadium-3979313",
     "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ef3ca7f194f1ecb9fb9e",
-    "Title": "Keith Richards sent letter to Tony Blair encouraging Iraq invasion, declassified papers reveal",
-    "Description": "Keith Richards‘ letter to Tony Blair, encouraging the then-Prime Minister to “stick to yer guns” over the 2003 Iraq invasion, has been released.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/TheRollingStonesKeithRichardsTonyBlairIraqinavasionletter-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797595234,
-    "SourceURL": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6f51b3a8b942dd8fba2b",
-    "Title": "Justin Timberlake reveals he was sexually abused as a toddler at daycare",
-    "Description": "Justin Timberlake has said he was sexually abused as a toddler while attending daycare.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2024/01/Justin-Timberlake-Everything_21_PR_SHOT4_2742_SRGB-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797590796,
-    "SourceURL": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_813262cdca0fa56e7d4c",
-    "Title": "Watch Elton John bring out Lola Young for intimate Spotify Billions show in London",
-    "Description": "Elton John played an intimate, one-off show in London last night (Thursday December 17) as part of the Spotify Billions Live series, bringing out Lola Young as a surprise guest.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/elton-john-spotify-billions-lola-young@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797589252,
-    "SourceURL": "https://www.nme.com/news/music/watch-elton-john-bring-out-lola-young-intimate-spotify-billions-show-london-setlist-footage-3979256",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ab4003cb2930a99f7b27",
-    "Title": "Michael Stipe previews new song ‘I’m The Charge’ as R.E.M. icon launches website for debut solo album",
-    "Description": "Michael Stipe has previewed a new song, ‘I’m The Charge’, while launching a website for his highly anticipated debut solo album.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/MichaelStipepreviewsnewsolosongImTheChargewebsite-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797587778,
-    "SourceURL": "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_71c2e1864d2d426d8724",
-    "Title": "Go behind-the-scenes of Paul McCartney’s fab and nostalgic ‘Chelsea Boots’ video",
-    "Description": "Paul McCartney has shared an exclusive behind-the-scenes look at the making of his new video for ‘Chelsea Boots’. Watch it first on NME above, and check out our interview with directors The Reids below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/10/paul-mccartney@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797585302,
-    "SourceURL": "https://www.nme.com/news/music/go-behind-the-scenes-of-paul-mccartneys-fab-and-nostalgic-chelsea-boots-video-3979213",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
