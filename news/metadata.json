@@ -20,6 +20,171 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_8190285eefd4a0588449",
+    "Title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
+    "Description": "It has been a difficult time for guitarist Dave Keuning of The Killers: In November, the guitarist suffered a stroke, and then on December 11th, his Brentwood home was burglarized, with his wife Emilie sustaining multiple injuries after jumping off a balcony with their infant daughter. Dave is still seeking…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/dave-keuning-the-killers-scaled.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/dave-keuning-the-killers-stroke.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798058736,
+    "SourceURL": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_63e72be2e7653411666e",
+    "Title": "Usher & Chris Brown Squeeze One More Boxscore Win from Record-Breaking Tour",
+    "Description": "Once more, Usher and Chris Brown land atop Billboard’s monthly Top Tours chart. According to figures reported to Billboard Boxscore, the R&B duo grossed $74.3 million from 413,000 tickets sold across nine shows in November.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798058451,
+    "SourceURL": "https://www.billboard.com/pro/usher-chris-brown-boxscore-record-breaking-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3b9c5b7bc3aa18435e3b",
+    "Title": "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
+    "Description": "A holiday message from Rosalía has sparked curiosity among her fans, who have connected it to the recent news that her ex-partner Rauw Alejandro is now a father.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798057222,
+    "SourceURL": "https://www.billboard.com/music/latin/rosalia-holiday-video-reaction-rauw-alejandro-fans-think-1236412888/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_79c8fd6c5409900e118c",
+    "Title": "God’s Plan: A Timeline of Drake’s Generosity",
+    "Description": "With Christmas around the corner, Drake has been playing Saint Nick for the better part of a decade. The 6 God’s generosity is unmatched in hip-hop, as he’s always looking for ways to give back to the community and OVO fans that have supported him throughout his decorated 20-year career.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798057218,
+    "SourceURL": "https://www.billboard.com/lists/drake-generosity-timeline-charity-gifts/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8738b696f2088d11e709",
+    "Title": "Alex Warren’s ‘Ordinary’ Is Gabb Music’s Most Played Song for Second Year in a Row",
+    "Description": "For the second year in a row, Alex Warren’s “Ordinary” was the most played song on Gabb Music.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798056254,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/alex-warren-ordinary-gabb-music-most-played-song-2026-1236412883/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_70ea031112555555d185",
+    "Title": "Bullet Train’s ‘Etrance Fever’ Debuts at No. 1 on Japan Hot 100",
+    "Description": "Bullet Train‘s “Etrance Fever” hits No. 1 on the Billboard JAPAN Hot 100, released Dec. 23.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798055980,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/bullet-train-etrance-fever-number-1-japan-hot-100-1236412892/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4bc438bbfc3c5f6c1cfa",
+    "Title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+    "Description": "Travis Scott has teamed up with Manni L. Perez, the actor behind Grand Theft Auto 6’s Lucia Caminos, for his ‘Burn This Shit Down’ music video.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Travis-Scott-GTA-6.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798054912,
+    "SourceURL": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c180cce1ff8755e68ff9",
+    "Title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 26, 2026 | Billboard Latin",
+    "Description": "Omar Camacho grabs two spots in the top 10, with Fuerza Regida, Karol G and Bad Bunny continuing to take the top three spots.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798053343,
+    "SourceURL": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_02f648bd951fe3a59dfb",
+    "Title": "10 Best R&B Songs of 2026: Staff Picks",
+    "Description": "Ranking anything the best is always subject to debate — especially in this frequently unforgiving social media climate. But what made this a fun endeavor was looking back and realizing just how many strong contenders were released in 2026. It’s also what fired up our own lively in-house discussions about winnowing the many entries down to the final 10.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798053191,
+    "SourceURL": "https://www.billboard.com/lists/best-rb-songs-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1ca5c293f454b50007ea",
+    "Title": "7 Latin Artists Who Made their Billboard Hot 100 Debut in 2026",
+    "Description": "In the 2026 calendar year, a total of 773 songs appeared on the Billboard Hot 100, performed by 377 different artists. Of those acts, 76 entered the chart for the first time, and seven of them did so with music in Spanish.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798051856,
+    "SourceURL": "https://www.billboard.com/lists/latin-artists-hot-100-debut-2026/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_349d35f6d7ad2ac1909e",
+    "Title": "Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More",
+    "Description": "December marks a warm welcome to the holiday season, and what better way to celebrate than with new, festive music?",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798051629,
+    "SourceURL": "https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d354a55ad4213046e9ae",
+    "Title": "Justin Timberlake says he “felt like a piece of shit” after DWI arrest",
+    "Description": "Justin Timberlake has said he “felt like a piece of shit” following his DWI arrest in 2024, while comparing quitting alcohol to a “breakup”.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2024/03/JustinTimberlake_LandscapePressEdit-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798045516,
+    "SourceURL": "https://www.nme.com/news/music/justin-timberlake-says-he-felt-like-a-piece-of-shit-after-dwi-arrest-3979822",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d8feab52b4a5c56b290b",
+    "Title": "Wham! lead in race for 2026 UK Christmas Number One – see all the contenders",
+    "Description": "Wham! are currently leading in the race for this year’s UK Christmas Number One – see all the contenders below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2024/12/09261419550_WhamXmas12_FC_05Colour_16Aug_12Cover.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798040967,
+    "SourceURL": "https://www.nme.com/news/music/wham-lead-in-race-for-2026-uk-christmas-number-one-see-all-the-contenders-3979795",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_8c53a5f3fadd70647221",
     "Title": "Robert Bell, founding member of The Blue Nile, dies aged 74",
     "Description": "Robert Bell, the bassist and founding member of The Blue Nile, has died at the age of 74.",
@@ -118,13 +283,13 @@
     "Title": "ATEEZ on their “perfect match” ‘Marvel Rivals’ banger ‘Doomsday’ and favourite video games",
     "Description": "ATEEZ members Seonghwa, Yunho and Yeosang have spoken to NME about their Marvel Rivals K-pop banger ‘Doomsday’.",
     "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/ATEEZ-X-Marvel-Rivals.jpg"
+      "https://www.nme.com/wp-content/uploads/2026/12/ATEEZ-x-NME-x-MArvel-Rivals.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798027133,
     "SourceURL": "https://www.nme.com/features/music-interviews/ateez-interview-seonghwa-yunho-yeosang-marvel-rivals-doomsday-video-games-3979765",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -135,10 +300,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/SPACEACRE_SO_REAL.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798025608,
     "SourceURL": "https://www.nme.com/news/music/check-out-spaceacres-rocked-up-cover-of-jeff-buckleys-classic-so-real-3979757",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -163,10 +328,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Wallace-And-Gromit-Elton-John.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798023028,
     "SourceURL": "https://www.nme.com/news/film/wallace-gromit-aardman-50th-anniversary-viral-elton-john-cover-shaun-sheep-3979752",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -177,10 +342,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/sadiq_khan_mayor.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798021856,
     "SourceURL": "https://www.nme.com/news/music/london-mayor-sadiq-khan-powers-overrule-councils-block-live-music-venues-3979743",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -386,7 +551,7 @@
   {
     "id": "news_a9bf2e974f096c687a56",
     "Title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
-    "Description": "Ferreira renewed allegations that she wasn't properly credited for her Wuthering Heights contributions, and claimed she was \"treated like garbage\"",
+    "Description": "Ferreira renewed allegations that she wasn’t properly credited for her Wuthering Heights contributions, and claimed she was “treated like garbage”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1260,30 +1425,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_670f10b749f8f9d671c0",
-    "Title": "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
-    "Description": "The Womack Sisters have joined the lineup for Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest, Billboard can exclusively reveal on Monday (Dec. 21).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797892493,
-    "SourceURL": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_914e9041b68f9a2c2732",
-    "Title": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
-    "Description": "Paulo Londra is a married man. The “Tal Vez” singer and his partner, Martina Quetglas Boj, wed in an intimate ceremony in Córdoba, Argentina, after more than four years together.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797887485,
-    "SourceURL": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_18fda5ca0ffa5678b5f7",
     "Title": "Beth Orton 2027",
     "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
@@ -1553,18 +1694,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1d853f1412943cd8bffd",
-    "Title": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
-    "Description": "It takes a village to raise children, as the saying goes. And in Nick Cannon‘s case, that village includes not one, not two, but six baby mamas (so far).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797885899,
-    "SourceURL": "https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ce5685c935944b619ced",
     "Title": "Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis",
     "Description": "The Brazilian guitarist was diagnosed with the disease in 2024, which has impacted his ability to play guitar",
@@ -1573,30 +1702,6 @@
     "Author": "Rolling Stone",
     "Date": 1797885897,
     "SourceURL": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7dc2beca69243d26ee57",
-    "Title": "12 Kids & Counting: A Full List of Nick Cannon’s Children",
-    "Description": "Eleven years. Six baby mommas. Twelve kids and counting. Nick Cannon has fathered a lot of children over little more than a decade, so it can be hard to keep track of them all.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797884464,
-    "SourceURL": "https://www.billboard.com/lists/nick-cannon-kids-names-moms/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f815f55a981df20c74b8",
-    "Title": "7 Notable Revelations From Nick Cannon’s ‘Raising the Cannons’ Series",
-    "Description": "Even though Nick Cannon has evolved into a media mogul while creating Wild ‘N Out and serving as a judge on The Masked Singer, it’s Cannon’s love life that stirs up the most chatter on social media.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797883997,
-    "SourceURL": "https://www.billboard.com/lists/nick-cannon-raising-the-cannons-show-revelations/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1630,18 +1735,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_fa3db10a9a043b470290",
-    "Title": "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
-    "Description": "Wham!’s “Last Christmas” holds for a sixth week at No. 1 on the Billboard Global 200 chart and a fifth week atop Billboard Global Excl. U.S.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797881652,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-six-weeks-1236411343/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_1612dbd749579e00e213",
     "Title": "Anthony Ramos Announces “Noches de Familia 2027″ Tour",
     "Description": "Anthony Ramos, the Grammy Award-winning artist, Golden Globe and Emmy-nominated actor and producer has announced the “Noches de Familia 2027 Tour” with dates set for Miami, Chicago and Los Angeles. The multi-hyphenate is taking his sold-out New York City Nublu residency on the road. Ramos will stop at Miami’s Flamingo Theater Bar on Jan. 23, the Outset in Chicago on Jan. 28, and then the Blue Note Los Angeles on Mar. 10 with two performances at 7:00 PM and 9:30 PM.",
@@ -1651,42 +1744,6 @@
     "Date": 1797881232,
     "SourceURL": "https://news.pollstar.com/2026/12/21/anthony-ramos-announces-noches-de-familia-2027-tour/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3895a40642aa66f637e9",
-    "Title": "Ricardo Arjona Closes 2026 in Mexico City With Mijares, Los Ángeles Azules & Gaby Moreno as Special Guests",
-    "Description": "Ricardo Arjona wrapped up the 2026 leg of his Lo Que El Seco No Dijo Tour with two spectacular shows at the Estadio Banorte (formerly Estadio Azteca) in Mexico City over the weekend, where he welcomed special guests Los Ángeles Azules on Saturday (Dec. 19), Mijares on Sunday (Dec. 20) and Gaby Moreno on both nights.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797881214,
-    "SourceURL": "https://www.billboard.com/music/latin/ricardo-arjona-mexico-city-performances-2026-recap-1236411396/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_53b08384a685b2ed6722",
-    "Title": "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
-    "Description": "Beginning with Debby Boone’s “You Light Up My Life” in 1977, a relatively select few smashes have led the Billboard Hot 100 for at least 10 weeks. How few? Just a mere 4% of all Hot 100 No. 1s dating to the chart’s launch on Aug. 4, 1958, have earned the achievement.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797880479,
-    "SourceURL": "https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_90fd8c31edb6d24dfcea",
-    "Title": "Billboard Hot 100 Top 10 Countdown for Dec. 26, 2026 | Billboard News",
-    "Description": "Mariah Carey continues to be the Queen of Christmas, and the top 10 is full of holiday classics old and new from Ariana Grande, Brenda Lee, Kelly Clarkson, Wham! and more.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797879456,
-    "SourceURL": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-december-26-2026/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2746,20 +2803,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_429d9162d38f96079479",
-    "Title": "Fcukers Release Deluxe Album Ö.2: Stream",
-    "Description": "Fcukers, the NYC electronic duo (and one of our 2026 CoSigns), have released Ö.2, the deluxe edition of their debut album Ö. The new collection features several remixes from standout tracks on Ö, along with some new cuts; Beck lends his voice to a rework of closing track “Feel the Real,”…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Fcukers-Deluxe-Album-O.2-Stream.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797613251,
-    "SourceURL": "https://consequence.net/2026/12/fcukers-release-deluxe-album-o-2-stream/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3edfe21e917777c7cbf0",
     "Title": "Shawmut Design and Construction Helps Keep The Lights On At Barclays Center During Five Year Renovation",
     "Description": "Please login to your Pollstar subscriber account to view this content.",
@@ -2794,42 +2837,6 @@
     "Author": "Pollstar",
     "Date": 1797611827,
     "SourceURL": "https://news.pollstar.com/2026/12/18/one-last-look-sweet-judy-blue-eyes-says-goodbye-to-the-road/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7aab34f5509e6908287a",
-    "Title": "Merkur Spiel-Arena Celebrates Year-End Results: Q’s With D.LIVE CEO Michael Brill",
-    "Description": "Merkur Spiel-Arena in Düsseldorf, Germany, is one of the ten most successful stadiums in the world, according to Pollstar’s year-end worldwide stadiums chart, where it takes ninth place by gross, joining an elite of international stadiums alongside Mexico City (Estadio GNP Seguros), Hong Kong (Kai Tak Stadium), Los Angeles (SoFi Stadium), Las Vegas (Allegiant Stadium), Madrid (Riyadh Air Metropolitano), São Paulo (MorumBIS), London (Wembley Stadium) and Chicago (Soldier Field).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797611128,
-    "SourceURL": "https://news.pollstar.com/2026/12/18/merkur-spiel-arena-celebrates-year-end-results-qs-with-d-live-ceo-michael-brill/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5d36882189fc65e9adef",
-    "Title": "Jules Belkin: Photos And Tributes Following The Passing Of Cleveland Promoter Titan",
-    "Description": "Following the loss of Cleveland concert promoter Jules Belkin on Dec. 7, Pollstar has unearthed some photos and gathered some tributes paying respects to the co-founder of Belkin Productions, which, dating back to 1966, helped launch the touring careers of many artists and was a mainstay in Cleveland and the greater midwest for decades, producing more than 12,000 concerts and shaping the industry as we know it today.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797609600,
-    "SourceURL": "https://news.pollstar.com/2026/12/18/jules-belkin-built-this-city-photos-and-tributes-following-the-passing-of-cleveland-promoter-titan-jules-belkin/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9a9179e5bde51d033b14",
-    "Title": "Concerted Founder Sarah Murray On How Fans Can Give Back & Get Tickets: ‘The Whole Goal Is Joy And Connection’",
-    "Description": "Please login to your Pollstar subscriber account to view this content.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797608700,
-    "SourceURL": "https://news.pollstar.com/2026/12/18/concerted-founder-sarah-murray-on-how-fans-can-give-back-get-tickets-the-whole-goal-is-joy-and-connection/",
     "Category": "Live Industry",
     "MusicRelevant": true
   }
