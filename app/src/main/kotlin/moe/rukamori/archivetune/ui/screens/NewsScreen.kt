@@ -480,6 +480,47 @@ private fun NewsCard(
                     )
                 }
 
+                // [VoidTune Patch: structured event dates + date note (issue #12)]
+                // ISO dates emitted by the pipeline (Frontier Touring
+                // cards). Shown verbatim; ticket/announcement dates are
+                // not inferred from them.
+                if (item.eventDates.isNotEmpty()) {
+                    Text(
+                        text = stringResource(
+                            R.string.news_event_dates,
+                            item.eventDates.joinToString(", "),
+                        ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+
+                // [VoidTune Patch: non-scheduled statuses surfaced (issue #12)]
+                val specialStatuses =
+                    item.eventItems
+                        .map { it.status }
+                        .filter { status -> status.isNotBlank() && status != "EventScheduled" }
+                        .distinct()
+                if (specialStatuses.isNotEmpty()) {
+                    Text(
+                        text =
+                            stringResource(
+                                R.string.news_event_status,
+                                specialStatuses.joinToString(", ") { it.removePrefix("Event") },
+                            ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.error,
+                    )
+                }
+
+                item.dateNote?.takeIf { it.isNotBlank() }?.let { note ->
+                    Text(
+                        text = note,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+
                 if (hasId) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -525,6 +566,22 @@ private fun NewsMetaRow(
                     text = stringResource(R.string.news_important_badge),
                     style = MaterialTheme.typography.labelLarge,
                     fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp),
+                )
+            }
+        }
+
+        // [VoidTune Patch: pipeline category chip (issues #10/#12)]
+        item.category?.takeIf { it.isNotBlank() }?.let { category ->
+            Surface(
+                shape = MaterialTheme.shapes.large,
+                color = MaterialTheme.colorScheme.surfaceContainerHighest,
+                contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
+            ) {
+                Text(
+                    text = category,
+                    style = MaterialTheme.typography.labelLarge,
+                    maxLines = 1,
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp),
                 )
             }

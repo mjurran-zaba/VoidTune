@@ -325,7 +325,7 @@ def parse_frontier(data, now, old):
         observed = existing.get(ident, {}).get('Date', now)
         title = group['name']
         description = f"Frontier Touring · {len(dates)} upcoming listed date(s). First listed: {dates[0][0]}. Check the official page for latest status."
-        card = {'id': ident, 'Title': title, 'Description': description, 'ImageURL': list(dict.fromkeys(group['images']))[:1], 'Important': False, 'Author': 'Frontier Touring', 'Date': observed, 'DateNote': 'First observed by VoidTune, not announcement date.', 'SourceURL': url, 'Category': 'Upcoming Tours', 'EventDates': [d[0] for d in dates], 'SourceKind': 'Official promoter'}
+        card = {'id': ident, 'Title': title, 'Description': description, 'ImageURL': list(dict.fromkeys(group['images']))[:1], 'Important': False, 'Author': 'Frontier Touring', 'Date': observed, 'DateNote': 'First observed by VoidTune, not announcement date.', 'SourceURL': url, 'Category': 'Upcoming Tours', 'EventDates': [d[0] for d in dates], 'EventItems': [{'Date': d, 'Venue': v, 'Status': s} for d, v, s in dates], 'SourceKind': 'Official promoter'}
         lines = [f'# {title}', '', '> Frontier Touring · official promoter listing', '', 'News date shown in the app is first observed by VoidTune, not the concert date.', '', '## Listed upcoming dates', '']
         lines += [f'- {date} · {venue or "Venue not supplied"} · {status}' for date, venue, status in dates[:40]]
         lines += ['', 'Dates and status are copied from structured source data; check the official page before making plans.', '', f'[Official tour details and ticket links]({url})']

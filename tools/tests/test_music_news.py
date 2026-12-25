@@ -86,6 +86,13 @@ class PromoterTests(unittest.TestCase):
         self.assertEqual(c['SourceURL'],'https://www.frontiertouring.com/tour-x')
         self.assertEqual(len(c['EventDates']),2)
         self.assertIn('not the concert date',body)
+    def test_event_items_carry_venue_and_status(self):
+        rows=n.parse_frontier(self.document([self.event(),self.event(startDate='2027-01-12',eventStatus='https://schema.org/EventPostponed')]),NOW,[])
+        c=rows[0][0]
+        self.assertEqual(c['EventItems'],[
+            {'Date':'2027-01-10','Venue':'Venue','Status':'EventScheduled'},
+            {'Date':'2027-01-12','Venue':'Venue','Status':'EventPostponed'},
+        ])
     def test_past_unknown_host_invalid_dates_rejected(self):
         bad=[self.event(startDate='2020-01-01'),self.event(url='https://evil.example/x'),self.event(startDate='garbage')]
         self.assertEqual(n.parse_frontier(self.document(bad),NOW,[]),[])
