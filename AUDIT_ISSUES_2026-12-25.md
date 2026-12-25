@@ -216,3 +216,23 @@
 - Isi submodule `lyrics`/`core` (provider LRCLIB dkk.) — audit #3 selesai dari sisi app saja untuk saat ini.
 
 *Dokumen ini adalah snapshot audit. Setiap step wajib memperbaruinya bila temuan baru muncul.*
+
+---
+
+## Addendum — keputusan build & Step 1 dikerjakan (2026-12-25)
+
+- **Build sepenuhnya via GitHub Actions**: perubahan kode diuji dengan membuka PR ke `main`
+  (workflow `build_pull_request.yml` trigger semua PR + `submodules: true`). Tidak ada lagi gate
+  "build lokal hijau" di Step 0 — gate-nya adalah run CI pada PR step tersebut.
+- **Step 1 (#1 + #2) diimplementasikan**: entity `SpotifyYtMapping` (schema v42, jalur upgrade
+  `UniversalMigration` 41→42; JSON schema v42 menyusul dari hasil compile pertama), query DAO,
+  resolver L1→L2→network dengan TTL 90 hari dan `invalidateMapping()` untuk kebutuhan #13 nanti,
+  field ISRC pada `SpotifyTrack` (`external_ids` REST + ekstraksi GQL defensif multi-key),
+  `SpotifyMapper.normalizeIsrc`, Tier 1 dengan gate durasi ≤2s + skor fuzzy ≥0.85 sebelum skor 1.0
+  diklaim, dan pemanggilan `preloadNextTracks(3)` yang sebelumnya dead code.
+  Berkaitan dengan catatan #1 di atas: entity ditambah kolom snapshot metadata YouTube karena
+  enam kolom identitas saja tidak cukup untuk merekonstruksi `MediaMetadata` tanpa jaringan.
+- **Belum terverifikasi** hingga CI hijau: kompilasi seluruh varian, dan hingga UAT device:
+  apakah payload GQL Spotify sesi sah benar-benar membawa ISRC di salah satu key yang diprobe.
+  Bila tidak, Tier 1 tidak akan pernah berjalan (fallback fuzzy tetap bekerja) dan strategi
+  pengganti perlu diputuskan pada Step 1b.

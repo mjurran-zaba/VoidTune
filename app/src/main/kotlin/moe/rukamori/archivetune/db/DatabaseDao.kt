@@ -61,6 +61,7 @@ import moe.rukamori.archivetune.db.entities.SongAlbumMap
 import moe.rukamori.archivetune.db.entities.SongArtistMap
 import moe.rukamori.archivetune.db.entities.SongEntity
 import moe.rukamori.archivetune.db.entities.SongWithStats
+import moe.rukamori.archivetune.db.entities.SpotifyYtMapping
 import moe.rukamori.archivetune.db.entities.TagEntity
 import moe.rukamori.archivetune.extensions.reversed
 import moe.rukamori.archivetune.extensions.toSQLiteQuery
@@ -1866,6 +1867,18 @@ interface DatabaseDao {
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     fun insert(map: RelatedSongMap)
+
+    // [VoidTune Patch: persistent Spotify→YT mapping access (issue #1, L2 cache)]
+    // REASON: Resolver must survive process death; these are the only queries it needs.
+    // REPLACE on conflict so a re-resolution with a better score overwrites the old row.
+    @Query("SELECT * FROM spotify_yt_mapping WHERE spotifyTrackId = :spotifyTrackId LIMIT 1")
+    suspend fun spotifyYtMapping(spotifyTrackId: String): SpotifyYtMapping?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertSpotifyYtMapping(mapping: SpotifyYtMapping)
+
+    @Query("DELETE FROM spotify_yt_mapping WHERE spotifyTrackId = :spotifyTrackId")
+    suspend fun deleteSpotifyYtMapping(spotifyTrackId: String)
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     fun insert(playCountEntity: PlayCountEntity): Long

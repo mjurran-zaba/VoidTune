@@ -298,6 +298,16 @@ fun SpotifyPlaylistScreen(
                         preloadItem = preloadItem,
                     ),
                 )
+                // [VoidTune Patch: background prefetch of upcoming tracks (issue #1)]
+                // REASON: preloadNextTracks existed but had no caller. Resolving the
+                // next 3 tracks off the playback critical path warms L1/L2 so the
+                // first skips are instant; failures are swallowed inside the helper.
+                launch {
+                    SpotifyPlaybackResolver.preloadNextTracks(
+                        tracks = queueTracks.drop(boundedStartIndex + 1),
+                        count = 3,
+                    )
+                }
             } finally {
                 resolvingTrackId = null
             }

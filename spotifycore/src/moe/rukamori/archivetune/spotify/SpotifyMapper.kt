@@ -28,6 +28,9 @@ object SpotifyMapper {
     private const val NORM_CACHE_MAX_SIZE = 256
     private const val EARLY_EXIT_THRESHOLD = 0.95
 
+    // Canonical ISRC length after separators are stripped (issue #2).
+    private const val ISRC_LENGTH = 12
+
     /**
      * LRU cache for normalized strings. Avoids re-running 7 regex replacements
      * on the same Spotify title/artist across multiple candidate comparisons.
@@ -79,6 +82,28 @@ object SpotifyMapper {
                 .orEmpty()
         val title = track.name
         return if (artist.isEmpty()) title else "$artist $title"
+    }
+
+    /**
+     * Normalizes a raw ISRC candidate to its canonical 12-character form, or
+     * returns null when the value cannot be an ISRC (issue #2, Tier 1 gate).
+     *
+     * Payloads disagree on formatting (`US-RC1-23-00001`, lower-case, stray
+     * whitespace), so separators are stripped and case is folded before the
+     * structural check: 12 alphanumeric characters
+     * (country 2 + registrant 3 + year 2 + designation 5).
+     *
+     * Returning null is deliberate: callers must fall through to the fuzzy
+     * tier instead of trusting a malformed code as an exact-recording claim.
+     */
+    fun normalizeIsrc(raw: String?): String? {
+        val cleaned =
+            raw
+                ?.trim()
+                ?.uppercase()
+                ?.filter { it.isLetterOrDigit() }
+                ?.takeIf { it.length == ISRC_LENGTH && it.all { c -> c.isLetterOrDigit() } }
+        return cleaned
     }
 
     /**
