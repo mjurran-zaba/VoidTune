@@ -215,6 +215,13 @@
     <string name="clone_playlist_local">Save local copy</string>
     <string name="local_copy_saved">Saved as local playlist</string>
     <string name="local_copy_failed">Could not save local copy</string>
+    <string name="menu_section_void_radio">VoidRadio</string>
+    <string name="save_to_listen_later">Save to Listen Later</string>
+    <string name="remove_from_listen_later">Remove from Listen Later</string>
+    <string name="feedback_dislike">Dislike</string>
+    <string name="feedback_block_track">Block track</string>
+    <string name="feedback_block_artist">Block artist</string>
+    <string name="feedback_saved">Saved — will not be suggested in VoidRadio.</string>
     <string name="media_info_requested_quality">Requested quality</string>
     <string name="media_info_stream_source">Stream source</string>
     <string name="media_info_stream_variant">Stream variant</string>

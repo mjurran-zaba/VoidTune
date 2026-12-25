@@ -127,6 +127,9 @@ fun SpotifyPlaylistScreen(
     val systemBarsTopPadding = WindowInsets.systemBars.asPaddingValues().calculateTopPadding()
     val snackbarHostState = remember { SnackbarHostState() }
     val downloadActionFailedMessage = stringResource(R.string.download_action_failed)
+    // [VoidTune Patch: local-clone messages (issue #4)]
+    val localCopySavedMessage = stringResource(R.string.local_copy_saved)
+    val localCopyFailedMessage = stringResource(R.string.local_copy_failed)
     val latestDownloads by rememberUpdatedState(downloads)
 
     val downloadState =
@@ -265,7 +268,7 @@ fun SpotifyPlaylistScreen(
                 }
 
                 // [VoidTune Patch: local-clone outcome feedback (issue #4)]
-                SpotifyPlaylistEvent.CloneFinished -> {
+                is SpotifyPlaylistEvent.CloneFinished -> {
                     snackbarHostState.showSnackbar(localCopySavedMessage)
                 }
 
