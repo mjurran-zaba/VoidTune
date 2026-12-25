@@ -20,6 +20,107 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_d57b433f7af6060c824b",
+    "Title": "Caamp 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/caamp-vVYslyN/75657575_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798173654,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/caamp",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-01",
+      "2027-04-03",
+      "2027-04-06",
+      "2027-04-07",
+      "2027-04-09",
+      "2027-04-11"
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_a991174f1bc889770ce8",
+    "Title": "Nucto Nukto Rangkum Kebingungan Masa Muda dalam EP Perdana",
+    "Description": "Band post-punk asal Makassar, Nucto Nukto, memperkenalkan EP perdana mereka bertajuk A PROTOTYPE OF NUCTO tanggal 4 Desember 2026. Memuat lima lagu, rilisan ini menjadi semacam gambaran awal mengenai karakter dan cerita yang ingin mereka bawa ke depannya. Kelima materi tersebut terdiri dari “Fade in”, “Meaningless”, “Going”, “No i don’t want it anymore”, dan “Fading light”.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/image2-4-e1798014331217.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798167610,
+    "SourceURL": "https://pophariini.com/news/nucto-nukto-rangkum-kebingungan-masa-muda-dalam-ep-perdana/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_127f4b60dccc51ca89bc",
+    "Title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+    "Description": "Norbert Putnam, a session bassist, producer and studio owner whose work helped shape the Muscle Shoals and Nashville recording scenes, has died. He was 84.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798157677,
+    "SourceURL": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7bf53d273fa7c61940a2",
+    "Title": "The Blue Nile’s Robert Bell Dies at 74",
+    "Description": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2abf94b2d54d934073450c/master/pass/GettyImages-1327644938.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798152307,
+    "SourceURL": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5badeeab04d3bb5f61ff",
+    "Title": "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
+    "Description": "When Christmas comes around, it don’t mean a thing if it ain’t got that Bing. With an estimated 50 million physical singles sold, Bing Crosby’s version of “White Christmas” is the best-selling recording of all time, according to Guinness World Records. (The Billboard Hot 100 wasn’t around yet when it came out.) It “deals with [the] singer’s nostalgia for the peaceful, gracious Christmases of yore,” read a review in the Aug. 8, 1942, issue of Billboard. “This tune will become more and more import",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798151618,
+    "SourceURL": "https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1261f835061e0d4d4a68",
+    "Title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+    "Description": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798151492,
+    "SourceURL": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1b315482949b2db6133e",
+    "Title": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
+    "Description": "JISOO is gearing up for a new chapter in her solo career.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798148638,
+    "SourceURL": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_6d4a9a7e24facb202bb8",
     "Title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
     "Description": "Enigmatic Scottish art-pop outfit released just four albums over 40 years, but gained cult following that included fans like Annie Lennox, Peter Gabriel, and Taylor Swift",
@@ -158,7 +259,7 @@
   {
     "id": "news_a7228715654b74aeb161",
     "Title": "Shane MacGowan: The Drunk Poet Who Saved Christmas",
-    "Description": "Editor’s Note: This article was original published in 2023. On November 30th, 2023, Celtic punk legend and The Pogues frontman Shane MacGowan passed away at the age of 65. A gifted songwriter and lyricist, MacGowan left an unmistakable mark on music history, both as a member of The Pogues and…",
+    "Description": "Editor’s Note: This article was originally published in 2023. On November 30th, 2023, Celtic punk legend and The Pogues frontman Shane MacGowan passed away at the age of 65. A gifted songwriter and lyricist, MacGowan left an unmistakable mark on music history, both as a member of The Pogues and…",
     "ImageURL": [
       "https://consequence.net/wp-content/uploads/2023/11/Shane-MacGowan-2.jpeg?quality=80",
       "https://consequence.net/wp-content/uploads/2023/11/shane-macgowan-the-pogues-fairy-tale-of-new-york-Photo-by-Tim-RoneyGetty-Images.jpg?quality=80"
@@ -322,7 +423,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/samaritans_logo_image.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798107414,
     "SourceURL": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
     "Category": "Live News",
@@ -336,7 +437,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Frazer_Harrison_Medios_yMedia.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798104833,
     "SourceURL": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
     "Category": "Releases News",
@@ -928,18 +1029,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_a1f6c4c6fc152295b05e",
-    "Title": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
-    "Description": "Charli xcx’s soundtrack to Wuthering Heights is producing some unexpected drama, as Sky Ferreira renews claims that its song “Chains of Love” leans heavily on one of her own, earlier works without attribution. Both artists bring receipts.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798003821,
-    "SourceURL": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_be8845cf446e6486dda1",
     "Title": "Vhanz Garap Mandiri Album Perdana BERKAH DARI UNDERGROUND",
     "Description": "Vhanz, produser sekaligus anggota kolektif hip-hop PORIS, merilis album solo perdananya bertajuk BERKAH DARI UNDERGROUND pada 18 Desember 2026. Berisi 11 lagu, album ini dikerjakan secara mandiri oleh Vhanz, mulai dari komposisi, penulisan lirik, produksi musik, hingga proses mixing dan mastering.",
@@ -974,30 +1063,6 @@
     "Author": "Rolling Stone",
     "Date": 1797993904,
     "SourceURL": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cab2922287e3a0ceaa55",
-    "Title": "Gone But Not Forgotten: Musicians We Lost in 2026",
-    "Description": "January 2026 started off with a cold, hard fact: Death is inevitable.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797993549,
-    "SourceURL": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cb64a0f1bc6b73eb17de",
-    "Title": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
-    "Description": "While he was best known as an actor/director, Clint Eastwood — whose death was announced Tuesday (Dec. 22) at age 96 — had a long-running musical career that, while certainly not the focus of his creative efforts, he was deeply passionate about.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1797993234,
-    "SourceURL": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2777,62 +2842,6 @@
     "Date": 1797687418,
     "SourceURL": "https://news.pollstar.com/2026/12/19/marshall-arts-ltd-50th-anniversary-hub/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a532d5a5ae5a7464de16",
-    "Title": "Olivia Rodrigo in Las Vegas: Set Times, Opener & Last-Minute Ticket Options",
-    "Description": "Olivia Rodrigo brings “The Unraveled Tour” to Las Vegas’ T-Mobile Arena — just ahead of the holidays — for back-to-back shows on Saturday, December 19th and Sunday, December 20th, 2026. Both Las Vegas dates sold out quickly at the primary box office, a reflection of the tour’s demand as Rodrigo…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Olivia-Rodrigo-Last-minute-Vegas.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797686051,
-    "SourceURL": "https://consequence.net/2026/12/olivia-rodrigo-las-vegas-t-mobile-arena-last-minute-tickets-set-times-opener/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_532a3b7ca9e9f4b9497f",
-    "Title": "Andy King talks plans for Fyre Festival 2.0 and going the “extra mile” for Evian water",
-    "Description": "Andy King has opened up about his plans for the revival of Fyre Festival and reflected on the infamous Evian water incident that made him a viral sensation.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797680336,
-    "SourceURL": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_17c12ad3920395370a21",
-    "Title": "Niall Horan cancels five dates on 2027 US tour",
-    "Description": "Niall Horan has cancelled five dates on the upcoming North American leg of his ‘Dinner Party’ tour.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/niall_horan_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797675894,
-    "SourceURL": "https://www.nme.com/news/music/niall-horan-cancels-five-dates-on-2027-us-tour-3979391",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1055deccd756e87767e0",
-    "Title": "Man pleads guilty to peeing on family at Morgan Wallen concert",
-    "Description": "A man has pleaded guilty to public urination and disorderly conduct after peeing on a family at a Morgan Wallen concert this summer.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/morgan_wallen_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797672677,
-    "SourceURL": "https://www.nme.com/news/music/man-pleads-guilty-to-peeing-on-family-at-morgan-wallen-concert-3979386",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
