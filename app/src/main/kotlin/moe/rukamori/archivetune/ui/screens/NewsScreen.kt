@@ -495,6 +495,26 @@ private fun NewsCard(
                     )
                 }
 
+                // [VoidTune Patch: ticket on-sale dates (issue #12)]
+                // Distinct ISO days from offers.availabilityStarts, shown
+                // verbatim; empty when the source carried no valid offer.
+                val onSaleDates =
+                    item.eventItems
+                        .map { it.onSale }
+                        .filter { it.isNotBlank() }
+                        .distinct()
+                        .sorted()
+                if (onSaleDates.isNotEmpty()) {
+                    Text(
+                        text = stringResource(
+                            R.string.news_on_sale,
+                            onSaleDates.joinToString(", "),
+                        ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+
                 // [VoidTune Patch: non-scheduled statuses surfaced (issue #12)]
                 val specialStatuses =
                     item.eventItems

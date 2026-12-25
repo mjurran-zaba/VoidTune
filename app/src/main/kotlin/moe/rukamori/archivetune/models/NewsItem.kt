@@ -60,6 +60,10 @@ data class NewsEventItem(
     @SerialName("Date") val date: String = "",
     @SerialName("Venue") val venue: String = "",
     @SerialName("Status") val status: String = "",
+    // [VoidTune Patch: ticket on-sale date from schema.org offers (issue #12)]
+    // ISO day emitted only when the source carried a valid
+    // offers.availabilityStarts/validFrom; empty for older payloads.
+    @SerialName("OnSale") val onSale: String = "",
 )
 
 object NewsImageUrlsSerializer : KSerializer<List<String>> {

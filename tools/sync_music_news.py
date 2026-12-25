@@ -264,6 +264,32 @@ def parse_feed(data, source, category, now):
         results.append((card, '\n'.join(lines) + '\n'))
     return results
 
+def event_on_sale(event):
+    """Earliest ticket on-sale date (ISO day) from schema.org offers, or ''.
+
+    Offers may be a single Offer object or a list. availabilityStarts is the
+    schema.org on-sale timestamp; validFrom is accepted as a fallback.
+    Anything unparsable is dropped rather than guessed.
+    """
+    offers = event.get('offers')
+    if isinstance(offers, dict):
+        offers = [offers]
+    if not isinstance(offers, list):
+        return ''
+    dates = []
+    for offer in offers:
+        if not isinstance(offer, dict):
+            continue
+        for key in ('availabilityStarts', 'validFrom'):
+            day = str(offer.get(key, ''))[:10]
+            try:
+                dt.date.fromisoformat(day)
+            except ValueError:
+                continue
+            dates.append(day)
+            break
+    return min(dates) if dates else ''
+
 def parse_frontier(data, now, old):
     """Official promoter's public MusicEvent JSON-LD, grouped per tour.
 
@@ -311,9 +337,15 @@ def parse_frontier(data, now, old):
         location = event.get('location') or {}
         venue = clean(location.get('name', '')) if isinstance(location, dict) else ''
         group = grouped.setdefault(canonical(url), {'name': name, 'dates': [], 'images': []})
-        row = (date, venue, status)
-        if row not in group['dates']:
-            group['dates'].append(row)
+        on_sale = event_on_sale(event)
+        # Same date/venue/status arriving via several offers (or repeated
+        # nodes) merges into one row keeping the earliest on-sale date.
+        merged = next((i for i, r in enumerate(group['dates']) if r[:3] == (date, venue, status)), None)
+        if merged is None:
+            group['dates'].append((date, venue, status, on_sale))
+        else:
+            current = group['dates'][merged][3]
+            group['dates'][merged] = (date, venue, status, min((d for d in (current, on_sale) if d), default=''))
         image = event.get('image')
         if isinstance(image, str) and safe_url(image):
             group['images'].append(image)
@@ -325,9 +357,9 @@ def parse_frontier(data, now, old):
         observed = existing.get(ident, {}).get('Date', now)
         title = group['name']
         description = f"Frontier Touring · {len(dates)} upcoming listed date(s). First listed: {dates[0][0]}. Check the official page for latest status."
-        card = {'id': ident, 'Title': title, 'Description': description, 'ImageURL': list(dict.fromkeys(group['images']))[:1], 'Important': False, 'Author': 'Frontier Touring', 'Date': observed, 'DateNote': 'First observed by VoidTune, not announcement date.', 'SourceURL': url, 'Category': 'Upcoming Tours', 'EventDates': [d[0] for d in dates], 'EventItems': [{'Date': d, 'Venue': v, 'Status': s} for d, v, s in dates], 'SourceKind': 'Official promoter'}
+        card = {'id': ident, 'Title': title, 'Description': description, 'ImageURL': list(dict.fromkeys(group['images']))[:1], 'Important': False, 'Author': 'Frontier Touring', 'Date': observed, 'DateNote': 'First observed by VoidTune, not announcement date.', 'SourceURL': url, 'Category': 'Upcoming Tours', 'EventDates': [d[0] for d in dates], 'EventItems': [{'Date': d, 'Venue': v, 'Status': s, **({'OnSale': o} if o else {})} for d, v, s, o in dates], 'SourceKind': 'Official promoter'}
         lines = [f'# {title}', '', '> Frontier Touring · official promoter listing', '', 'News date shown in the app is first observed by VoidTune, not the concert date.', '', '## Listed upcoming dates', '']
-        lines += [f'- {date} · {venue or "Venue not supplied"} · {status}' for date, venue, status in dates[:40]]
+        lines += [f'- {date} · {venue or "Venue not supplied"} · {status}' + (f' · On sale from {on_sale}' if on_sale else '') for date, venue, status, on_sale in dates[:40]]
         lines += ['', 'Dates and status are copied from structured source data; check the official page before making plans.', '', f'[Official tour details and ticket links]({url})']
         results.append((card, '\n'.join(lines) + '\n'))
     return results

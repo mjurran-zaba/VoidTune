@@ -217,6 +217,7 @@
     <string name="local_copy_failed">Could not save local copy</string>
     <string name="menu_section_void_radio">VoidRadio</string>
     <string name="navigation_more">More</string>
+    <string name="news_on_sale">On sale: %1$s</string>
     <string name="news_event_dates">Event dates: %1$s</string>
     <string name="news_event_status">Event status: %1$s</string>
     <string name="listen_later">Listen Later</string>
