@@ -1112,7 +1112,7 @@ private fun buildCrashReport(
     stack: String,
 ): String =
     buildString {
-        appendLine("ArchiveTune crash report")
+        appendLine("VoidTune crash report")
         if (timestampText.isNotBlank()) appendLine("Time: $timestampText")
         if (versionLabel != null) appendLine("App: $versionLabel")
         appendLine("Package: $packageName")

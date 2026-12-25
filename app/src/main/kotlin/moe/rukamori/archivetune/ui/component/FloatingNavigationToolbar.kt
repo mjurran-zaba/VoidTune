@@ -13,6 +13,7 @@ package moe.rukamori.archivetune.ui.component
 import android.os.SystemClock
 import android.view.ViewConfiguration
 import androidx.compose.animation.Crossfade
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
@@ -29,6 +30,8 @@ import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -49,6 +52,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.util.lerp
 import dev.chrisbanes.haze.HazeState
+import moe.rukamori.archivetune.R
 import moe.rukamori.archivetune.constants.FloatingBarJunctionCornerRadius
 import moe.rukamori.archivetune.constants.FloatingBarOuterCornerRadius
 import moe.rukamori.archivetune.constants.FloatingBarStandaloneCornerRadius
@@ -73,6 +77,15 @@ fun FloatingNavigationToolbar(
     isSelected: (Screens) -> Boolean,
     onItemClick: (Screens, Boolean) -> Unit,
     onSearchItemDoubleClick: (() -> Unit)? = null,
+    // [VoidTune Patch: overflow actions slot (formerly the Home FAB)]
+    // Puzzle-piece slot for Music Recognition / Music Together /
+    // Shuffle. Non-navigational: it never takes a selected state.
+    showOverflowAction: Boolean = false,
+    overflowExpanded: Boolean = false,
+    onOverflowExpandedChange: (Boolean) -> Unit = {},
+    onMusicRecognitionClick: () -> Unit = {},
+    onMusicTogetherClick: () -> Unit = {},
+    onShuffleClick: () -> Unit = {},
 ) {
     if (navigationBarMode == NavigationBarMode.APPLE_MUSIC) {
         AppleMusicNavigationToolbar(
@@ -83,6 +96,12 @@ fun FloatingNavigationToolbar(
             isSelected = isSelected,
             onItemClick = onItemClick,
             onSearchItemDoubleClick = onSearchItemDoubleClick,
+            showOverflowAction = showOverflowAction,
+            overflowExpanded = overflowExpanded,
+            onOverflowExpandedChange = onOverflowExpandedChange,
+            onMusicRecognitionClick = onMusicRecognitionClick,
+            onMusicTogetherClick = onMusicTogetherClick,
+            onShuffleClick = onShuffleClick,
         )
         return
     }
@@ -202,6 +221,72 @@ fun FloatingNavigationToolbar(
                                     )
                                 },
                             )
+                        }
+                        // [VoidTune Patch: overflow actions slot (formerly the Home FAB)]
+                        if (showOverflowAction) {
+                            Box(
+                                modifier =
+                                    Modifier
+                                        .weight(1f)
+                                        .fillMaxHeight(),
+                            ) {
+                                BackHandler(overflowExpanded) { onOverflowExpandedChange(false) }
+                                ShortNavigationBarItem(
+                                    selected = false,
+                                    onClick = { onOverflowExpandedChange(!overflowExpanded) },
+                                    modifier = Modifier.fillMaxSize(),
+                                    icon = {
+                                        Icon(
+                                            painter =
+                                                painterResource(
+                                                    if (overflowExpanded) R.drawable.close else R.drawable.extension,
+                                                ),
+                                            contentDescription = null,
+                                        )
+                                    },
+                                    label = {
+                                        Text(
+                                            text = stringResource(R.string.navigation_more),
+                                            maxLines = 1,
+                                        )
+                                    },
+                                )
+                                DropdownMenu(
+                                    expanded = overflowExpanded,
+                                    onDismissRequest = { onOverflowExpandedChange(false) },
+                                ) {
+                                    DropdownMenuItem(
+                                        text = { Text(stringResource(R.string.music_recognition)) },
+                                        leadingIcon = {
+                                            Icon(painterResource(R.drawable.mic), contentDescription = null)
+                                        },
+                                        onClick = {
+                                            onOverflowExpandedChange(false)
+                                            onMusicRecognitionClick()
+                                        },
+                                    )
+                                    DropdownMenuItem(
+                                        text = { Text(stringResource(R.string.music_together)) },
+                                        leadingIcon = {
+                                            Icon(painterResource(R.drawable.multi_user), contentDescription = null)
+                                        },
+                                        onClick = {
+                                            onOverflowExpandedChange(false)
+                                            onMusicTogetherClick()
+                                        },
+                                    )
+                                    DropdownMenuItem(
+                                        text = { Text(stringResource(R.string.shuffle)) },
+                                        leadingIcon = {
+                                            Icon(painterResource(R.drawable.shuffle), contentDescription = null)
+                                        },
+                                        onClick = {
+                                            onOverflowExpandedChange(false)
+                                            onShuffleClick()
+                                        },
+                                    )
+                                }
+                            }
                         }
                     }
                 }
