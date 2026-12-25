@@ -1540,6 +1540,26 @@ interface DatabaseDao {
     )
     fun recentSongs(limit: Int = 100): Flow<List<Song>>
 
+    // [VoidTune Patch: Long Time No Play rediscovery shelf (issue #11)]
+    // Library songs played at least once, oldest last-play first.
+    // Event history is bounded by prune; result capped by LIMIT.
+    @Transaction
+    @Query(
+        """
+        SELECT song.*
+        FROM song
+        JOIN (
+            SELECT songId, MAX(timestamp) AS lastPlayed
+            FROM event
+            GROUP BY songId
+        ) stale ON song.id = stale.songId
+        WHERE song.inLibrary IS NOT NULL AND song.isMusicVideo = 0 AND song.isPodcast = 0
+        ORDER BY stale.lastPlayed ASC
+        LIMIT :limit
+        """,
+    )
+    fun longTimeNoPlaySongs(limit: Int = 15): Flow<List<Song>>
+
     @Query("SELECT * FROM library_top_mix ORDER BY position LIMIT :limit")
     fun libraryTopMixes(limit: Int): Flow<List<LibraryTopMixEntity>>
 

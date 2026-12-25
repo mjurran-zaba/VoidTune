@@ -141,6 +141,8 @@ fun LibraryMixScreen(
 
     val likedSongsCount by database.likedSongsCount().collectAsState(initial = 0)
     val recentSongs by database.recentSongs(15).collectAsState(initial = emptyList())
+    // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+    val longTimeSongs by database.longTimeNoPlaySongs(15).collectAsState(initial = emptyList())
     val topSize by viewModel.topValue.collectAsStateWithLifecycle(initialValue = "50")
 
     val albums by viewModel.albums.collectAsStateWithLifecycle()
@@ -170,6 +172,9 @@ fun LibraryMixScreen(
     val visibleSpotifyPlaylists = if (showSpotifyPlaylists) spotifyPlaylists else emptyList()
     val recentMediaItems = remember(recentSongs) { recentSongs.map { it.toMediaItem() } }
     val recentlyPlayedTitle = stringResource(R.string.recently_played)
+    // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+    val longTimeMediaItems = remember(longTimeSongs) { longTimeSongs.map { it.toMediaItem() } }
+    val longTimeNoPlayTitle = stringResource(R.string.long_time_no_play)
 
     LaunchedEffect(viewModel) {
         viewModel.topMixEvents.collect { message ->
@@ -305,6 +310,47 @@ fun LibraryMixScreen(
                                                     ListQueue(
                                                         title = recentlyPlayedTitle,
                                                         items = recentMediaItems,
+                                                        startIndex = index,
+                                                    ),
+                                                )
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+                // Mirrors the Recently Played shelf above, oldest last-play first.
+                if (longTimeSongs.isNotEmpty()) {
+                    item(key = "long_time_no_play", contentType = "media_row") {
+                        LibraryMixSection(title = longTimeNoPlayTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                itemsIndexed(
+                                    items = longTimeSongs,
+                                    key = { _, song -> song.id },
+                                    contentType = { _, _ -> "long_time_song" },
+                                ) { index, song ->
+                                    val isActive = song.id == mediaMetadata?.id
+                                    RecentSongCard(
+                                        title = song.song.title,
+                                        subtitle = song.artists.joinToString(", ") { it.name },
+                                        thumbnailUrl = song.song.thumbnailUrl,
+                                        isActive = isActive,
+                                        isPlaying = isActive && isPlaying,
+                                        onClick = {
+                                            if (isActive) {
+                                                playerConnection.player.togglePlayPause()
+                                            } else {
+                                                playerConnection.playQueue(
+                                                    ListQueue(
+                                                        title = longTimeNoPlayTitle,
+                                                        items = longTimeMediaItems,
                                                         startIndex = index,
                                                     ),
                                                 )
