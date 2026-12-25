@@ -243,3 +243,29 @@
   membawa ISRC di salah satu key yang diprobe. Bila tidak, Tier 1 tidak akan pernah berjalan
   (fallback fuzzy tetap bekerja) dan strategi pengganti perlu diputuskan pada Step 1b.
   Upgrade DB v41→v42 di device nyata juga masih menunggu UAT.
+
+## Addendum — Step 2 (#6) dikerjakan (2026-12-25)
+
+- **Koreksi temuan audit dari Step 2**: radio YouTube (automix + infinite queue
+  `AutoLoadMore` + rekomendasi seamless di MusicService) **sudah ada dan berjalan**.
+  Cakupan #6 yang benar-benar belum ada adalah jalur kandidat Spotify dan
+  formalisasi batas-batasnya. Maka Step 2 tidak membangun radio paralel, melainkan:
+  paket baru `radio/` berisi `RadioCandidateSource` (interface bebas-provider),
+  `YouTubeRelatedCandidateSource` (pola related yang sudah terbukti, diformalkan),
+  `SpotifyRecommendationsCandidateSource` (caller pertama `Spotify.recommendations()`
+  dengan klasifikasi outcome 401/403/429/empty + latency yang dicatat sebagai
+  hitungan saja, cooldown 5 menit setelah kegagalan terklasifikasi, resolusi lazy
+  via #1/#2), `CompositeRadioCandidateSource` (fallback berurutan), dan
+  `RadioRefiller` (single-flight mutex, dedupe identitas konservatif
+  — judul+artist sama hanya didedupe bila durasi ≤2s, history terbatas 200,
+  cap per-artist).
+- **Integrasi**: `VoidRadioQueue` (`playback/queues/`) adalah `Queue` biasa
+  (`isRadio=true`) sehingga refill generik `MusicService.extendExplicitQueue()`
+  + `filterPlaybackContent` (explicit/video/blocked) langsung berlaku tanpa
+  menyentuh god file. Titik masuk UI satu item kondisional di PlayerMenu
+  ("VoidRadio from this track", hanya bila track berjalan memiliki Spotify seed);
+  radio automix seamless bawaan tidak diubah.
+- **Batas Step 2**: perilaku entitlement endpoint Spotify tetap belum terverifikasi
+  secara nyata (butuh sesi sah di device) — yang terimplementasi adalah mesin
+  verifikasi + fallback-nya. UI mood (#7), feedback (#8), dan radio penuh (#5)
+  tetap step berikutnya sesuai rencana.

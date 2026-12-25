@@ -93,6 +93,7 @@ import moe.rukamori.archivetune.constants.SpeedDialSongIdsKey
 import moe.rukamori.archivetune.models.MediaMetadata
 import moe.rukamori.archivetune.playback.CanvasArtworkRefetchResult
 import moe.rukamori.archivetune.playback.ExoDownloadService
+import moe.rukamori.archivetune.playback.queues.VoidRadioQueue
 import moe.rukamori.archivetune.ui.component.BottomSheetState
 import moe.rukamori.archivetune.ui.component.ListDialog
 import moe.rukamori.archivetune.ui.component.MenuAction
@@ -379,6 +380,23 @@ fun PlayerMenu(
                         },
                     ),
                 )
+                // [VoidTune Patch: Spotify-seeded VoidRadio entry (issues #5/#6)]
+                // REASON: VoidRadioQueue's Spotify candidate source is only
+                // meaningful with a Spotify seed; the existing seamless
+                // YouTube automix radio above stays the default for all
+                // other tracks and is not replaced.
+                if (mediaMetadata.spotifyTrackId != null) {
+                    add(
+                        MenuAction(
+                            label = stringResource(R.string.start_void_radio),
+                            icon = R.drawable.radio,
+                            onClick = {
+                                playerConnection.playQueue(VoidRadioQueue.create(mediaMetadata))
+                                onDismiss()
+                            },
+                        ),
+                    )
+                }
             }
             if (
                 !isLocalMedia &&
