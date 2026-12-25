@@ -232,7 +232,14 @@
   diklaim, dan pemanggilan `preloadNextTracks(3)` yang sebelumnya dead code.
   Berkaitan dengan catatan #1 di atas: entity ditambah kolom snapshot metadata YouTube karena
   enam kolom identitas saja tidak cukup untuk merekonstruksi `MediaMetadata` tanpa jaringan.
-- **Belum terverifikasi** hingga CI hijau: kompilasi seluruh varian, dan hingga UAT device:
-  apakah payload GQL Spotify sesi sah benar-benar membawa ISRC di salah satu key yang diprobe.
-  Bila tidak, Tier 1 tidak akan pernah berjalan (fallback fuzzy tetap bekerja) dan strategi
-  pengganti perlu diputuskan pada Step 1b.
+- **Hasil CI (PR #15)**: run pertama `51779678711` gagal satu error —
+  smart-cast pada `SongItem.duration` (property modul `:core`) di resolver; diperbaiki dengan
+  pola `?.let` (commit `9829043`). Run kedua `51780378081` **sukses 13m9s**: compile Kotlin,
+  KSP Room (entity+DAO v42), R8 release `assembleGmsMobileUniversalRelease`, upload APK.
+  Catatan: workflow ini hanya menjalankan `assemble`, jadi unit test baru
+  (`SpotifyMappingTest`) **belum** dieksekusi CI mana pun — perlu run `testDebugUnitTest` di
+  lingkungan ber-JDK atau workflow khusus pada step berikutnya.
+- **Belum terverifikasi** hingga UAT device: apakah payload GQL Spotify sesi sah benar-benar
+  membawa ISRC di salah satu key yang diprobe. Bila tidak, Tier 1 tidak akan pernah berjalan
+  (fallback fuzzy tetap bekerja) dan strategi pengganti perlu diputuskan pada Step 1b.
+  Upgrade DB v41→v42 di device nyata juga masih menunggu UAT.
