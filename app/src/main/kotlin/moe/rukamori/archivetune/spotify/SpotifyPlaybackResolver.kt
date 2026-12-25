@@ -355,9 +355,12 @@ object SpotifyPlaybackResolver {
             ResolvedTrack(
                 metadata = metadata,
                 matchScore = score,
+                // ?.let instead of a null check + smart cast: SongItem.duration
+                // is a public property from the :core module, where smart
+                // casts are rejected by the compiler.
                 durationDiffSec =
-                    if (track.durationMs > 0 && best.duration != null) {
-                        abs(best.duration - track.durationMs / 1000)
+                    if (track.durationMs > 0) {
+                        best.duration?.let { abs(it - track.durationMs / 1000) } ?: 0
                     } else {
                         0
                     },
