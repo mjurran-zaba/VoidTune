@@ -241,6 +241,8 @@ fun LibraryMixScreen(
                         onOpenCached = { navController.navigate("cache_playlist/cached") },
                         onOpenLocal = { navController.navigate("local_songs") },
                         onOpenTop = { navController.navigate("top_playlist/$topSize") },
+                        // [VoidTune Patch: Listen Later entry (issue #11)]
+                        onOpenListenLater = { navController.navigate("listen_later") },
                         modifier = Modifier.padding(horizontal = LibraryContentHorizontalPadding),
                     )
                 }
@@ -483,6 +485,8 @@ private fun LibraryQuickAccessBento(
     onOpenCached: () -> Unit,
     onOpenLocal: () -> Unit,
     onOpenTop: () -> Unit,
+    // [VoidTune Patch: Listen Later entry callback (issue #11)]
+    onOpenListenLater: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val heartShape = MaterialShapes.Heart.toShape()
@@ -584,6 +588,15 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.trending_up,
                 accent = Color(0xFFF59E0B), // Radiant Amber Gold
                 onClick = onOpenTop,
+                modifier = Modifier.weight(1f),
+            )
+            // [VoidTune Patch: Listen Later quick access (issue #11)]
+            QuickAccessTile(
+                title = stringResource(R.string.listen_later),
+                subtitle = stringResource(R.string.listen_later_desc),
+                iconRes = R.drawable.bookmark,
+                accent = Color(0xFF5E81AC), // Nordic Frost Blue
+                onClick = onOpenListenLater,
                 modifier = Modifier.weight(1f),
             )
         }

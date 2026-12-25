@@ -39,6 +39,7 @@ import moe.rukamori.archivetune.ui.screens.artist.ArtistItemsScreen
 import moe.rukamori.archivetune.ui.screens.artist.ArtistScreen
 import moe.rukamori.archivetune.ui.screens.artist.ArtistSongsScreen
 import moe.rukamori.archivetune.ui.screens.library.LibraryScreen
+import moe.rukamori.archivetune.ui.screens.library.ListenLaterScreen
 import moe.rukamori.archivetune.ui.screens.library.LocalSongScreen
 import moe.rukamori.archivetune.ui.screens.musicrecognition.MusicRecognitionScreen
 import moe.rukamori.archivetune.ui.screens.musicrecognition.MusicRecognitionDetailsScreen
@@ -129,6 +130,10 @@ fun NavGraphBuilder.navigationBuilder(
     }
     composable("local_songs") {
         LocalSongScreen(navController)
+    }
+    // [VoidTune Patch: Listen Later route (issue #11)]
+    composable("listen_later") {
+        ListenLaterScreen(navController, scrollBehavior)
     }
     composable(LocalSongSettingsRoute) { backStackEntry ->
         val localSongsEntry = remember(backStackEntry) { navController.getBackStackEntry("local_songs") }

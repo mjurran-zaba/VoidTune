@@ -216,6 +216,10 @@
     <string name="local_copy_saved">Saved as local playlist</string>
     <string name="local_copy_failed">Could not save local copy</string>
     <string name="menu_section_void_radio">VoidRadio</string>
+    <string name="listen_later">Listen Later</string>
+    <string name="listen_later_desc">Saved for later</string>
+    <string name="listen_later_empty_title">Nothing saved yet</string>
+    <string name="listen_later_empty_desc">Songs you save to Listen Later from the song menu will appear here.</string>
     <string name="save_to_listen_later">Save to Listen Later</string>
     <string name="remove_from_listen_later">Remove from Listen Later</string>
     <string name="feedback_dislike">Dislike</string>
