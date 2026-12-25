@@ -269,3 +269,8 @@
   secara nyata (butuh sesi sah di device) — yang terimplementasi adalah mesin
   verifikasi + fallback-nya. UI mood (#7), feedback (#8), dan radio penuh (#5)
   tetap step berikutnya sesuai rencana.
+- **Hasil CI Step 2**: run `51782443062` **sukses 16m35s** pada percobaan pertama
+  (compile paket `radio/`, `VoidRadioQueue`, entri PlayerMenu, R8 release, upload APK).
+  Unit test `RadioRefillerTest` tetap belum dieksekusi workflow `assemble` — sama
+  seperti `SpotifyMappingTest`, verifikasinya menunggu run `testDebugUnitTest` di
+  lingkungan ber-JDK atau workflow khusus.
