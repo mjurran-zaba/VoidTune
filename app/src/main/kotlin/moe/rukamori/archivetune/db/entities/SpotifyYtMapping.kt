@@ -47,4 +47,10 @@ data class SpotifyYtMapping(
     val albumTitle: String?,
     val durationSec: Int,
     val explicit: Boolean,
+    // [VoidTune Patch: wrong-recording flag (issue #13)]
+    // REASON: "Wrong version" feedback must be reversible. Flagging keeps
+    // the row (so it can be restored) while the resolver treats the
+    // mapping as a miss and re-resolves on next play; restoring just
+    // clears the flag. Null = active mapping.
+    val flaggedAt: Long? = null,
 )

@@ -16,6 +16,7 @@ import moe.rukamori.archivetune.playback.withQueueEntry
 import moe.rukamori.archivetune.radio.CompositeRadioCandidateSource
 import moe.rukamori.archivetune.radio.RadioCandidate
 import moe.rukamori.archivetune.radio.RadioCandidateSource
+import moe.rukamori.archivetune.radio.RadioFeedbackRecorder
 import moe.rukamori.archivetune.radio.RadioRefiller
 import moe.rukamori.archivetune.radio.RadioSeed
 import moe.rukamori.archivetune.radio.SpotifyRecommendationsCandidateSource
@@ -44,6 +45,12 @@ class VoidRadioQueue(
     private val seedMetadata: MediaMetadata,
     private val refiller: RadioRefiller,
     private val batchSize: Int = DEFAULT_BATCH_SIZE,
+    // [VoidTune Patch: feedback exclusions (issue #8)]
+    // Providers are re-read per refill so newly recorded signals apply
+    // to the next batch without recreating the queue. Defaults keep the
+    // queue usable in tests/previews with no database bound.
+    private val excludedSongIdsProvider: suspend () -> Set<String> = { emptySet() },
+    private val blockedArtistIdsProvider: suspend () -> Set<String> = { emptySet() },
 ) : Queue {
     override val preloadItem: MediaMetadata = seedMetadata
 
@@ -86,6 +93,8 @@ class VoidRadioQueue(
                     seed = currentSeed,
                     limit = batchSize,
                     knownIds = knownIds,
+                    blockedArtistIds = blockedArtistIdsProvider(),
+                    excludedIds = excludedSongIdsProvider(),
                 )
             if (batch.isEmpty()) {
                 // Bounded retries only: a transient failure may recover on
@@ -120,6 +129,8 @@ class VoidRadioQueue(
                                 sources = defaultSources(),
                             ),
                     ),
+                excludedSongIdsProvider = { RadioFeedbackRecorder.excludedSongIds() },
+                blockedArtistIdsProvider = { RadioFeedbackRecorder.excludedArtistIds() },
             )
 
         /** Spotify first (verified/fallback-safe), then proven YouTube related. */

@@ -274,3 +274,38 @@
   Unit test `RadioRefillerTest` tetap belum dieksekusi workflow `assemble` — sama
   seperti `SpotifyMappingTest`, verifikasinya menunggu run `testDebugUnitTest` di
   lingkungan ber-JDK atau workflow khusus.
+
+## Addendum — Step 3 (#3 audit) + Step 4 (#13) dikerjakan (2026-12-25)
+
+- **Step 3 = audit statis Trinity, tanpa perubahan kode player** (pengukuran jank
+  membutuhkan device; player yang sudah mulus tidak ditulis ulang):
+  - `CanvasArtworkPlayer`: ExoPlayer khusus per permukaan, `REPEAT_MODE_ONE`,
+    watchdog stall (cek 1s, timeout 5s → fallback), gating lifecycle `STARTED`,
+    pause/resume mengikuti playback. Dipakai di **5 permukaan**
+    (PlayerComponents ×2, Thumbnail, V11PlayerContent, ImmersivePlayerScreen).
+  - Kebijakan jaringan Canvas sudah menghormati `wifiOnly` dan `lowDataMode`
+    terhadap koneksi metered (`CanvasModels.networkAllowed`); **tidak ditemukan
+    gate battery-saver khusus OS** — dicatat sebagai gap kandidat #14.
+  - Lirik & Canvas adalah **layar terpisah** (LyricsScreen vs permukaan player),
+    bukan overlay simultan harfiah seperti bunyi acceptance #3. Ini keputusan
+    desain yang sudah berjalan; mengubahnya jadi overlay adalah redesign —
+    ditunda sebagai keputusan produk, bukan perbaikan diam-diam.
+  - LRCLIB adalah 1 dari 15 provider dengan preferensi provider pilihan user;
+    nama provider lirik sudah ditampilkan UI (`LyricsSourceLabel`), jadi
+    eksposur sumber lirik di #13 sebagian sudah ada. Label word-sync vs
+    line-sync sebagai teks belum terekspos (gap tercatat).
+- **Step 4 (#13)**: MediaInfo kini menampilkan **Requested quality** (preferensi
+  `AudioQuality`, dibaca ViewModel dari DataStore) terpisah dari baris format
+  stream-actual, plus **Stream source/variant** yang sebelumnya dibuang saat
+  pemetaan `FormatEntity → MediaInfoFormat`. Aksi **Wrong version** di PlayerMenu
+  (khusus track berspotify-seed) bersifat toggle flag/restore: flagging membatalkan
+  pemakaian mapping tanpa menghapusnya, tap kedua memulihkan;
+  selalu mencatat sinyal `WRONG_VERSION` on-device. Tidak ada label
+  lossless/bit-perfect baru yang dikarang dari preferensi.
+- **Fondasi schema v43** (satu bump untuk tiga additive change): kolom
+  `spotify_yt_mapping.flaggedAt`, tabel `listen_later`, tabel `radio_feedback`.
+  Termasuk di dalamnya fondasi #8: `RadioFeedbackRecorder` (bind seperti resolver,
+  fail-open), eksklusi feedback di `RadioRefiller`/`VoidRadioQueue`,
+  retensi event terbatas 5.000 baris di dalam transaksi insert history,
+  dan reset privasi kini ikut menghapus feedback. UI Listen Later menyusul
+  di Step 9.

@@ -39,6 +39,7 @@ import moe.rukamori.archivetune.db.entities.EventWithSong
 import moe.rukamori.archivetune.db.entities.FormatEntity
 import moe.rukamori.archivetune.db.entities.LibraryTopMixEntity
 import moe.rukamori.archivetune.db.entities.LibraryTopMixSongMap
+import moe.rukamori.archivetune.db.entities.ListenLaterEntity
 import moe.rukamori.archivetune.db.entities.LikedSongDate
 import moe.rukamori.archivetune.db.entities.ListeningBySlot
 import moe.rukamori.archivetune.db.entities.ListeningTotals
@@ -53,6 +54,7 @@ import moe.rukamori.archivetune.db.entities.PlaylistSong
 import moe.rukamori.archivetune.db.entities.PlaylistSongMap
 import moe.rukamori.archivetune.db.entities.PlaylistTagMap
 import moe.rukamori.archivetune.db.entities.PodcastEntity
+import moe.rukamori.archivetune.db.entities.RadioFeedbackEntity
 import moe.rukamori.archivetune.db.entities.RelatedSongMap
 import moe.rukamori.archivetune.db.entities.SearchHistory
 import moe.rukamori.archivetune.db.entities.SetVideoIdEntity
@@ -77,6 +79,9 @@ import java.text.Collator
 import java.time.LocalDateTime
 import java.time.ZoneOffset
 import java.util.Locale
+
+// [VoidTune Patch: listen-history retention cap (issue #8)]
+private const val MAX_LISTEN_HISTORY_ROWS = 5000
 
 @Dao
 interface DatabaseDao {
@@ -1879,6 +1884,68 @@ interface DatabaseDao {
 
     @Query("DELETE FROM spotify_yt_mapping WHERE spotifyTrackId = :spotifyTrackId")
     suspend fun deleteSpotifyYtMapping(spotifyTrackId: String)
+
+    // [VoidTune Patch: wrong-recording flag (issue #13)]
+    // Setting flaggedAt makes the resolver treat the row as a miss while
+    // keeping it restorable; clearing it (null) reactivates the old match.
+    @Query("UPDATE spotify_yt_mapping SET flaggedAt = :flaggedAt WHERE spotifyTrackId = :spotifyTrackId")
+    suspend fun setSpotifyYtMappingFlaggedAt(
+        spotifyTrackId: String,
+        flaggedAt: Long?,
+    )
+
+    // [VoidTune Patch: Listen Later + radio feedback access (issues #11/#8)]
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertListenLater(entry: ListenLaterEntity)
+
+    @Query("DELETE FROM listen_later WHERE songId = :songId")
+    suspend fun deleteListenLater(songId: String)
+
+    @Query("SELECT songId FROM listen_later WHERE songId = :songId LIMIT 1")
+    suspend fun listenLaterSongId(songId: String): String?
+
+    @Transaction
+    @Query(
+        """
+        SELECT song.* FROM song
+        INNER JOIN listen_later ON listen_later.songId = song.id
+        ORDER BY listen_later.addedAt DESC
+        """,
+    )
+    fun listenLaterSongs(): Flow<List<Song>>
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertRadioFeedback(feedback: RadioFeedbackEntity)
+
+    @Query("SELECT songId FROM radio_feedback WHERE signal IN (:signals)")
+    suspend fun radioFeedbackSongIds(signals: List<String>): List<String>
+
+    @Query("SELECT artistId FROM radio_feedback WHERE signal IN (:signals) AND artistId IS NOT NULL")
+    suspend fun radioFeedbackArtistIds(signals: List<String>): List<String>
+
+    @Query("DELETE FROM radio_feedback")
+    suspend fun clearRadioFeedback()
+
+    // [VoidTune Patch: bounded listen-history retention (issue #8)]
+    // The event table previously grew without bound (only full clear
+    // existed). Pruning keeps the newest MAX_LISTEN_HISTORY_ROWS rows —
+    // enough for quick picks/stats, bounded for storage and privacy.
+    @Query("SELECT COUNT(*) FROM event")
+    suspend fun listenEventCount(): Int
+
+    @Query("SELECT id FROM event ORDER BY id ASC LIMIT :limit")
+    suspend fun oldestListenEventIds(limit: Int): List<Long>
+
+    @Query("DELETE FROM event WHERE id IN (:ids)")
+    suspend fun deleteListenEventsByIds(ids: List<Long>)
+
+    @Transaction
+    suspend fun pruneListenHistory(maxRows: Int = MAX_LISTEN_HISTORY_ROWS) {
+        val excess = listenEventCount() - maxRows
+        if (excess > 0) {
+            deleteListenEventsByIds(oldestListenEventIds(excess))
+        }
+    }
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     fun insert(playCountEntity: PlayCountEntity): Long

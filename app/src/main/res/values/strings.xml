@@ -209,6 +209,12 @@
     <string name="edit">Edit</string>
     <string name="start_radio">Start radio</string>
     <string name="start_void_radio">VoidRadio from this track</string>
+    <string name="wrong_version">Wrong version</string>
+    <string name="wrong_version_flagged">Wrong version marked — it will be re-resolved on next play. Tap again to restore.</string>
+    <string name="wrong_version_restored">Previous match restored</string>
+    <string name="media_info_requested_quality">Requested quality</string>
+    <string name="media_info_stream_source">Stream source</string>
+    <string name="media_info_stream_variant">Stream variant</string>
     <string name="start_mix">Start mix</string>
     <string name="play">Play</string>
     <string name="widget_pause">Pause</string>

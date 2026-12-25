@@ -53,6 +53,7 @@ class RadioRefiller(
         limit: Int,
         knownIds: Set<String>,
         blockedArtistIds: Set<String> = emptySet(),
+        excludedIds: Set<String> = emptySet(),
     ): List<RadioCandidate> =
         mutex.withLock {
             if (limit <= 0) return@withLock emptyList()
@@ -61,7 +62,11 @@ class RadioRefiller(
             val filtered =
                 filterRadioCandidates(
                     candidates = result.candidates,
-                    knownIds = knownIds,
+                    // [VoidTune Patch: feedback exclusions (issue #8)]
+                    // Explicit user signals (dislike/block/wrong-version)
+                    // exclude exactly like already-queued ids. A mere skip
+                    // is never recorded, so skips cannot exclude.
+                    knownIds = knownIds + excludedIds,
                     recentIds = recentIds,
                     blockedArtistIds = blockedArtistIds,
                     maxPerArtist = maxPerArtist,

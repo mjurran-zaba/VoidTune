@@ -6984,13 +6984,21 @@ class MusicService :
                     insert(mediaMetadata)
                 }
 
-                insert(
-                    Event(
-                        songId = mediaId,
-                        timestamp = LocalDateTime.now(),
-                        playTime = playTimeMs,
-                    ),
-                ).takeIf { it > 0L }
+                val eventId =
+                    insert(
+                        Event(
+                            songId = mediaId,
+                            timestamp = LocalDateTime.now(),
+                            playTime = playTimeMs,
+                        ),
+                    ).takeIf { it > 0L }
+                // [VoidTune Patch: bounded listen-history retention (issue #8)]
+                // Keeps the newest MAX_LISTEN_HISTORY_ROWS events inside the
+                // same transaction; oldest rows are pruned, never the new one.
+                if (eventId != null) {
+                    pruneListenHistory()
+                }
+                eventId
             }
         } catch (_: SQLException) {
             null

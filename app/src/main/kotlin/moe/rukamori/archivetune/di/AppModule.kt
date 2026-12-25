@@ -25,6 +25,7 @@ import dagger.hilt.components.SingletonComponent
 import moe.rukamori.archivetune.constants.MaxSongCacheSizeKey
 import moe.rukamori.archivetune.db.InternalDatabase
 import moe.rukamori.archivetune.db.MusicDatabase
+import moe.rukamori.archivetune.radio.RadioFeedbackRecorder
 import moe.rukamori.archivetune.spotify.SpotifyPlaybackResolver
 import moe.rukamori.archivetune.storage.StorageFolderKind
 import moe.rukamori.archivetune.storage.StorageLocationRepository
@@ -154,6 +155,8 @@ object AppModule {
             // its L2 store without changing any call site. Binding is
             // fail-open: until this runs, resolution uses only L1 + network.
             SpotifyPlaybackResolver.bindDatabase(database)
+            // [VoidTune Patch: bind on-device radio feedback (issue #8)]
+            RadioFeedbackRecorder.bindDatabase(database)
         }
 
     @Singleton

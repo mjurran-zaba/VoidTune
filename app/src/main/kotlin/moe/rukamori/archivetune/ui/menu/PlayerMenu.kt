@@ -94,6 +94,9 @@ import moe.rukamori.archivetune.models.MediaMetadata
 import moe.rukamori.archivetune.playback.CanvasArtworkRefetchResult
 import moe.rukamori.archivetune.playback.ExoDownloadService
 import moe.rukamori.archivetune.playback.queues.VoidRadioQueue
+import moe.rukamori.archivetune.radio.RadioFeedbackRecorder
+import moe.rukamori.archivetune.radio.RadioFeedbackSignal
+import moe.rukamori.archivetune.spotify.SpotifyPlaybackResolver
 import moe.rukamori.archivetune.ui.component.BottomSheetState
 import moe.rukamori.archivetune.ui.component.ListDialog
 import moe.rukamori.archivetune.ui.component.MenuAction
@@ -392,6 +395,37 @@ fun PlayerMenu(
                             icon = R.drawable.radio,
                             onClick = {
                                 playerConnection.playQueue(VoidRadioQueue.create(mediaMetadata))
+                                onDismiss()
+                            },
+                        ),
+                    )
+                    // [VoidTune Patch: wrong-version toggle (issue #13)]
+                    // First tap flags the cached mapping (kept, so it stays
+                    // restorable) and records WRONG_VERSION feedback locally;
+                    // tapping again restores the previous match. The current
+                    // playback is never interrupted.
+                    add(
+                        MenuAction(
+                            label = stringResource(R.string.wrong_version),
+                            icon = R.drawable.error,
+                            onClick = {
+                                val spotifyTrackId = mediaMetadata.spotifyTrackId
+                                if (spotifyTrackId != null) {
+                                    coroutineScope.launch {
+                                        if (SpotifyPlaybackResolver.isMappingFlagged(spotifyTrackId)) {
+                                            SpotifyPlaybackResolver.restoreMapping(spotifyTrackId)
+                                            Toast.makeText(context, R.string.wrong_version_restored, Toast.LENGTH_SHORT).show()
+                                        } else {
+                                            SpotifyPlaybackResolver.flagMappingWrong(spotifyTrackId)
+                                            RadioFeedbackRecorder.record(
+                                                signal = RadioFeedbackSignal.WRONG_VERSION,
+                                                songId = mediaMetadata.id,
+                                                artistId = mediaMetadata.artists.firstOrNull()?.id,
+                                            )
+                                            Toast.makeText(context, R.string.wrong_version_flagged, Toast.LENGTH_SHORT).show()
+                                        }
+                                    }
+                                }
                                 onDismiss()
                             },
                         ),

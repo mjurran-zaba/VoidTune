@@ -94,13 +94,19 @@ object SpotifyPlaybackResolver {
                         runCatching { db.spotifyYtMapping(trackId) }.getOrNull()
                     }
                 if (mapping != null) {
-                    if (System.currentTimeMillis() - mapping.resolvedAt <= MAPPING_TTL_MS) {
+                    // [VoidTune Patch: flagged mappings are misses, not deletions (issue #13)]
+                    if (mapping.flaggedAt == null &&
+                        System.currentTimeMillis() - mapping.resolvedAt <= MAPPING_TTL_MS
+                    ) {
                         val metadata = mapping.toMediaMetadata(track)
                         mutex.withLock { cache[trackId] = metadata }
                         return@withContext metadata
                     }
-                    // Stale: drop the row and re-resolve below.
-                    runCatching { database?.deleteSpotifyYtMapping(trackId) }
+                    if (mapping.flaggedAt == null) {
+                        // Stale: drop the row and re-resolve below. A flagged
+                        // row is kept so the user can still restore it.
+                        runCatching { database?.deleteSpotifyYtMapping(trackId) }
+                    }
                 }
             }
 
@@ -141,6 +147,45 @@ object SpotifyPlaybackResolver {
         if (spotifyTrackId.isBlank()) return
         mutex.withLock { cache.remove(spotifyTrackId) }
         runCatching { database?.deleteSpotifyYtMapping(spotifyTrackId) }
+    }
+
+    /**
+     * Flags a mapping as wrong-recording (issue #13) without deleting it:
+     * the resolver will re-resolve on next play, but [restoreMapping] can
+     * bring the previous match back. Returns true when a row was flagged.
+     * Fail-open: without a bound database this is a no-op returning false.
+     */
+    suspend fun flagMappingWrong(spotifyTrackId: String): Boolean {
+        if (spotifyTrackId.isBlank()) return false
+        mutex.withLock { cache.remove(spotifyTrackId) }
+        val db = database ?: return false
+        return runCatching {
+            val exists = db.spotifyYtMapping(spotifyTrackId) != null
+            if (exists) {
+                db.setSpotifyYtMappingFlaggedAt(spotifyTrackId, System.currentTimeMillis())
+            }
+            exists
+        }.getOrDefault(false)
+    }
+
+    /** Clears a wrong-recording flag, reactivating the previous match. */
+    suspend fun restoreMapping(spotifyTrackId: String): Boolean {
+        if (spotifyTrackId.isBlank()) return false
+        mutex.withLock { cache.remove(spotifyTrackId) }
+        val db = database ?: return false
+        return runCatching {
+            val exists = db.spotifyYtMapping(spotifyTrackId) != null
+            if (exists) {
+                db.setSpotifyYtMappingFlaggedAt(spotifyTrackId, null)
+            }
+            exists
+        }.getOrDefault(false)
+    }
+
+    suspend fun isMappingFlagged(spotifyTrackId: String): Boolean {
+        if (spotifyTrackId.isBlank()) return false
+        val db = database ?: return false
+        return runCatching { db.spotifyYtMapping(spotifyTrackId)?.flaggedAt != null }.getOrDefault(false)
     }
 
     /** Rebuilds [MediaMetadata] from an L2 row plus what the track already knows. */
