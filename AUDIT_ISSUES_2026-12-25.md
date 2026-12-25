@@ -309,3 +309,62 @@
   retensi event terbatas 5.000 baris di dalam transaksi insert history,
   dan reset privasi kini ikut menghapus feedback. UI Listen Later menyusul
   di Step 9.
+
+## Addendum final — Step 5 s/d 11 selesai dieksekusi (2026-12-25)
+
+Semua batch terverifikasi CI (assemble release + R8) di branch ini:
+A `51785035329` GAGAL (signature `dataStore.get` — `AudioQualityKey` adalah
+`Key<String>`; diperbaiki ke pola `preferences[key].toEnum(AUTO)`),
+B `51785827800` GAGAL (edit paralel satu file saling menimpa — semua edit
+hilang dipulihkan berurutan + inventaris simbol sebelum push),
+C `51786707077` SUKSES, D `51788579663` SUKSES, E `51790014160` SUKSES.
+
+- **Step 5 (#4, dua arah)**: tombol **Save local copy** di header playlist
+  Spotify → resolve semua track (konkurensi terbatas 4, pola yang sama
+  dengan unduhan playlist) → simpan lagu + playlist lokal baru dalam satu
+  transaksi Room. Playlist sumber tidak pernah diubah (copy, bukan sync).
+  Arah balik (export playlist lokal ke Spotify) belum dibangun.
+- **Step 6 (#8)**: aksi eksplisit di SongMenu — **Dislike / Block track /
+  Block artist** dengan konfirmasi toast; tercatat on-device lewat
+  `RadioFeedbackRecorder` dan dihormati `VoidRadioQueue` saat refill.
+  Skip TIDAK pernah direkam sebagai sinyal. Retensi history 5.000 baris
+  + reset privasi ikut menghapus feedback sudah tayang di Batch A.
+- **Step 7 (#7) TIDAK dibangun — gate belum terpenuhi**: API browse
+  mood/genre berada di submodule `:core` yang tidak dapat diverifikasi
+  dari lingkungan ini, dan acceptance issue mensyaratkan evaluation set
+  ID/JP/campuran + label lolos a11y-review sebelum UI. Membangun UI di
+  atas API yang belum terverifikasi akan menjadi tebakan; fondasi yang
+  dibutuhkan (jalur browse `youtube_browse/{browseId}`) sudah ada.
+- **Step 8 (#5) parsial**: fondasi #6 + entri PlayerMenu "VoidRadio from
+  this track" sudah tayang (Step 2). Radio seamless penuh ditunda secara
+  sadar: `MusicService.recommendationQueue` bertipe `YouTubeQueue?`, dan
+  memaksakannya berarti menulis ulang jalur di god-file 9.310 baris —
+  bertentangan dengan batasan kerja hati-hati. Increment berikutnya yang
+  aman: queue radio berbahan seed artis/album setelah reverse-lookup
+  mapping tersedia.
+- **Step 9 (#11)**: toggle **Save to Listen Later** di SongMenu (terpisah
+  dari liked/inLibrary), layar **Listen Later** (route `listen_later`,
+  urut bookmark terbaru, play/shuffle, long-press menu) dan tile
+  quick-access di Library. Recently Added berbasis timestamp dan resume
+  semantik asli masih parsial (fondasi `addedAt` kini ada).
+- **Step 10 (#9/#10)**: NewsItem kini mengekspos field terstruktur yang
+  sudah lama di-emit pipeline (`Category`, `SourceURL`, `SourceKind`,
+  `DateNote`, `EventDates`) dan kartu berita menampilkannya (chip
+  kategori + baris tanggal event). Identitas artis/follow/heard-state
+  masih belum ada — itu butuh schema penyimpanan baru, bukan sekadar UI.
+- **Step 11 (#12)**: pipeline kini juga meng-emit `EventItems`
+  (Date+Venue+Status per tanggal, dari JSON-LD MusicEvent yang sama);
+  app menampilkan status non-scheduled (Postponed/Cancelled) secara
+  eksplisit. Test Python 34/34 hijau lokal. Batas jujur: tanggal on-sale
+  tiket tidak di-emit sumber saat ini (offers tidak diparsing), jadi
+  tidak dikarang; `DateNote` tetap menegaskan tanggal app = first-observed,
+  bukan tanggal konser/pengumuman.
+- **#14 (paralel)**: tercatat sebagai gap terukur — tidak ada gate
+  battery-saver khusus Canvas; layar baru mengikuti pola komponen expo
+  yang ada (semantics label dari `MediaDetailAction` bawaan).
+
+Sisa utang yang sama seperti sebelumnya: unit test Kotlin belum
+dijalankan CI manapun (workflow hanya assemble); schema `42.json`/`43.json`
+belum ter-commit (UniversalMigration yang menangani upgrade); seluruh
+verifikasi runtime (ISRC Tier-1, entitlement recommendations Spotify,
+migrasi v41→v42→v43, clone/feedback/listen-later di device) menunggu UAT.
