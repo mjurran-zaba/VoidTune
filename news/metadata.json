@@ -20,6 +20,134 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_03cfab94dda388fddd8c",
+    "Title": "Forever No. 1: Frankie Valli, ‘Grease’",
+    "Description": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No. 1 single — by taking an extended look back at the chart-topping songs that made them part of this exclusive club. Here, we honor Frankie Valli, who died on Dec. 20 at age 92, with a look at his final No. 1: the cinematic disco strutter “Grease.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798211575,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4a903714afd0fb7474d7",
+    "Title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+    "Description": "Wham! have made UK chart history by securing the Christmas Number One with ‘Last Christmas’ for a record third time.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/wham_george_andrew.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798211410,
+    "SourceURL": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4bbde4b64c95fa46cfec",
+    "Title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+    "Description": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798211044,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7d1955d8a1e5933d4460",
+    "Title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+    "Description": "From career milestones to new music releases to major announcements and those little important moments, Billboard highlights uplifting moments in Latin music. In this special holiday edition, we look at how Latin artists gave back to their communities and spread Christmas cheer this week.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798210800,
+    "SourceURL": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6f2bff6c743b98bdd842",
+    "Title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
+    "Description": "As 1995 gave way to 1996, Mariah Carey was on top of the world — or at the very least, on top of the two marquee Billboard charts, where her Daydream album was still reigning on the Billboard 200 and her towering Boyz II Men duet “One Sweet Day” was really getting going atop the Billboard Hot 100. Soon, the latter would make chart history while the former would spawn a third consecutive No. 1 hit — though neither the album nor any of its hits would end up taking home hardware at the Grammys. But",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798210552,
+    "SourceURL": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3908b11cebbb828bd4de",
+    "Title": "12/28 ROCK BEATS CANCER presents ROCK ～The Elements that Shaped Akira Takasaki～当日券情報！",
+    "Description": "来年、ギタリスト・デビュー50周年を迎える高崎晃の原点となる、兄弟の影響で聞き始めた洋楽。そして樋口宗孝との出会い。LAZYとしてデビューし、LOUDNESSとして45年間プレイし続けてきたロック・ギタリストの現在進行形を、ゲストに幼少の頃からの朋友である影山ヒロノブ（LAZY/JAM Project）と、高崎を師と慕うe-ZUKA(GRANRODEO)らと共に、様々なスタイルで繰り出される高崎晃のギターに酔いしれる特別な一夜。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1798190641,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/25/110574/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_50ec693d83bf6a06d932",
+    "Title": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch",
+    "Description": "Rosalía has released a new concert film documenting her acclaimed ‘Lux’ world tour as a Christmas gift to fans.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/rosalia_lux_tour.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798185879,
+    "SourceURL": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4f47e3f4068051848951",
+    "Title": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
+    "Description": "U2’s Bono and The Edge have released a Christmas music special in memory of Glen Hansard – watch it in full below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/bono_glen_hansard.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798182757,
+    "SourceURL": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_818aec9e55775c37b2ef",
+    "Title": "ARI HICKS 来日公演中止のお知らせ",
+    "Description": "2027年2月2日（火）代官山SPACE ODDにて開催を予定しておりましたARI HICKS来日公演は、諸般の事情により中止となりました。",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1798178418,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/25/110466/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2d0b1bb7b556de46b4e9",
+    "Title": "Arash Buana Gandeng Keshya Valerie dalam Singel Terbaru Kite",
+    "Description": "Arash Buana melanjutkan perjalanan pencarian dirinya melalui singel terbaru berjudul “Kite” bersama Keshya Valerie. Dirilis pada 14 Desember 2026, lagu ini menjadi bagian dari album mendatang Arash, The Messenger. Setelah sebelumnya menghadirkan “Rika” dan “Sea”, kali ini ia mengangkat cerita tentang kehilangan arah, melepaskan kendali, dan menemukan kekuatan untuk tetap melangkah di tengah ketidakpastian.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-57.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798174842,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/arash-buana-gandeng-keshya-valerie-dalam-singel-terbaru-kite/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_d57b433f7af6060c824b",
     "Title": "Caamp 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-01. Check the official page for latest status.",
@@ -369,10 +497,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/jack_bevan_foals.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798115663,
     "SourceURL": "https://www.nme.com/news/music/foals-drummer-jack-bevan-cameo-soundtrack-appearance-robert-eggers-werwulf-3979881",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -409,10 +537,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/eurovision_song_contest.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798109594,
     "SourceURL": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -783,18 +911,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_349d35f6d7ad2ac1909e",
-    "Title": "Latin Christmas Songs & Albums for Your 2026 Playlist: Thalia, Chino Pacas, Ryan Castro & More",
-    "Description": "December marks a warm welcome to the holiday season, and what better way to celebrate than with new, festive music?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798051629,
-    "SourceURL": "https://www.billboard.com/lists/latin-christmas-songs-albums-2026-chino-pacas-ryan-castro/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_d354a55ad4213046e9ae",
     "Title": "Justin Timberlake says he “felt like a piece of shit” after DWI arrest",
     "Description": "Justin Timberlake has said he “felt like a piece of shit” following his DWI arrest in 2024, while comparing quitting alcohol to a “breakup”.",
@@ -837,18 +953,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_ffd64d8d72f6787b28fe",
-    "Title": "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’",
-    "Description": "Daniel Radcliffe knows his strengths and weaknesses. And while the former Harry Potter star has had a wildly eclectic career since breaking out as a child star in the wizarding series as a chile, one performance skill he’s still not sure about is his dancing skills.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798035797,
-    "SourceURL": "https://www.billboard.com/culture/tv-film/daniel-radcliffe-expectations-low-dance-megan-thee-stallion-1236412413/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_bdec61ae0c9584791bdd",
     "Title": "6ingercake Gandeng Nediva dalam Singel Terbaru unravel",
     "Description": "Musisi independen asal Denpasar, Bali, 6ingercake, kembali melanjutkan perjalanan bermusiknya melalui singel terbaru berjudul “unravel”. Dirilis pada 27 November 2026, proyek bedroom pop yang digawangi Ricko Pandit ini menggandeng solois Nediva untuk menghadirkan cerita tentang kehilangan kehangatan dari tempat yang dahulu terasa seperti rumah. Lagu tersebut menjadi kelanjutan dari babak baru 6ingercake setelah sebelumnya memperkenalkan “fate wins, as usual” pada September 2026.",
@@ -860,18 +964,6 @@
     "Date": 1798034437,
     "SourceURL": "https://pophariini.com/news/6ingercake-gandeng-nediva-dalam-singel-terbaru-unravel/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_eadff9ea00031c60a3d6",
-    "Title": "Bunnie XO Asks Fans to Stop Inquiring About Jelly Roll Divorce Because She Says She Legally Can’t Discuss It Due to ‘Ironclad NDA’",
-    "Description": "Bunnie Xo is well aware that many of you are dying to know more about her marriage, and divorce, from country star Jelly Roll. But on this week’s edition of her Dumb Blonde podcast, Bunnie definitively said she won’t, and legally can’t, discuss the terms of their split.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798032765,
-    "SourceURL": "https://www.billboard.com/culture/lifestyle/bunnie-xo-stop-asking-jelly-roll-divorce-ironclad-nda-1236412402/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2748,100 +2840,6 @@
     "Date": 1797763113,
     "SourceURL": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cf69149c59880f30d105",
-    "Title": "Martin Shkreli’s lawyers reportedly want out of Wu-Tang Clan ‘Once Upon A Time In Shaolin’ lawsuit due to unpaid bills",
-    "Description": "Martin Shkreli’s lawyers reportedly want to withdraw from representing him in a lawsuit over Wu-Tang Clan’s ‘Once Upon A Time In Shaolin’, claiming he has failed to pay his legal fees.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/martin_shkreli_2017.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797759798,
-    "SourceURL": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3f8d08ddaf5a5a9dee35",
-    "Title": "Liam Gallagher responds to reports of Noel working on over 50 tracks for new solo album",
-    "Description": "Liam Gallagher has responded to reports that his brother Noel has been working on over 50 songs for a potential new solo album.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/liam_noel_gallagher.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797756231,
-    "SourceURL": "https://www.nme.com/news/music/liam-gallagher-responds-reports-noel-working-over-50-tracks-new-solo-album-3979402",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_163de0fead7ea70ce327",
-    "Title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
-    "Description": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797754637,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3c282715f51055b61838",
-    "Title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
-    "Description": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797703322,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_af5974dee7cfe547e97a",
-    "Title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
-    "Description": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo-scaled.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797700516,
-    "SourceURL": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c49c3894b766ea0ba4f4",
-    "Title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
-    "Description": "A Lil Wayne biopic is in the works for A24, and it’s being produced by Jonah Hill, according to a recent interview with the rapper’s agent. Mike G, Lil Wayne’s agent at UTA, revealed on entertainment series AvA LIVE that the biopic on the New Orleans rapper has been in…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-Press-Photo.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-and-Jonah-Hill-scaled.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797693746,
-    "SourceURL": "https://consequence.net/2026/12/lil-wayne-biopic/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cf9e38f620235437e11f",
-    "Title": "Marshall Arts Ltd. 50th Anniversary Hub",
-    "Description": "Pollstar’s Year-End issue features one of the most well-respected promoters on earth on its cover, Marshall Art Ltd., which celebrates 50 years at the top of this industry this year. To make sure you don’t miss any of its rich history, we’ve gathered all stories in on place, from the main feature to well-wishes from friends and parters to a photographic trip down memory lane.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797687418,
-    "SourceURL": "https://news.pollstar.com/2026/12/19/marshall-arts-ltd-50th-anniversary-hub/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   }
 ]
