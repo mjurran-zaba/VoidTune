@@ -83,9 +83,11 @@ class MediaInfoViewModel @Inject constructor(
             observeMediaInfo(videoId)
                 .map<MediaInfoData, MediaInfoState<MediaInfoUiModel>> { data ->
                     // [VoidTune Patch: read the requested-quality preference (issue #13)]
+                    // AudioQualityKey stores the enum name as a string.
                     // Flow.map's transform is suspending, so this stays on
                     // the collection path without extra jobs or races.
-                    val requestedQuality = context.dataStore.get(AudioQualityKey, AudioQuality.AUTO)
+                    val requestedQuality =
+                        context.dataStore.data.first()[AudioQualityKey].toEnum(AudioQuality.AUTO)
                     MediaInfoState.Success(mapData(videoId, volume, data, requestedQuality))
                 }
                 .catch { failure -> emit(failure.asMediaInfoError()) }

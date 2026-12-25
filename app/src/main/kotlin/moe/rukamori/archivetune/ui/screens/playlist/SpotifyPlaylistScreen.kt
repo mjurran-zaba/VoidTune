@@ -263,6 +263,15 @@ fun SpotifyPlaylistScreen(
                         removeCompleted = false,
                     )
                 }
+
+                // [VoidTune Patch: local-clone outcome feedback (issue #4)]
+                SpotifyPlaylistEvent.CloneFinished -> {
+                    snackbarHostState.showSnackbar(localCopySavedMessage)
+                }
+
+                SpotifyPlaylistEvent.CloneFailed -> {
+                    snackbarHostState.showSnackbar(localCopyFailedMessage)
+                }
             }
         }
     }
@@ -455,6 +464,29 @@ fun SpotifyPlaylistScreen(
                                     contentColor = contentColor,
                                     onClick = viewModel::reload,
                                 )
+                                // [VoidTune Patch: save-as-local-playlist action (issue #4)]
+                                // Local copy of this Spotify playlist; the
+                                // source playlist is never modified.
+                                if (tracks.isNotEmpty()) {
+                                    MediaDetailAction(
+                                        contentDescription = R.string.clone_playlist_local,
+                                        contentColor = contentColor,
+                                        enabled = !state.isLoading && !state.isCloning,
+                                        onClick = { viewModel.cloneToLocalPlaylist() },
+                                    ) {
+                                        if (state.isCloning) {
+                                            CircularWavyProgressIndicator(
+                                                modifier = Modifier.size(22.dp),
+                                            )
+                                        } else {
+                                            Icon(
+                                                painter = painterResource(R.drawable.copy),
+                                                contentDescription = null,
+                                                modifier = Modifier.size(22.dp),
+                                            )
+                                        }
+                                    }
+                                }
                                 if (tracks.isNotEmpty()) {
                                     MediaDetailIconAction(
                                         icon = R.drawable.mix,

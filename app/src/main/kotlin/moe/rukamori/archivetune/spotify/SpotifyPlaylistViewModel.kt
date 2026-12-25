@@ -46,6 +46,7 @@ class SpotifyPlaylistViewModel
 
         private var reloadJob: Job? = null
         private var downloadResolutionJob: Job? = null
+        private var cloneJob: Job? = null
 
         init {
             reload()
@@ -145,4 +146,6 @@ data class SpotifyPlaylistUiState(
     val errorMessage: String? = null,
     val downloadItems: ImmutableList<SpotifyDownloadItem> = ImmutableList.of(),
     val isResolvingDownloads: Boolean = false,
+    // [VoidTune Patch: local-clone progress flag (issue #4)]
+    val isCloning: Boolean = false,
 )

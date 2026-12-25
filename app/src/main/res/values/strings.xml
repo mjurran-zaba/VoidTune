@@ -212,6 +212,9 @@
     <string name="wrong_version">Wrong version</string>
     <string name="wrong_version_flagged">Wrong version marked — it will be re-resolved on next play. Tap again to restore.</string>
     <string name="wrong_version_restored">Previous match restored</string>
+    <string name="clone_playlist_local">Save local copy</string>
+    <string name="local_copy_saved">Saved as local playlist</string>
+    <string name="local_copy_failed">Could not save local copy</string>
     <string name="media_info_requested_quality">Requested quality</string>
     <string name="media_info_stream_source">Stream source</string>
     <string name="media_info_stream_variant">Stream variant</string>
