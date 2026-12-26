@@ -108,7 +108,7 @@ private fun RecentlyPlayedContent(context: Context) {
                                         showCaption = grid.showCaption,
                                         isCurrent = isCurrent,
                                         isPlaying = state.isPlaying,
-                                        shape = if (isCurrent) WidgetArtShape.Cookie else WidgetArtShape.Rounded,
+                                        shape = WidgetArtShape.Rounded,
                                     )
                                 }
                             }

@@ -71,7 +71,7 @@ private fun PlaybackCommandContent(context: Context) {
                             context = context,
                             contentDescription = null,
                             targetSize = 40.dp,
-                            shape = WidgetArtShape.Clover,
+                            shape = WidgetArtShape.Rounded,
                             palette = palette,
                             modifier = GlanceModifier.size(40.dp),
                         )

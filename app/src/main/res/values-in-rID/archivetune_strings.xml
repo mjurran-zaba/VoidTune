@@ -699,4 +699,7 @@
     <string name="canvas_cache_desc">Video dapat diputar secara offline. Video terlama akan dihapus ketika cache penuh.</string>
     <string name="canvas_settings_load_failed">Tidak dapat memuat pengaturan kanvas</string>
     <string name="canvas_settings_update_failed">Tidak dapat memperbarui pengaturan kanvas</string>
+    <string name="storage_location_sheet_supporting">Unduhan dan cache dipindahkan ke lokasi baru, lalu VoidTune dimulai ulang.</string>
+    <string name="storage_overview_label">VoidTune menggunakan</string>
+    <string name="theme_import_failed_desc">File ini bukan tema VoidTune yang valid.</string>
 </resources>

@@ -1085,4 +1085,15 @@
     <string name="support_voidtune_motto">“Setiap koin yang kau persembahkan, memperkuat mantra Void”</string>
     <string name="support_voidtune_scan_desc">Pindai dengan aplikasi e-Wallet atau Perbankan apa pun (QRIS)\nPengembang • Mjurran | INDONESIA</string>
     <string name="qris">QRIS</string>
+    <string name="app_update_checking_description">Mencari rilis VoidTune terbaru.</string>
+    <string name="app_update_permission_required">Izinkan VoidTune memasang aplikasi di pengaturan Android, lalu coba pasang lagi.</string>
+    <string name="app_update_required_description">Versi ini tertinggal minimal dua rilis stabil. Perbarui VoidTune untuk melanjutkan.</string>
+    <string name="app_update_required_notice">Perbarui VoidTune untuk melanjutkan.</string>
+    <string name="crash_report_headline">VoidTune berhenti tiba-tiba</string>
+    <string name="crash_report_restart_failed">Tidak dapat memulai ulang VoidTune</string>
+    <string name="early_access_programs_desc">Coba fitur mendatang sebelum rilis dan bantu membentuk VoidTune dengan masukanmu. Bergabunglah dengan komunitas Discord untuk ikut serta.</string>
+    <string name="onboarding_community_discord_desc">Diskusikan VoidTune, bagikan masukan, dan coba build early-access.</string>
+    <string name="onboarding_permission_group_included_desc">Diberikan saat VoidTune terpasang, atau diminta oleh Android hanya bila diperlukan.</string>
+    <string name="playback_error_hint_no_stream">VoidTune tidak dapat memutar trek ini. Coba lagi, atau putar lagu lain.</string>
+    <string name="updates_commit_branch">Branch dev VoidTune</string>
 </resources>
