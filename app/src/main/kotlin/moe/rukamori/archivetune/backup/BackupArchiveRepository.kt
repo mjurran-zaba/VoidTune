@@ -11,6 +11,7 @@ import android.content.Context
 import android.net.Uri
 import androidx.datastore.preferences.core.Preferences
 import dagger.hilt.android.qualifiers.ApplicationContext
+import moe.rukamori.archivetune.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
@@ -56,11 +57,20 @@ class BackupArchiveRepository
             onProgress: (BackupArchiveProgress) -> Unit = {},
         ) = withContext(Dispatchers.IO) {
             operationCoordinator.withLock {
-                require(categories.isNotEmpty()) { "At least one backup category is required" }
-
-                val includeSettings = BackupArchiveCategory.SETTINGS in categories
                 val includeAccount = BackupArchiveCategory.ACCOUNT in categories
+                // [VoidTune Patch: ACCOUNT implies a settings export (backup categories)]
+                // Account keys live in the settings store, so an account-only
+                // backup must still write settings.xml (with account keys).
+                // DOWNLOADS carries no archive content (restore-side
+                // re-download flag only), so a DOWNLOADS-only selection has
+                // nothing to write and must fail loudly instead of producing
+                // an empty ZIP reported as success.
+                val includeSettings =
+                    BackupArchiveCategory.SETTINGS in categories || includeAccount
                 val includeLibrary = BackupArchiveCategory.LIBRARY in categories
+                require(includeSettings || includeLibrary) {
+                    context.getString(R.string.backup_category_required)
+                }
                 val settingsExcludedKeys = if (includeAccount) emptySet() else ACCOUNT_PREFERENCE_KEYS
                 val dbFile = context.getDatabasePath(InternalDatabase.DB_NAME)
                 val dbFiles =

@@ -806,10 +806,11 @@ private fun BackupOptionsDialog(
             TextButton(onClick = onDismiss, shapes = ButtonDefaults.shapes()) {
                 Text(stringResource(android.R.string.cancel))
             }
+            // [VoidTune Patch: DOWNLOADS alone has no archive content (restore-side only)]
             TextButton(
                 onClick = { onConfirm(selected) },
                 shapes = ButtonDefaults.shapes(),
-                enabled = selected.isNotEmpty(),
+                enabled = selected.any { it != BackupCategory.DOWNLOADS },
             ) {
                 Text(confirmLabel)
             }
