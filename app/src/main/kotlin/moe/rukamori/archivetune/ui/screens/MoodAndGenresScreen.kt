@@ -9,6 +9,7 @@ package moe.rukamori.archivetune.ui.screens
 
 import android.widget.Toast
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
@@ -207,6 +208,7 @@ fun MoodAndGenresScreen(
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun MoodAndGenresButton(
     title: String,
@@ -265,15 +267,19 @@ fun MoodAndGenresButton(
             )
         }
 
+    // Material3 Card has no onLongClick parameter, so tap/long-press
+    // are handled by combinedClickable on the (non-clickable) Card.
     Card(
-        onClick = onClick,
-        onLongClick = onLongClick,
         shape = MoodAndGenresButtonShape,
         colors = CardDefaults.cardColors(containerColor = Color.Transparent),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
         modifier =
             modifier
-                .height(MoodAndGenresButtonHeight),
+                .height(MoodAndGenresButtonHeight)
+                .combinedClickable(
+                    onClick = onClick,
+                    onLongClick = onLongClick,
+                ),
     ) {
         Box(
             modifier =
