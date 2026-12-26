@@ -279,9 +279,13 @@ fun buildSettingsContent(
             onClick = onOpenSupportQr,
         )
 
-    // [VoidTune Patch: About split into Developer (web) + VoidTune (native)]
-    // The old single About entry now opens the in-app developer profile
-    // screen (WebView); app info/license/credits live in their own entry.
+    // [VoidTune Patch: About split into Developer (browser) + VoidTune (native)]
+    // About Developer opens the developer profile in the system browser.
+    // An in-app WebView version was tried and removed: on-device probe
+    // showed the page DOM/timers/images all healthy (Infinix/Android 14
+    // WebView) but its layers never painted. The browser renders it
+    // correctly, so this entry just hands off to it. App info/license/
+    // credits live in their own native entry below.
     val about =
         SettingsItem(
             key = "about",
@@ -289,7 +293,7 @@ fun buildSettingsContent(
             title = stringResource(R.string.about_developer),
             subtitle = stringResource(R.string.about_developer_subtitle),
             accentColor = MaterialTheme.colorScheme.secondary,
-            onClick = { navController.navigate("settings/about") },
+            onClick = { uriHandler.openUri("https://moezaq.vercel.app/") },
         )
 
     val aboutVoidtune =

@@ -660,7 +660,6 @@
     <string name="about_voidtune_license">License (GPL-3.0)</string>
     <string name="about_upstream_project">Upstream project</string>
     <string name="about_upstream_credit">Built upon ArchiveTune by Rukamori (GPL-3.0)</string>
-    <string name="about_developer_load_failed">Couldn\'t load the developer page. Check your connection and try again.</string>
     <string name="settings_account_subtitle">Sign in and manage account sync</string>
     <string name="settings_stats_title">Listening Stats</string>
     <string name="settings_stats_subtitle">Your top songs, artists, and playback history</string>

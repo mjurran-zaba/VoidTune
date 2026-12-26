@@ -1046,29 +1046,20 @@ class MainActivity : ComponentActivity() {
                     val visibleBackStackEntries by navController.visibleEntries.collectAsStateWithLifecycle()
                     val (previousTab) = rememberSaveable { mutableStateOf("home") }
                     val currentRoute = navBackStackEntry?.destination?.route
-                    // [VoidTune Patch: About Developer WebView also leaves haze]
-                    // WebViews render through their own SurfaceControl layer,
-                    // which the hazeSource RenderEffect on this NavHost
-                    // container breaks (first frame shows, then the surface
-                    // freezes). Login was already exempted for this reason;
-                    // the About Developer screen ("settings/about") hosts an
-                    // inline WebView the same way, so exempt it too.
-                    val hasVisibleWebView =
+                    val hasVisibleLoginWebView =
                         remember(currentRoute, visibleBackStackEntries) {
                             currentRoute?.substringBefore('?') == LOGIN_ROUTE ||
-                                currentRoute?.substringBefore('?') == "settings/about" ||
                                 visibleBackStackEntries.any { entry ->
-                                    entry.destination.route?.substringBefore('?') == LOGIN_ROUTE ||
-                                        entry.destination.route?.substringBefore('?') == "settings/about"
+                                    entry.destination.route?.substringBefore('?') == LOGIN_ROUTE
                                 }
                         }
                     val menuHazeSourceModifier =
-                        remember(menuHazeState, hasVisibleWebView) {
-                            if (hasVisibleWebView) Modifier else Modifier.hazeSource(menuHazeState)
+                        remember(menuHazeState, hasVisibleLoginWebView) {
+                            if (hasVisibleLoginWebView) Modifier else Modifier.hazeSource(menuHazeState)
                         }
                     val floatingBarsHazeSourceModifier =
-                        remember(floatingBarsHazeState, hasVisibleWebView) {
-                            if (hasVisibleWebView) Modifier else Modifier.hazeSource(floatingBarsHazeState)
+                        remember(floatingBarsHazeState, hasVisibleLoginWebView) {
+                            if (hasVisibleLoginWebView) Modifier else Modifier.hazeSource(floatingBarsHazeState)
                         }
                     val isAppUpdateScreen = currentRoute?.substringBefore('?') == AppUpdateRoute
                     val currentNavigationLifecycle = navBackStackEntry?.lifecycle?.currentStateFlow
