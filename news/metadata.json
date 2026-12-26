@@ -20,6 +20,20 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_bf5cf56118bd5518d22a",
+    "Title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
+    "Description": "Zakk Wylde delivered a blistering rendition of the National Anthem at the Seahawks-Rams game on Christmas night at Seattle’s Lumen Field. Get Megadeth & Black Label Society Tickets The legendary guitarist, wearing a Seahawks jersey, brought the shred to “The Star-Spangled Banner” for his instrumental performance, which aired nationally on…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Zakk-Wylde-National-Anthem.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798249642,
+    "SourceURL": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_03cfab94dda388fddd8c",
     "Title": "Forever No. 1: Frankie Valli, ‘Grease’",
     "Description": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No. 1 single — by taking an extended look back at the chart-topping songs that made them part of this exclusive club. Here, we honor Frankie Valli, who died on Dec. 20 at age 92, with a look at his final No. 1: the cinematic disco strutter “Grease.”",
@@ -2826,20 +2840,6 @@
     "Date": 1797776478,
     "SourceURL": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_faf9d7299326730d27c4",
-    "Title": "Watch Charli XCX perform ‘Camera’, ‘Wall Of Sound’ and ‘House’ on ‘Saturday Night Live’",
-    "Description": "Charli XCX has returned to Saturday Night Live to perform tracks from both of her albums released this year – watch footage below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/charli_xcx_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797763113,
-    "SourceURL": "https://www.nme.com/news/music/watch-charli-xcx-camera-wall-of-sound-house-saturday-night-live-3979410",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
