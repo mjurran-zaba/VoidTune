@@ -121,7 +121,12 @@ positives like `not_sabr=1`/`sabr=0`), exposed as
 committed (`PlayerResponseSabrTest`, host `media.invalid`). Caveat:
 `serverAbrStreamingUrl` is **PROPOSAL** (key name unverified, null if
 wrong) — do not rely on it before a device capture. App-side adoption
-(fallback choice via the typed signal) is a follow-up in VoidTune.
+DONE 2026-12-27: the only app string-match (`queryParameter("sabr")`)
+in `YoutubeiStreamRepository.verifyGvsPoToken` now classifies via
+`StreamingProtocol.of(url)` from `:core`. The morideobfuscator resolver
+returns only a URL string (no core `Format` reaches that call site), so
+the typed signal is applied through core's parser there; the `pot`
+query check is unchanged (WP2 defined no typed pot signal).
 
 ### WP3 — Content wiring, app layer (no core change needed)
 Wire existing core API into UI: Library Recent Activity shelf (`libraryRecentActivity`), Charts page (`getChartsPage`), Explore + Moods/Genres browse UI (audit #7), New Releases shelf (`newReleaseAlbums`), podcast episode lists, richer `related` shelves in player, evaluate `songCounterpart` (official-audio vs MV) surfacing.

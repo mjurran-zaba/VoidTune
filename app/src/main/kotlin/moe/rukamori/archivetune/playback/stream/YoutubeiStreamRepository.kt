@@ -15,6 +15,7 @@ import moe.rukamori.archivetune.constants.AudioQuality
 import moe.rukamori.archivetune.innertube.NetworkGatekeeper
 import moe.rukamori.archivetune.innertube.PlaybackAuthState
 import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.StreamingProtocol
 import moe.rukamori.archivetune.innertube.utils.hasCompleteYouTubeLoginCookies
 import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiAudioQuality
 import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
@@ -392,7 +393,19 @@ class YoutubeiStreamRepository
             contentLength: Long,
             requestHeaders: Map<String, String>,
         ): VerifiedGvsStream? {
-            if (streamUrl.queryParameter("pot").isNullOrBlank() || streamUrl.queryParameter("sabr") == "1") return null
+            // [VoidTune Patch: WP2 app adoption — typed SABR signal from :core]
+            // The morideobfuscator resolver hands us only a URL string here
+            // (no core Format), so classification goes through core's single
+            // StreamingProtocol parser instead of matching "sabr" ourselves:
+            // same verdict for plain URLs, plus percent-encoded SABR params.
+            // The pot check stays a query check — WP2 defined no typed pot
+            // signal. Semantics unchanged: SABR/pot-less URLs skip GVS PoToken
+            // verification and fall back to the unverified stream URL.
+            if (streamUrl.queryParameter("pot").isNullOrBlank() ||
+                StreamingProtocol.of(streamUrl.toString()) == StreamingProtocol.SABR
+            ) {
+                return null
+            }
             return try {
                 gvsPoTokenVerifier.verify(
                     streamUrl = streamUrl,
