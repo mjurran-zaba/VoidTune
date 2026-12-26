@@ -1213,7 +1213,7 @@ private fun TopMixesEmptyCard(
     onRefresh: () -> Unit,
     onConfigureAi: () -> Unit,
 ) {
-    val sparkleShape = MaterialShapes.Sunny.toShape()
+    val sparkleShape = MaterialShapes.Circle.toShape()
     Surface(
         shape = MaterialTheme.shapes.extraLarge,
         color = MaterialTheme.colorScheme.surfaceContainer,

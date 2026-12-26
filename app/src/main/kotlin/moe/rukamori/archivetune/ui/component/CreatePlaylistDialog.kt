@@ -268,7 +268,7 @@ private fun PlaylistCoverBadge(
             }
         }
     val hasName = initial != null
-    val morph = remember { Morph(MaterialShapes.Square, MaterialShapes.Cookie4Sided) }
+    val morph = remember { Morph(MaterialShapes.Square, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (hasName) 1f else 0f,
         animationSpec = if (animationsDisabled) motion.fastEffectsSpec() else motion.defaultSpatialSpec(),

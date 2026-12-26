@@ -528,7 +528,7 @@ private fun V11ArtworkStage(
     val playLabel = stringResource(R.string.play)
     val pauseLabel = stringResource(R.string.player_pause)
     val playStateLabel = stringResource(if (isPlaying) R.string.player_state_playing else R.string.player_state_paused)
-    val ambientShape = MaterialShapes.Cookie12Sided.toShape()
+    val ambientShape = MaterialShapes.Circle.toShape()
 
     Box(contentAlignment = Alignment.Center) {
         Box(

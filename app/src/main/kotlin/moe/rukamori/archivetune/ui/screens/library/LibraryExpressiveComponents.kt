@@ -287,7 +287,7 @@ private fun LibraryHeroArtwork(
     ringColor: Color,
     modifier: Modifier = Modifier,
 ) {
-    val leadShape = MaterialShapes.Cookie9Sided.toShape()
+    val leadShape = MaterialShapes.Circle.toShape()
     val satelliteUrl = artworkUrls.getOrNull(1).takeUnless { circular }
     Box(modifier = modifier) {
         val leadUrl = artworkUrls.firstOrNull()
@@ -739,7 +739,7 @@ internal fun LibraryArtworkMosaic(
     }
 }
 
-private val NowPlayingArtworkMorph by lazy { Morph(MaterialShapes.Square, MaterialShapes.Cookie9Sided) }
+private val NowPlayingArtworkMorph by lazy { Morph(MaterialShapes.Square, MaterialShapes.Square) }
 
 @Composable
 internal fun LibraryNowPlayingArtwork(

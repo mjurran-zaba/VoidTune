@@ -439,12 +439,13 @@ private fun TopResultArtwork(
             )
         }
     }
+    // [VoidTune Patch: uniform circle halo for all item types (Spotify shape language)]
     val haloShape =
         when (item) {
-            is ArtistItem -> MaterialShapes.Cookie12Sided
-            is AlbumItem -> MaterialShapes.Sunny
-            is PlaylistItem -> MaterialShapes.Clover4Leaf
-            else -> MaterialShapes.Cookie9Sided
+            is ArtistItem -> MaterialShapes.Circle
+            is AlbumItem -> MaterialShapes.Circle
+            is PlaylistItem -> MaterialShapes.Circle
+            else -> MaterialShapes.Circle
         }.toShape()
 
     Box(

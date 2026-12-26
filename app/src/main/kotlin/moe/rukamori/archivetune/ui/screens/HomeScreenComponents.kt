@@ -580,7 +580,7 @@ private fun CarouselItemScope.QuickPickHeroCard(
                 .build()
         }
     val isActivelyPlaying = isActive && isPlaying
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isActivelyPlaying) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
@@ -1126,7 +1126,7 @@ private fun SpeedDialRandomTile(
                         .size(44.dp)
                         .background(
                             color = MaterialTheme.colorScheme.primary,
-                            shape = MaterialShapes.Cookie9Sided.toShape(),
+                            shape = MaterialShapes.Circle.toShape(),
                         ),
             ) {
                 Icon(
@@ -1297,7 +1297,7 @@ private fun KeepListeningResumeCard(
             is Artist -> pluralStringResource(R.plurals.n_song, item.songCount, item.songCount)
             is Playlist -> pluralStringResource(R.plurals.n_song, item.songCount, item.songCount)
         }
-    val thumbnailShape = if (item is Artist) MaterialShapes.Cookie9Sided.toShape() else MaterialTheme.shapes.large
+    val thumbnailShape = if (item is Artist) MaterialShapes.Circle.toShape() else MaterialTheme.shapes.large
     val placeholderIcon =
         when (item) {
             is Song -> R.drawable.music_note
@@ -1650,7 +1650,7 @@ private fun SimilarDiscoveryDeck(
                                 thumbnailUrl = thumbnailUrl,
                                 isActive = false,
                                 isPlaying = false,
-                                shape = if (source is Artist) MaterialShapes.Cookie9Sided.toShape() else MaterialTheme.shapes.large,
+                                shape = if (source is Artist) MaterialShapes.Circle.toShape() else MaterialTheme.shapes.large,
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.size(64.dp),
                             )
@@ -2214,7 +2214,7 @@ fun HomePageSectionTitle(
                 {
                     val shape =
                         if (section.endpoint?.isArtistEndpoint == true) {
-                            MaterialShapes.Cookie9Sided.toShape()
+                            MaterialShapes.Circle.toShape()
                         } else {
                             MaterialTheme.shapes.large
                         }

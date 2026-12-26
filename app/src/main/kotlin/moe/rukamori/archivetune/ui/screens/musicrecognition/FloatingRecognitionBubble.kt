@@ -100,11 +100,12 @@ internal fun FloatingRecognitionBubble(
 
 private fun FloatingRecognitionUiState.polygon(): RoundedPolygon =
     when (this) {
-        FloatingRecognitionUiState.Idle -> MaterialShapes.Cookie9Sided
-        FloatingRecognitionUiState.Listening -> MaterialShapes.SoftBurst
+        // [VoidTune Patch: uniform circle state shapes (Spotify shape language); state shown by icon + color]
+        FloatingRecognitionUiState.Idle -> MaterialShapes.Circle
+        FloatingRecognitionUiState.Listening -> MaterialShapes.Circle
         FloatingRecognitionUiState.Processing -> MaterialShapes.Circle
-        is FloatingRecognitionUiState.Matched -> MaterialShapes.Sunny
-        is FloatingRecognitionUiState.Failed -> MaterialShapes.Cookie4Sided
+        is FloatingRecognitionUiState.Matched -> MaterialShapes.Circle
+        is FloatingRecognitionUiState.Failed -> MaterialShapes.Circle
     }
 
 @Composable
@@ -256,7 +257,7 @@ private fun FloatingRecognitionCoreContent(
     animationsEnabled: Boolean,
 ) {
     val motion = MaterialTheme.motionScheme
-    val artworkShape = MaterialShapes.Cookie12Sided.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
     AnimatedContent(
         targetState = state,
         contentKey = { it::class },

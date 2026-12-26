@@ -954,7 +954,7 @@ private fun FocusHero(
             subtitle = listOfNotNull(album.artist, album.year?.toString()).joinToString(" · ").ifEmpty { null }
             meta = songMeta(album.songCount, album.durationSeconds)
             thumbnail = album.thumbnailUrl
-            polygon = MaterialShapes.Cookie9Sided
+            polygon = MaterialShapes.Circle
             placeholderIcon = R.drawable.album
         }
         is LocalLibraryFocus.Artist -> {
@@ -1173,7 +1173,7 @@ private fun HeroArtwork(
     val motion = MaterialTheme.motionScheme
     val entrance = remember { Animatable(if (animationsDisabled) 1f else 0f) }
     val haloRotation = remember { Animatable(0f) }
-    val haloShape = MaterialShapes.Cookie12Sided.toShape()
+    val haloShape = MaterialShapes.Circle.toShape()
 
     LaunchedEffect(animationsDisabled) {
         if (animationsDisabled) entrance.snapTo(1f) else entrance.animateTo(1f, motion.slowSpatialSpec())
@@ -1569,7 +1569,7 @@ private fun LocalSongRow(
                     )
                 }
                 MorphingThumbnail(
-                    polygon = if (isActive) MaterialShapes.Cookie9Sided else MaterialShapes.Square,
+                    polygon = if (isActive) MaterialShapes.Square else MaterialShapes.Square,
                     thumbnails = listOfNotNull(song.song.thumbnailUrl),
                     size = SongArtworkSize,
                     placeholderIcon = R.drawable.music_note,
@@ -1872,7 +1872,7 @@ private fun LocalLibraryMessage(
             modifier =
                 Modifier
                     .size(96.dp)
-                    .background(MaterialTheme.colorScheme.primaryContainer, MaterialShapes.Cookie9Sided.toShape()),
+                    .background(MaterialTheme.colorScheme.primaryContainer, MaterialShapes.Circle.toShape()),
         ) {
             Icon(
                 painter = painterResource(icon),
@@ -1957,7 +1957,7 @@ private fun albumColumns(width: Dp): Int {
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 private fun LocalLibraryView.heroPolygon(): RoundedPolygon =
     when (this) {
-        LocalLibraryView.SONGS -> MaterialShapes.Cookie9Sided
+        LocalLibraryView.SONGS -> MaterialShapes.Square
         LocalLibraryView.ALBUMS -> MaterialShapes.Square
         LocalLibraryView.ARTISTS -> MaterialShapes.Circle
     }

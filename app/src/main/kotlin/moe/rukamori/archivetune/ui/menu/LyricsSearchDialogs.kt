@@ -161,7 +161,7 @@ private fun LyricsSearchFormat.style(): LyricsSearchFormatStyle {
             LyricsSearchFormatStyle(
                 labelResId = R.string.lyrics_word_sync,
                 iconResId = R.drawable.lyrics,
-                polygon = MaterialShapes.Cookie9Sided,
+                polygon = MaterialShapes.Circle,
                 containerColor = colors.primary,
                 contentColor = colors.onPrimary,
                 accentColor = colors.primary,
@@ -171,7 +171,7 @@ private fun LyricsSearchFormat.style(): LyricsSearchFormatStyle {
             LyricsSearchFormatStyle(
                 labelResId = R.string.lyrics_synced_badge,
                 iconResId = R.drawable.sync,
-                polygon = MaterialShapes.Clover4Leaf,
+                polygon = MaterialShapes.Circle,
                 containerColor = colors.tertiary,
                 contentColor = colors.onTertiary,
                 accentColor = colors.tertiary,
@@ -181,7 +181,7 @@ private fun LyricsSearchFormat.style(): LyricsSearchFormatStyle {
             LyricsSearchFormatStyle(
                 labelResId = R.string.lyrics_search_plain_badge,
                 iconResId = R.drawable.format_align_left,
-                polygon = MaterialShapes.Cookie4Sided,
+                polygon = MaterialShapes.Circle,
                 containerColor = colors.surfaceContainerHighest,
                 contentColor = colors.onSurfaceVariant,
                 accentColor = colors.outline,
@@ -233,7 +233,7 @@ internal fun SearchLyricsInputDialog(
         ) {
             Box {
                 LyricsSearchAmbientShape(
-                    polygon = MaterialShapes.Sunny,
+                    polygon = MaterialShapes.Circle,
                     color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f),
                     modifier =
                         Modifier
@@ -358,7 +358,7 @@ private fun LyricsSearchSongHeader(
 private fun LyricsSearchArtwork(thumbnailUrl: String?) {
     val animationsDisabled = LocalAnimationsDisabled.current
     val motionScheme = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress = remember { Animatable(if (animationsDisabled) 1f else 0f) }
 
     LaunchedEffect(animationsDisabled) {
@@ -660,7 +660,7 @@ internal fun LyricsSearchResultDialog(
             ) {
                 Box {
                     LyricsSearchAmbientShape(
-                        polygon = MaterialShapes.Cookie12Sided,
+                        polygon = MaterialShapes.Circle,
                         color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.5f),
                         modifier =
                             Modifier
@@ -928,7 +928,7 @@ private fun LyricsSearchResultHeader(
 private fun LyricsSearchStatusBadge(isSearching: Boolean) {
     val animationsDisabled = LocalAnimationsDisabled.current
     val motionScheme = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.SoftBurst) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isSearching) 1f else 0f,
         animationSpec = if (animationsDisabled) tween(0) else motionScheme.slowSpatialSpec(),
@@ -1307,7 +1307,7 @@ private fun LyricsSearchMessageContent(
                         scaleX = scale
                         scaleY = scale
                         rotationZ = -40f * (1f - progress)
-                    }.background(containerColor, MaterialShapes.Cookie9Sided.toShape()),
+                    }.background(containerColor, MaterialShapes.Circle.toShape()),
             contentAlignment = Alignment.Center,
         ) {
             Icon(

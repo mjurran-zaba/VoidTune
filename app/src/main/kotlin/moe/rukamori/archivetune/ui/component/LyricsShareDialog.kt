@@ -1168,7 +1168,7 @@ private fun LyricsStyleSwatch(
     val colors = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (selected) 1f else 0f,
         animationSpec = if (animationsDisabled) motion.fastEffectsSpec() else motion.defaultSpatialSpec(),
