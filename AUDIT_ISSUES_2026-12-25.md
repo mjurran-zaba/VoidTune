@@ -368,3 +368,31 @@ dijalankan CI manapun (workflow hanya assemble); schema `42.json`/`43.json`
 belum ter-commit (UniversalMigration yang menangani upgrade); seluruh
 verifikasi runtime (ISRC Tier-1, entitlement recommendations Spotify,
 migrasi v41→v42→v43, clone/feedback/listen-later di device) menunggu UAT.
+
+## Addendum 2026-12-26 — Shape normalization (Spotify shape language)
+
+Aturan bentuk pelengkap selesai diterapkan di seluruh core UI
+(tiga commit di PR #15, semua CI hijau):
+
+- `08742e2` Settings core: header blobs, Highlight glyphs, avatar
+  profil, banner glyphs, badge submenu Preference → Circle statis.
+- `ea7f961` Semua submenu Settings (16 file): MusicTogether (30 titik),
+  CanvasSettings (termasuk penghapusan `restingShape()` per-provider),
+  LocalSong scan stages, About, Icon (tile ikon tetap Square — geometri
+  launcher asli), Storage, PalettePicker, MediaNotification,
+  Experimental, AppUpdate phases, AndroidAuto, Modules, ThemeStudio,
+  Update, Account, ModuleDetails.
+- `4335e1e` Di luar Settings (35 file): Stats, History, kluster Search,
+  Player/PlaybackError, menu & dialog, MusicRecognition stages,
+  LocalSong/Library (view SONGS→Square, ALBUMS→Square, ARTISTS→Circle
+  mengikuti semantik Spotify), Downloads, Onboarding, siluet
+  Home/Library (ukuran TIDAK diubah).
+
+Prinsip: bentuk dekoratif matahari/bunga/kelopak/cookie dihapus;
+diferensiasi status/kategori dibawa ikon, warna, dan ukuran. Yang
+sengaja dipertahankan: **AOD & custom AOD** (`AodShapeUtils.kt`,
+instruksi eksplisit user), **Heart** untuk Liked Songs (semantik),
+**Pill/Square** pada geometri artwork/tile. Satu-satunya sisa
+penyengaja di luar itu: `WidgetDesign.kt` — `WidgetArtShape`
+(Cookie/Clover/Arch) adalah pilihan user di setting widget, menunggu
+keputusan user apakah ikut dinetralkan.
