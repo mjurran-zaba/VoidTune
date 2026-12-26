@@ -13,6 +13,7 @@ import android.content.Intent
 import android.net.Uri
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
+import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.compose.BackHandler
@@ -26,6 +27,8 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -43,6 +46,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
@@ -74,7 +78,16 @@ fun AboutScreen(navController: NavController) {
     var webView by remember { mutableStateOf<WebView?>(null) }
     var canGoBack by remember { mutableStateOf(false) }
     var loadFailed by rememberSaveable { mutableStateOf(false) }
+    var pageFinished by rememberSaveable { mutableStateOf(false) }
     val surfaceColor = MaterialTheme.colorScheme.surface
+    // No loading indicator by design: the WebView stays invisible over
+    // the charcoal surface until the page finishes, then fades in, so a
+    // slow network never shows a half-rendered page.
+    val contentAlpha by animateFloatAsState(
+        targetValue = if (pageFinished) 1f else 0f,
+        animationSpec = tween(300),
+        label = "aboutDeveloperContentAlpha",
+    )
 
     BackHandler(enabled = canGoBack) {
         webView?.goBack()
@@ -134,7 +147,7 @@ fun AboutScreen(navController: NavController) {
                         textAlign = TextAlign.Center,
                     )
                     Spacer(Modifier.height(24.dp))
-                    Button(onClick = { loadFailed = false }) {
+                    Button(onClick = { loadFailed = false; pageFinished = false }) {
                         Text(stringResource(R.string.retry))
                     }
                     Spacer(Modifier.weight(1f))
@@ -152,6 +165,13 @@ fun AboutScreen(navController: NavController) {
                                 allowFileAccess = false
                                 allowContentAccess = false
                                 setSupportZoom(true)
+                                // Mobile sites assume a device-width layout
+                                // viewport; without these the page lays out
+                                // at desktop width and content lands off-screen.
+                                useWideViewPort = true
+                                loadWithOverviewMode = true
+                                loadsImagesAutomatically = true
+                                cacheMode = WebSettings.LOAD_DEFAULT
                             }
                             webViewClient =
                                 object : WebViewClient() {
@@ -170,6 +190,7 @@ fun AboutScreen(navController: NavController) {
                                         url: String?,
                                     ) {
                                         canGoBack = view?.canGoBack() == true
+                                        pageFinished = true
                                     }
 
                                     override fun onReceivedError(
@@ -188,7 +209,7 @@ fun AboutScreen(navController: NavController) {
                             loadUrl(DEVELOPER_PAGE_URL)
                         }
                     },
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier.fillMaxSize().graphicsLayer(alpha = contentAlpha),
                     onRelease = { released ->
                         if (webView === released) webView = null
                         released.destroy()
