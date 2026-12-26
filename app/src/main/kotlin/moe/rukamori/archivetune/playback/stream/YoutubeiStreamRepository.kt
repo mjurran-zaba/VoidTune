@@ -252,8 +252,15 @@ class YoutubeiStreamRepository
                 } catch (cancellation: CancellationException) {
                     throw cancellation
                 } catch (failure: YoutubeiException) {
+                    // [VoidTune Patch: escalate rejected guest tokens to authenticated resolution]
+                    // Guest-first resolution (see createStreamRequest above) can
+                    // have its minted PoTokens rejected by GVS (PO_TOKEN) even for
+                    // logged-in users; previously that went straight to a
+                    // bot-detection error. Escalate to the authenticated request
+                    // instead, exactly like LOGIN_REQUIRED already does. The
+                    // success path is unchanged — this only affects failures.
                     val resolvedAuth =
-                        if (authState.hasLoginCookie && (failure.kind == YoutubeiFailureKind.LOGIN_REQUIRED || failure.requiresContentConfirmation())) {
+                        if (authState.hasLoginCookie && (failure.kind == YoutubeiFailureKind.LOGIN_REQUIRED || failure.kind == YoutubeiFailureKind.PO_TOKEN || failure.requiresContentConfirmation())) {
                             try {
                                 resolver.resolve(
                                     request = createStreamRequest(asGuest = false),
