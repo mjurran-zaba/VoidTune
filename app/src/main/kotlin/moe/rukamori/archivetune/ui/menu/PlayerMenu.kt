@@ -383,22 +383,24 @@ fun PlayerMenu(
                         },
                     ),
                 )
-                // [VoidTune Patch: Spotify-seeded VoidRadio entry (issues #5/#6)]
-                // REASON: VoidRadioQueue's Spotify candidate source is only
-                // meaningful with a Spotify seed; the existing seamless
-                // YouTube automix radio above stays the default for all
-                // other tracks and is not replaced.
+                // [VoidTune Patch: VoidRadio entry for every track (issues #5/#6)]
+                // REASON: VoidRadioQueue's composite sources try Spotify
+                // recommendations first only when the seed carries a Spotify
+                // id and otherwise fall back to YouTube related candidates
+                // (NO_SEED is handled gracefully), so the queue works from
+                // any track seed. The existing seamless YouTube automix
+                // radio above stays the default and is not replaced.
+                add(
+                    MenuAction(
+                        label = stringResource(R.string.start_void_radio),
+                        icon = R.drawable.radio,
+                        onClick = {
+                            playerConnection.playQueue(VoidRadioQueue.create(mediaMetadata))
+                            onDismiss()
+                        },
+                    ),
+                )
                 if (mediaMetadata.spotifyTrackId != null) {
-                    add(
-                        MenuAction(
-                            label = stringResource(R.string.start_void_radio),
-                            icon = R.drawable.radio,
-                            onClick = {
-                                playerConnection.playQueue(VoidRadioQueue.create(mediaMetadata))
-                                onDismiss()
-                            },
-                        ),
-                    )
                     // [VoidTune Patch: wrong-version toggle (issue #13)]
                     // First tap flags the cached mapping (kept, so it stays
                     // restorable) and records WRONG_VERSION feedback locally;

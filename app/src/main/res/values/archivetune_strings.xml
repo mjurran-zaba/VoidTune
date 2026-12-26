@@ -650,6 +650,17 @@
     <string name="settings_storage_subtitle">Cache, downloads, and offline storage</string>
     <string name="settings_updates_subtitle">Version, release notes, and update channel</string>
     <string name="settings_about_subtitle">App info, licenses, and contributors</string>
+    <string name="about_developer">About Developer</string>
+    <string name="about_developer_subtitle">Developer profile</string>
+    <string name="about_voidtune">About VoidTune</string>
+    <string name="about_voidtune_subtitle">App info, version, and licenses</string>
+    <string name="about_voidtune_version">Version %s</string>
+    <string name="about_debug_build">Debug build</string>
+    <string name="about_source_code">Source code</string>
+    <string name="about_voidtune_license">License (GPL-3.0)</string>
+    <string name="about_upstream_project">Upstream project</string>
+    <string name="about_upstream_credit">Built upon ArchiveTune by Rukamori (GPL-3.0)</string>
+    <string name="about_developer_load_failed">Couldn\'t load the developer page. Check your connection and try again.</string>
     <string name="settings_account_subtitle">Sign in and manage account sync</string>
     <string name="settings_stats_title">Listening Stats</string>
     <string name="settings_stats_subtitle">Your top songs, artists, and playback history</string>

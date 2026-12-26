@@ -116,6 +116,8 @@ fun NewsScreen(
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val searchQuery by viewModel.searchQuery.collectAsStateWithLifecycle()
+    // [VoidTune Patch: per-item heard-state (issues #9/#10)]
+    val readIds by viewModel.readIds.collectAsStateWithLifecycle()
 
     LaunchedEffect(uiState) {
         if (uiState is NewsUiState.Success) {
@@ -333,6 +335,7 @@ fun NewsScreen(
                             ) { _, item ->
                                 NewsCard(
                                     item = item,
+                                    isRead = item.stableKey in readIds,
                                     onNavigateToArticle = {
                                         navController.navigate("view_news/${Uri.encode(item.id)}")
                                     },
@@ -413,6 +416,8 @@ private fun NewsCard(
     item: NewsItem,
     onNavigateToArticle: () -> Unit,
     modifier: Modifier = Modifier,
+    // [VoidTune Patch: per-item heard-state (issues #9/#10)]
+    isRead: Boolean = false,
 ) {
     val hasImages = item.imageUrls.isNotEmpty()
     val hasId = item.id.isNotEmpty()
@@ -467,7 +472,13 @@ private fun NewsCard(
                     fontWeight = FontWeight.Bold,
                     maxLines = 3,
                     overflow = TextOverflow.Ellipsis,
-                    color = MaterialTheme.colorScheme.onSurface,
+                    // Read items stay legible but visibly dimmed.
+                    color =
+                        if (isRead) {
+                            MaterialTheme.colorScheme.onSurface.copy(alpha = 0.55f)
+                        } else {
+                            MaterialTheme.colorScheme.onSurface
+                        },
                 )
 
                 if (item.description.isNotBlank()) {

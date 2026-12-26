@@ -480,6 +480,17 @@
     <string name="settings_storage_subtitle">Cache, unduhan, dan penyimpanan offline</string>
     <string name="settings_updates_subtitle">Versi, catatan rilis, dan saluran pembaruan</string>
     <string name="settings_about_subtitle">Info aplikasi, lisensi, dan kontributor</string>
+    <string name="about_developer">Tentang Developer</string>
+    <string name="about_developer_subtitle">Profil pengembang</string>
+    <string name="about_voidtune">Tentang VoidTune</string>
+    <string name="about_voidtune_subtitle">Info aplikasi, versi, dan lisensi</string>
+    <string name="about_voidtune_version">Versi %s</string>
+    <string name="about_debug_build">Build debug</string>
+    <string name="about_source_code">Kode sumber</string>
+    <string name="about_voidtune_license">Lisensi (GPL-3.0)</string>
+    <string name="about_upstream_project">Proyek upstream</string>
+    <string name="about_upstream_credit">Dibangun di atas ArchiveTune oleh Rukamori (GPL-3.0)</string>
+    <string name="about_developer_load_failed">Halaman pengembang tidak dapat dimuat. Periksa koneksi dan coba lagi.</string>
     <string name="settings_account_subtitle">Masuk dan kelola sinkronisasi akun</string>
     <string name="settings_stats_title">Statistik Mendengarkan</string>
     <string name="settings_stats_subtitle">Lagu, artis, dan riwayat pemutaran teratas Anda</string>

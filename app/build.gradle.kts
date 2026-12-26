@@ -71,11 +71,11 @@ android {
     applicationId = "moe.rukamori.archivetune"
         minSdk = 26
         targetSdk = 37
-        // Previous versionCode history: 144, 145
-        versionCode = 146
+        // Previous versionCode history: 144, 145, 146
+        versionCode = 147
         // DO NOT DELETE BUT COMMENT: Original ArchiveTune version (16.1.0)
-        // Previous versionName history: 16.1.0, 0.0.2
-        versionName = "0.0.3"
+        // Previous versionName history: 16.1.0, 0.0.2, 0.0.3
+        versionName = "0.0.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true

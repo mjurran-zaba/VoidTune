@@ -279,19 +279,27 @@ fun buildSettingsContent(
             onClick = onOpenSupportQr,
         )
 
+    // [VoidTune Patch: About split into Developer (web) + VoidTune (native)]
+    // The old single About entry now opens the in-app developer profile
+    // screen (WebView); app info/license/credits live in their own entry.
     val about =
         SettingsItem(
             key = "about",
-            icon = painterResource(R.drawable.info),
-            title = stringResource(R.string.about),
-            subtitle = stringResource(R.string.settings_about_subtitle),
+            icon = painterResource(R.drawable.person),
+            title = stringResource(R.string.about_developer),
+            subtitle = stringResource(R.string.about_developer_subtitle),
             accentColor = MaterialTheme.colorScheme.secondary,
-            /*
-            ORIGINAL CODE:
             onClick = { navController.navigate("settings/about") },
-            */
-            // [VoidTune Patch: Direct Redirect to moezaq.vercel.app on About Click]
-            onClick = { uriHandler.openUri("https://moezaq.vercel.app/") },
+        )
+
+    val aboutVoidtune =
+        SettingsItem(
+            key = "about_voidtune",
+            icon = painterResource(R.drawable.info),
+            title = stringResource(R.string.about_voidtune),
+            subtitle = stringResource(R.string.about_voidtune_subtitle),
+            accentColor = MaterialTheme.colorScheme.secondary,
+            onClick = { navController.navigate("settings/about_voidtune") },
         )
 
     // [VoidTune Patch: uniform circle highlight glyphs (Spotify shape language)]
@@ -347,6 +355,7 @@ fun buildSettingsContent(
                             defaultLinks?.let(::add)
                             updates?.let(::add)
                             add(about)
+                            add(aboutVoidtune)
                         },
                 ),
             )
