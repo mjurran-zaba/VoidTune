@@ -221,6 +221,14 @@ jobs:
                   os.remove('app/src/main/res/drawable/img_support_qr.png')
           "
 
+      # [VoidTune Patch: run :core unit tests before the APK build]
+      # Core is a pure-JVM module; WP5/WP2 landed its first real unit
+      # tests (InnerTubeParseLogTest, PlayerResponseSabrTest), which
+      # were previously never executed by CI (assemble-only workflow).
+      - name: Run core unit tests
+        shell: bash
+        run: ./gradlew --console=plain :core:test --warning-mode summary
+
       - name: Build Mobile Universal Release APK
         shell: bash
         run: |

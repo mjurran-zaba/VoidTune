@@ -17,7 +17,7 @@ _Authoring session: VoidTune PR #15, branch `arena/15968cc7-voidtune`_
 | Core submodule | was `rukamori/core` @ gitlink `c331f66f3cfb7b1dfcf77599eb284a9a4974c55a` |
 | Core fork | `mjurran-zaba/core` — public, **detached** (`isFork=false`, no parent), default branch `main`, contains commit `c331f66` |
 | `.gitmodules` | repointed (this commit) to `https://github.com/mjurran-zaba/core.git`; gitlink unchanged initially |
-| Push access | sandbox `gh` user `mjurran-zaba` has `admin/push` on `mjurran-zaba/core` → **direct commits to the fork are possible from the agent sandbox**; no Gmail relay needed |
+| Push access | **Corrected 2026-12-26**: the VoidTune-PR sandbox token is scoped to the VoidTune repo only (pushes to the fork return 403). A dedicated core session CAN push: WP5-native + WP2 landed on fork branch `arena/e7acaf14-core` (session-bound name) at `08e6a571c31b3684e2ed4d353fc6b6a3ebac94ba`. Long-term: merge that branch into fork `main` so the gitlink does not depend on a session branch |
 | Upstream sync warning | detached fork = upstream `rukamori/core` updates do **not** flow automatically. Syncing upstream = manual cherry-pick/merge by a maintainer session. |
 
 ### Workflow rules for whoever implements
@@ -112,6 +112,16 @@ Audit the BotGuard/token flow end-to-end (`BotGuardTokenGenerator`, `ResolveAudi
 ### WP2 — Core: SABR-awareness surface (fork)
 In `core`: model SABR presence in `PlayerResponse` (streamingData variants), expose a typed signal so the app can choose fallback clients deliberately instead of string-matching `sabr=1`. Full SABR streaming protocol = separate epic, out of scope here.
 **Acceptance:** core compiles via gitlink-bump CI; unit-level parsing test with a canned (sanitized) player response fixture committed in core tests; no behavior change for direct-URL path.
+**Status 2026-12-27 (core session): DONE.** `models/StreamingProtocol.kt`
+(`DIRECT_URL/CIPHERED_URL/SABR/NONE`, `sabr=1` parsed once incl.
+percent-decoded inside `signatureCipher`, hardened against false
+positives like `not_sabr=1`/`sabr=0`), exposed as
+`PlayerResponse.StreamingData.Format.streamingProtocol`/`isSabr` and
+`allFormats`/`hasSabrSignal`/`isSabrOnly`. Sanitized fixture tests
+committed (`PlayerResponseSabrTest`, host `media.invalid`). Caveat:
+`serverAbrStreamingUrl` is **PROPOSAL** (key name unverified, null if
+wrong) — do not rely on it before a device capture. App-side adoption
+(fallback choice via the typed signal) is a follow-up in VoidTune.
 
 ### WP3 — Content wiring, app layer (no core change needed)
 Wire existing core API into UI: Library Recent Activity shelf (`libraryRecentActivity`), Charts page (`getChartsPage`), Explore + Moods/Genres browse UI (audit #7), New Releases shelf (`newReleaseAlbums`), podcast episode lists, richer `related` shelves in player, evaluate `songCounterpart` (official-audio vs MV) surfacing.
@@ -120,23 +130,32 @@ Wire existing core API into UI: Library Recent Activity shelf (`libraryRecentAct
 ### WP4 — Core API completeness (fork) — verify-live-first list
 Candidates to confirm against live responses before coding: delete/clear watch history (G5), episode-level podcast browse polish, any missing feedback parity (like/dislike params in `LikeBody`). **Do not invent payloads**: capture a real request/response shape first (device proxy or maintainer-provided fixture), then implement to match.
 **Acceptance:** fixture-backed parser from a real capture; CI green; device UAT.
+**Status 2026-12-27:** not implemented (correctly — zero captures yet).
+VERIFIED in core today: `LikeBody` = `context` + `target{VideoTarget,PlaylistTarget}`,
+only `like/like` & `like/removelike` (no dislike); `musicHistory()` exists
+but no delete/clear. Captures needed from maintainer (structure intact,
+credentials redacted): (1) delete-one + clear-all watch-history request/
+response incl. endpoint path & `X-Goog-AuthUser`/`X-Goog-Visitor-Id`
+headers; (2) podcast show (`MPED…`) + episode browse responses incl.
+per-episode renderers & continuation; (3) one dislike/undislike request
++ response.
 
 ### WP5 — Parser resilience (core + app)
 Log (Timber, debug builds) unparsed/unknown renderer types in browse/search/next/home parsers; guard continuations against repeats.
 **Acceptance:** logs observable in `adb logcat` on a browse session; no production behavior change.
-**Status 2026-12-26 (slice 1, app PR):** implemented via `scripts/patch_core.py`
-(CI-applied to `:core`, following the repo's existing patch pattern) because the
-sandbox GitHub token is scoped to this repo only and cannot push the core fork
-(403 "not accessible by integration"). `InnerTubeParseLog` sink (default null) is
-wired to Timber tag `InnerTubeParse` in `App.onCreate` under `BuildConfig.DEBUG`
-only. Hooks: `BrowseResult.sections`, home `toHomePage`, `search`,
-`searchSummary`; continuation-repeat guards in `searchContinuation` and
-`browseContinuation` (token logged by length only). When fork push access is
-available: push the same change to `mjurran-zaba/core`, bump the gitlink, and
-delete Patch 3 from `scripts/patch_core.py`.
-
----
-
+**Status 2026-12-27: DONE natively in core fork.** Slice 1 landed in
+`mjurran-zaba/core` commit `c664a8cd9c50447dd45f7f43f9871f3de6559c82`
+(branch `arena/e7acaf14-core`; implementer verified the native tree is
+byte-identical to applying the old CI patch, and ran 9 runtime
+assertions incl. sink-null no-op and token-length-only logging).
+VoidTune gitlink bumped `c331f66` → `08e6a571c31b3684e2ed4d353fc6b6a3ebac94ba`
+(also carries fork-main `18928f1` nextSeedRadio refactor + WP2), and the
+WP5 section was removed from `scripts/patch_core.py`. Semantics note:
+continuation-repeat guard keeps the parsed items and nulls only the
+token (never returns null result). Known imprecision kept for parity:
+the `search` hook only checks 2 renderer fields, so a card-shelf-only
+section logs as unknown. App wiring unchanged (Timber `InnerTubeParse`,
+debug-only). `:core:test` now runs in `build_pull_request.yml`.
 ## 5. Suggested execution order for the implementing session
 
 1. **WP3 Recent Activity + Charts** (quick wins, app-only, proves the "unused API" class of gaps).
