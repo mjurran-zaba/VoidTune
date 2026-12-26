@@ -20,6 +20,56 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_d3b456fb8c9dca11e702",
+    "Title": "Everything We Know About Lana Del Rey’s Tenth Album",
+    "Description": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798314355,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8378dc11694ef6bd9056",
+    "Title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+    "Description": "Mariah Carey is celebrating Christmas with her favorite holiday hit.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798311314,
+    "SourceURL": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6540eee241f005e204ad",
+    "Title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
+    "Description": "Doja Cat has released GIRLJUNK MIXTAPE, a surprise 20-track collection of previously unreleased material. The tape spans multiple eras of her career, dating back to sessions for Planet Her (“thru my head”) through Scarlet (“i don’t mind,” “sweet n salty”) and her most recent album Vie (“slide,” “did i lie,”…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Doja-Cat.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798308272,
+    "SourceURL": "https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5d4882f5094ecdc55498",
+    "Title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+    "Description": "Wham!’s “Last Christmas” is the U.K.’s Official Christmas No. 1 for 2026 (charts dated Dec. 25).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798300139,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_112c9c83ee9ddcd3789a",
     "Title": "＜LOUDNESS 12/28(月)、29(日)各日グッズ販売情報が公開！＞",
     "Description": "来週12/28(月)開催のRock Beats Cancer、Nothing is. 各公演のグッズ情報が公開！",
@@ -952,30 +1002,6 @@
     "Date": 1798053343,
     "SourceURL": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_02f648bd951fe3a59dfb",
-    "Title": "10 Best R&B Songs of 2026: Staff Picks",
-    "Description": "Ranking anything the best is always subject to debate — especially in this frequently unforgiving social media climate. But what made this a fun endeavor was looking back and realizing just how many strong contenders were released in 2026. It’s also what fired up our own lively in-house discussions about winnowing the many entries down to the final 10.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798053191,
-    "SourceURL": "https://www.billboard.com/lists/best-rb-songs-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1ca5c293f454b50007ea",
-    "Title": "7 Latin Artists Who Made their Billboard Hot 100 Debut in 2026",
-    "Description": "In the 2026 calendar year, a total of 773 songs appeared on the Billboard Hot 100, performed by 377 different artists. Of those acts, 76 entered the chart for the first time, and seven of them did so with music in Spanish.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798051856,
-    "SourceURL": "https://www.billboard.com/lists/latin-artists-hot-100-debut-2026/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -2814,32 +2840,6 @@
     "Date": 1797795989,
     "SourceURL": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ec80adada369207207f9",
-    "Title": "Kendrick Lamar’s Movie With the South Park Guys Is No More",
-    "Description": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b27fb00c106c762156ed6b6/master/pass/MixCollage-20-Dec-2026-10-57-AM-806.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797788536,
-    "SourceURL": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c4a05f6b7e0636d96257",
-    "Title": "Pollstar’s 2026 Year-End Hub: Record-Smashing Year Led By BTS, Bruno Mars, Int’l Touring, Stadiums, Residencies",
-    "Description": "Welcome to Pollstar’s 2026 Year End Special featuring our industry-leading charts, data and analysis which shows why 2026 was a “Record-Smashing” year following 2025’s “Return to Earth.” For the first time ever box-office grosses for the Top 100 Worldwide Touring Artists, surpassed $10 billion as the touring industry’s key indicators all increased driven in part by blockbuster stadium shows and record-setting international revenue. Here, too, are write-ups on the year’s Top Ten Tours; an Executi",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797786855,
-    "SourceURL": "https://news.pollstar.com/2026/12/20/pollstars-2026-year-end-hub/",
-    "Category": "Live Industry",
     "MusicRelevant": true
   }
 ]
