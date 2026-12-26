@@ -520,3 +520,79 @@ jobs:
             --notes-file release_notes.md \
             "$MOBILE_UNIVERSAL_APK" \
             $OTHER_APKS
+
+  # [VoidTune Patch: Telegram notification for the release workflow]
+  # REASON: build_pull_request.yml always notifies Telegram after PR
+  # builds, but release.yml (push to main) had no notification step at
+  # all, so the v0.0.4 release completed silently. Mirror the PR
+  # workflow: report success/failure with the run link, and on success
+  # link the published GitHub Release. APKs are not re-uploaded --
+  # they are already attached to the release.
+  notify-telegram:
+    name: Notify Telegram
+    needs: [check-version, reproducibility, build, create-release]
+    if: ${{ always() && (needs.check-version.outputs.version_changed == 'true' || needs.check-version.result == 'failure' || needs.reproducibility.result == 'failure' || needs.build.result == 'failure' || needs.create-release.result == 'failure') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram notification
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TOPIC_ID: ${{ secrets.TELEGRAM_TOPIC_ID }}
+          NEW_VERSION: ${{ needs.check-version.outputs.new_version }}
+          CHECK_RESULT: ${{ needs.check-version.result }}
+          REPRO_RESULT: ${{ needs.reproducibility.result }}
+          BUILD_RESULT: ${{ needs.build.result }}
+          CREATE_RESULT: ${{ needs.create-release.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, urllib.request, urllib.error
+
+          bot_token = os.environ.get('BOT_TOKEN', '')
+          chat_id = os.environ.get('CHAT_ID', '')
+          if not bot_token or not chat_id:
+              print('Telegram secrets missing (BOT_TOKEN / CHAT_ID), skipping notification.')
+              raise SystemExit(0)
+
+          version = os.environ.get('NEW_VERSION') or '?'
+          run_url = os.environ.get('RUN_URL', '')
+          repo = os.environ.get('REPO', '')
+          success = os.environ.get('CREATE_RESULT') == 'success'
+
+          if success:
+              text = (
+                  f"🚀 <b>VoidTune v{version} RELEASE TERBIT!</b>\n\n"
+                  f"🔗 https://github.com/{repo}/releases/tag/v{version}\n"
+                  f"⚡ Run: {run_url}"
+              )
+          else:
+              text = (
+                  f"❌ <b>VoidTune release v{version} GAGAL</b>\n\n"
+                  f"check-version={os.environ.get('CHECK_RESULT')} "
+                  f"reproducibility={os.environ.get('REPRO_RESULT')} "
+                  f"build={os.environ.get('BUILD_RESULT')} "
+                  f"create-release={os.environ.get('CREATE_RESULT')}\n"
+                  f"⚡ Run: {run_url}"
+              )
+
+          payload = {"chat_id": chat_id, "text": text, "parse_mode": "HTML"}
+          topic_id = os.environ.get('TOPIC_ID', '')
+          if topic_id:
+              payload["message_thread_id"] = int(topic_id)
+
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{bot_token}/sendMessage",
+              data=json.dumps(payload).encode(),
+              headers={"Content-Type": "application/json"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  print("Telegram notify HTTP", resp.status)
+          except urllib.error.HTTPError as e:
+              # Decode and print the API error body (lesson from the PR workflow patch).
+              print("Telegram notify failed HTTP", e.code, e.read().decode('utf-8', 'replace')[:500])
+          except Exception as e:
+              print("Telegram notify failed:", e)
+          PYEOF
