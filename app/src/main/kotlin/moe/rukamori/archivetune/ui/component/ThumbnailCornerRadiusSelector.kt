@@ -407,7 +407,7 @@ private fun CornerRadiusPreviewStage(
                     Modifier
                         .size(previewSize * BackdropScale)
                         .graphicsLayer { rotationZ = backdropRotation }
-                        .background(colors.primaryContainer.copy(alpha = 0.6f), MaterialShapes.Cookie12Sided.toShape()),
+                        .background(colors.primaryContainer.copy(alpha = 0.6f), MaterialShapes.Circle.toShape()),
             )
 
             Image(

@@ -314,7 +314,7 @@
     <string name="app_language">應用語言</string>
     <string name="open_supported_links">開啟支援的鏈接</string>
     <string name="set_first_lyrics_provider">歌詞提供者優先級</string>
-    <string name="audio_quality_max">最高（測試）</string>
+    <string name="audio_quality_max">最高</string>
     <string name="percentage_format">%d%%</string>
     <string name="import_online">導入\"m3u\"播放清單</string>
     <string name="import_csv">導入\"csv\"播放清單</string>

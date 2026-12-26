@@ -44,8 +44,29 @@ object YouTubeImportSongSearch : ImportYouTubeSongSearch {
             .orEmpty()
 }
 
+// [VoidTune Patch: fetch a song directly by media id via the queue endpoint]
+// CSV exports carry a Media ID column; resolving by id is exact and does
+// not depend on search-result fuzzy matching.
+fun interface ImportYouTubeSongById {
+    suspend fun songById(id: String): Song?
+}
+
+object YouTubeImportSongById : ImportYouTubeSongById {
+    override suspend fun songById(id: String): Song? {
+        val items =
+            YouTube
+                .queue(listOf(id))
+                .onFailure { error ->
+                    Timber.w(error, "YouTube queue lookup failed for imported song id: %s", id)
+                }.getOrNull()
+                .orEmpty()
+        return (items.firstOrNull { it.id == id } ?: items.firstOrNull())?.toImportSong()
+    }
+}
+
 class ImportSongResolver(
     private val youtubeSearch: ImportYouTubeSongSearch = YouTubeImportSongSearch,
+    private val youtubeSongById: ImportYouTubeSongById = YouTubeImportSongById,
     private val maxConcurrentResolutions: Int = DEFAULT_MAX_CONCURRENT_RESOLUTIONS,
 ) {
     init {
@@ -85,6 +106,39 @@ class ImportSongResolver(
         localFirst: Boolean,
     ): ImportedSongResult {
         val artistNames = originalSong.artists.map { it.name }.filter(String::isNotBlank)
+
+        // [VoidTune Patch: direct Media ID resolution for CSV imports]
+        // When the import source provided a media id (CSV "Media ID"
+        // column), resolve by id first: exact local match, then a direct
+        // YouTube fetch by id. Title/artist search below stays as fallback.
+        val originalId = originalSong.id
+        if (originalId.isNotBlank()) {
+            localLibrary.firstOrNull { it.id == originalId }?.let { localMatch ->
+                return ImportedSongResult(
+                    originalSong = originalSong,
+                    resolvedId = localMatch.id,
+                    resolvedSong = localMatch,
+                    source = ImportSource.LOCAL,
+                )
+            }
+            val byIdMatch =
+                try {
+                    youtubeSongById.songById(originalId)
+                } catch (error: CancellationException) {
+                    throw error
+                } catch (error: Exception) {
+                    Timber.w(error, "YouTube lookup by media id failed for imported song: %s", originalId)
+                    null
+                }
+            if (byIdMatch != null) {
+                return ImportedSongResult(
+                    originalSong = originalSong,
+                    resolvedId = byIdMatch.id,
+                    resolvedSong = byIdMatch,
+                    source = ImportSource.YOUTUBE,
+                )
+            }
+        }
 
         if (localFirst) {
             val localMatch =

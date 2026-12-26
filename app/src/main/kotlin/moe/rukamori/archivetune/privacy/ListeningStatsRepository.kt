@@ -20,6 +20,8 @@ class ListeningStatsRepository @Inject constructor(
             clearListenHistory()
             resetTotalPlayTime()
             clearPlayCounts()
+            // [VoidTune Patch: privacy reset also clears radio feedback (issue #8)]
+            clearRadioFeedback()
         }
     }
 }

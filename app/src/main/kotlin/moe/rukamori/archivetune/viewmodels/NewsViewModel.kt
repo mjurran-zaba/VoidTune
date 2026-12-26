@@ -25,6 +25,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import moe.rukamori.archivetune.constants.NewsLastReadTimestampKey
+import moe.rukamori.archivetune.constants.NewsReadIdsKey
 import moe.rukamori.archivetune.models.NewsItem
 import moe.rukamori.archivetune.repository.NewsRepository
 import moe.rukamori.archivetune.utils.dataStore
@@ -102,6 +103,15 @@ class NewsViewModel
                 .map { it != null }
                 .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), false)
 
+        // [VoidTune Patch: per-item heard-state (issues #9/#10)]
+        // Items already opened render dimmed in the list. Distinct from
+        // NewsLastReadTimestampKey above, which drives the global unread
+        // badge and keeps working unchanged.
+        val readIds: StateFlow<Set<String>> =
+            context.dataStore.data
+                .map { prefs -> parseNewsReadIds(prefs[NewsReadIdsKey]) }
+                .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptySet())
+
         fun claimUnreadNewsTooltip(timestamp: Long): Boolean {
             if (timestamp != latestUnreadNewsTimestamp.value || timestamp <= lastNotifiedNewsTimestamp) {
                 return false
@@ -144,3 +154,28 @@ class NewsViewModel
             }
         }
     }
+
+// [VoidTune Patch: per-item news heard-state storage (issues #9/#10)]
+// Stored as a newline-joined, order-preserving, bounded (500) list in
+// DataStore so no schema migration is needed. Keys are
+// NewsItem.stableKey values with newlines stripped.
+internal fun parseNewsReadIds(raw: String?): Set<String> =
+    raw
+        ?.split("\n")
+        ?.filter { it.isNotBlank() }
+        ?.toSet()
+        .orEmpty()
+
+internal suspend fun markNewsItemRead(
+    context: Context,
+    stableKey: String,
+) {
+    val safeKey = stableKey.replace("\n", " ").trim()
+    if (safeKey.isEmpty()) return
+    context.dataStore.edit { prefs ->
+        val existing = parseNewsReadIds(prefs[NewsReadIdsKey]).toMutableList()
+        existing.remove(safeKey)
+        existing.add(safeKey)
+        prefs[NewsReadIdsKey] = existing.takeLast(500).joinToString("\n")
+    }
+}

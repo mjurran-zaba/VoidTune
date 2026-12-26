@@ -34,10 +34,37 @@ data class NewsItem(
     @SerialName("Important") val important: Boolean = false,
     @SerialName("Author") val author: String,
     @SerialName("Date") val timestamp: Long = 0L,
+    // [VoidTune Patch: structured pipeline fields (issues #9/#10/#12)]
+    // sync_music_news.py already emits these keys; the app previously
+    // ignored them. All defaulted and the parser uses
+    // ignoreUnknownKeys, so older payloads/apps stay compatible.
+    @SerialName("SourceURL") val sourceUrl: String? = null,
+    @SerialName("Category") val category: String? = null,
+    @SerialName("SourceKind") val sourceKind: String? = null,
+    @SerialName("DateNote") val dateNote: String? = null,
+    @SerialName("EventDates") val eventDates: List<String> = emptyList(),
+    // [VoidTune Patch: per-date venue/status (issue #12)]
+    @SerialName("EventItems") val eventItems: List<NewsEventItem> = emptyList(),
 ) {
     val stableKey: String
         get() = id.ifEmpty { "$timestamp|$author|$title" }
 }
+
+// [VoidTune Patch: structured per-date event entry (issue #12)]
+// Status is the schema.org suffix emitted by the pipeline
+// (EventScheduled / EventPostponed / EventCancelled ...), kept
+// verbatim so the UI never has to guess a state the source did not say.
+@Serializable
+@Immutable
+data class NewsEventItem(
+    @SerialName("Date") val date: String = "",
+    @SerialName("Venue") val venue: String = "",
+    @SerialName("Status") val status: String = "",
+    // [VoidTune Patch: ticket on-sale date from schema.org offers (issue #12)]
+    // ISO day emitted only when the source carried a valid
+    // offers.availabilityStarts/validFrom; empty for older payloads.
+    @SerialName("OnSale") val onSale: String = "",
+)
 
 object NewsImageUrlsSerializer : KSerializer<List<String>> {
     private val delegate = ListSerializer(String.serializer())

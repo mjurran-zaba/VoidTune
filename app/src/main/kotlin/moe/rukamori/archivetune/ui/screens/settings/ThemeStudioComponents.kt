@@ -159,7 +159,8 @@ internal fun MorphSwatch(
     size: Dp,
     modifier: Modifier = Modifier,
     restPolygon: RoundedPolygon = MaterialShapes.Circle,
-    morphPolygon: RoundedPolygon = MaterialShapes.Cookie9Sided,
+    // [VoidTune Patch: default morph target is circle (Spotify shape language)]
+    morphPolygon: RoundedPolygon = MaterialShapes.Circle,
     turnDegrees: Float = 40f,
     content: @Composable BoxScope.() -> Unit = {},
 ) {
@@ -250,8 +251,8 @@ internal fun ThemeStage(
     val onTertiaryContainer = animated(scheme.onTertiaryContainer, "stageOnTertiaryContainer")
 
     val previewDescription = stringResource(R.string.preview)
-    val artworkShape = MaterialShapes.Cookie9Sided.toShape()
-    val playShape = MaterialShapes.Cookie4Sided.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
+    val playShape = MaterialShapes.Circle.toShape()
 
     Column(
         modifier =

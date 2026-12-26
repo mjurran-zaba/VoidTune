@@ -229,7 +229,7 @@ fun LoginScreen(
                 .fillMaxHeight(0.82f)
                 .heightIn(min = 420.dp, max = 620.dp)
                 .clip(RoundedCornerShape(16.dp))
-                .background(Color(0xFF0D1117).copy(alpha = 0.98f))
+                .background(Color(0xFF05080A).copy(alpha = 0.98f))
                 .background(Color.White.copy(alpha = 0.12f)) // 35% faded white milk glassmorphism
                 .border(
                     width = 1.dp,
@@ -427,7 +427,7 @@ fun LoginScreen(
                     .widthIn(max = 420.dp)
                     .offset(x = cardShakeX.value.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF0D1117).copy(alpha = 0.95f))
+                    .background(Color(0xFF05080A).copy(alpha = 0.95f))
                     .background(Color.White.copy(alpha = 0.14f)) // 35% faded white milk glassmorphism
                     .border(
                         width = 1.dp,
@@ -685,12 +685,12 @@ fun LoginScreen(
                                 shape = RoundedCornerShape(12.dp),
                                 colors = ButtonDefaults.buttonColors(
                                     containerColor = Color(0xFF38BDF8),
-                                    contentColor = Color(0xFF0D1117),
+                                    contentColor = Color(0xFF05080A),
                                 ),
                             ) {
                                 if (isSubmitting) {
                                     CircularProgressIndicator(
-                                        color = Color(0xFF0D1117),
+                                        color = Color(0xFF05080A),
                                         strokeWidth = 2.dp,
                                         modifier = Modifier.size(16.dp),
                                     )
@@ -740,7 +740,7 @@ fun LoginScreen(
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(14.dp))
-                    .background(Color(0xFF0D1117).copy(alpha = 0.96f))
+                    .background(Color(0xFF05080A).copy(alpha = 0.96f))
                     .border(1.dp, Color(0xFF38BDF8).copy(alpha = 0.70f), RoundedCornerShape(14.dp))
                     .padding(horizontal = 22.dp, vertical = 16.dp),
                 contentAlignment = Alignment.Center,

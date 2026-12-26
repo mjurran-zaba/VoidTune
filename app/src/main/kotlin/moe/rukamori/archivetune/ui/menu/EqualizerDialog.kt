@@ -1265,7 +1265,7 @@ private fun ProfileCard(
                 modifier =
                     Modifier
                         .size(36.dp)
-                        .clip(if (profile.isSelected) MaterialShapes.Cookie6Sided.toShape() else CircleShape)
+                        .clip(if (profile.isSelected) MaterialShapes.Circle.toShape() else CircleShape)
                         .background(if (profile.isSelected) colors.primary else colors.surfaceContainerHighest),
                 contentAlignment = Alignment.Center,
             ) {
@@ -1469,7 +1469,7 @@ private fun EqualizerMessage(
                 modifier =
                     Modifier
                         .size(112.dp)
-                        .clip(MaterialShapes.Cookie9Sided.toShape())
+                        .clip(MaterialShapes.Circle.toShape())
                         .background(MaterialTheme.colorScheme.secondaryContainer),
                 contentAlignment = Alignment.Center,
             ) {

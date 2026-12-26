@@ -169,7 +169,10 @@ sealed interface ExportPlaylistEvent {
     ) : ExportPlaylistEvent
 }
 
-internal fun readCsvRecords(reader: Reader): Sequence<List<String>> =
+internal fun readCsvRecords(
+    reader: Reader,
+    delimiter: Char = ',',
+): Sequence<List<String>> =
     sequence {
         val pushbackReader = if (reader is PushbackReader) reader else PushbackReader(reader, 1)
         val record = ArrayList<String>(8)
@@ -219,9 +222,9 @@ internal fun readCsvRecords(reader: Reader): Sequence<List<String>> =
                     }
                 }
 
-                ',' -> {
+                delimiter -> {
                     if (inQuotes) {
-                        field.append(',')
+                        field.append(delimiter)
                     } else {
                         endField()
                     }
@@ -877,8 +880,23 @@ class BackupRestoreViewModel
 
                     runCatching {
                         context.contentResolver.openInputStream(uri)?.use { stream ->
-                            val reader = PushbackReader(InputStreamReader(stream, Charsets.UTF_8), 1)
-                            val iterator = readCsvRecords(reader).iterator()
+                            // [VoidTune Patch: delimiter sniffing for CSV imports]
+                            // Our own exports use commas; files re-saved by
+                            // spreadsheet apps (or produced by other apps)
+                            // may use semicolons or tabs. Peek at the first
+                            // line, pick the delimiter, then push it back.
+                            val buffered = stream.bufferedReader(Charsets.UTF_8)
+                            val firstLine = buffered.readLine().orEmpty()
+                            val delimiter =
+                                when {
+                                    firstLine.contains(',') -> ','
+                                    firstLine.contains(';') -> ';'
+                                    firstLine.contains('\t') -> '\t'
+                                    else -> ','
+                                }
+                            val reader = PushbackReader(buffered, 65536)
+                            reader.unread((firstLine + "\n").toCharArray())
+                            val iterator = readCsvRecords(reader, delimiter).iterator()
                             if (!iterator.hasNext()) return@use
 
                             val firstRecord = iterator.next()
@@ -893,12 +911,26 @@ class BackupRestoreViewModel
                             val resolvedTitleIndex = if (hasHeader) titleIndex else 0
                             val resolvedArtistIndex = if (hasHeader) artistIndex else 1
 
+                            // [VoidTune Patch: honor the Media ID column from CSV exports]
+                            val mediaIdIndex =
+                                normalizedHeader.indexOfFirst {
+                                    it == "mediaid" || it == "videoid" || it == "id"
+                                }
+                            val resolvedMediaIdIndex = if (hasHeader) mediaIdIndex else -1
+
                             fun addFromRecord(record: List<String>) {
                                 val titleRaw = record.getOrNull(resolvedTitleIndex).orEmpty()
                                 val artistRaw = record.getOrNull(resolvedArtistIndex).orEmpty()
 
                                 val title = titleRaw.trim().trimStart('\uFEFF')
                                 if (title.isBlank()) return
+
+                                val mediaId =
+                                    if (resolvedMediaIdIndex >= 0) {
+                                        record.getOrNull(resolvedMediaIdIndex).orEmpty().trim().trimStart('\uFEFF')
+                                    } else {
+                                        ""
+                                    }
 
                                 val artistStr = artistRaw.trim()
                                 val artists =
@@ -910,7 +942,7 @@ class BackupRestoreViewModel
 
                                 out.add(
                                     Song(
-                                        song = SongEntity(id = "", title = title),
+                                        song = SongEntity(id = mediaId, title = title),
                                         artists = if (artists.isEmpty()) listOf(ArtistEntity("", "")) else artists,
                                     ),
                                 )

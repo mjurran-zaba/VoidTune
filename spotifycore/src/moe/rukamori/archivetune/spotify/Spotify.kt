@@ -50,6 +50,7 @@ import moe.rukamori.archivetune.spotify.models.SpotifySavedTrack
 import moe.rukamori.archivetune.spotify.models.SpotifySearchResult
 import moe.rukamori.archivetune.spotify.models.SpotifySimpleAlbum
 import moe.rukamori.archivetune.spotify.models.SpotifySimpleArtist
+import moe.rukamori.archivetune.spotify.models.SpotifyExternalIdsObject
 import moe.rukamori.archivetune.spotify.models.SpotifyTrack
 import moe.rukamori.archivetune.spotify.models.SpotifyUser
 
@@ -428,8 +429,28 @@ object Spotify {
             durationMs = parseGqlTrackDurationMs(trackData),
             uri = uri.ifEmpty { null },
             isLocal = isLocal,
+            // [VoidTune Patch: defensive ISRC extraction (issue #2)]
+            // CAUSE: It is not yet proven which key the desktop GraphQL track payload uses
+            // for the recording code (if it exposes one at all), unlike REST's external_ids.
+            // REASON: parseGqlTrackIsrc probes the plausible shapes and returns null when
+            // none is present, so Tier 1 simply never runs instead of trusting garbage.
+            externalIds = parseGqlTrackIsrc(trackData)?.let { SpotifyExternalIdsObject(isrc = it) },
         )
     }
+
+    /**
+     * Extracts an ISRC candidate from a GQL track payload (issue #2).
+     *
+     * Unlike REST (`external_ids.isrc`), the desktop GraphQL shape is not
+     * documented in this codebase, so several plausible keys are probed in
+     * order. The raw value is returned unvalidated here; structural
+     * validation is SpotifyMapper.normalizeIsrc's job, applied by the resolver.
+     */
+    private fun parseGqlTrackIsrc(trackData: JsonObject): String? =
+        trackData.obj("externalIds")?.str("isrc")
+            ?: trackData.obj("external_ids")?.str("isrc")
+            ?: trackData.obj("externalId")?.str("isrc")
+            ?: trackData.str("isrc")
 
     /**
      * Extracts track duration in ms from GQL track payload.

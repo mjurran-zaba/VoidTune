@@ -29,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -70,6 +71,7 @@ import moe.rukamori.archivetune.constants.ListThumbnailSize
 import moe.rukamori.archivetune.constants.SpeedDialSongIdsKey
 import moe.rukamori.archivetune.db.entities.ArtistEntity
 import moe.rukamori.archivetune.db.entities.Event
+import moe.rukamori.archivetune.db.entities.ListenLaterEntity
 import moe.rukamori.archivetune.db.entities.PlaylistSong
 import moe.rukamori.archivetune.db.entities.Song
 import moe.rukamori.archivetune.extensions.toMediaItem
@@ -90,6 +92,8 @@ import moe.rukamori.archivetune.ui.component.MenuSection
 import moe.rukamori.archivetune.ui.component.MenuSheetLayout
 import moe.rukamori.archivetune.ui.component.SongListItem
 import moe.rukamori.archivetune.ui.component.TextFieldDialog
+import moe.rukamori.archivetune.radio.RadioFeedbackRecorder
+import moe.rukamori.archivetune.radio.RadioFeedbackSignal
 import moe.rukamori.archivetune.ui.component.downloadAction
 import moe.rukamori.archivetune.ui.utils.ShowMediaInfo
 import moe.rukamori.archivetune.ui.utils.YtimgResizePolicy
@@ -152,6 +156,32 @@ fun SongMenu(
         remember(speedDialPins, songPin) {
             speedDialPins.any { it.type == songPin.type && it.id == songPin.id }
         }
+
+    // [VoidTune Patch: Listen Later toggle state (issue #11)]
+    var isListenLater by remember(song.id) { mutableStateOf(false) }
+    LaunchedEffect(song.id) {
+        isListenLater =
+            withContext(Dispatchers.IO) {
+                database.listenLaterSongId(song.id) != null
+            }
+    }
+
+    // [VoidTune Patch: explicit feedback recording (issue #8)]
+    // On-device only; honored by VoidRadio refills. Skips are never
+    // recorded — only deliberate actions like these count as signals.
+    fun recordFeedback(
+        signal: RadioFeedbackSignal,
+        artistId: String? = null,
+    ) {
+        coroutineScope.launch(Dispatchers.IO) {
+            RadioFeedbackRecorder.record(
+                signal = signal,
+                songId = song.id,
+                artistId = artistId,
+            )
+        }
+        Toast.makeText(context, R.string.feedback_saved, Toast.LENGTH_SHORT).show()
+    }
 
     val orderedArtists by produceState(initialValue = emptyList<ArtistEntity>(), song) {
         withContext(Dispatchers.IO) {
@@ -536,6 +566,31 @@ fun SongMenu(
                         }
                     },
                 )
+                // [VoidTune Patch: Listen Later toggle (issue #11)]
+                // Kept separate from liked (taste) and inLibrary
+                // (collection membership): saving for later is an intent.
+                action(
+                    title = stringResource(if (isListenLater) R.string.remove_from_listen_later else R.string.save_to_listen_later),
+                    icon = if (isListenLater) R.drawable.bookmark_filled else R.drawable.bookmark,
+                    tone = if (isListenLater) MenuRowTone.Active else MenuRowTone.Neutral,
+                    onClick = {
+                        val target = !isListenLater
+                        isListenLater = target
+                        coroutineScope.launch(Dispatchers.IO) {
+                            if (target) {
+                                database.insertListenLater(
+                                    ListenLaterEntity(
+                                        songId = song.id,
+                                        addedAt = System.currentTimeMillis(),
+                                    ),
+                                )
+                            } else {
+                                database.deleteListenLater(song.id)
+                            }
+                        }
+                        onDismiss()
+                    },
+                )
             }
 
             MenuSection(title = stringResource(R.string.menu_section_offline)) {
@@ -590,6 +645,41 @@ fun SongMenu(
                                         ).show()
                                 }
                             }
+                        },
+                    )
+                }
+            }
+        }
+
+        // [VoidTune Patch: explicit VoidRadio feedback actions (issue #8)]
+        // Signals are recorded locally and excluded by the radio refiller.
+        // Recording is fail-open and never interrupts playback.
+        if (!isLocalSong) {
+            MenuSection(title = stringResource(R.string.menu_section_void_radio)) {
+                action(
+                    title = stringResource(R.string.feedback_dislike),
+                    icon = R.drawable.close,
+                    onClick = {
+                        recordFeedback(RadioFeedbackSignal.DISLIKE)
+                        onDismiss()
+                    },
+                )
+                action(
+                    title = stringResource(R.string.feedback_block_track),
+                    icon = R.drawable.block,
+                    onClick = {
+                        recordFeedback(RadioFeedbackSignal.BLOCK_TRACK)
+                        onDismiss()
+                    },
+                )
+                orderedArtists.firstOrNull()?.id?.let { artistId ->
+                    action(
+                        title = stringResource(R.string.feedback_block_artist),
+                        icon = R.drawable.block,
+                        tone = MenuRowTone.Destructive,
+                        onClick = {
+                            recordFeedback(RadioFeedbackSignal.BLOCK_ARTIST, artistId)
+                            onDismiss()
                         },
                     )
                 }

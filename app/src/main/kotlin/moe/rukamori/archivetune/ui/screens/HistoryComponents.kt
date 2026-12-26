@@ -259,7 +259,7 @@ private fun HistoryHeroCard(
                         .graphicsLayer {
                             scaleX = accentScale
                             scaleY = accentScale
-                        }.background(colorScheme.primary.copy(alpha = 0.10f), MaterialShapes.SoftBurst.toShape()),
+                        }.background(colorScheme.primary.copy(alpha = 0.10f), MaterialShapes.Circle.toShape()),
             )
 
             Column(
@@ -399,7 +399,8 @@ private fun HistoryHeroArtwork(
     val colorScheme = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.Circle) }
+    // [VoidTune Patch: static circle glyphs (Spotify shape language)]
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress =
         animateFloatAsState(
             targetValue = if (isActive) 1f else 0f,
@@ -779,7 +780,7 @@ internal fun HistoryStatePanel(
                                 scaleX = 0.6f + 0.4f * progress
                                 scaleY = 0.6f + 0.4f * progress
                                 rotationZ = -40f * (1f - progress)
-                            }.clip(MaterialShapes.Cookie9Sided.toShape())
+                            }.clip(MaterialShapes.Circle.toShape())
                             .background(colorScheme.secondaryContainer),
                     contentAlignment = Alignment.Center,
                 ) {
@@ -943,12 +944,12 @@ private fun HistorySource.iconRes(): Int =
 
 private val HistoryChapterShapes =
     listOf(
-        MaterialShapes.Sunny,
-        MaterialShapes.Cookie6Sided,
-        MaterialShapes.Clover4Leaf,
-        MaterialShapes.Cookie9Sided,
-        MaterialShapes.SoftBurst,
-        MaterialShapes.Flower,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
     )
 
 private val HistoryWideBreakpoint = 600.dp

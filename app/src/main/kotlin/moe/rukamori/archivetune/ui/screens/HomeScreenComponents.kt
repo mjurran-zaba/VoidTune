@@ -414,6 +414,7 @@ fun RemoteQuickPicksSection(
     mediaMetadata: MediaMetadata?,
     isPlaying: Boolean,
     displayMode: QuickPicksDisplayMode,
+    isRefreshing: Boolean,
     navController: NavController,
     playerConnection: PlayerConnection,
     menuState: MenuState,
@@ -442,8 +443,18 @@ fun RemoteQuickPicksSection(
                 val requestWidthPx = with(density) { heroMaxWidth.roundToPx().coerceAtLeast(1) }
                 val requestHeightPx = with(density) { heroHeight.roundToPx().coerceAtLeast(1) }
 
+                // [VoidTune Patch: port ArchiveTune #1555 (issue 1505)] Reset the
+                // hero carousel to the first item whenever a refresh runs, so
+                // refreshed quick picks don't stay scrolled to a stale position.
+                val carouselState = rememberCarouselState { songs.size }
+                LaunchedEffect(isRefreshing) {
+                    if (isRefreshing && songs.isNotEmpty()) {
+                        carouselState.scrollToItem(0)
+                    }
+                }
+
                 HorizontalCenteredHeroCarousel(
-                    state = rememberCarouselState { songs.size },
+                    state = carouselState,
                     preferredItemWidth = heroMaxWidth,
                     itemSpacing = 10.dp,
                     contentPadding = PaddingValues(horizontal = 16.dp),
@@ -580,7 +591,7 @@ private fun CarouselItemScope.QuickPickHeroCard(
                 .build()
         }
     val isActivelyPlaying = isActive && isPlaying
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isActivelyPlaying) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
@@ -1126,7 +1137,7 @@ private fun SpeedDialRandomTile(
                         .size(44.dp)
                         .background(
                             color = MaterialTheme.colorScheme.primary,
-                            shape = MaterialShapes.Cookie9Sided.toShape(),
+                            shape = MaterialShapes.Circle.toShape(),
                         ),
             ) {
                 Icon(
@@ -1297,7 +1308,7 @@ private fun KeepListeningResumeCard(
             is Artist -> pluralStringResource(R.plurals.n_song, item.songCount, item.songCount)
             is Playlist -> pluralStringResource(R.plurals.n_song, item.songCount, item.songCount)
         }
-    val thumbnailShape = if (item is Artist) MaterialShapes.Cookie9Sided.toShape() else MaterialTheme.shapes.large
+    val thumbnailShape = if (item is Artist) MaterialShapes.Circle.toShape() else MaterialTheme.shapes.large
     val placeholderIcon =
         when (item) {
             is Song -> R.drawable.music_note
@@ -1650,7 +1661,7 @@ private fun SimilarDiscoveryDeck(
                                 thumbnailUrl = thumbnailUrl,
                                 isActive = false,
                                 isPlaying = false,
-                                shape = if (source is Artist) MaterialShapes.Cookie9Sided.toShape() else MaterialTheme.shapes.large,
+                                shape = if (source is Artist) MaterialShapes.Circle.toShape() else MaterialTheme.shapes.large,
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.size(64.dp),
                             )
@@ -2214,7 +2225,7 @@ fun HomePageSectionTitle(
                 {
                     val shape =
                         if (section.endpoint?.isArtistEndpoint == true) {
-                            MaterialShapes.Cookie9Sided.toShape()
+                            MaterialShapes.Circle.toShape()
                         } else {
                             MaterialTheme.shapes.large
                         }

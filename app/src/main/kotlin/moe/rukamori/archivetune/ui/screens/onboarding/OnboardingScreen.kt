@@ -322,7 +322,7 @@ private fun SetupError(
                 modifier =
                     Modifier
                         .size(96.dp)
-                        .background(MaterialTheme.colorScheme.surfaceContainerHighest, MaterialShapes.Cookie9Sided.toShape()),
+                        .background(MaterialTheme.colorScheme.surfaceContainerHighest, MaterialShapes.Circle.toShape()),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
@@ -816,7 +816,7 @@ private fun OnboardingGlyph(
     containerColor: Color,
     contentColor: Color,
     modifier: Modifier = Modifier,
-    polygon: RoundedPolygon = MaterialShapes.Cookie4Sided,
+    polygon: RoundedPolygon = MaterialShapes.Circle,
 ) {
     Box(
         modifier = modifier.size(48.dp).background(containerColor, polygon.toShape()),
@@ -1271,7 +1271,7 @@ private fun DonationCallout(
                 iconResId = donation.iconResId,
                 containerColor = MaterialTheme.colorScheme.tertiary,
                 contentColor = MaterialTheme.colorScheme.onTertiary,
-                polygon = MaterialShapes.Puffy,
+                polygon = MaterialShapes.Circle,
             )
             Column(
                 modifier = Modifier.weight(1f),
@@ -1409,10 +1409,11 @@ private fun OnboardingPageId.palette(): OnboardingPalette {
 
 private fun OnboardingPageId.heroPolygon(): RoundedPolygon =
     when (this) {
-        OnboardingPageId.WELCOME -> MaterialShapes.Cookie12Sided
-        OnboardingPageId.PERMISSIONS -> MaterialShapes.Clover4Leaf
-        OnboardingPageId.LOGIN -> MaterialShapes.SoftBurst
-        OnboardingPageId.COMMUNITY -> MaterialShapes.Flower
+        // [VoidTune Patch: uniform circle page shapes (Spotify shape language); page shown by icon + title]
+        OnboardingPageId.WELCOME -> MaterialShapes.Circle
+        OnboardingPageId.PERMISSIONS -> MaterialShapes.Circle
+        OnboardingPageId.LOGIN -> MaterialShapes.Circle
+        OnboardingPageId.COMMUNITY -> MaterialShapes.Circle
     }
 
 @DrawableRes

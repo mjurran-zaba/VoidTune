@@ -329,7 +329,7 @@ private fun HomeStatePane(
                                 .size(112.dp)
                                 .background(
                                     color = MaterialTheme.colorScheme.secondaryContainer,
-                                    shape = MaterialShapes.Cookie9Sided.toShape(),
+                                    shape = MaterialShapes.Circle.toShape(),
                                 ),
                     ) {
                         Icon(
@@ -492,6 +492,7 @@ private fun HomeContent(
                                 mediaMetadata = mediaMetadata,
                                 isPlaying = isPlaying,
                                 displayMode = uiState.quickPicksDisplayMode,
+                                isRefreshing = uiState.isRefreshing,
                                 navController = navController,
                                 playerConnection = playerConnection,
                                 menuState = menuState,

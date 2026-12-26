@@ -50,6 +50,11 @@ data class MediaInfoFormat(
     val sampleRate: Int?,
     val loudnessDb: Double?,
     val contentLength: Long,
+    // [VoidTune Patch: actual stream provenance (issue #13)]
+    // Stream-reported provider/variant from FormatEntity. These describe
+    // what was actually served — never the requested quality preference.
+    val sourceName: String? = null,
+    val streamVariant: String? = null,
 )
 
 @Immutable

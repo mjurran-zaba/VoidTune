@@ -327,7 +327,8 @@ fun BackupAndRestore(
                         title = { Text(stringResource(R.string.action_restore)) },
                         description = stringResource(R.string.restore_select_backup),
                         icon = { Icon(painterResource(R.drawable.restore), null) },
-                        onClick = { restoreLauncher.launch(arrayOf("application/octet-stream", "application/zip")) },
+                        // [VoidTune Patch: accept common zip mime variants so backup files are selectable everywhere]
+                        onClick = { restoreLauncher.launch(arrayOf("application/octet-stream", "application/zip", "application/x-zip-compressed", "application/x-compressed")) },
                     )
                 }
 
@@ -806,10 +807,11 @@ private fun BackupOptionsDialog(
             TextButton(onClick = onDismiss, shapes = ButtonDefaults.shapes()) {
                 Text(stringResource(android.R.string.cancel))
             }
+            // [VoidTune Patch: DOWNLOADS alone has no archive content (restore-side only)]
             TextButton(
                 onClick = { onConfirm(selected) },
                 shapes = ButtonDefaults.shapes(),
-                enabled = selected.isNotEmpty(),
+                enabled = selected.any { it != BackupCategory.DOWNLOADS },
             ) {
                 Text(confirmLabel)
             }

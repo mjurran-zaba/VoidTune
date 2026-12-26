@@ -119,7 +119,7 @@ private fun CurrentTrackRow(
             context = context,
             contentDescription = null,
             targetSize = 48.dp,
-            shape = WidgetArtShape.Cookie,
+            shape = WidgetArtShape.Rounded,
             palette = palette,
             modifier = GlanceModifier.size(48.dp),
         )

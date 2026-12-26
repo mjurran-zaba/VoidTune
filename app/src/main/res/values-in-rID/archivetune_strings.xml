@@ -367,7 +367,7 @@
     <string name="use_system_language">Gunakan bahasa sistem</string>
     <string name="open_supported_links">Buka tautan yang didukung secara default</string>
     <string name="set_first_lyrics_provider">Penyedia lirik pilihan</string>
-    <string name="audio_quality_max">Maks (beta)</string>
+    <string name="audio_quality_max">Maks</string>
     <string name="percentage_format">%d%%</string>
     <string name="import_online">Impor playlist \"m3u\"</string>
     <string name="import_csv">Impor playlist \"csv\"</string>
@@ -480,6 +480,16 @@
     <string name="settings_storage_subtitle">Cache, unduhan, dan penyimpanan offline</string>
     <string name="settings_updates_subtitle">Versi, catatan rilis, dan saluran pembaruan</string>
     <string name="settings_about_subtitle">Info aplikasi, lisensi, dan kontributor</string>
+    <string name="about_developer">Tentang Developer</string>
+    <string name="about_developer_subtitle">Profil pengembang</string>
+    <string name="about_voidtune">Tentang VoidTune</string>
+    <string name="about_voidtune_subtitle">Info aplikasi, versi, dan lisensi</string>
+    <string name="about_voidtune_version">Versi %s</string>
+    <string name="about_debug_build">Build debug</string>
+    <string name="about_source_code">Kode sumber</string>
+    <string name="about_voidtune_license">Lisensi (GPL-3.0)</string>
+    <string name="about_upstream_project">Proyek upstream</string>
+    <string name="about_upstream_credit">Dibangun di atas ArchiveTune oleh Rukamori (GPL-3.0)</string>
     <string name="settings_account_subtitle">Masuk dan kelola sinkronisasi akun</string>
     <string name="settings_stats_title">Statistik Mendengarkan</string>
     <string name="settings_stats_subtitle">Lagu, artis, dan riwayat pemutaran teratas Anda</string>
@@ -699,4 +709,7 @@
     <string name="canvas_cache_desc">Video dapat diputar secara offline. Video terlama akan dihapus ketika cache penuh.</string>
     <string name="canvas_settings_load_failed">Tidak dapat memuat pengaturan kanvas</string>
     <string name="canvas_settings_update_failed">Tidak dapat memperbarui pengaturan kanvas</string>
+    <string name="storage_location_sheet_supporting">Unduhan dan cache dipindahkan ke lokasi baru, lalu VoidTune dimulai ulang.</string>
+    <string name="storage_overview_label">VoidTune menggunakan</string>
+    <string name="theme_import_failed_desc">File ini bukan tema VoidTune yang valid.</string>
 </resources>

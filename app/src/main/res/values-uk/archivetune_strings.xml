@@ -102,7 +102,7 @@
     <string name="app_language">Мова застосунку</string>
     <string name="open_supported_links">Відкривати посилання за замовчуванням</string>
     <string name="set_first_lyrics_provider">Улюблений постачальник текстів пісень</string>
-    <string name="audio_quality_max">Максимум (бета)</string>
+    <string name="audio_quality_max">Максимум</string>
     <string name="percentage_format">%d%%</string>
     <string name="import_online">Імпортувати списки відтворення у форматі «m3u»</string>
     <string name="import_csv">Імпортувати списки відтворення у форматі «csv»</string>

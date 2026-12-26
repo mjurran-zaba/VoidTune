@@ -79,8 +79,6 @@ import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
-import androidx.compose.material3.FloatingActionButtonMenu
-import androidx.compose.material3.FloatingActionButtonMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
@@ -98,8 +96,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TextFieldDefaults
-import androidx.compose.material3.ToggleFloatingActionButton
-import androidx.compose.material3.ToggleFloatingActionButtonDefaults
 import androidx.compose.material3.TooltipBox
 import androidx.compose.material3.TooltipDefaults
 import androidx.compose.material3.TopAppBar
@@ -329,6 +325,9 @@ import moe.rukamori.archivetune.ui.theme.ArchiveTuneTheme
 import moe.rukamori.archivetune.ui.theme.ColorSaver
 import moe.rukamori.archivetune.ui.theme.DefaultThemeColor
 import moe.rukamori.archivetune.ui.theme.extractThemeColor
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalBottom
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalMid
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalTop
 import moe.rukamori.archivetune.ui.theme.extractWallpaperThemeColor
 import moe.rukamori.archivetune.ui.utils.LocalIsTvDevice
 import moe.rukamori.archivetune.ui.utils.TvRippleThemeConfiguration
@@ -1162,10 +1161,6 @@ class MainActivity : ComponentActivity() {
                                 !active
                         }
 
-                    val shouldShowHomeShuffleButton =
-                        currentRoute == Screens.Home.route &&
-                            (allLocalItems.isNotEmpty() || allYtItems.isNotEmpty())
-
                     fun getBottomNavPadding(): Dp =
                         if (shouldShowNavigationBar && !useRail) {
                             NavigationBarHeight
@@ -1195,18 +1190,10 @@ class MainActivity : ComponentActivity() {
                             expandedBound = maxHeight,
                         )
                     var homeOverflowMenuExpanded by rememberSaveable { mutableStateOf(false) }
-                    val showHomeOverflowFab =
-                        shouldShowHomeShuffleButton &&
-                            !useRail &&
-                            (playerBottomSheetState.isDismissed || playerBottomSheetState.isCollapsed)
-
-                    LaunchedEffect(showHomeOverflowFab) {
-                        if (!showHomeOverflowFab) {
-                            homeOverflowMenuExpanded = false
-                        }
-                    }
                     LaunchedEffect(currentRoute) {
                         mainMenuViewModel.dismiss()
+                        // [VoidTune Patch: close nav overflow on destination change]
+                        homeOverflowMenuExpanded = false
                     }
 
                     val playerBackground by rememberEnumPreference(
@@ -2418,6 +2405,98 @@ class MainActivity : ComponentActivity() {
 
                                             if (useRail) return@Box
 
+                                            // [VoidTune Patch: shuffle action hoisted for the nav-bar overflow slot]
+                                            // Body lifted verbatim from the removed HomeOverflowFab.
+                                            val homeOverflowShuffleClick: () -> Unit = {
+                                                val useLocalSource =
+                                                    when {
+                                                        allLocalItems.isNotEmpty() && allYtItems.isNotEmpty() -> {
+                                                            Random.nextFloat() < 0.5f
+                                                        }
+
+                                                        allLocalItems.isNotEmpty() -> {
+                                                            true
+                                                        }
+
+                                                        else -> {
+                                                            false
+                                                        }
+                                                    }
+
+                                                coroutineScope.launch(Dispatchers.Main) {
+                                                    if (useLocalSource) {
+                                                        when (val luckyItem = allLocalItems.random()) {
+                                                            is Song -> {
+                                                                playerConnection?.playQueue(
+                                                                    if (luckyItem.song.isLocal) {
+                                                                        ListQueue(items = listOf(luckyItem.toMediaItem()))
+                                                                    } else {
+                                                                        YouTubeQueue.radio(luckyItem.toMediaMetadata())
+                                                                    },
+                                                                )
+                                                            }
+
+                                                            is Album -> {
+                                                                val albumWithSongs =
+                                                                    withContext(Dispatchers.IO) {
+                                                                        database.albumWithSongs(luckyItem.id).first()
+                                                                    }
+
+                                                                albumWithSongs?.let {
+                                                                    playerConnection?.playQueue(LocalAlbumRadio(it))
+                                                                }
+                                                            }
+
+                                                            is Artist -> {
+                                                                Unit
+                                                            }
+
+                                                            is Playlist -> {
+                                                                Unit
+                                                            }
+                                                        }
+                                                    } else {
+                                                        when (val luckyItem = allYtItems.random()) {
+                                                            is SongItem -> {
+                                                                playerConnection?.playQueue(
+                                                                    YouTubeQueue.radio(luckyItem.toMediaMetadata()),
+                                                                )
+                                                            }
+
+                                                            is AlbumItem -> {
+                                                                playerConnection?.playQueue(
+                                                                    YouTubeAlbumRadio(luckyItem.playlistId),
+                                                                )
+                                                            }
+
+                                                            is ArtistItem -> {
+                                                                luckyItem.radioEndpoint?.let {
+                                                                    playerConnection?.playQueue(YouTubeQueue(it))
+                                                                }
+                                                            }
+
+                                                            is PlaylistItem -> {
+                                                                luckyItem.playEndpoint?.let {
+                                                                    playerConnection?.playQueue(YouTubeQueue.playlist(it))
+                                                                }
+                                                            }
+
+                                                            is PodcastItem -> {
+                                                                navController.navigate("podcast/${Uri.encode(luckyItem.browseId)}")
+                                                            }
+
+                                                            is EpisodeItem -> {
+                                                                playerConnection?.playQueue(
+                                                                    ListQueue(
+                                                                        title = luckyItem.podcast?.name ?: luckyItem.title,
+                                                                        items = listOf(luckyItem.toMediaItem()),
+                                                                    ),
+                                                                )
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
                                             val navSlideDistance =
                                                 bottomInset + floatingBarsBottomPadding + navVisibleHeight
 
@@ -2487,130 +2566,20 @@ class MainActivity : ComponentActivity() {
                                                         searchSource = SearchSource.ONLINE
                                                         openSearch()
                                                     },
-                                                )
-                                            }
-
-                                            val homeOverflowFabBottomPadding =
-                                                bottomInset +
-                                                    floatingBarsBottomPadding +
-                                                    navVisibleHeight +
-                                                    HomeOverflowFabSpacing +
-                                                    if (playerBottomSheetState.isCollapsed) {
-                                                        MiniPlayerHeight + MiniPlayerBottomSpacing
-                                                    } else {
-                                                        0.dp
-                                                    }
-                                            HomeOverflowFabVisibility(
-                                                visible = showHomeOverflowFab,
-                                                modifier =
-                                                    Modifier
-                                                        .align(Alignment.BottomEnd)
-                                                        .padding(
-                                                            end = NavigationBarHorizontalPadding,
-                                                            bottom = homeOverflowFabBottomPadding,
-                                                        ),
-                                            ) {
-                                                HomeOverflowFab(
-                                                    expanded = homeOverflowMenuExpanded,
-                                                    onExpandedChange = { homeOverflowMenuExpanded = it },
-                                                    onShuffleClick = {
-                                                        val useLocalSource =
-                                                            when {
-                                                                allLocalItems.isNotEmpty() && allYtItems.isNotEmpty() -> {
-                                                                    Random.nextFloat() < 0.5f
-                                                                }
-
-                                                                allLocalItems.isNotEmpty() -> {
-                                                                    true
-                                                                }
-
-                                                                else -> {
-                                                                    false
-                                                                }
-                                                            }
-
-                                                        coroutineScope.launch(Dispatchers.Main) {
-                                                            if (useLocalSource) {
-                                                                when (val luckyItem = allLocalItems.random()) {
-                                                                    is Song -> {
-                                                                        playerConnection?.playQueue(
-                                                                            if (luckyItem.song.isLocal) {
-                                                                                ListQueue(items = listOf(luckyItem.toMediaItem()))
-                                                                            } else {
-                                                                                YouTubeQueue.radio(luckyItem.toMediaMetadata())
-                                                                            },
-                                                                        )
-                                                                    }
-
-                                                                    is Album -> {
-                                                                        val albumWithSongs =
-                                                                            withContext(Dispatchers.IO) {
-                                                                                database.albumWithSongs(luckyItem.id).first()
-                                                                            }
-
-                                                                        albumWithSongs?.let {
-                                                                            playerConnection?.playQueue(LocalAlbumRadio(it))
-                                                                        }
-                                                                    }
-
-                                                                    is Artist -> {
-                                                                        Unit
-                                                                    }
-
-                                                                    is Playlist -> {
-                                                                        Unit
-                                                                    }
-                                                                }
-                                                            } else {
-                                                                when (val luckyItem = allYtItems.random()) {
-                                                                    is SongItem -> {
-                                                                        playerConnection?.playQueue(
-                                                                            YouTubeQueue.radio(luckyItem.toMediaMetadata()),
-                                                                        )
-                                                                    }
-
-                                                                    is AlbumItem -> {
-                                                                        playerConnection?.playQueue(
-                                                                            YouTubeAlbumRadio(luckyItem.playlistId),
-                                                                        )
-                                                                    }
-
-                                                                    is ArtistItem -> {
-                                                                        luckyItem.radioEndpoint?.let {
-                                                                            playerConnection?.playQueue(YouTubeQueue(it))
-                                                                        }
-                                                                    }
-
-                                                                    is PlaylistItem -> {
-                                                                        luckyItem.playEndpoint?.let {
-                                                                            playerConnection?.playQueue(YouTubeQueue.playlist(it))
-                                                                        }
-                                                                    }
-
-                                                                    is PodcastItem -> {
-                                                                        navController.navigate("podcast/${Uri.encode(luckyItem.browseId)}")
-                                                                    }
-
-                                                                    is EpisodeItem -> {
-                                                                        playerConnection?.playQueue(
-                                                                            ListQueue(
-                                                                                title = luckyItem.podcast?.name ?: luckyItem.title,
-                                                                                items = listOf(luckyItem.toMediaItem()),
-                                                                            ),
-                                                                        )
-                                                                    }
-                                                                }
-                                                            }
-                                                        }
-                                                    },
+                                                    // [VoidTune Patch: overflow actions in the nav bar (formerly Home FAB)]
+                                                    showOverflowAction = true,
+                                                    overflowExpanded = homeOverflowMenuExpanded,
+                                                    onOverflowExpandedChange = { homeOverflowMenuExpanded = it },
                                                     onMusicRecognitionClick = {
                                                         navController.navigate(MusicRecognitionRoute)
                                                     },
                                                     onMusicTogetherClick = {
                                                         navController.navigate("settings/music_together")
                                                     },
+                                                    onShuffleClick = homeOverflowShuffleClick,
                                                 )
                                             }
+
                                         }
                                     },
                                     // - Always meticulous in everyhthing to minimize the case
@@ -2619,7 +2588,7 @@ class MainActivity : ComponentActivity() {
                                     // MENGAPA DIKOMEN:
                                     // 1. Sebelumnya modifier dipassing ganda di baris 1916 dan 2625 sehingga memicu error compiler: ARGUMENT_PASSED_TWICE.
                                     // 2. Mengikuti aturan inti desain baru: NO ANYTHING PURPLE!
-                                    //    Gradasi background diganti menjadi palet Nord Polar Mist murni (Deep Midnight Navy #0B132B -> Dark Arctic Teal #07121E -> Deep Obsidian #020408).
+                                    //    Gradasi background diganti menjadi charcoal VoidTune (warna splash #0A1E1B memudar ke hitam charcoal), sama dengan splash screen.
                                     // ORIGINAL CODE:
                                     // modifier = Modifier.fillMaxSize().then(menuHazeSourceModifier),
                                     modifier = Modifier
@@ -2627,9 +2596,9 @@ class MainActivity : ComponentActivity() {
                                         .background(
                                             Brush.verticalGradient(
                                                 listOf(
-                                                    Color(0xFF0B132B), // Deep Midnight Navy (Zero Purple)
-                                                    Color(0xFF07121E), // Dark Glacial Cyan/Teal
-                                                    Color(0xFF020408), // Pitch Obsidian
+                                                    VoidTuneCharcoalTop, // Warna splash (#0A1E1B)
+                                                    VoidTuneCharcoalMid, // Charcoal
+                                                    VoidTuneCharcoalBottom, // Charcoal black
                                                 ),
                                             ),
                                         )
@@ -3329,107 +3298,6 @@ val LocalPlayerAwareWindowInsets =
 val LocalDownloadUtil = staticCompositionLocalOf<DownloadUtil> { error("No DownloadUtil provided") }
 val LocalSyncUtils = staticCompositionLocalOf<SyncUtils> { error("No SyncUtils provided") }
 
-private val HomeOverflowFabSpacing = 12.dp
-private const val HomeOverflowFabIconRotation = 90f
-
-@Composable
-private fun HomeOverflowFabVisibility(
-    visible: Boolean,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
-    val motionScheme = MaterialTheme.motionScheme
-
-    AnimatedVisibility(
-        visible = visible,
-        modifier = modifier,
-        enter =
-            fadeIn(animationSpec = motionScheme.fastEffectsSpec()) +
-                scaleIn(
-                    initialScale = 0.8f,
-                    animationSpec = motionScheme.defaultSpatialSpec(),
-                ),
-        exit =
-            fadeOut(animationSpec = motionScheme.fastEffectsSpec()) +
-                scaleOut(
-                    targetScale = 0.8f,
-                    animationSpec = motionScheme.fastSpatialSpec(),
-                ),
-        label = "homeOverflowFabVisibility",
-    ) {
-        content()
-    }
-}
-
-@Composable
-private fun HomeOverflowFab(
-    expanded: Boolean,
-    onExpandedChange: (Boolean) -> Unit,
-    onShuffleClick: () -> Unit,
-    onMusicRecognitionClick: () -> Unit,
-    onMusicTogetherClick: () -> Unit,
-) {
-    BackHandler(expanded) { onExpandedChange(false) }
-    val moreLabel = stringResource(R.string.more)
-    val stateLabel =
-        stringResource(if (expanded) R.string.home_fab_menu_expanded else R.string.home_fab_menu_collapsed)
-
-    FloatingActionButtonMenu(
-        expanded = expanded,
-        button = {
-            ToggleFloatingActionButton(
-                checked = expanded,
-                onCheckedChange = onExpandedChange,
-                modifier =
-                    Modifier.semantics {
-                        traversalIndex = -1f
-                        stateDescription = stateLabel
-                        contentDescription = moreLabel
-                    },
-            ) {
-                val icon by remember {
-                    derivedStateOf { if (checkedProgress > 0.5f) R.drawable.close else R.drawable.more_horiz }
-                }
-                Icon(
-                    painter = painterResource(icon),
-                    contentDescription = null,
-                    modifier =
-                        with(ToggleFloatingActionButtonDefaults) {
-                            Modifier
-                                .animateIcon({ checkedProgress })
-                                .graphicsLayer { rotationZ = checkedProgress * HomeOverflowFabIconRotation }
-                        },
-                )
-            }
-        },
-    ) {
-        FloatingActionButtonMenuItem(
-            onClick = {
-                onExpandedChange(false)
-                onMusicRecognitionClick()
-            },
-            icon = { Icon(painterResource(R.drawable.mic), contentDescription = null) },
-            text = { Text(stringResource(R.string.music_recognition)) },
-        )
-        FloatingActionButtonMenuItem(
-            onClick = {
-                onExpandedChange(false)
-                onMusicTogetherClick()
-            },
-            icon = { Icon(painterResource(R.drawable.multi_user), contentDescription = null) },
-            text = { Text(stringResource(R.string.music_together)) },
-        )
-        FloatingActionButtonMenuItem(
-            onClick = {
-                onExpandedChange(false)
-                onShuffleClick()
-            },
-            icon = { Icon(painterResource(R.drawable.shuffle), contentDescription = null) },
-            text = { Text(stringResource(R.string.shuffle)) },
-        )
-    }
-}
-
 private const val TopAppBarIconButtonContainerAlpha = 0.48f
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
@@ -3437,7 +3305,7 @@ private const val TopAppBarIconButtonContainerAlpha = 0.48f
 private fun TopAppBarBrand() {
     val playerConnection = LocalPlayerConnection.current
     val isPlaying = playerConnection?.isPlaying?.collectAsStateWithLifecycle()?.value == true
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isPlaying) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
@@ -3499,7 +3367,7 @@ private fun TopAppBarBrand() {
 private fun VoidTuneTopBarLogo() {
     val playerConnection = LocalPlayerConnection.current
     val isPlaying = playerConnection?.isPlaying?.collectAsStateWithLifecycle()?.value == true
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isPlaying) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),

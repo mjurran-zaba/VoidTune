@@ -468,7 +468,7 @@ private fun CarDashboardHero(
         } else {
             null
         }
-    val backdropShape = MaterialShapes.Cookie12Sided.toShape()
+    val backdropShape = MaterialShapes.Circle.toShape()
 
     Surface(
         modifier = modifier.fillMaxWidth(),
@@ -535,7 +535,8 @@ private fun ConnectionGlyph(
 ) {
     val colors = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    // [VoidTune Patch: static circle glyphs (Spotify shape language); state shown by color + icon]
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (connected) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -800,7 +801,7 @@ private fun SectionHeader(
     trailing: String? = null,
 ) {
     val motion = MaterialTheme.motionScheme
-    val accent = MaterialShapes.Cookie4Sided.toShape()
+    val accent = MaterialShapes.Circle.toShape()
     Row(
         modifier = modifier.fillMaxWidth().padding(start = 4.dp, end = 4.dp, top = 28.dp, bottom = 12.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1373,7 +1374,7 @@ private fun RowBadge(
 ) {
     val colors = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie7Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (active) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -1415,7 +1416,7 @@ private fun AndroidAutoSettingsFailure(
     @StringRes messageRes: Int = R.string.android_auto_settings_load_failed,
 ) {
     val colors = MaterialTheme.colorScheme
-    val shape = MaterialShapes.Cookie9Sided.toShape()
+    val shape = MaterialShapes.Circle.toShape()
     Column(
         modifier.fillMaxSize().padding(24.dp),
         verticalArrangement = Arrangement.Center,

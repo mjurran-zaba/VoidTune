@@ -93,16 +93,13 @@ fun TopAppBarOverflowMenu(
     onSelect: (MainMenuDestination) -> Unit,
 ) {
     // - Always meticulous in everyhthing to minimize the case
-    // [VoidTune Patch: High-Contrast Crisp White & Polar Cyan Palette for Drawer Items]
-    // MAKSUD KODE ASLI: val contentColor = if (pureBlack) Color.White else MaterialTheme.colorScheme.onSurface
-    // MENGAPA DIKOMEN:
-    // Dalam Light Mode, onSurface adalah warna abu gelap/hitam. Karena background drawer adalah lukisan gelap gadis biola,
-    // teks hitam di Light Mode membuat menu drawer tidak terbaca sama sekali.
-    // Menetapkan contentColor secara konsisten sebagai Putih Bersih (Color(0xFFF8FAFC)) menjamin kontras tinggi dan
-    // keterbacaan sempurna di Light Mode maupun Dark Mode.
-    // ORIGINAL CODE:
-    // val contentColor = if (pureBlack) Color.White else MaterialTheme.colorScheme.onSurface
-    val contentColor = Color(0xFFF8FAFC)
+    // [VoidTune Patch: Spotify-plain drawer — theme content color restored]
+    // The drawer background is now a flat theme surface (violin artwork removed),
+    // so the previous forced crisp-white palette is no longer needed: text and
+    // icons follow the theme in both Light and Dark Mode; pureBlack stays white.
+    // PREVIOUS CODE:
+    // val contentColor = Color(0xFFF8FAFC)
+    val contentColor = if (pureBlack) Color.White else MaterialTheme.colorScheme.onSurface
     var showSupportQrDialog by remember { mutableStateOf(false) }
 
     BlurredOverflowMenu(
@@ -211,10 +208,10 @@ private fun SupportVoidTuneBadge(
                 .fillMaxWidth()
                 .height(42.dp)
                 .clip(RoundedCornerShape(10.dp))
-                .background(Color(0xFF0F172A).copy(alpha = 0.92f)) // Deep Obsidian Shield
+                .background(MaterialTheme.colorScheme.surfaceContainerHighest)
                 .border(
                     width = 1.dp,
-                    color = Color(0xFFF59E0B).copy(alpha = 0.55f), // Radiant Amber Gold rim
+                    color = MaterialTheme.colorScheme.outlineVariant,
                     shape = RoundedCornerShape(10.dp),
                 )
                 .clickable(
@@ -233,7 +230,7 @@ private fun SupportVoidTuneBadge(
                 Icon(
                     painter = painterResource(R.drawable.cigarette),
                     contentDescription = null,
-                    tint = Color(0xFFF59E0B), // Radiant Amber Gold
+                    tint = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.size(20.dp),
                 )
                 Text(
@@ -242,17 +239,17 @@ private fun SupportVoidTuneBadge(
                         fontWeight = FontWeight.SemiBold,
                         letterSpacing = 0.3.sp,
                     ),
-                    color = Color(0xFFF8FAFC), // High-contrast crisp white
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 1,
                 )
             }
             Box(
                 modifier = Modifier
                     .clip(RoundedCornerShape(6.dp))
-                    .background(Color(0xFFF59E0B).copy(alpha = 0.16f))
+                    .background(MaterialTheme.colorScheme.primaryContainer)
                     .border(
                         width = 0.8.dp,
-                        color = Color(0xFFF59E0B).copy(alpha = 0.45f),
+                        color = MaterialTheme.colorScheme.outlineVariant,
                         shape = RoundedCornerShape(6.dp),
                     )
                     .padding(horizontal = 7.dp, vertical = 2.dp),
@@ -265,7 +262,7 @@ private fun SupportVoidTuneBadge(
                         fontSize = 10.sp,
                         letterSpacing = 0.8.sp,
                     ),
-                    color = Color(0xFFF59E0B),
+                    color = MaterialTheme.colorScheme.onPrimaryContainer,
                 )
             }
         }
@@ -421,7 +418,7 @@ private fun MenuProfileHeader(
                         .size(54.dp)
                         .clip(CircleShape)
                         .background(contentColor.copy(alpha = 0.08f))
-                        .border(1.dp, Color(0xFF38BDF8).copy(alpha = 0.4f), CircleShape),
+                        .border(1.dp, contentColor.copy(alpha = 0.18f), CircleShape),
                     contentAlignment = Alignment.Center,
                 ) {
                     /*
@@ -522,12 +519,12 @@ private fun MenuProfileHeader(
             }
         },
         trailingIcon = {
-            Icon(painterResource(R.drawable.navigate_next), null, tint = Color(0xFFCBD5E1), modifier = Modifier.size(20.dp))
+            Icon(painterResource(R.drawable.navigate_next), null, tint = contentColor.copy(alpha = 0.6f), modifier = Modifier.size(20.dp))
         },
         colors = MenuDefaults.itemColors(
             textColor = contentColor,
-            leadingIconColor = Color(0xFF38BDF8),
-            trailingIconColor = Color(0xFFCBD5E1),
+            leadingIconColor = contentColor,
+            trailingIconColor = contentColor.copy(alpha = 0.6f),
         ),
         onClick = onClick,
     )
@@ -552,7 +549,7 @@ private fun OverflowAction(
                 Icon(painterResource(iconRes), null, modifier = Modifier.size(24.dp))
             }
         },
-        colors = MenuDefaults.itemColors(textColor = contentColor, leadingIconColor = Color(0xFF38BDF8)),
+        colors = MenuDefaults.itemColors(textColor = contentColor, leadingIconColor = contentColor),
         onClick = onClick,
     )
 }

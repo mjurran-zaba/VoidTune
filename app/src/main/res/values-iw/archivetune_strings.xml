@@ -298,7 +298,7 @@
     <string name="app_language">שפת האפליקציה</string>
     <string name="open_supported_links">פתח קישור נתמך כברירת מחדל</string>
     <string name="set_first_lyrics_provider">‏ספק מילים מועדף</string>
-    <string name="audio_quality_max">מקסימלי (בטא)</string>
+    <string name="audio_quality_max">מקסימלי</string>
     <string name="percentage_format">%d%%</string>
     <string name="suggestions">הצעות</string>
     <string name="import_online">ייבוא פלייליסט בפורמט\"m3u\"</string>

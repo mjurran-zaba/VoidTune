@@ -86,6 +86,35 @@ class PromoterTests(unittest.TestCase):
         self.assertEqual(c['SourceURL'],'https://www.frontiertouring.com/tour-x')
         self.assertEqual(len(c['EventDates']),2)
         self.assertIn('not the concert date',body)
+    def test_event_items_carry_venue_and_status(self):
+        rows=n.parse_frontier(self.document([self.event(),self.event(startDate='2027-01-12',eventStatus='https://schema.org/EventPostponed')]),NOW,[])
+        c=rows[0][0]
+        self.assertEqual(c['EventItems'],[
+            {'Date':'2027-01-10','Venue':'Venue','Status':'EventScheduled'},
+            {'Date':'2027-01-12','Venue':'Venue','Status':'EventPostponed'},
+        ])
+    def test_on_sale_from_offer_availability_starts(self):
+        rows=n.parse_frontier(self.document([self.event(offers={'@type':'Offer','availabilityStarts':'2026-12-01T09:00:00+11:00'})]),NOW,[])
+        c,body=rows[0]
+        self.assertEqual(c['EventItems'][0]['OnSale'],'2026-12-01')
+        self.assertIn('On sale from 2026-12-01',body)
+    def test_on_sale_earliest_of_list_and_valid_from_fallback(self):
+        offers=[{'availabilityStarts':'2026-12-05T09:00:00Z'},{'validFrom':'2026-12-02'}]
+        rows=n.parse_frontier(self.document([self.event(offers=offers)]),NOW,[])
+        self.assertEqual(rows[0][0]['EventItems'][0]['OnSale'],'2026-12-02')
+    def test_on_sale_absent_or_invalid_is_omitted(self):
+        rows=n.parse_frontier(self.document([self.event(offers={'availabilityStarts':'soon'})]),NOW,[])
+        self.assertNotIn('OnSale',rows[0][0]['EventItems'][0])
+        rows=n.parse_frontier(self.document([self.event()]),NOW,[])
+        self.assertNotIn('OnSale',rows[0][0]['EventItems'][0])
+    def test_duplicate_nodes_merge_earliest_on_sale(self):
+        rows=n.parse_frontier(self.document([
+            self.event(offers={'availabilityStarts':'2026-12-05'}),
+            self.event(offers={'availabilityStarts':'2026-12-03'}),
+        ]),NOW,[])
+        items=rows[0][0]['EventItems']
+        self.assertEqual(len(items),1)
+        self.assertEqual(items[0]['OnSale'],'2026-12-03')
     def test_past_unknown_host_invalid_dates_rejected(self):
         bad=[self.event(startDate='2020-01-01'),self.event(url='https://evil.example/x'),self.event(startDate='garbage')]
         self.assertEqual(n.parse_frontier(self.document(bad),NOW,[]),[])

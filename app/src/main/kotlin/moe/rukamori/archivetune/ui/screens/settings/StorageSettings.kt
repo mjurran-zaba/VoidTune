@@ -659,7 +659,7 @@ private fun StorageLegendItem(
                 Modifier
                     .padding(top = 4.dp)
                     .size(12.dp)
-                    .clip(MaterialShapes.Cookie4Sided.toShape())
+                    .clip(MaterialShapes.Circle.toShape())
                     .background(category.colors().accent),
         )
         Column {
@@ -699,7 +699,7 @@ private fun StorageLocationCard(
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 StorageShapedIcon(
-                    shape = MaterialShapes.Cookie12Sided.toShape(),
+                    shape = MaterialShapes.Circle.toShape(),
                     iconRes = R.drawable.storage,
                     containerColor = colorScheme.secondaryContainer,
                     contentColor = colorScheme.onSecondaryContainer,
@@ -791,7 +791,7 @@ private fun StorageLocationErrorCard(
             modifier = Modifier.padding(20.dp),
         ) {
             StorageShapedIcon(
-                shape = MaterialShapes.Cookie12Sided.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 iconRes = R.drawable.error,
                 containerColor = colorScheme.error,
                 contentColor = colorScheme.onError,
@@ -991,7 +991,7 @@ private fun SmartTrimmerCard(
         animationSpec = MaterialTheme.motionScheme.defaultEffectsSpec(),
         label = "smartTrimmerContainer",
     )
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Sunny) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (checked) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
@@ -1327,7 +1327,7 @@ private fun StorageLocationOptionRow(
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
         label = "storageOptionCorner",
     )
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (selected) 1f else 0f,
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
@@ -1624,10 +1624,11 @@ private fun StorageCategory.colors(): StorageCategoryColors {
 @Composable
 private fun StorageCategory.iconShape(): Shape =
     when (this) {
-        StorageCategory.DOWNLOADS -> MaterialShapes.Cookie9Sided.toShape()
-        StorageCategory.SONG_CACHE -> MaterialShapes.SoftBurst.toShape()
-        StorageCategory.IMAGE_CACHE -> MaterialShapes.Clover4Leaf.toShape()
-        StorageCategory.CANVAS_CACHE -> MaterialShapes.Arch.toShape()
+        // [VoidTune Patch: uniform circle glyphs (Spotify shape language); category shown by icon + label]
+        StorageCategory.DOWNLOADS -> MaterialShapes.Circle.toShape()
+        StorageCategory.SONG_CACHE -> MaterialShapes.Circle.toShape()
+        StorageCategory.IMAGE_CACHE -> MaterialShapes.Circle.toShape()
+        StorageCategory.CANVAS_CACHE -> MaterialShapes.Circle.toShape()
     }
 
 private fun StorageUsageUiModel.bytesFor(category: StorageCategory): Long =

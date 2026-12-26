@@ -258,7 +258,8 @@ private fun ModuleHome(model: ModuleSettingsUiModel, listState: LazyListState, o
                     }
                 }
                 if (model.rows.isEmpty()) item(key = "empty", contentType = "empty") {
-                    ModuleEmpty(R.drawable.extension, MaterialShapes.Cookie12Sided, R.string.modules_empty, R.string.modules_empty_description,
+                    // [VoidTune Patch: uniform circle empty-state emblems (Spotify shape language)]
+                    ModuleEmpty(R.drawable.extension, MaterialShapes.Circle, R.string.modules_empty, R.string.modules_empty_description,
                         R.string.modules_import_file, onAction, ModuleSettingsAction.File, moduleItemMotion())
                 }
                 items(model.rows, key = { it.id }, contentType = { "module" }) { row ->
@@ -287,7 +288,7 @@ private fun ModuleHome(model: ModuleSettingsUiModel, listState: LazyListState, o
                 }
             } else {
                 if (model.catalogs.isEmpty()) item(key = "catalogs_empty", contentType = "empty") {
-                    ModuleEmpty(R.drawable.language, MaterialShapes.Clover8Leaf, R.string.modules_catalogs_empty, R.string.modules_catalogs_empty_description,
+                    ModuleEmpty(R.drawable.language, MaterialShapes.Circle, R.string.modules_catalogs_empty, R.string.modules_catalogs_empty_description,
                         R.string.modules_add_catalog, onAction, ModuleSettingsAction.Url(true), moduleItemMotion())
                 }
                 items(model.catalogs, key = { it.id }, contentType = { "catalog" }) { row ->
@@ -573,7 +574,7 @@ private fun ModuleCatalogDetails(detail: ModuleCatalogDetailUi, model: ModuleSet
             Surface(moduleItemMotion().fillMaxWidth(), shape = MaterialTheme.shapes.extraLargeIncreased, color = MaterialTheme.colorScheme.surfaceContainer) {
                 Column(Modifier.padding(ModuleSettingsLayout.HeroPadding), verticalArrangement = Arrangement.spacedBy(16.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Box(Modifier.size(64.dp).background(MaterialTheme.colorScheme.tertiaryContainer, MaterialShapes.Clover4Leaf.toShape()),
+                        Box(Modifier.size(64.dp).background(MaterialTheme.colorScheme.tertiaryContainer, MaterialShapes.Circle.toShape()),
                             contentAlignment = Alignment.Center) {
                             Icon(painterResource(R.drawable.language), contentDescription = null, tint = MaterialTheme.colorScheme.onTertiaryContainer,
                                 modifier = Modifier.size(28.dp))
@@ -902,7 +903,7 @@ private fun ModuleEmpty(icon: Int, shape: RoundedPolygon, title: Int, descriptio
 private fun ModuleLoadError(message: Int, onAction: (ModuleSettingsAction) -> Unit) {
     Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
         horizontalAlignment = Alignment.CenterHorizontally) {
-        ModuleEmptyArt(R.drawable.error, MaterialShapes.Cookie9Sided, MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
+        ModuleEmptyArt(R.drawable.error, MaterialShapes.Circle, MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
         Text(stringResource(message), style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center)
         Button(onClick = remember(onAction) { { onAction(ModuleSettingsAction.Retry) } }, shapes = ButtonDefaults.shapes()) {
             Icon(painterResource(R.drawable.update), null, Modifier.size(ButtonDefaults.IconSize))

@@ -198,7 +198,7 @@
     <string name="app_language">앱 언어</string>
     <string name="open_supported_links">지원되는 링크 기본값으로 열기</string>
     <string name="set_first_lyrics_provider">선호하는 가사 제공처 설정</string>
-    <string name="audio_quality_max">최대 음질 (베타)</string>
+    <string name="audio_quality_max">최대 음질</string>
     <string name="percentage_format">%d%%</string>
     <string name="import_online">M3U 재생목록 가져오기</string>
     <string name="import_csv">CSV 재생목록 가져오기</string>

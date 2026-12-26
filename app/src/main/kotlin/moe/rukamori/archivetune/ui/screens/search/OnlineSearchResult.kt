@@ -170,17 +170,18 @@ private val SearchFilterOptions =
         ),
     )
 
+// [VoidTune Patch: uniform circle filter badges (Spotify shape language); filter shown by icon + label]
 private fun SearchFilterOption.badgeShape(): RoundedPolygon =
     when {
-        isSpotify -> MaterialShapes.Cookie9Sided
-        filter == FILTER_SONG -> MaterialShapes.Cookie9Sided
+        isSpotify -> MaterialShapes.Circle
+        filter == FILTER_SONG -> MaterialShapes.Circle
         filter == FILTER_VIDEO -> MaterialShapes.Pill
-        filter == FILTER_ALBUM -> MaterialShapes.Slanted
-        filter == FILTER_ARTIST -> MaterialShapes.Clover4Leaf
-        filter == FILTER_PODCAST -> MaterialShapes.Arch
-        filter == FILTER_COMMUNITY_PLAYLIST -> MaterialShapes.Cookie6Sided
-        filter == FILTER_FEATURED_PLAYLIST -> MaterialShapes.Flower
-        else -> MaterialShapes.Sunny
+        filter == FILTER_ALBUM -> MaterialShapes.Circle
+        filter == FILTER_ARTIST -> MaterialShapes.Circle
+        filter == FILTER_PODCAST -> MaterialShapes.Circle
+        filter == FILTER_COMMUNITY_PLAYLIST -> MaterialShapes.Circle
+        filter == FILTER_FEATURED_PLAYLIST -> MaterialShapes.Circle
+        else -> MaterialShapes.Circle
     }
 
 @Composable
@@ -513,7 +514,7 @@ private fun LazyGridScope.allModeContent(
             DiscoverySectionHeader(
                 title = stringResource(R.string.search_top_result),
                 iconRes = R.drawable.auto_awesome,
-                badgeShape = MaterialShapes.Sunny,
+                badgeShape = MaterialShapes.Circle,
                 modifier = gridItemModifier(itemMotion),
             )
         }
@@ -555,7 +556,7 @@ private fun LazyGridScope.allModeContent(
             DiscoverySectionHeader(
                 title = spotifyTitle,
                 iconRes = R.drawable.spotify,
-                badgeShape = MaterialShapes.Cookie9Sided,
+                badgeShape = MaterialShapes.Circle,
                 modifier = gridItemModifier(itemMotion).padding(top = 8.dp),
                 action = {
                     TextButton(
@@ -791,7 +792,7 @@ private fun LazyGridScope.spotifyFilteredContent(
         DiscoverySectionHeader(
             title = stringResource(R.string.spotify_tracks),
             iconRes = R.drawable.spotify,
-            badgeShape = MaterialShapes.Cookie9Sided,
+            badgeShape = MaterialShapes.Circle,
             modifier = gridItemModifier(itemMotion),
         )
     }
@@ -963,7 +964,7 @@ private fun SearchErrorPanel(
             stringResource(
                 if (error == SearchLoadError.Offline) R.string.search_results_offline_message else R.string.search_results_failed_message,
             ),
-        badgeShape = MaterialShapes.SoftBurst,
+        badgeShape = MaterialShapes.Circle,
         isError = true,
         modifier = modifier,
         action = {
