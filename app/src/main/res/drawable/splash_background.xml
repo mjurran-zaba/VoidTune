@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     VoidTune Cold-Start Splash Window Background
-    Replaces legacy #ffffff white window background with pure AMOLED black #000000
-    and centered VoidTune seal emblem to eliminate cold-start flashes.
+    Dark teal-black backdrop matching the launcher tile artwork edges
+    (#0A1E1B, same value as @color/ic_launcher_background), with the
+    cropped tile icon centered. Size matches the Compose splash icon
+    (200dp) so the window layer and the Compose layer line up without
+    a visible jump on cold start.
+    Previously: AMOLED black with the seal emblem at 280dp.
 -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="@android:color/black" />
+    <item android:drawable="@color/ic_launcher_background" />
     <item
-        android:width="280dp"
-        android:height="280dp"
+        android:width="200dp"
+        android:height="200dp"
         android:gravity="center"
-        android:drawable="@drawable/voidtune_emblem" />
+        android:drawable="@drawable/voidtune_splash_icon" />
 </layer-list>

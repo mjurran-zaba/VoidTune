@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-        VoidTune Adaptive Icon Background: Replaced legacy #FFFFFF with pure AMOLED black #000000.
+        VoidTune Adaptive Icon Background: dark teal-black sampled from the
+        edges of the default launcher tile artwork (#0A1E1B), so the tile
+        blends into the adaptive icon background without a visible seam.
+        Previously pure AMOLED black #000000 (and legacy #FFFFFF before that).
     -->
     <!-- <color name="ic_launcher_background">#FFFFFF</color> -->
-    <color name="ic_launcher_background">#000000</color>
+    <color name="ic_launcher_background">#0A1E1B</color>
 </resources>
