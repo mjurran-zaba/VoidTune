@@ -242,7 +242,7 @@ private fun LocalSongSettingsFailure(@StringRes message: Int, onRetry: () -> Uni
         verticalArrangement = Arrangement.spacedBy(20.dp),
     ) {
         MorphEmblem(
-            polygon = MaterialShapes.Diamond,
+            polygon = MaterialShapes.Circle,
             color = MaterialTheme.colorScheme.errorContainer,
             modifier = Modifier.size(96.dp),
         ) {
@@ -447,7 +447,7 @@ private fun LocalSongScanHero(
                 Box(
                     Modifier.align(Alignment.TopEnd).offset(x = 64.dp, y = (-72).dp).requiredSize(220.dp)
                         .graphicsLayer { rotationZ = -rotation.value * 0.35f }
-                        .background(content.copy(alpha = 0.07f), MaterialShapes.Cookie12Sided.toShape()),
+                        .background(content.copy(alpha = 0.07f), MaterialShapes.Circle.toShape()),
                 )
             }
             Column(Modifier.padding(HeroPadding), verticalArrangement = Arrangement.spacedBy(20.dp)) {
@@ -602,7 +602,7 @@ private fun LocalSongAutoScanTile(enabled: Boolean, onToggle: (Boolean) -> Unit,
             verticalAlignment = Alignment.CenterVertically,
         ) {
             MorphEmblem(
-                polygon = if (enabled) MaterialShapes.Cookie6Sided else MaterialShapes.Circle,
+                polygon = if (enabled) MaterialShapes.Circle else MaterialShapes.Circle,
                 color = emblem,
                 modifier = Modifier.size(48.dp),
             ) {
@@ -664,7 +664,7 @@ private fun LocalSongAccessTiles(model: LocalSongSettingsUiModel, onAppSettings:
     val permission: @Composable (Modifier, RoundedCornerShape) -> Unit = { modifier, shape ->
         LocalSongAccessTile(
             icon = R.drawable.security,
-            polygon = if (model.hasMediaPermission) MaterialShapes.Clover4Leaf else MaterialShapes.Pentagon,
+            polygon = if (model.hasMediaPermission) MaterialShapes.Circle else MaterialShapes.Circle,
             title = stringResource(R.string.local_song_settings_audio_permission),
             badge = stringResource(if (model.hasMediaPermission) R.string.permission_status_allowed else R.string.not_allowed),
             body = stringResource(if (model.hasMediaPermission) R.string.local_song_settings_permission_granted else R.string.local_song_settings_permission_optional),
@@ -679,7 +679,7 @@ private fun LocalSongAccessTiles(model: LocalSongSettingsUiModel, onAppSettings:
     val scope: @Composable (Modifier, RoundedCornerShape) -> Unit = { modifier, shape ->
         LocalSongAccessTile(
             icon = R.drawable.storage,
-            polygon = if (folderCount == 0) MaterialShapes.Arch else MaterialShapes.Cookie9Sided,
+            polygon = if (folderCount == 0) MaterialShapes.Circle else MaterialShapes.Circle,
             title = stringResource(R.string.local_song_settings_scan_scope),
             badge = if (folderCount == 0) null else pluralStringResource(R.plurals.local_song_settings_folder_count, folderCount, folderCount),
             body = stringResource(if (folderCount == 0) R.string.local_song_settings_scope_device else R.string.local_song_settings_scope_folders),
@@ -770,7 +770,7 @@ private fun LocalSongDurationPanel(
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 MorphEmblem(
-                    polygon = if (seconds == 0) MaterialShapes.Circle else MaterialShapes.Sunny,
+                    polygon = if (seconds == 0) MaterialShapes.Circle else MaterialShapes.Circle,
                     color = if (seconds == 0) colors.surfaceContainerHighest else colors.primaryContainer,
                     modifier = Modifier.size(48.dp),
                 ) {
@@ -836,7 +836,7 @@ private fun LocalSongFolderGroupHeader(
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 MorphEmblem(
-                    polygon = if (included) MaterialShapes.Clover4Leaf else MaterialShapes.Slanted,
+                    polygon = if (included) MaterialShapes.Circle else MaterialShapes.Circle,
                     color = if (included) colors.primaryContainer else colors.tertiaryContainer,
                     modifier = Modifier.size(48.dp),
                 ) {
@@ -1017,12 +1017,13 @@ private fun rememberScanRotation(scanning: Boolean): Animatable<Float, Animation
     return rotation
 }
 
+// [VoidTune Patch: scan stages use uniform circle emblems (Spotify shape language); stage shown by icon + label]
 private fun ScanStage.polygon(): RoundedPolygon = when (this) {
-    ScanStage.Ready -> MaterialShapes.Cookie9Sided
-    ScanStage.Scanning -> MaterialShapes.SoftBurst
-    ScanStage.Done -> MaterialShapes.Sunny
-    ScanStage.Empty -> MaterialShapes.Ghostish
-    ScanStage.Attention -> MaterialShapes.Diamond
+    ScanStage.Ready -> MaterialShapes.Circle
+    ScanStage.Scanning -> MaterialShapes.Circle
+    ScanStage.Done -> MaterialShapes.Circle
+    ScanStage.Empty -> MaterialShapes.Circle
+    ScanStage.Attention -> MaterialShapes.Circle
 }
 
 @DrawableRes

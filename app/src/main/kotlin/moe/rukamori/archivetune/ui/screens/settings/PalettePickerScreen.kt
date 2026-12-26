@@ -1719,8 +1719,9 @@ private fun PaletteHero(
                     color = seeds.primary,
                     morphed = pulse,
                     size = 72.dp,
-                    restPolygon = MaterialShapes.Cookie9Sided,
-                    morphPolygon = MaterialShapes.Cookie12Sided,
+                    // [VoidTune Patch: palette glyphs use uniform circles (Spotify shape language)]
+                    restPolygon = MaterialShapes.Circle,
+                    morphPolygon = MaterialShapes.Circle,
                     turnDegrees = 60f,
                 )
                 Column(
@@ -1847,7 +1848,7 @@ private fun CustomThemeEntry(
                     modifier =
                         Modifier
                             .size(52.dp)
-                            .clip(MaterialShapes.Flower.toShape())
+                            .clip(MaterialShapes.Circle.toShape())
                             .background(MaterialTheme.colorScheme.primary),
                     contentAlignment = Alignment.Center,
                 ) {
@@ -1901,7 +1902,7 @@ private fun SeedQuad(
         modifier =
             modifier
                 .size(size)
-                .clip(MaterialShapes.Cookie4Sided.toShape()),
+                .clip(MaterialShapes.Circle.toShape()),
     ) {
         Row(Modifier.weight(1f)) {
             Box(Modifier.weight(1f).fillMaxHeight().background(seeds.primary))
@@ -2600,7 +2601,7 @@ private fun RoleTile(
                 color = color,
                 morphed = selected,
                 size = 40.dp,
-                morphPolygon = MaterialShapes.Cookie6Sided,
+                morphPolygon = MaterialShapes.Circle,
             )
             Column(modifier = Modifier.weight(1f)) {
                 Text(
@@ -2673,8 +2674,8 @@ private fun SeedColorStudio(
                     color = color,
                     morphed = pulse,
                     size = 64.dp,
-                    restPolygon = MaterialShapes.Cookie6Sided,
-                    morphPolygon = MaterialShapes.SoftBurst,
+                    restPolygon = MaterialShapes.Circle,
+                    morphPolygon = MaterialShapes.Circle,
                     turnDegrees = 30f,
                 )
                 Column(modifier = Modifier.weight(1f)) {
@@ -2877,7 +2878,7 @@ private fun HarmonyRail(
                     showLabel = true,
                     selected = swatch.toArgb() == current.toArgb(),
                     onClick = { onPick(swatch) },
-                    morphPolygon = MaterialShapes.Sunny,
+                    morphPolygon = MaterialShapes.Circle,
                 )
             }
         }
@@ -2923,7 +2924,7 @@ private fun SwatchChoice(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     size: Dp = 52.dp,
-    morphPolygon: RoundedPolygon = MaterialShapes.Cookie9Sided,
+    morphPolygon: RoundedPolygon = MaterialShapes.Circle,
 ) {
     Column(
         modifier =

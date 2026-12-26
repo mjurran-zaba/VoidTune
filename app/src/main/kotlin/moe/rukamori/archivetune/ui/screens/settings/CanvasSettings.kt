@@ -116,7 +116,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.graphics.shapes.Morph
-import androidx.graphics.shapes.RoundedPolygon
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
@@ -580,7 +579,7 @@ private fun CanvasLoopGlyph(
     playhead: Float,
     color: Color,
 ) {
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.Sunny) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     Box(modifier = Modifier.fillMaxSize()) {
         Box(
             contentAlignment = Alignment.Center,
@@ -688,7 +687,7 @@ private fun CanvasHealthIndicator(
                 modifier =
                     Modifier
                         .size(size * 0.6f)
-                        .clip(MaterialShapes.Cookie4Sided.toShape())
+                        .clip(MaterialShapes.Circle.toShape())
                         .background(dotColor),
             )
         }
@@ -705,7 +704,7 @@ private fun CanvasWifiCard(
 ) {
     val colorScheme = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Clover4Leaf, MaterialShapes.Flower) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (checked) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -938,7 +937,7 @@ private fun CanvasAllSourcesTile(
         label = "canvasAllContainer",
     )
     val contentColor = if (selected) colorScheme.onSecondaryContainer else colorScheme.onSurface
-    val morph = remember { Morph(MaterialShapes.Pill, MaterialShapes.SoftBurst) }
+    val morph = remember { Morph(MaterialShapes.Pill, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (selected) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -1020,7 +1019,8 @@ private fun CanvasProviderTile(
         label = "canvasProviderContainer",
     )
     val contentColor = if (selected) colorScheme.onSecondaryContainer else colorScheme.onSurface
-    val morph = remember(provider) { Morph(provider.restingShape(), MaterialShapes.SoftBurst) }
+    // [VoidTune Patch: static circle glyphs (Spotify shape language); selection shown by color + rotation]
+    val morph = remember(provider) { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (selected) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -1109,7 +1109,7 @@ private fun CanvasSelectionBadge(
                 modifier =
                     Modifier
                         .size(28.dp)
-                        .clip(MaterialShapes.Cookie6Sided.toShape())
+                        .clip(MaterialShapes.Circle.toShape())
                         .background(MaterialTheme.colorScheme.primary),
             ) {
                 Icon(
@@ -1176,7 +1176,7 @@ private fun CanvasCachePanel(
                 }
                 Spacer(Modifier.width(16.dp))
                 CanvasShapedGlyph(
-                    shape = MaterialShapes.Puffy.toShape(),
+                    shape = MaterialShapes.Circle.toShape(),
                     iconRes = R.drawable.storage,
                     containerColor = colorScheme.primaryContainer,
                     contentColor = colorScheme.onPrimaryContainer,
@@ -1355,7 +1355,7 @@ private fun CanvasSettingsDialogs(
                 onDismissRequest = onDismiss,
                 icon = {
                     CanvasShapedGlyph(
-                        shape = MaterialShapes.SoftBurst.toShape(),
+                        shape = MaterialShapes.Circle.toShape(),
                         iconRes = R.drawable.delete,
                         containerColor = colorScheme.errorContainer,
                         contentColor = colorScheme.onErrorContainer,
@@ -1451,7 +1451,7 @@ private fun CanvasSettingsFailure(
             modifier =
                 Modifier
                     .size(96.dp)
-                    .clip(MaterialShapes.Puffy.toShape())
+                    .clip(MaterialShapes.Circle.toShape())
                     .background(colorScheme.errorContainer),
         ) {
             Icon(
@@ -1545,14 +1545,6 @@ private fun CanvasHealthStatus.overall(enabled: Boolean): CanvasHealth {
     }
 }
 
-private fun CanvasProvider.restingShape(): RoundedPolygon =
-    when (this) {
-        CanvasProvider.BETTER_LYRICS -> MaterialShapes.Cookie6Sided
-        CanvasProvider.APPLE_MUSIC -> MaterialShapes.Clover4Leaf
-        CanvasProvider.TIDAL -> MaterialShapes.PixelCircle
-        CanvasProvider.SPOTIFY -> MaterialShapes.Cookie9Sided
-        CanvasProvider.MODULES -> MaterialShapes.SoftBurst
-    }
 
 @Composable
 private fun CanvasHealth.toneColor(): Color {

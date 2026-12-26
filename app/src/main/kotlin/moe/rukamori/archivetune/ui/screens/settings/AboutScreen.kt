@@ -930,7 +930,7 @@ private fun AboutHeroEmblem(modifier: Modifier = Modifier) {
                 Morph(EmblemPolygons[index], EmblemPolygons[(index + 1) % EmblemPolygons.size])
             }
         }
-    val backdropShape = MaterialShapes.SoftBurst.toShape()
+    val backdropShape = MaterialShapes.Circle.toShape()
     var shapeStep by rememberSaveable { mutableIntStateOf(0) }
     val morphProgress = remember { Animatable(shapeStep.toFloat()) }
     var pressed by remember { mutableStateOf(false) }
@@ -1202,8 +1202,8 @@ private fun AboutProjectSection(
     onOpenDependencyLicenses: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val translationBadge = MaterialShapes.Cookie6Sided.toShape()
-    val licenseBadge = MaterialShapes.Cookie4Sided.toShape()
+    val translationBadge = MaterialShapes.Circle.toShape()
+    val licenseBadge = MaterialShapes.Circle.toShape()
 
     Column(
         modifier = modifier.fillMaxWidth(),
@@ -1365,7 +1365,7 @@ private fun LeadDeveloperSpotlight(
                 AboutMorphAvatar(
                     avatarUrl = member.avatarUrl,
                     pressed = pressed,
-                    restPolygon = MaterialShapes.Cookie12Sided,
+                    restPolygon = MaterialShapes.Circle,
                     pressedPolygon = MaterialShapes.Circle,
                     size = AboutDimensions.SpotlightAvatarSize,
                 )
@@ -1581,7 +1581,7 @@ private fun RespecterCard(
                 avatarUrl = member.avatarUrl,
                 pressed = pressed,
                 restPolygon = MaterialShapes.Circle,
-                pressedPolygon = MaterialShapes.Cookie9Sided,
+                pressedPolygon = MaterialShapes.Circle,
                 size = AboutDimensions.RespecterAvatarSize,
             )
             Column(
@@ -1930,7 +1930,7 @@ private fun ContributorCell(
             avatarUrl = avatarUrl,
             pressed = pressed,
             restPolygon = MaterialShapes.Circle,
-            pressedPolygon = MaterialShapes.Cookie9Sided,
+            pressedPolygon = MaterialShapes.Circle,
             size = AboutDimensions.ContributorAvatarSize,
         )
         Text(
@@ -1976,20 +1976,21 @@ private enum class AboutSection {
     CONTRIBUTORS,
 }
 
+// [VoidTune Patch: emblems/avatars use uniform circles (Spotify shape language); press scale + color carry differentiation]
 private val EmblemPolygons =
     listOf(
-        MaterialShapes.Cookie9Sided,
-        MaterialShapes.Clover8Leaf,
-        MaterialShapes.Sunny,
-        MaterialShapes.Cookie12Sided,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
     )
 
 private val TeamAvatarPolygons =
     listOf(
-        MaterialShapes.Cookie9Sided,
-        MaterialShapes.Clover4Leaf,
-        MaterialShapes.Cookie6Sided,
-        MaterialShapes.Sunny,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
+        MaterialShapes.Circle,
     )
 
 private object AboutDimensions {

@@ -155,7 +155,8 @@ internal fun ModuleCounter(value: Int, style: TextStyle, modifier: Modifier = Mo
 @Composable
 internal fun ModuleMorphBadge(active: Boolean, size: Dp, modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    // [VoidTune Patch: static circle glyph (Spotify shape language)]
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(if (active) 1f else 0f, motion.slowSpatialSpec(), label = "moduleBadgeMorph")
     val container by animateColorAsState(if (active) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceContainerHighest,
         motion.defaultEffectsSpec(), label = "moduleBadgeContainer")

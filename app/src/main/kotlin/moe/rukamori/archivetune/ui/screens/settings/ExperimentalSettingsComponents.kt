@@ -172,7 +172,8 @@ internal fun ExperimentalLabStage(
         animationSpec = motion.slowSpatialSpec(),
         label = "labStageMorph",
     )
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    // [VoidTune Patch: static circle glyphs (Spotify shape language); state shown by color + icon]
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val haloRotation = rememberSlowRotation(enabled = enabledCount > 0 && !animationsDisabled, periodMillis = LabHaloRotationMillis)
     val glyphContainer by animateColorAsState(
         targetValue = if (enabledCount > 0) colors.primaryContainer else colors.surfaceContainerHighest,
@@ -200,7 +201,7 @@ internal fun ExperimentalLabStage(
                         .graphicsLayer { rotationZ = haloRotation.value }
                         .background(
                             color = colors.primary.copy(alpha = LabHaloAlpha),
-                            shape = MaterialShapes.SoftBurst.toShape(),
+                            shape = MaterialShapes.Circle.toShape(),
                         ),
             )
             Column(
@@ -282,7 +283,7 @@ private fun ExperimentBeaconBadge(
 ) {
     val colors = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie4Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (beacon.enabled) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -582,7 +583,7 @@ internal fun ExperimentalNerdStatsPanel(
 @Composable
 private fun NerdTrackStrip(metadata: MediaMetadata) {
     val colors = MaterialTheme.colorScheme
-    val artworkShape = MaterialShapes.Cookie12Sided.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
     Row(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(14.dp),
@@ -1094,7 +1095,7 @@ private fun DiagnosticsGlyph(
 ) {
     val motion = MaterialTheme.motionScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (active) 1f else 0f,
         animationSpec = motion.slowSpatialSpec(),
@@ -1206,7 +1207,7 @@ private fun DiagnosticsNotice(
                 modifier =
                     Modifier
                         .size(36.dp)
-                        .background(colors.surfaceContainerHighest, MaterialShapes.Cookie6Sided.toShape()),
+                        .background(colors.surfaceContainerHighest, MaterialShapes.Circle.toShape()),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(

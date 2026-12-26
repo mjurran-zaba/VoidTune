@@ -304,7 +304,7 @@ fun MusicTogetherScreen(
                     MusicTogetherScreenState.Empty -> {
                         CenteredStatus(
                             iconResId = R.drawable.multi_user,
-                            shape = MaterialShapes.Cookie9Sided,
+                            shape = MaterialShapes.Circle,
                             containerColor = MaterialTheme.colorScheme.secondaryContainer,
                             contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
                             title = stringResource(R.string.together_idle),
@@ -315,7 +315,7 @@ fun MusicTogetherScreen(
                     is MusicTogetherScreenState.Error -> {
                         CenteredStatus(
                             iconResId = R.drawable.error,
-                            shape = MaterialShapes.Cookie4Sided,
+                            shape = MaterialShapes.Circle,
                             containerColor = MaterialTheme.colorScheme.errorContainer,
                             contentColor = MaterialTheme.colorScheme.onErrorContainer,
                             title = stringResource(R.string.together_error_state),
@@ -438,7 +438,7 @@ private fun LazyListScope.sessionSection(
                 iconResId = R.drawable.lock,
                 title = stringResource(R.string.together_room_rules),
                 subtitle = stringResource(R.string.together_room_rules_live),
-                glyphShape = MaterialShapes.Clover4Leaf,
+                glyphShape = MaterialShapes.Circle,
                 modifier = itemMotion(),
             )
         }
@@ -459,7 +459,7 @@ private fun LazyListScope.roomSection(
             SectionHeader(
                 iconResId = R.drawable.multi_user,
                 title = stringResource(R.string.together_participants),
-                glyphShape = MaterialShapes.Cookie6Sided,
+                glyphShape = MaterialShapes.Circle,
                 trailing = {
                     if (model.status.active) {
                         CountBadge(text = stringResource(R.string.together_connected_count, model.status.connectedCount))
@@ -500,7 +500,7 @@ private fun LazyListScope.roomSection(
                 iconResId = R.drawable.history,
                 title = stringResource(R.string.together_activity_log),
                 subtitle = stringResource(R.string.together_activity_log_subtitle),
-                glyphShape = MaterialShapes.Sunny,
+                glyphShape = MaterialShapes.Circle,
                 modifier = itemMotion(),
             )
         }
@@ -724,13 +724,15 @@ private fun SessionOrb(
     reducedMotion: Boolean,
     size: Dp = 88.dp,
 ) {
+    // [VoidTune Patch: uniform circle orb for all phases (Spotify shape language)]
+    // Phase is still distinguished by icon, color, and motion.
     val targetShape =
         when (phase) {
-            MusicTogetherPhase.Idle -> MaterialShapes.Cookie9Sided
-            MusicTogetherPhase.Connecting -> MaterialShapes.SoftBurst
-            MusicTogetherPhase.Live -> MaterialShapes.Sunny
-            MusicTogetherPhase.WaitingApproval -> MaterialShapes.Clover4Leaf
-            MusicTogetherPhase.Error -> MaterialShapes.Cookie4Sided
+            MusicTogetherPhase.Idle -> MaterialShapes.Circle
+            MusicTogetherPhase.Connecting -> MaterialShapes.Circle
+            MusicTogetherPhase.Live -> MaterialShapes.Circle
+            MusicTogetherPhase.WaitingApproval -> MaterialShapes.Circle
+            MusicTogetherPhase.Error -> MaterialShapes.Circle
         }
     val morphProgress = rememberShapeMorph(targetShape)
     val spins = !reducedMotion && phase != MusicTogetherPhase.Error && phase != MusicTogetherPhase.Connecting
@@ -1178,8 +1180,8 @@ private fun SpinningArtwork(
         animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),
         label = "artwork_scale",
     )
-    val artworkShape = MaterialShapes.Cookie12Sided.toShape()
-    val haloShape = MaterialShapes.Sunny.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
+    val haloShape = MaterialShapes.Circle.toShape()
     val artworkFadeIn = MaterialTheme.motionScheme.slowEffectsSpec<Float>()
     val artworkFadeOut = MaterialTheme.motionScheme.defaultEffectsSpec<Float>()
 
@@ -1505,7 +1507,7 @@ private fun HostSetup(
                 titleResId = R.string.together_lan,
                 descriptionResId = R.string.together_lan_description,
                 restingShape = MaterialShapes.Circle,
-                selectedShape = MaterialShapes.Cookie7Sided,
+                selectedShape = MaterialShapes.Circle,
                 onClick = { viewModel.setHostModeOnline(false) },
                 modifier =
                     Modifier
@@ -1518,7 +1520,7 @@ private fun HostSetup(
                 titleResId = R.string.together_online,
                 descriptionResId = R.string.together_online_description,
                 restingShape = MaterialShapes.Circle,
-                selectedShape = MaterialShapes.Sunny,
+                selectedShape = MaterialShapes.Circle,
                 onClick = { viewModel.setHostModeOnline(true) },
                 modifier =
                     Modifier
@@ -1680,7 +1682,7 @@ private fun IdentityRow(
         ) {
             InitialAvatar(
                 name = trimmed,
-                shape = MaterialShapes.Sunny,
+                shape = MaterialShapes.Circle,
                 containerColor = colors.primaryContainer,
                 contentColor = colors.onPrimaryContainer,
                 size = 44.dp,
@@ -1732,7 +1734,7 @@ private fun ValueRow(
         ) {
             ShapedGlyph(
                 iconResId = iconResId,
-                shape = MaterialShapes.Cookie4Sided,
+                shape = MaterialShapes.Circle,
                 containerColor = colors.secondaryContainer,
                 contentColor = colors.onSecondaryContainer,
                 size = 44.dp,
@@ -1837,7 +1839,7 @@ private fun RuleRow(
             modifier =
                 Modifier
                     .size(40.dp)
-                    .clip(if (checked) MaterialShapes.Cookie6Sided.toShape() else CircleShape)
+                    .clip(if (checked) MaterialShapes.Circle.toShape() else CircleShape)
                     .background(glyphContainer),
             contentAlignment = Alignment.Center,
         ) {
@@ -2197,8 +2199,8 @@ private fun ParticipantAvatar(participant: MusicTogetherParticipantUiModel) {
     val colors = MaterialTheme.colorScheme
     val (shape, container, content) =
         when {
-            participant.host -> Triple(MaterialShapes.Sunny, colors.primaryContainer, colors.onPrimaryContainer)
-            participant.pending -> Triple(MaterialShapes.Clover4Leaf, colors.tertiaryContainer, colors.onTertiaryContainer)
+            participant.host -> Triple(MaterialShapes.Circle, colors.primaryContainer, colors.onPrimaryContainer)
+            participant.pending -> Triple(MaterialShapes.Circle, colors.tertiaryContainer, colors.onTertiaryContainer)
             else -> Triple(MaterialShapes.Circle, colors.secondaryContainer, colors.onSecondaryContainer)
         }
     Box(modifier = Modifier.size(48.dp)) {
@@ -2350,7 +2352,7 @@ private fun TimelineRow(
         ) {
             ShapedGlyph(
                 iconResId = item.iconResId,
-                shape = if (latest) MaterialShapes.Cookie6Sided else MaterialShapes.Circle,
+                shape = if (latest) MaterialShapes.Circle else MaterialShapes.Circle,
                 containerColor = if (latest) colors.primaryContainer else colors.surfaceContainerHighest,
                 contentColor = if (latest) colors.onPrimaryContainer else colors.onSurfaceVariant,
                 size = 36.dp,
@@ -2411,12 +2413,12 @@ private fun RoomEmptyState(
                         Modifier
                             .align(Alignment.CenterStart)
                             .size(36.dp)
-                            .clip(MaterialShapes.Clover4Leaf.toShape())
+                            .clip(MaterialShapes.Circle.toShape())
                             .background(colors.tertiaryContainer),
                 )
                 ShapedGlyph(
                     iconResId = iconResId,
-                    shape = MaterialShapes.Cookie9Sided,
+                    shape = MaterialShapes.Circle,
                     containerColor = colors.secondaryContainer,
                     contentColor = colors.onSecondaryContainer,
                     size = 44.dp,
@@ -2694,7 +2696,7 @@ private fun WelcomeDialog(
                 Column(verticalArrangement = Arrangement.spacedBy(TogetherSpacing.segmentGap)) {
                     WelcomeStep(
                         iconResId = R.drawable.fire,
-                        shape = MaterialShapes.Sunny,
+                        shape = MaterialShapes.Circle,
                         titleResId = R.string.together_welcome_host_title,
                         bodyResId = R.string.together_welcome_host_body,
                         containerColor = colors.primaryContainer,
@@ -2703,7 +2705,7 @@ private fun WelcomeDialog(
                     )
                     WelcomeStep(
                         iconResId = R.drawable.link,
-                        shape = MaterialShapes.Cookie7Sided,
+                        shape = MaterialShapes.Circle,
                         titleResId = R.string.together_welcome_join_title,
                         bodyResId = R.string.together_welcome_join_body,
                         containerColor = colors.tertiaryContainer,
@@ -2712,7 +2714,7 @@ private fun WelcomeDialog(
                     )
                     WelcomeStep(
                         iconResId = R.drawable.lock,
-                        shape = MaterialShapes.Clover4Leaf,
+                        shape = MaterialShapes.Circle,
                         titleResId = R.string.together_welcome_permissions_title,
                         bodyResId = R.string.together_welcome_permissions_body,
                         containerColor = colors.secondaryContainer,
@@ -2771,7 +2773,7 @@ private fun WelcomeEmblem() {
     ) {
         ShapedGlyph(
             iconResId = R.drawable.link,
-            shape = MaterialShapes.Clover4Leaf,
+            shape = MaterialShapes.Circle,
             containerColor = colors.tertiaryContainer,
             contentColor = colors.onTertiaryContainer,
             size = 44.dp,
@@ -2779,7 +2781,7 @@ private fun WelcomeEmblem() {
         )
         ShapedGlyph(
             iconResId = R.drawable.lock,
-            shape = MaterialShapes.Cookie7Sided,
+            shape = MaterialShapes.Circle,
             containerColor = colors.secondaryContainer,
             contentColor = colors.onSecondaryContainer,
             size = 44.dp,
@@ -2787,7 +2789,7 @@ private fun WelcomeEmblem() {
         )
         ShapedGlyph(
             iconResId = R.drawable.multi_user,
-            shape = MaterialShapes.Sunny,
+            shape = MaterialShapes.Circle,
             containerColor = colors.primary,
             contentColor = colors.onPrimary,
             size = 64.dp,
@@ -2859,7 +2861,7 @@ private fun ConfirmParticipantDialog(
         icon = {
             ShapedGlyph(
                 iconResId = iconResId,
-                shape = if (destructive) MaterialShapes.Cookie4Sided else MaterialShapes.Sunny,
+                shape = if (destructive) MaterialShapes.Circle else MaterialShapes.Circle,
                 containerColor = if (destructive) colors.errorContainer else colors.primaryContainer,
                 contentColor = if (destructive) colors.onErrorContainer else colors.onPrimaryContainer,
                 size = 56.dp,
