@@ -20,6 +20,60 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_112c9c83ee9ddcd3789a",
+    "Title": "＜LOUDNESS 12/28(月)、29(日)各日グッズ販売情報が公開！＞",
+    "Description": "来週12/28(月)開催のRock Beats Cancer、Nothing is. 各公演のグッズ情報が公開！",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Creativeman",
+    "Date": 1798276403,
+    "SourceURL": "https://www.creativeman.co.jp/2026/12/26/110581/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_66281a5b9348855f702c",
+    "Title": "7 lagu hits BTS yang wajib didengarkan sebelum konser",
+    "Description": "Setelah lama dinantikan, BTS akhirnya kembali menyapa penggemar lewat tur dunia ARIRANG. Konser BTS World Tour ARIRANG...",
+    "ImageURL": [
+      "https://img.antaranews.com/cache/800x533/2026/12/25/dekorasi-jelang-konser-bts-di-jakarta-2937173.jpg"
+    ],
+    "Important": false,
+    "Author": "ANTARA Hiburan",
+    "Date": 1798271134,
+    "SourceURL": "https://www.antaranews.com/berita/5937995/7-lagu-hits-bts-yang-wajib-didengarkan-sebelum-konser",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4938d34ba81b4f599646",
+    "Title": "Rundown BTS ARIRANG World Tour Jakarta, cek jadwalnya",
+    "Description": "Konser BTS World Tour ARIRANG di Jakarta semakin dekat. Ketujuh anggota BTS, yaitu RM, J-Hope, Jimin, V, Suga, Jin, dan...",
+    "ImageURL": [
+      "https://img.antaranews.com/cache/800x533/2026/12/26/IMG_0429.jpeg"
+    ],
+    "Important": false,
+    "Author": "ANTARA Hiburan",
+    "Date": 1798271037,
+    "SourceURL": "https://www.antaranews.com/berita/5937992/rundown-bts-arirang-world-tour-jakarta-cek-jadwalnya",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9471523231c33a47f951",
+    "Title": "Cliff Rompies Kembali ke Musik lewat de’minggu di Singel Perdana Giliranmu",
+    "Description": "Cliff Rompies kembali ke dunia musik melalui proyek terbarunya bersama de’minggu, band alternative pop yang juga diperkuat Franky Hediakto (Ekky) pada gitar serta Richard Jerome Nuyten (Ichad) pada drum. Menandai kemunculan mereka, de’minggu merilis singel perdana berjudul “Giliranmu” pada 17 Desember 2026 di seluruh platform musik digital.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/deminggu-4-e1797848853944.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798261224,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/cliff-rompies-kembali-ke-musik-lewat-deminggu-di-singel-perdana-giliranmu/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_bf5cf56118bd5518d22a",
     "Title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch",
     "Description": "Zakk Wylde delivered a blistering rendition of the National Anthem at the Seahawks-Rams game on Christmas night at Seattle’s Lumen Field. Get Megadeth & Black Label Society Tickets The legendary guitarist, wearing a Seahawks jersey, brought the shred to “The Star-Spangled Banner” for his instrumental performance, which aired nationally on…",
@@ -471,10 +525,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/tragedy_khadafi_rip.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798121460,
     "SourceURL": "https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2786,60 +2840,6 @@
     "Date": 1797786855,
     "SourceURL": "https://news.pollstar.com/2026/12/20/pollstars-2026-year-end-hub/",
     "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3b0358697731b1d1a729",
-    "Title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
-    "Description": "A rogue drone struck The Chainsmokers’ Drew Taggart in the head during the group’s performance at the Indian Sneaker Festival on Saturday. The Chainsmokers shared footage of the drone strike on social media. While Taggart initially appeared to laugh it off, he later acknowledged that the incident had left him…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Chainsmokers-drone.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797783121,
-    "SourceURL": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_693f5a1d14226e9ce790",
-    "Title": "2026 Year End Business Analysis: BTS, Bruno Mars Top Touring Charts As Concert Biz Hits Record-Smashing Highs",
-    "Description": "By Bob Allen and Andy Gensler",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797778800,
-    "SourceURL": "https://news.pollstar.com/2026/12/20/year-end-business-analysis-2026/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2fb538e41d0fc7f88472",
-    "Title": "Watch Charli XCX Play the Last SNL of the Year",
-    "Description": "",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b27e7e901c107e3cdd4ea7d/master/pass/1913_Charli_xcx_Wall_Of_Sound_House_WH_0272.JPG"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797777654,
-    "SourceURL": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_94c2778c67c25f239eb1",
-    "Title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
-    "Description": "Charli xcx returned to Saturday Night Live as the musical guest for this weekend’s Christmas episode, showcasing music from her pair of 2026 albums: Music, Fashion, Film and Wuthering Heights. The UK pop star opened with a cool-as-ice rendition of “Camera,” the pop-rocker from Music, Fashion, Film. Backed by a three-piece…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Charli-XCX-on-SNL.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797776478,
-    "SourceURL": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
