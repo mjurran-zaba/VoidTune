@@ -38,6 +38,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -54,7 +55,9 @@ import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalBrush
  * sits centered on the charcoal gradient backdrop (VoidTuneCharcoalBrush:
  * splash color #0A1E1B at the top fading into charcoal black, shared with
  * the app-wide background and the adaptive icon background), with the
- * "VoidTune" wordmark fading in beneath it.
+ * "VoidTune" wordmark fading in beneath it. The wordmark uses the same
+ * UnifrakturCook Gothic font, size, and letter spacing as the sidebar
+ * (drawer) brand header, so the splash and sidebar speak with one voice.
  *
  * Replaces the previous luxury design (canvas soundwave ripples,
  * orbital ring, breathing emblem scale, Gothic UnifrakturCook title,
@@ -83,6 +86,9 @@ fun VoidTuneSplashScreen(
             delay(1500)
             onAnimationFinished()
         }
+
+        // Same Gothic wordmark font as the sidebar (drawer) brand header
+        val unifrakturCookFont = remember { FontFamily(Font(R.font.unifrakturcook)) }
 
         // Entrance animation states: icon fades/scales in, wordmark fades in below it
         val iconAlpha = remember { Animatable(0f) }
@@ -144,10 +150,10 @@ fun VoidTuneSplashScreen(
                 // Wordmark fading in beneath the icon
                 Text(
                     text = "VoidTune",
-                    fontFamily = FontFamily.SansSerif,
-                    fontSize = 30.sp,
+                    fontFamily = unifrakturCookFont,
+                    fontSize = 32.sp,
                     fontWeight = FontWeight.Bold,
-                    letterSpacing = 1.sp,
+                    letterSpacing = 1.4.sp,
                     color = Color.White,
                     modifier = Modifier.graphicsLayer {
                         alpha = titleAlpha.value
