@@ -424,7 +424,7 @@ private fun SettingsProfileManagePill(isPressed: Boolean) {
     Surface(
         shape = CircleShape,
         color = Color(0xFF38BDF8),
-        contentColor = Color(0xFF07121E),
+        contentColor = Color(0xFF070B09),
         modifier = Modifier.padding(bottom = 4.dp),
     ) {
         Row(
@@ -540,31 +540,31 @@ private fun SettingsHighlightTile(
         //     glyphContentColor = colorScheme.inverseOnSurface
         // }
         SettingsTone.Primary -> {
-            containerColor = Color(0xFF0A1828).copy(alpha = 0.65f)
+            containerColor = Color(0xFF0B100E).copy(alpha = 0.65f)
             contentColor = Color.White
             glyphColor = Color(0xFF38BDF8) // Polar Cyan
-            glyphContentColor = Color(0xFF07121E)
+            glyphContentColor = Color(0xFF070B09)
         }
 
         SettingsTone.Secondary -> {
             containerColor = Color(0xFF071422).copy(alpha = 0.65f)
             contentColor = Color.White
             glyphColor = Color(0xFF88C0D0) // Frost Teal
-            glyphContentColor = Color(0xFF07121E)
+            glyphContentColor = Color(0xFF070B09)
         }
 
         SettingsTone.Tertiary -> {
             containerColor = Color(0xFF091624).copy(alpha = 0.65f)
             contentColor = Color.White
             glyphColor = Color(0xFFF59E0B) // Radiant Amber Gold
-            glyphContentColor = Color(0xFF07121E)
+            glyphContentColor = Color(0xFF070B09)
         }
 
         SettingsTone.Neutral -> {
             containerColor = Color(0xFF08121E).copy(alpha = 0.65f)
             contentColor = Color.White
             glyphColor = Color(0xFF81A1C1) // Glacial Ice Blue
-            glyphContentColor = Color(0xFF07121E)
+            glyphContentColor = Color(0xFF070B09)
         }
     }
 

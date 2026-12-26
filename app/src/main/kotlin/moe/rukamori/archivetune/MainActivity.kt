@@ -325,6 +325,9 @@ import moe.rukamori.archivetune.ui.theme.ArchiveTuneTheme
 import moe.rukamori.archivetune.ui.theme.ColorSaver
 import moe.rukamori.archivetune.ui.theme.DefaultThemeColor
 import moe.rukamori.archivetune.ui.theme.extractThemeColor
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalBottom
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalMid
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalTop
 import moe.rukamori.archivetune.ui.theme.extractWallpaperThemeColor
 import moe.rukamori.archivetune.ui.utils.LocalIsTvDevice
 import moe.rukamori.archivetune.ui.utils.TvRippleThemeConfiguration
@@ -2585,7 +2588,7 @@ class MainActivity : ComponentActivity() {
                                     // MENGAPA DIKOMEN:
                                     // 1. Sebelumnya modifier dipassing ganda di baris 1916 dan 2625 sehingga memicu error compiler: ARGUMENT_PASSED_TWICE.
                                     // 2. Mengikuti aturan inti desain baru: NO ANYTHING PURPLE!
-                                    //    Gradasi background diganti menjadi palet Nord Polar Mist murni (Deep Midnight Navy #0B132B -> Dark Arctic Teal #07121E -> Deep Obsidian #020408).
+                                    //    Gradasi background diganti menjadi charcoal VoidTune (warna splash #0A1E1B memudar ke hitam charcoal), sama dengan splash screen.
                                     // ORIGINAL CODE:
                                     // modifier = Modifier.fillMaxSize().then(menuHazeSourceModifier),
                                     modifier = Modifier
@@ -2593,9 +2596,9 @@ class MainActivity : ComponentActivity() {
                                         .background(
                                             Brush.verticalGradient(
                                                 listOf(
-                                                    Color(0xFF0B132B), // Deep Midnight Navy (Zero Purple)
-                                                    Color(0xFF07121E), // Dark Glacial Cyan/Teal
-                                                    Color(0xFF020408), // Pitch Obsidian
+                                                    VoidTuneCharcoalTop, // Warna splash (#0A1E1B)
+                                                    VoidTuneCharcoalMid, // Charcoal
+                                                    VoidTuneCharcoalBottom, // Charcoal black
                                                 ),
                                             ),
                                         )

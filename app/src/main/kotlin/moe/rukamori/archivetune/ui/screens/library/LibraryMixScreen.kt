@@ -596,7 +596,10 @@ private fun LibraryQuickAccessBento(
             }
         }
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .height(IntrinsicSize.Max),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             // - Always meticulous in everyhthing to minimize the case
@@ -626,7 +629,8 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.snippet_folder,
                 accent = Color(0xFFA3BE8C), // Emerald Mint
                 onClick = onOpenLocal,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
             )
             QuickAccessTile(
                 title = "${stringResource(R.string.my_top)} $topSize",
@@ -634,7 +638,8 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.trending_up,
                 accent = Color(0xFFF59E0B), // Radiant Amber Gold
                 onClick = onOpenTop,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
             )
             // [VoidTune Patch: Listen Later quick access (issue #11)]
             QuickAccessTile(
@@ -643,7 +648,8 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.bookmark,
                 accent = Color(0xFF5E81AC), // Nordic Frost Blue
                 onClick = onOpenListenLater,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
             )
         }
     }
@@ -680,7 +686,7 @@ private fun LikedSongsTile(
         onClick = onClick,
         interactionSource = interactionSource,
         shape = RoundedCornerShape(16.dp),
-        color = Color(0xFF0A1828).copy(alpha = 0.60f),
+        color = Color(0xFF0B100E).copy(alpha = 0.60f),
         contentColor = Color.White,
         border = BorderStroke(1.dp, Color(0xFF38BDF8).copy(alpha = 0.40f)),
         modifier =
@@ -730,6 +736,53 @@ private fun LikedSongsTile(
 }
 
 @Composable
+private fun QuickAccessIconBox(
+    accent: Color,
+    @DrawableRes iconRes: Int,
+) {
+    Box(
+        modifier =
+            Modifier
+                .size(36.dp)
+                .background(accent.copy(alpha = 0.18f), RoundedCornerShape(10.dp))
+                .border(1.dp, accent.copy(alpha = 0.35f), RoundedCornerShape(10.dp)),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(
+            painter = painterResource(iconRes),
+            contentDescription = null,
+            tint = accent,
+            modifier = Modifier.size(18.dp),
+        )
+    }
+}
+
+@Composable
+private fun QuickAccessTileTexts(
+    title: String,
+    subtitle: String,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier = modifier) {
+        // maxLines 2: wrap instead of truncating mid-word on narrow tiles;
+        // ellipsis only kicks in beyond two lines.
+        Text(
+            text = title,
+            style = MaterialTheme.typography.titleSmallEmphasized,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Text(
+            text = subtitle,
+            style = MaterialTheme.typography.bodySmall,
+            color = Color.White.copy(alpha = 0.65f),
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}
+
+@Composable
 private fun QuickAccessTile(
     title: String,
     subtitle: String,
@@ -737,34 +790,22 @@ private fun QuickAccessTile(
     accent: Color,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
+    // Compact tiles stack the icon above the text. Used by the 3-across
+    // row, where the horizontal layout left only ~34dp for text and
+    // truncated titles like "File Lokal" / "Di perangkat ini" and
+    // subtitles like "Pemutaran Instan" to a few characters.
+    compact: Boolean = false,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val scale by rememberLibraryPressScale(interactionSource)
-    // - Always meticulous in everyhthing to minimize the case
-    // [VoidTune Patch: Frosted Arctic Glass Tile for Quick Access]
-    // MAKSUD KODE ASLI: color = Color.White.copy(alpha = 0.08f), border = BorderStroke(1.dp, Color.White.copy(alpha = 0.18f))
-    // MENGAPA DIKOMEN: Menyelaraskan dengan surface gelap transparan Nordic (#07121E 50% transparan) dan border halus.
-    // ORIGINAL CODE:
-    // Surface(
-    //     onClick = onClick,
-    //     interactionSource = interactionSource,
-    //     shape = RoundedCornerShape(14.dp),
-    //     color = Color.White.copy(alpha = 0.08f),
-    //     contentColor = Color.White,
-    //     border = BorderStroke(1.dp, Color.White.copy(alpha = 0.18f)),
-    //     modifier =
-    //         modifier
-    //             .fillMaxWidth()
-    //             .graphicsLayer {
-    //                 scaleX = scale
-    //                 scaleY = scale
-    //             },
-    // ) {
+    // [VoidTune Patch: Charcoal glass tile] Surface/border colors moved
+    // from the old navy glass (#07121E) to charcoal (#070B09) so the
+    // tiles blend with the app-wide charcoal gradient background.
     Surface(
         onClick = onClick,
         interactionSource = interactionSource,
         shape = RoundedCornerShape(14.dp),
-        color = Color(0xFF07121E).copy(alpha = 0.55f),
+        color = Color(0xFF070B09).copy(alpha = 0.55f),
         contentColor = Color.White,
         border = BorderStroke(1.dp, Color.White.copy(alpha = 0.16f)),
         modifier =
@@ -775,39 +816,32 @@ private fun QuickAccessTile(
                     scaleY = scale
                 },
     ) {
-        Row(
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Box(
-                modifier =
-                    Modifier
-                        .size(40.dp)
-                        .background(accent.copy(alpha = 0.18f), RoundedCornerShape(10.dp))
-                        .border(1.dp, accent.copy(alpha = 0.35f), RoundedCornerShape(10.dp)),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(
-                    painter = painterResource(iconRes),
-                    contentDescription = null,
-                    tint = accent,
-                    modifier = Modifier.size(20.dp),
+        if (compact) {
+            Column(modifier = Modifier.padding(12.dp)) {
+                QuickAccessIconBox(
+                    accent = accent,
+                    iconRes = iconRes,
+                )
+                Spacer(modifier = Modifier.height(10.dp))
+                QuickAccessTileTexts(
+                    title = title,
+                    subtitle = subtitle,
                 )
             }
-            Spacer(modifier = Modifier.width(12.dp))
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.titleSmallEmphasized,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
+        } else {
+            Row(
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                QuickAccessIconBox(
+                    accent = accent,
+                    iconRes = iconRes,
                 )
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.65f),
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
+                Spacer(modifier = Modifier.width(10.dp))
+                QuickAccessTileTexts(
+                    title = title,
+                    subtitle = subtitle,
+                    modifier = Modifier.weight(1f),
                 )
             }
         }

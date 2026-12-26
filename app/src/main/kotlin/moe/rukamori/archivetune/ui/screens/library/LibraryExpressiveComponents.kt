@@ -367,7 +367,7 @@ private fun LibraryStatBlock(stat: LibraryHeroStat) {
         modifier =
             Modifier
                 .clip(MaterialTheme.shapes.large)
-                .background(Color(0xFF07121E).copy(alpha = 0.60f))
+                .background(Color(0xFF070B09).copy(alpha = 0.60f))
                 .border(1.dp, Color.White.copy(alpha = 0.14f), MaterialTheme.shapes.large)
                 .padding(horizontal = 14.dp, vertical = 10.dp)
                 .semantics(mergeDescendants = true) {},

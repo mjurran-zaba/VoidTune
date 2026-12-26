@@ -31,6 +31,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.SaverScope
 import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.toArgb
@@ -54,6 +55,22 @@ import kotlin.math.min
 // VoidTune: Default theme is NOTEZ's Nord Polar Mist (Polar Cyan #38BDF8) instead of Material YOU / ArchiveTune coral red
 // val DefaultThemeColor = Color(0xFFED5564)
 val DefaultThemeColor = Color(0xFF38BDF8)
+
+// VoidTune charcoal chrome: app-wide backdrop family matching the splash
+// screen. The gradient starts at the splash/window color (#0A1E1B, sampled
+// from the launcher tile edges) and fades into charcoal black.
+val VoidTuneCharcoalTop = Color(0xFF0A1E1B)
+val VoidTuneCharcoalMid = Color(0xFF070B0A)
+val VoidTuneCharcoalBottom = Color(0xFF020304)
+
+val VoidTuneCharcoalBrush =
+    Brush.verticalGradient(
+        listOf(
+            VoidTuneCharcoalTop,
+            VoidTuneCharcoalMid,
+            VoidTuneCharcoalBottom,
+        ),
+    )
 
 // VoidTune: Nord Polar Mist Seed Palette from NOTEZ Design System
 val NordPolarMistSeedPalette =
@@ -167,7 +184,12 @@ fun ArchiveTuneTheme(
 
     val colorScheme =
         remember(baseColorScheme, pureBlack, darkTheme) {
-            if (darkTheme && pureBlack) baseColorScheme.pureBlack(true) else baseColorScheme
+            // VoidTune: in dark theme every surface (background, cards,
+            // drawer/sidebar, bottom bar, menus) uses the charcoal family
+            // so the whole UI matches the splash backdrop. The pure-black
+            // option, when enabled, still overrides background/surface.
+            val themed = if (darkTheme) baseColorScheme.charcoalChrome() else baseColorScheme
+            if (darkTheme && pureBlack) themed.pureBlack(true) else themed
         }
 
     val animatedColorScheme =
@@ -536,6 +558,20 @@ fun extractWallpaperThemeColor(context: Context): Color? {
         null
     }
 }
+
+fun ColorScheme.charcoalChrome() =
+    copy(
+        background = Color(0xFF050807),
+        surface = Color(0xFF090E0C),
+        surfaceDim = Color(0xFF050807),
+        surfaceBright = Color(0xFF1B241F),
+        surfaceVariant = Color(0xFF121814),
+        surfaceContainerLowest = Color(0xFF040605),
+        surfaceContainerLow = Color(0xFF080C0A),
+        surfaceContainer = Color(0xFF0D130F),
+        surfaceContainerHigh = Color(0xFF141C17),
+        surfaceContainerHighest = Color(0xFF1D2721),
+    )
 
 fun ColorScheme.pureBlack(apply: Boolean) =
     if (apply) {

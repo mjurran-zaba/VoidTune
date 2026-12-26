@@ -45,15 +45,16 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import moe.rukamori.archivetune.R
+import moe.rukamori.archivetune.ui.theme.VoidTuneCharcoalBrush
 
 /**
  * VoidTune Splash Screen — simple fade design.
  *
  * The cropped launcher tile artwork ([R.drawable.voidtune_splash_icon])
- * sits centered on the dark teal-black backdrop (#0A1E1B, sampled from
- * the tile edges and shared with the window/splash background and the
- * adaptive icon background), with the "VoidTune" wordmark fading in
- * beneath it.
+ * sits centered on the charcoal gradient backdrop (VoidTuneCharcoalBrush:
+ * splash color #0A1E1B at the top fading into charcoal black, shared with
+ * the app-wide background and the adaptive icon background), with the
+ * "VoidTune" wordmark fading in beneath it.
  *
  * Replaces the previous luxury design (canvas soundwave ripples,
  * orbital ring, breathing emblem scale, Gothic UnifrakturCook title,
@@ -109,7 +110,7 @@ fun VoidTuneSplashScreen(
         Box(
             modifier = Modifier
                 .fillMaxSize()
-                .background(Color(0xFF0A1E1B))
+                .background(VoidTuneCharcoalBrush)
                 .clickable(
                     indication = null,
                     interactionSource = remember { MutableInteractionSource() },
