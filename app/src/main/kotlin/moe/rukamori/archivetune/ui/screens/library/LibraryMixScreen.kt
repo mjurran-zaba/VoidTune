@@ -99,7 +99,17 @@ import moe.rukamori.archivetune.db.entities.Playlist
 import moe.rukamori.archivetune.extensions.toMediaItem
 import moe.rukamori.archivetune.extensions.togglePlayPause
 import moe.rukamori.archivetune.playback.queues.ListQueue
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.PodcastItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.YTItem
 import moe.rukamori.archivetune.playback.queues.LocalAlbumRadio
+import moe.rukamori.archivetune.playback.queues.YouTubeAlbumRadio
+import moe.rukamori.archivetune.playback.queues.YouTubeQueue
 import moe.rukamori.archivetune.spotify.SpotifyLibraryViewModel
 import moe.rukamori.archivetune.ui.component.ExpressivePullToRefreshBox
 import moe.rukamori.archivetune.ui.component.ItemThumbnail
@@ -148,6 +158,7 @@ fun LibraryMixScreen(
     val albums by viewModel.albums.collectAsStateWithLifecycle()
     val artists by viewModel.artists.collectAsStateWithLifecycle()
     val playlists by viewModel.playlists.collectAsStateWithLifecycle()
+    val recentActivityItems by viewModel.recentActivityItems.collectAsStateWithLifecycle()
     val refreshState by viewModel.refreshState.collectAsStateWithLifecycle()
     val refreshLibrary = remember(viewModel) { { viewModel.syncAllLibrary() } }
     val onRefreshErrorShown = remember(viewModel) { { viewModel.onRefreshErrorShown() } }
@@ -250,6 +261,61 @@ fun LibraryMixScreen(
                         onOpenListenLater = { navController.navigate("listen_later") },
                         modifier = Modifier.padding(horizontal = LibraryContentHorizontalPadding),
                     )
+                }
+
+                // [VoidTune Patch: Recent Activity shelf (InnerTube WP3)]
+                // YouTube.libraryRecentActivity() wired at last; logged-in
+                // accounts only (ViewModel gates on the login cookie).
+                if (recentActivityItems.isNotEmpty()) {
+                    item(key = "recent_activity", contentType = "recent_activity") {
+                        LibraryMixSection(title = stringResource(R.string.recent_activity)) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                items(
+                                    items = recentActivityItems.take(LibraryMixRowLimit),
+                                    key = { item -> "recent_${item.javaClass.simpleName}_${item.id}" },
+                                    contentType = { "recent_activity_item" },
+                                ) { item ->
+                                    RecentActivityCard(
+                                        item = item,
+                                        navController = navController,
+                                        onPlay = { playItem ->
+                                            when (playItem) {
+                                                is SongItem -> playerConnection.playQueue(
+                                                    ListQueue(title = playItem.title, items = listOf(playItem.toMediaItem())),
+                                                )
+
+                                                is AlbumItem -> playerConnection.playQueue(
+                                                    YouTubeAlbumRadio(playItem.playlistId),
+                                                )
+
+                                                is PlaylistItem -> playerConnection.playQueue(
+                                                    YouTubeQueue.playlist(
+                                                        playItem.playEndpoint ?: WatchEndpoint(playlistId = playItem.id),
+                                                    ),
+                                                )
+
+                                                is ArtistItem -> {
+                                                    val endpoint = playItem.radioEndpoint ?: playItem.shuffleEndpoint
+                                                    if (endpoint != null) {
+                                                        playerConnection.playQueue(YouTubeQueue.playlist(endpoint))
+                                                    } else {
+                                                        navController.navigateToArtist(playItem.id)
+                                                    }
+                                                }
+
+                                                is PodcastItem -> navController.navigateToAlbum(playItem.browseId)
+
+                                                is EpisodeItem -> playerConnection.playQueue(YouTubeQueue(playItem.endpoint))
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
                 }
 
                 val mostPlayedState = mostPlayedAlbumUiState
@@ -1077,6 +1143,67 @@ private fun LibraryMixArtworkCard(
             modifier = Modifier.padding(horizontal = LibraryGridCardTextInset),
         )
     }
+}
+
+@Composable
+private fun RecentActivityCard(
+    item: YTItem,
+    navController: NavController,
+    onPlay: (YTItem) -> Unit,
+) {
+    val subtitle: String
+    val fallbackIconRes: Int
+    val onClick: () -> Unit
+    when (item) {
+        is SongItem -> {
+            subtitle = item.artists.joinToString(", ") { it.name }
+            fallbackIconRes = R.drawable.music_note
+            onClick = { onPlay(item) }
+        }
+
+        is AlbumItem -> {
+            subtitle =
+                listOfNotNull(
+                    item.artists.orEmpty().joinToString(", ") { it.name }.takeIf { it.isNotBlank() },
+                    item.year?.toString(),
+                ).joinToString(" \u2022 ")
+            fallbackIconRes = R.drawable.album
+            onClick = { navController.navigateToAlbum(item.browseId) }
+        }
+
+        is PlaylistItem -> {
+            subtitle = item.songCountText ?: item.author?.name.orEmpty()
+            fallbackIconRes = R.drawable.queue_music
+            onClick = { navController.navigate("online_playlist/${item.id}") }
+        }
+
+        is ArtistItem -> {
+            subtitle = item.subscriberCountText ?: item.monthlyListenerCountText.orEmpty()
+            fallbackIconRes = R.drawable.person
+            onClick = { navController.navigateToArtist(item.id) }
+        }
+
+        is PodcastItem -> {
+            subtitle = item.author?.name.orEmpty()
+            fallbackIconRes = R.drawable.mic
+            // navigateToAlbum routes podcast browseIds to the podcast page
+            onClick = { navController.navigateToAlbum(item.browseId) }
+        }
+
+        is EpisodeItem -> {
+            subtitle = item.podcast?.name ?: item.dateText.orEmpty()
+            fallbackIconRes = R.drawable.mic
+            onClick = { onPlay(item) }
+        }
+    }
+    LibraryMixArtworkCard(
+        title = item.title,
+        subtitle = subtitle,
+        artworkUrls = listOfNotNull(item.thumbnail),
+        fallbackIconRes = fallbackIconRes,
+        onClick = onClick,
+        onPlay = { onPlay(item) },
+    )
 }
 
 @Composable

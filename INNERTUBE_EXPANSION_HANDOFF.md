@@ -88,7 +88,7 @@ Body models (14): `AccountMenu`, `AccountsList`, `Browse`, `CreatePlaylist`, `Ed
 | `transcript` | 2 | thin |
 | `YouTube.explore` | 1 | minimal |
 | `songCounterpart` | 1 | minimal |
-| `libraryRecentActivity` | 0 | **defined in core, unused in app** |
+| `libraryRecentActivity` | wired 2026-12-26 | Recent Activity shelf in LibraryMixScreen, login-cookie gated (WP3 first slice) |
 
 ---
 

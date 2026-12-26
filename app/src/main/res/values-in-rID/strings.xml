@@ -60,6 +60,7 @@
     <string name="instant_playback">Pemutaran Instan</string>
     <string name="on_device">Di perangkat ini</string>
     <string name="recently_played">Baru Saja Diputar</string>
+    <string name="recent_activity">Aktivitas terakhir</string>
     <string name="top_mixes">Mix Teratas untuk Anda</string>
     <string name="library_top_mixes_loading">Menyiapkan mix AI anda…</string>
     <string name="library_top_mixes_refresh">Segarkan mix</string>
