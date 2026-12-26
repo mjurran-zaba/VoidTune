@@ -294,12 +294,14 @@ fun buildSettingsContent(
             onClick = { uriHandler.openUri("https://moezaq.vercel.app/") },
         )
 
+    // [VoidTune Patch: uniform circle highlight glyphs (Spotify shape language)]
+    // Differentiation comes from icon + tone color, not container silhouette.
     val highlights =
         listOf(
-            SettingsHighlight(item = appearance, tone = SettingsTone.Primary, glyph = MaterialShapes.Cookie9Sided),
-            SettingsHighlight(item = playback, tone = SettingsTone.Tertiary, glyph = MaterialShapes.Clover4Leaf),
-            SettingsHighlight(item = lyrics, tone = SettingsTone.Secondary, glyph = MaterialShapes.Sunny),
-            SettingsHighlight(item = stats, tone = SettingsTone.Neutral, glyph = MaterialShapes.Puffy),
+            SettingsHighlight(item = appearance, tone = SettingsTone.Primary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = playback, tone = SettingsTone.Tertiary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = lyrics, tone = SettingsTone.Secondary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = stats, tone = SettingsTone.Neutral, glyph = MaterialShapes.Circle),
         )
 
     val groups =

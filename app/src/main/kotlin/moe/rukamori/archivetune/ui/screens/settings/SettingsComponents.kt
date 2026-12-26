@@ -78,13 +78,10 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.graphics.shapes.Morph
 import coil3.compose.AsyncImage
 import kotlinx.coroutines.delay
 import moe.rukamori.archivetune.LocalAnimationsDisabled
 import moe.rukamori.archivetune.R
-import moe.rukamori.archivetune.ui.player.EditorialMorphShape
-
 private const val RevealStaggerMillis = 45L
 private const val RevealMaxStaggerSteps = 10
 private const val RevealStartScale = 0.94f
@@ -320,7 +317,7 @@ private fun SettingsProfileCover(
                     .graphicsLayer {
                         translationY = scrollOffset() * CoverParallaxFactor
                         rotationZ = scrollOffset() * 0.08f
-                    }.background(colorScheme.primary.copy(alpha = 0.14f), MaterialShapes.Flower.toShape()),
+                    }.background(colorScheme.primary.copy(alpha = 0.14f), MaterialShapes.Circle.toShape()),
         )
         Box(
             modifier =
@@ -331,7 +328,7 @@ private fun SettingsProfileCover(
                     .graphicsLayer {
                         translationY = scrollOffset() * CoverParallaxFactor * 0.5f
                         rotationZ = -scrollOffset() * 0.12f
-                    }.background(colorScheme.tertiary.copy(alpha = 0.18f), MaterialShapes.SoftBurst.toShape()),
+                    }.background(colorScheme.tertiary.copy(alpha = 0.18f), MaterialShapes.Circle.toShape()),
         )
 
         if (!bannerUrl.isNullOrBlank()) {
@@ -370,16 +367,9 @@ private fun SettingsProfileAvatar(
     val colorScheme = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.Circle) }
+    // [VoidTune Patch: static circle avatar, no shape morph (Spotify shape language)]
     var hasEntered by remember { mutableStateOf(!playEntrance) }
     LaunchedEffect(Unit) { hasEntered = true }
-
-    val morphProgress =
-        animateFloatAsState(
-            targetValue = if (isPressed || !hasEntered) 1f else 0f,
-            animationSpec = if (animationsDisabled) snap() else motion.defaultSpatialSpec(),
-            label = "profileAvatarMorph",
-        )
     val entranceScale by animateFloatAsState(
         targetValue = if (hasEntered) 1f else 0.6f,
         animationSpec = if (animationsDisabled) snap() else motion.slowSpatialSpec(),
@@ -393,12 +383,12 @@ private fun SettingsProfileAvatar(
                 .graphicsLayer {
                     scaleX = entranceScale
                     scaleY = entranceScale
-                    shape = EditorialMorphShape(morph, morphProgress.value.coerceIn(0f, 1f))
+                    shape = CircleShape
                     clip = true
                 }.background(colorScheme.primaryContainer)
                 .padding(SettingsDimensions.ProfileAvatarRing)
                 .graphicsLayer {
-                    shape = EditorialMorphShape(morph, morphProgress.value.coerceIn(0f, 1f))
+                    shape = CircleShape
                     clip = true
                 }.background(colorScheme.secondaryContainer),
         contentAlignment = Alignment.Center,
@@ -824,7 +814,7 @@ fun SettingsUpdateBanner(
                 iconRes = R.drawable.update,
                 containerColor = colorScheme.tertiary,
                 contentColor = colorScheme.onTertiary,
-                glyphShape = MaterialShapes.Sunny.toShape(),
+                glyphShape = MaterialShapes.Circle.toShape(),
             )
 
             Spacer(modifier = Modifier.width(14.dp))
@@ -885,7 +875,7 @@ fun SettingsPermissionBanner(
                 iconRes = R.drawable.security,
                 containerColor = colorScheme.secondary,
                 contentColor = colorScheme.onSecondary,
-                glyphShape = MaterialShapes.Cookie4Sided.toShape(),
+                glyphShape = MaterialShapes.Circle.toShape(),
             )
 
             Spacer(modifier = Modifier.width(14.dp))
