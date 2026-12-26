@@ -11,12 +11,14 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.webkit.JavascriptInterface
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -49,8 +51,10 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
@@ -58,9 +62,42 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.navigation.NavController
 import moe.rukamori.archivetune.LocalPlayerAwareWindowInsets
 import moe.rukamori.archivetune.R
+import timber.log.Timber
 
 private const val DEVELOPER_PAGE_URL = "https://moezaq.vercel.app/"
 private const val DEVELOPER_PAGE_HOST = "moezaq.vercel.app"
+
+// [VoidTune Diagnostic: temporary, remove after About WebView freeze is solved]
+// Injected at page start/finish: records whether JS timers actually fire.
+private const val VT_PROBE_INJECT =
+    "window.__vt={t0:Date.now(),fired:false};" +
+        "setTimeout(function(){window.__vt.fired=true;window.__vt.t1=Date.now();},700);"
+
+// Runs a few seconds after load and reports page state via the VTProbe bridge.
+private const val VT_PROBE_COLLECT =
+    "(function(){try{" +
+        "var g=function(id){return document.getElementById(id);};" +
+        "var pc=g('about-photo-card'),hc=g('about-hero-card'),tb=g('topbar-44'),bi=g('bg-image');" +
+        "var pr=window.__vt||{};" +
+        "var res='';" +
+        "try{res=performance.getEntriesByType('resource')" +
+        ".filter(function(e){return e.name.indexOf('bg_void')>-1||e.name.indexOf('_astro')>-1;})" +
+        ".map(function(e){return e.name.split('/').pop()+' dur='+Math.round(e.duration)+' sz='+e.transferSize;})" +
+        ".join(',');}catch(e){res='n/a';}" +
+        "var lines=[" +
+        "'vis='+document.visibilityState+' focus='+document.hasFocus()+' rs='+document.readyState," +
+        "'timerFired='+pr.fired+' dt='+(pr.t1&&pr.t0?(pr.t1-pr.t0):'-')," +
+        "'topbar='+(tb?tb.className:'null')+' op='+(tb?getComputedStyle(tb).opacity:'-')," +
+        "'photo='+(pc?pc.className:'null')+' op='+(pc?getComputedStyle(pc).opacity:'-')," +
+        "'hero='+(hc?hc.className:'null')+' op='+(hc?getComputedStyle(hc).opacity:'-')," +
+        "'story='+((g('about-story-card')||{}).className||'null')," +
+        "'bgimg done='+(bi?bi.complete:'-')+' nat='+(bi?(bi.naturalWidth+'x'+bi.naturalHeight):'-')," +
+        "'inner='+window.innerWidth+'x'+window.innerHeight+' dpr='+window.devicePixelRatio," +
+        "'res='+res," +
+        "'ua='+(navigator.userAgent||'').slice(0,80)" +
+        "];" +
+        "if(window.VTProbe){VTProbe.report(lines.join('\\n'));}" +
+        "}catch(e){if(window.VTProbe){VTProbe.report('ERR '+e.message);}}})();"
 
 /**
  * [VoidTune Patch: About Developer in-app WebView]
@@ -80,6 +117,9 @@ fun AboutScreen(navController: NavController) {
     var canGoBack by remember { mutableStateOf(false) }
     var loadFailed by rememberSaveable { mutableStateOf(false) }
     val surfaceColor = MaterialTheme.colorScheme.surface
+    // [VoidTune Diagnostic: temporary probe output, remove with VT_PROBE_*]
+    var probeText by remember { mutableStateOf("") }
+    val probeErrors = remember { mutableListOf<String>() }
 
     // Keep the WebView's JS timers/rAF running while this screen is
     // resumed and pause them with the lifecycle; without onResume the
@@ -167,6 +207,21 @@ fun AboutScreen(navController: NavController) {
                             // Match the app background so the pre-load frame
                             // does not flash white over the charcoal theme.
                             setBackgroundColor(surfaceColor.toArgb())
+                            // [VoidTune Diagnostic: temporary JS probe bridge]
+                            addJavascriptInterface(
+                                object {
+                                    @JavascriptInterface
+                                    fun report(text: String) {
+                                        post {
+                                            val errs = probeErrors.takeLast(4).joinToString("\n")
+                                            probeText =
+                                                (if (errs.isNotEmpty()) "netErr:\n$errs\n" else "") + text
+                                            Timber.i("VTProbe:\n%s", probeText)
+                                        }
+                                    }
+                                },
+                                "VTProbe",
+                            )
                             settings.apply {
                                 javaScriptEnabled = true
                                 domStorageEnabled = true
@@ -183,6 +238,17 @@ fun AboutScreen(navController: NavController) {
                             }
                             webViewClient =
                                 object : WebViewClient() {
+                                    override fun onPageStarted(
+                                        view: WebView?,
+                                        url: String?,
+                                        favicon: android.graphics.Bitmap?,
+                                    ) {
+                                        view?.evaluateJavascript(VT_PROBE_INJECT, null)
+                                        // Fallback collect even if onPageFinished never fires.
+                                        view?.postDelayed({
+                                            view.evaluateJavascript(VT_PROBE_COLLECT, null)
+                                        }, 6_000)
+                                    }
                                     override fun shouldOverrideUrlLoading(
                                         view: WebView?,
                                         request: WebResourceRequest?,
@@ -198,6 +264,10 @@ fun AboutScreen(navController: NavController) {
                                         url: String?,
                                     ) {
                                         canGoBack = view?.canGoBack() == true
+                                        view?.evaluateJavascript(VT_PROBE_INJECT, null)
+                                        view?.postDelayed({
+                                            view.evaluateJavascript(VT_PROBE_COLLECT, null)
+                                        }, 3_500)
                                     }
 
                                     override fun onReceivedError(
@@ -207,6 +277,9 @@ fun AboutScreen(navController: NavController) {
                                     ) {
                                         if (request?.isForMainFrame == true) {
                                             loadFailed = true
+                                        } else {
+                                            probeErrors.add("${request?.url} :: ${error?.description}")
+                                            if (probeErrors.size > 8) probeErrors.removeAt(0)
                                         }
                                     }
                                 }
@@ -219,9 +292,25 @@ fun AboutScreen(navController: NavController) {
                     modifier = Modifier.fillMaxSize(),
                     onRelease = { released ->
                         if (webView === released) webView = null
+                        released.removeJavascriptInterface("VTProbe")
                         released.stopLoading()
                         released.destroy()
                     },
+                )
+            }
+            // [VoidTune Diagnostic: temporary probe readout, remove after fix]
+            if (probeText.isNotEmpty()) {
+                Text(
+                    text = "DIAGNOSTIC (temporary)\n" + probeText,
+                    modifier =
+                        Modifier
+                            .align(Alignment.BottomCenter)
+                            .background(MaterialTheme.colorScheme.surfaceContainerHighest)
+                            .padding(8.dp),
+                    fontFamily = FontFamily.Monospace,
+                    fontSize = 10.sp,
+                    lineHeight = 13.sp,
+                    color = MaterialTheme.colorScheme.onSurface,
                 )
             }
         }

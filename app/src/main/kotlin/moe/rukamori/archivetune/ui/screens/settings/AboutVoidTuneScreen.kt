@@ -117,7 +117,11 @@ fun AboutVoidTuneScreen(navController: NavController) {
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = stringResource(R.string.about_voidtune_version, BuildConfig.VERSION_NAME),
+                text =
+                    stringResource(
+                        R.string.about_voidtune_version,
+                        "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
+                    ),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
