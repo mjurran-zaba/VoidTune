@@ -556,7 +556,7 @@ internal fun EqualizerPowerBadge(
     modifier: Modifier = Modifier,
 ) {
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(if (active) 1f else 0f, motion.slowSpatialSpec(), label = "powerBadgeMorph")
     val container by animateColorAsState(
         if (active) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceContainerHighest,

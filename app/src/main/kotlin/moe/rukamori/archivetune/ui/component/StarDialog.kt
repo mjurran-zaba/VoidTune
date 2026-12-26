@@ -377,7 +377,7 @@ fun StarDialog(
             Surface(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(20.dp),
-                color = Color(0xFF07121E).copy(alpha = 0.95f),
+                color = Color(0xFF070B09).copy(alpha = 0.95f),
                 contentColor = Color.White,
                 border = BorderStroke(1.dp, Color(0xFF38BDF8).copy(alpha = 0.35f)),
                 tonalElevation = AlertDialogDefaults.TonalElevation,
@@ -448,7 +448,7 @@ fun StarDialog(
                             shapes = ButtonDefaults.shapes(),
                             colors = ButtonDefaults.buttonColors(
                                 containerColor = Color(0xFF38BDF8),
-                                contentColor = Color(0xFF07121E),
+                                contentColor = Color(0xFF070B09),
                             ),
                             contentPadding = ButtonDefaults.contentPaddingFor(ButtonDefaults.MinHeight, hasStartIcon = true),
                         ) {
@@ -527,7 +527,7 @@ fun SupportQrModal(
                     .fillMaxWidth(0.92f)
                     .widthIn(max = 380.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF0D1117).copy(alpha = 0.95f))
+                    .background(Color(0xFF05080A).copy(alpha = 0.95f))
                     .background(Color.White.copy(alpha = 0.14f)) // 35% faded white milk glassmorphism
                     .border(BorderStroke(1.dp, Color.White.copy(alpha = 0.22f)), RoundedCornerShape(16.dp))
                     .padding(22.dp),

@@ -175,22 +175,7 @@ private fun GenreTileArtwork(
     }
 }
 
+// [VoidTune Patch: uniform circle genre artwork (Spotify shape language)]
 private val GenreArtworkShapes = listOf(
-    MaterialShapes.Arch,
-    MaterialShapes.Flower,
-    MaterialShapes.Slanted,
-    MaterialShapes.Clover4Leaf,
-    MaterialShapes.Diamond,
-    MaterialShapes.SoftBurst,
-    MaterialShapes.Pentagon,
-    MaterialShapes.Heart,
-    MaterialShapes.Sunny,
-    MaterialShapes.Cookie6Sided,
-    MaterialShapes.Ghostish,
-    MaterialShapes.Cookie9Sided,
-    MaterialShapes.Triangle,
-    MaterialShapes.PixelCircle,
-    MaterialShapes.Pill,
-    MaterialShapes.Square,
     MaterialShapes.Circle,
 )

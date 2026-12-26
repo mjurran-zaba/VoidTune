@@ -320,6 +320,7 @@ private fun AppUpdateState.toHeader(mandatory: Boolean): UpdateHeader {
     }
 }
 
+// [VoidTune Patch: uniform circle badges for all phases (Spotify shape language); phase shown by icon + color]
 private fun UpdatePhase.badgePolygon(): RoundedPolygon =
     when (this) {
         UpdatePhase.Checking,
@@ -327,12 +328,12 @@ private fun UpdatePhase.badgePolygon(): RoundedPolygon =
         -> MaterialShapes.Circle
         UpdatePhase.CheckFailed,
         UpdatePhase.ActionFailed,
-        -> MaterialShapes.Cookie4Sided
-        UpdatePhase.Empty -> MaterialShapes.Clover8Leaf
-        UpdatePhase.Ready -> MaterialShapes.Cookie9Sided
-        UpdatePhase.Required -> MaterialShapes.Burst
-        UpdatePhase.Available -> MaterialShapes.SoftBurst
-        UpdatePhase.Current -> MaterialShapes.Cookie12Sided
+        -> MaterialShapes.Circle
+        UpdatePhase.Empty -> MaterialShapes.Circle
+        UpdatePhase.Ready -> MaterialShapes.Circle
+        UpdatePhase.Required -> MaterialShapes.Circle
+        UpdatePhase.Available -> MaterialShapes.Circle
+        UpdatePhase.Current -> MaterialShapes.Circle
     }
 
 @Composable

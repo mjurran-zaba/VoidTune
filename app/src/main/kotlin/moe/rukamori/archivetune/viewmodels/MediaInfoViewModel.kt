@@ -7,22 +7,28 @@
 
 package moe.rukamori.archivetune.viewmodels
 
+import android.content.Context
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.google.common.collect.ImmutableList
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import java.text.NumberFormat
 import javax.inject.Inject
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.launch
 import moe.rukamori.archivetune.R
+import moe.rukamori.archivetune.constants.AudioQuality
+import moe.rukamori.archivetune.extensions.toEnum
+import moe.rukamori.archivetune.constants.AudioQualityKey
 import moe.rukamori.archivetune.mediainfo.MediaInfoData
 import moe.rukamori.archivetune.mediainfo.MediaInfoDetail
 import moe.rukamori.archivetune.mediainfo.MediaInfoEvent
@@ -38,11 +44,15 @@ import moe.rukamori.archivetune.modules.ModuleTrackDetails
 import moe.rukamori.archivetune.modules.displayLabel
 import moe.rukamori.archivetune.ui.utils.formatFileSize
 import moe.rukamori.archivetune.ui.utils.numberFormatter
+import moe.rukamori.archivetune.utils.dataStore
+import moe.rukamori.archivetune.utils.get
 
 @HiltViewModel
 class MediaInfoViewModel @Inject constructor(
     private val observeMediaInfo: ObserveMediaInfoUseCase,
     private val savedStateHandle: SavedStateHandle,
+    // [VoidTune Patch: requested-quality context (issue #13)]
+    @ApplicationContext private val context: Context,
 ) : ViewModel() {
     private val mutableState = MutableStateFlow<MediaInfoState<MediaInfoUiModel>>(MediaInfoState.Loading)
     val state = mutableState.asStateFlow()
@@ -74,7 +84,13 @@ class MediaInfoViewModel @Inject constructor(
         loadJob = viewModelScope.launch {
             observeMediaInfo(videoId)
                 .map<MediaInfoData, MediaInfoState<MediaInfoUiModel>> { data ->
-                    MediaInfoState.Success(mapData(videoId, volume, data))
+                    // [VoidTune Patch: read the requested-quality preference (issue #13)]
+                    // AudioQualityKey stores the enum name as a string.
+                    // Flow.map's transform is suspending, so this stays on
+                    // the collection path without extra jobs or races.
+                    val requestedQuality =
+                        context.dataStore.data.first()[AudioQualityKey].toEnum(AudioQuality.AUTO)
+                    MediaInfoState.Success(mapData(videoId, volume, data, requestedQuality))
                 }
                 .catch { failure -> emit(failure.asMediaInfoError()) }
                 .collect { mutableState.value = it }
@@ -118,7 +134,12 @@ class MediaInfoViewModel @Inject constructor(
         eventChannel.trySend(MediaInfoEvent.Close)
     }
 
-    private fun mapData(videoId: String, volume: Float?, data: MediaInfoData): MediaInfoUiModel {
+    private fun mapData(
+        videoId: String,
+        volume: Float?,
+        data: MediaInfoData,
+        requestedQuality: AudioQuality,
+    ): MediaInfoUiModel {
         val local = (data.local as? MediaInfoState.Success)?.data
         val metadata = (data.metadata as? MediaInfoState.Success)?.data
         val statistics = (data.statistics as? MediaInfoState.Success)?.data
@@ -128,7 +149,32 @@ class MediaInfoViewModel @Inject constructor(
         val fileSize = format?.contentLength?.takeIf { it > 0 }?.let(::formatFileSize)
         val bitrate = format?.bitrate?.takeIf { it > 0 }?.let { "${it / 1000} kbps" }
         val technical = buildList {
+            // [VoidTune Patch: requested vs actual quality, honestly separated (issue #13)]
+            // The preference is a request, not a measurement: it is shown
+            // under its own label and never used to describe the stream.
+            // Codec/bitrate rows below remain the stream-reported values;
+            // lossy audio is never relabeled lossless from the preference.
+            add(
+                MediaInfoDetail(
+                    R.string.media_info_requested_quality,
+                    when (requestedQuality) {
+                        AudioQuality.AUTO -> context.getString(R.string.audio_quality_auto)
+                        AudioQuality.HIGH -> context.getString(R.string.audio_quality_high)
+                        AudioQuality.HIGHEST -> context.getString(R.string.audio_quality_max)
+                        AudioQuality.LOW -> context.getString(R.string.audio_quality_low)
+                    },
+                ),
+            )
             format?.let {
+                add(
+                    MediaInfoDetail(
+                        R.string.media_info_stream_source,
+                        it.sourceName?.takeIf(String::isNotBlank) ?: context.getString(R.string.unknown),
+                    ),
+                )
+                it.streamVariant?.takeIf(String::isNotBlank)?.let { value ->
+                    add(MediaInfoDetail(R.string.media_info_stream_variant, value))
+                }
                 add(MediaInfoDetail(R.string.media_info_itag, it.itag.toString()))
                 it.mimeType.takeIf(String::isNotBlank)?.let { value -> add(MediaInfoDetail(R.string.mime_type, value)) }
                 it.codecs.takeIf(String::isNotBlank)?.let { value -> add(MediaInfoDetail(R.string.codecs, value)) }

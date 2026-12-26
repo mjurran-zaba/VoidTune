@@ -42,6 +42,7 @@ import moe.rukamori.archivetune.downloads.DownloadedArtworkRepository
 import moe.rukamori.archivetune.extensions.*
 import moe.rukamori.archivetune.gatekeeper.GatekeeperResult
 import moe.rukamori.archivetune.gatekeeper.RunGatekeeperCheckUseCase
+import moe.rukamori.archivetune.innertube.InnerTubeParseLog
 import moe.rukamori.archivetune.innertube.PlaybackAuthState
 import moe.rukamori.archivetune.innertube.YouTube
 import moe.rukamori.archivetune.innertube.models.YouTubeLocale
@@ -145,6 +146,13 @@ class App :
                     .GlobalLogTree(),
             )
         } catch (_: Exception) {
+        }
+        // [VoidTune Patch: WP5 parser logging sink (issue #16)]
+        // Debug builds only: unknown renderer types and repeated
+        // continuation tokens surface in logcat under this tag.
+        // Release builds keep the sink null (zero behavior change).
+        if (BuildConfig.DEBUG) {
+            InnerTubeParseLog.sink = { message -> Timber.tag("InnerTubeParse").d(message) }
         }
 
         initializeGatekeeper()

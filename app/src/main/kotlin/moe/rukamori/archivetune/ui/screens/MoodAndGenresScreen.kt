@@ -7,7 +7,9 @@
 
 package moe.rukamori.archivetune.ui.screens
 
+import android.widget.Toast
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
@@ -30,6 +32,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -56,9 +59,15 @@ import coil3.compose.AsyncImage
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.launch
 import moe.rukamori.archivetune.LocalPlayerAwareWindowInsets
+import moe.rukamori.archivetune.LocalPlayerConnection
 import moe.rukamori.archivetune.R
+import moe.rukamori.archivetune.innertube.YouTube
 import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.models.toMediaMetadata
+import moe.rukamori.archivetune.playback.queues.VoidRadioQueue
 import moe.rukamori.archivetune.repository.moodAndGenresArtworkKey
 import moe.rukamori.archivetune.ui.component.NavigationTitle
 import moe.rukamori.archivetune.ui.component.shimmer.ShimmerHost
@@ -83,6 +92,11 @@ fun MoodAndGenresScreen(
     val backStackEntry by navController.currentBackStackEntryAsState()
     val scrollToTop =
         backStackEntry?.savedStateHandle?.getStateFlow("scrollToTop", false)?.collectAsStateWithLifecycle()
+    // [VoidTune Patch: mood-seeded VoidRadio (issue #7)]
+    val playerConnection = LocalPlayerConnection.current
+    val coroutineScope = rememberCoroutineScope()
+    val context = LocalContext.current
+    val moodRadioUnavailableMessage = stringResource(R.string.mood_radio_unavailable)
 
     LaunchedEffect(scrollToTop?.value) {
         if (scrollToTop?.value == true) {
@@ -151,6 +165,27 @@ fun MoodAndGenresScreen(
                     stripeColor = item.stripeColor,
                     endpoint = item.endpoint,
                     artwork = artwork[item.endpoint.moodAndGenresArtworkKey()],
+                    // Long-press starts a VoidRadio seeded by the first
+                    // track of this mood/genre playlist (issue #7).
+                    onLongClick = {
+                        val endpoint = item.endpoint
+                        coroutineScope.launch {
+                            val seed =
+                                YouTube
+                                    .browse(endpoint.browseId, endpoint.params)
+                                    .getOrNull()
+                                    ?.items
+                                    ?.flatMap { it.items }
+                                    ?.filterIsInstance<SongItem>()
+                                    ?.firstOrNull()
+                            if (seed != null && playerConnection != null) {
+                                Toast.makeText(context, R.string.start_void_radio, Toast.LENGTH_SHORT).show()
+                                playerConnection.playQueue(VoidRadioQueue.create(seed.toMediaMetadata()))
+                            } else {
+                                Toast.makeText(context, moodRadioUnavailableMessage, Toast.LENGTH_SHORT).show()
+                            }
+                        }
+                    },
                     onClick = {
                         navController.navigate(
                             buildString {
@@ -173,12 +208,14 @@ fun MoodAndGenresScreen(
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun MoodAndGenresButton(
     title: String,
     stripeColor: Long,
     endpoint: BrowseEndpoint? = null,
     onClick: () -> Unit,
+    onLongClick: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     artwork: MoodAndGenresArtworkState? = null,
 ) {
@@ -230,14 +267,19 @@ fun MoodAndGenresButton(
             )
         }
 
+    // Material3 Card has no onLongClick parameter, so tap/long-press
+    // are handled by combinedClickable on the (non-clickable) Card.
     Card(
-        onClick = onClick,
         shape = MoodAndGenresButtonShape,
         colors = CardDefaults.cardColors(containerColor = Color.Transparent),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
         modifier =
             modifier
-                .height(MoodAndGenresButtonHeight),
+                .height(MoodAndGenresButtonHeight)
+                .combinedClickable(
+                    onClick = onClick,
+                    onLongClick = onLongClick,
+                ),
     ) {
         Box(
             modifier =

@@ -15,14 +15,12 @@ import android.graphics.BitmapFactory
 import android.graphics.BitmapShader
 import android.graphics.Canvas
 import android.graphics.LinearGradient
-import android.graphics.Matrix
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
 import android.graphics.Shader
 import android.os.Build
 import android.util.LruCache
-import androidx.compose.material3.MaterialShapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
@@ -58,8 +56,6 @@ import androidx.glance.layout.padding
 import androidx.glance.layout.size
 import androidx.glance.material3.ColorProviders
 import androidx.glance.unit.ColorProvider
-import androidx.graphics.shapes.RoundedPolygon
-import androidx.graphics.shapes.toPath
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -87,9 +83,6 @@ internal enum class WidgetArtShape {
     Square,
     Rounded,
     Circle,
-    Cookie,
-    Clover,
-    Arch,
 }
 
 @Immutable
@@ -365,16 +358,11 @@ private fun WidgetArtworkFallback(
     val shapeModifier =
         when (shape) {
             WidgetArtShape.Square -> GlanceModifier.fillMaxSize().background(palette.artworkFallback)
-            WidgetArtShape.Rounded, WidgetArtShape.Arch ->
+            WidgetArtShape.Rounded ->
                 GlanceModifier.fillMaxSize().cornerRadius(cornerRadius).background(palette.artworkFallback)
             WidgetArtShape.Circle ->
                 GlanceModifier.fillMaxSize().background(
                     imageProvider = ImageProvider(R.drawable.widget_shape_circle),
-                    colorFilter = ColorFilter.tint(palette.artworkFallback),
-                )
-            WidgetArtShape.Cookie, WidgetArtShape.Clover ->
-                GlanceModifier.fillMaxSize().background(
-                    imageProvider = ImageProvider(R.drawable.widget_shape_cookie),
                     colorFilter = ColorFilter.tint(palette.artworkFallback),
                 )
         }
@@ -498,14 +486,6 @@ private object WidgetArtworkCache {
             ): Int = value.byteCount
         }
 
-    private val shapePolygons: Map<WidgetArtShape, RoundedPolygon> by lazy {
-        mapOf(
-            WidgetArtShape.Cookie to MaterialShapes.Cookie9Sided,
-            WidgetArtShape.Clover to MaterialShapes.Clover4Leaf,
-            WidgetArtShape.Arch to MaterialShapes.Arch,
-        )
-    }
-
     fun artwork(
         path: String,
         targetPx: Int,
@@ -617,24 +597,11 @@ private object WidgetArtworkCache {
                     addRoundRect(bounds, scaledRadius, scaledRadius, Path.Direction.CW)
                 }
                 WidgetArtShape.Circle -> Path().apply { addOval(bounds, Path.Direction.CW) }
-                WidgetArtShape.Cookie, WidgetArtShape.Clover, WidgetArtShape.Arch ->
-                    polygonPath(shapePolygons.getValue(shape), bounds)
             }
         Canvas(result).drawPath(path, paint)
         return result
     }
 
-    private fun polygonPath(
-        polygon: RoundedPolygon,
-        bounds: RectF,
-    ): Path {
-        val path = polygon.toPath(Path())
-        val polygonBounds = RectF()
-        path.computeBounds(polygonBounds, true)
-        val matrix = Matrix().apply { setRectToRect(polygonBounds, bounds, Matrix.ScaleToFit.CENTER) }
-        path.transform(matrix)
-        return path
-    }
 }
 
 private fun calculateInSampleSize(

@@ -745,7 +745,8 @@ private fun UpdateStatusBadge(
     val colorScheme = MaterialTheme.colorScheme
     val motionScheme = MaterialTheme.motionScheme
     val isAvailable = status == UpdateStatus.Available
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.SoftBurst) }
+    // [VoidTune Patch: static circle badge (Spotify shape language)]
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (isAvailable) 1f else 0f,
         animationSpec = motionScheme.defaultSpatialSpec(),
@@ -1035,7 +1036,7 @@ private fun EarlyAccessCard(
     modifier: Modifier = Modifier,
 ) {
     val colorScheme = MaterialTheme.colorScheme
-    val badgeShape = MaterialShapes.Clover4Leaf.toShape()
+    val badgeShape = MaterialShapes.Circle.toShape()
 
     Surface(
         modifier = modifier.fillMaxWidth(),

@@ -414,7 +414,7 @@ private fun HeroBadge(
     val motion = MaterialTheme.motionScheme
     val colors = MaterialTheme.colorScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (active) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -593,7 +593,7 @@ internal fun PlaylistDestinationArtwork(
     selected: Boolean,
 ) {
     val motion = MaterialTheme.motionScheme
-    val morph = remember { Morph(MaterialShapes.Square, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Square, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (selected) 1f else 0f,
         animationSpec = motion.defaultSpatialSpec(),
@@ -736,7 +736,7 @@ internal fun AddToPlaylistEmptyState(
     searching: Boolean,
     modifier: Modifier = Modifier,
 ) {
-    val emptyShape = MaterialShapes.Cookie12Sided.toShape()
+    val emptyShape = MaterialShapes.Circle.toShape()
 
     Column(
         modifier =

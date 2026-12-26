@@ -176,11 +176,12 @@ private val SlotBadgeSize = 48.dp
 private val SlotGap = 2.dp
 private val PreferenceGroupInset = 30.dp
 
+// [VoidTune Patch: notification slot badges use uniform circles (Spotify shape language); slot shown by icon + content]
 private val SlotBadgeShapes = listOf(
-    MaterialShapes.Cookie9Sided,
-    MaterialShapes.Sunny,
-    MaterialShapes.Clover4Leaf,
-    MaterialShapes.SoftBurst,
+    MaterialShapes.Circle,
+    MaterialShapes.Circle,
+    MaterialShapes.Circle,
+    MaterialShapes.Circle,
 )
 
 private const val SlotKeyPrefix = "slot_"
@@ -756,7 +757,7 @@ private fun NotificationPreviewCard(
                             .offset(x = 56.dp, y = (-56).dp)
                             .size(180.dp)
                             .graphicsLayer { rotationZ = glyphRotation }
-                            .clip(MaterialShapes.SoftBurst.toShape())
+                            .clip(MaterialShapes.Circle.toShape())
                             .background(colors.primaryContainer.copy(alpha = 0.45f)),
                 )
                 Column(
@@ -824,7 +825,7 @@ private fun PreviewMetadata(
     reducedMotion: Boolean,
 ) {
     val colors = MaterialTheme.colorScheme
-    val artworkShape = MaterialShapes.Cookie9Sided.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
     Row(verticalAlignment = Alignment.CenterVertically) {
         Box(
             modifier =
@@ -1213,7 +1214,7 @@ private fun EmptySlots(modifier: Modifier = Modifier) {
                 modifier =
                     Modifier
                         .size(SlotBadgeSize)
-                        .clip(MaterialShapes.Cookie12Sided.toShape())
+                        .clip(MaterialShapes.Circle.toShape())
                         .background(colors.surfaceContainerHighest),
                 contentAlignment = Alignment.Center,
             ) {
@@ -1423,7 +1424,7 @@ private fun ErrorContent(@StringRes messageRes: Int) {
             modifier =
                 Modifier
                     .size(72.dp)
-                    .clip(MaterialShapes.Cookie9Sided.toShape())
+                    .clip(MaterialShapes.Circle.toShape())
                     .background(MaterialTheme.colorScheme.errorContainer),
             contentAlignment = Alignment.Center,
         ) {

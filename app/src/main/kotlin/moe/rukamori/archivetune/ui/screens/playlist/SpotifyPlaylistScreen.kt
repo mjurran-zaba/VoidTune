@@ -127,6 +127,9 @@ fun SpotifyPlaylistScreen(
     val systemBarsTopPadding = WindowInsets.systemBars.asPaddingValues().calculateTopPadding()
     val snackbarHostState = remember { SnackbarHostState() }
     val downloadActionFailedMessage = stringResource(R.string.download_action_failed)
+    // [VoidTune Patch: local-clone messages (issue #4)]
+    val localCopySavedMessage = stringResource(R.string.local_copy_saved)
+    val localCopyFailedMessage = stringResource(R.string.local_copy_failed)
     val latestDownloads by rememberUpdatedState(downloads)
 
     val downloadState =
@@ -263,6 +266,15 @@ fun SpotifyPlaylistScreen(
                         removeCompleted = false,
                     )
                 }
+
+                // [VoidTune Patch: local-clone outcome feedback (issue #4)]
+                is SpotifyPlaylistEvent.CloneFinished -> {
+                    snackbarHostState.showSnackbar(localCopySavedMessage)
+                }
+
+                SpotifyPlaylistEvent.CloneFailed -> {
+                    snackbarHostState.showSnackbar(localCopyFailedMessage)
+                }
             }
         }
     }
@@ -298,6 +310,16 @@ fun SpotifyPlaylistScreen(
                         preloadItem = preloadItem,
                     ),
                 )
+                // [VoidTune Patch: background prefetch of upcoming tracks (issue #1)]
+                // REASON: preloadNextTracks existed but had no caller. Resolving the
+                // next 3 tracks off the playback critical path warms L1/L2 so the
+                // first skips are instant; failures are swallowed inside the helper.
+                launch {
+                    SpotifyPlaybackResolver.preloadNextTracks(
+                        tracks = queueTracks.drop(boundedStartIndex + 1),
+                        count = 3,
+                    )
+                }
             } finally {
                 resolvingTrackId = null
             }
@@ -445,6 +467,29 @@ fun SpotifyPlaylistScreen(
                                     contentColor = contentColor,
                                     onClick = viewModel::reload,
                                 )
+                                // [VoidTune Patch: save-as-local-playlist action (issue #4)]
+                                // Local copy of this Spotify playlist; the
+                                // source playlist is never modified.
+                                if (tracks.isNotEmpty()) {
+                                    MediaDetailAction(
+                                        contentDescription = R.string.clone_playlist_local,
+                                        contentColor = contentColor,
+                                        enabled = !state.isLoading && !state.isCloning,
+                                        onClick = { viewModel.cloneToLocalPlaylist() },
+                                    ) {
+                                        if (state.isCloning) {
+                                            CircularWavyProgressIndicator(
+                                                modifier = Modifier.size(22.dp),
+                                            )
+                                        } else {
+                                            Icon(
+                                                painter = painterResource(R.drawable.copy),
+                                                contentDescription = null,
+                                                modifier = Modifier.size(22.dp),
+                                            )
+                                        }
+                                    }
+                                }
                                 if (tracks.isNotEmpty()) {
                                     MediaDetailIconAction(
                                         icon = R.drawable.mix,

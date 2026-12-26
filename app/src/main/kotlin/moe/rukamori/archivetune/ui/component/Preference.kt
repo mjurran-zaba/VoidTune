@@ -43,6 +43,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
@@ -56,7 +57,6 @@ import androidx.compose.material3.ListItemColors
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.LocalContentColor
-import androidx.compose.material3.MaterialShapes
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ProvideTextStyle
 import androidx.compose.material3.RadioButton
@@ -97,14 +97,12 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.graphics.shapes.Morph
 import com.google.common.collect.ImmutableList
 import kotlinx.coroutines.launch
 import moe.rukamori.archivetune.LocalAnimationsDisabled
 import moe.rukamori.archivetune.R
 import moe.rukamori.archivetune.constants.HISTORY_DURATION_DEFAULT
 import moe.rukamori.archivetune.constants.HISTORY_DURATION_RANGE
-import moe.rukamori.archivetune.ui.player.EditorialMorphShape
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -335,7 +333,7 @@ private fun PreferenceIconBadge(
     val motion = MaterialTheme.motionScheme
     val colorScheme = MaterialTheme.colorScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    // [VoidTune Patch: static circle badge, no shape morph (Spotify shape language)]
     val progress by animateFloatAsState(
         targetValue = if (active) 1f else 0f,
         animationSpec = if (animationsDisabled) snap() else motion.fastSpatialSpec(),
@@ -364,9 +362,8 @@ private fun PreferenceIconBadge(
                 Modifier
                     .matchParentSize()
                     .graphicsLayer {
-                        val value = progress.coerceIn(0f, 1f)
                         rotationZ = progress * PreferenceIconBadgeActiveRotation
-                        shape = EditorialMorphShape(morph, value)
+                        shape = CircleShape
                         clip = true
                     }.background(containerColor),
         )

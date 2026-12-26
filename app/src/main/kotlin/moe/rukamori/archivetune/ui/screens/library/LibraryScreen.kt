@@ -361,9 +361,9 @@ private fun LibrarySectionTabs(
                     Brush.verticalGradient(
                         colors =
                             listOf(
-                                Color(0xFF07121E).copy(alpha = 0.85f),
-                                Color(0xFF07121E).copy(alpha = 0.65f),
-                                Color(0xFF07121E).copy(alpha = 0.25f),
+                                Color(0xFF070B09).copy(alpha = 0.85f),
+                                Color(0xFF070B09).copy(alpha = 0.65f),
+                                Color(0xFF070B09).copy(alpha = 0.25f),
                                 Color.Transparent,
                             ),
                     ),
@@ -433,7 +433,7 @@ private fun LibrarySectionTab(
                 containerColor = Color.White.copy(alpha = 0.08f),
                 checkedContainerColor = Color(0xFF38BDF8),
                 contentColor = Color.White.copy(alpha = 0.85f),
-                checkedContentColor = Color(0xFF07121E),
+                checkedContentColor = Color(0xFF070B09),
             ),
         modifier =
             Modifier
@@ -569,7 +569,7 @@ private fun PlaylistTagToggle(
                 containerColor = Color.White.copy(alpha = 0.08f),
                 checkedContainerColor = Color(0xFF38BDF8),
                 contentColor = Color.White.copy(alpha = 0.85f),
-                checkedContentColor = Color(0xFF0D1117),
+                checkedContentColor = Color(0xFF05080A),
             ),
         modifier =
             Modifier

@@ -4850,10 +4850,10 @@ fun V10PlayerContent(
                                 modifier = Modifier.size(36.dp),
                                 color = field,
                                 polygons = listOf(
-                                    MaterialShapes.SoftBurst,
-                                    MaterialShapes.Cookie9Sided,
+                                    MaterialShapes.Circle,
+                                    MaterialShapes.Circle,
                                     MaterialShapes.Pill,
-                                    MaterialShapes.Sunny
+                                    MaterialShapes.Circle
                                 )
                             )
                         } else {
@@ -4992,13 +4992,14 @@ private fun EditorialDieCutArt(
     onSkipPrevious: () -> Unit,
     onSkipNext: () -> Unit
 ) {
+    // [VoidTune Patch: uniform circle play glyph (Spotify shape language); per-track die-cut shapes removed]
     val dieCuts = remember {
         listOf(
-            MaterialShapes.Flower,
-            MaterialShapes.Clover4Leaf,
-            MaterialShapes.Puffy,
-            MaterialShapes.Cookie12Sided,
-            MaterialShapes.SoftBurst
+            MaterialShapes.Circle,
+            MaterialShapes.Circle,
+            MaterialShapes.Circle,
+            MaterialShapes.Circle,
+            MaterialShapes.Circle
         )
     }
     val targetPolygon = remember(mediaMetadataId) {

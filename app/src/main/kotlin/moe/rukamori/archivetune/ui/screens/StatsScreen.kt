@@ -788,7 +788,7 @@ private fun StatsStatusScreen(
                 ) {
                     StatsStateEmblem(
                         iconRes = if (isError) R.drawable.error else R.drawable.graphic_eq,
-                        shape = if (isError) MaterialShapes.Cookie9Sided.toShape() else MaterialShapes.SoftBurst.toShape(),
+                        shape = if (isError) MaterialShapes.Circle.toShape() else MaterialShapes.Circle.toShape(),
                         containerColor =
                             if (isError) {
                                 MaterialTheme.colorScheme.errorContainer
@@ -1031,7 +1031,7 @@ private fun StatsPeriodEmptyCard(modifier: Modifier = Modifier) {
         ) {
             StatsStateEmblem(
                 iconRes = R.drawable.history,
-                shape = MaterialShapes.SoftBurst.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 containerColor = MaterialTheme.colorScheme.secondaryContainer,
                 contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
                 size = 88.dp,
@@ -1068,7 +1068,7 @@ private fun StatsListeningHero(
 
     var morphTurns by remember { mutableIntStateOf(0) }
     LaunchedEffect(periodKey) { morphTurns += 1 }
-    val morph = remember { Morph(MaterialShapes.Cookie9Sided, MaterialShapes.SoftBurst) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val morphProgress by animateFloatAsState(
         targetValue = if (morphTurns % 2 == 1) 1f else 0f,
         animationSpec = motion.slowSpatialSpec(),
@@ -1116,7 +1116,7 @@ private fun StatsListeningHero(
                         .offset(x = (-28).dp, y = 20.dp)
                         .size(72.dp)
                         .graphicsLayer { rotationZ = -accentRotation * 0.5f }
-                        .background(tertiary.copy(alpha = 0.18f), MaterialShapes.Sunny.toShape()),
+                        .background(tertiary.copy(alpha = 0.18f), MaterialShapes.Circle.toShape()),
             )
             Column(
                 modifier =
@@ -1188,7 +1188,7 @@ private fun StatsMetricsGrid(
                 value = summary.totalPlayCount,
                 label = stringResource(R.string.stats_total_plays),
                 iconRes = R.drawable.play,
-                shape = MaterialShapes.Cookie6Sided.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 containerColor = colors.primary,
                 contentColor = colors.onPrimary,
             ),
@@ -1196,7 +1196,7 @@ private fun StatsMetricsGrid(
                 value = summary.uniqueSongsCount,
                 label = stringResource(R.string.stats_unique_songs),
                 iconRes = R.drawable.music_note,
-                shape = MaterialShapes.Clover4Leaf.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 containerColor = colors.secondaryContainer,
                 contentColor = colors.onSecondaryContainer,
             ),
@@ -1204,7 +1204,7 @@ private fun StatsMetricsGrid(
                 value = summary.uniqueArtistsCount,
                 label = stringResource(R.string.stats_unique_artists),
                 iconRes = R.drawable.artist,
-                shape = MaterialShapes.Cookie4Sided.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 containerColor = colors.tertiaryContainer,
                 contentColor = colors.onTertiaryContainer,
             ),
@@ -1212,7 +1212,7 @@ private fun StatsMetricsGrid(
                 value = summary.uniqueAlbumsCount,
                 label = stringResource(R.string.stats_unique_albums),
                 iconRes = R.drawable.album,
-                shape = MaterialShapes.Pentagon.toShape(),
+                shape = MaterialShapes.Circle.toShape(),
                 containerColor = colors.tertiary,
                 contentColor = colors.onTertiary,
             ),
@@ -1412,7 +1412,7 @@ private fun StatsArtistSpotlight(
             ) {
                 StatsShapedArtwork(
                     url = artist.artist.thumbnailUrl,
-                    shape = MaterialShapes.Cookie9Sided.toShape(),
+                    shape = MaterialShapes.Circle.toShape(),
                     placeholderRes = R.drawable.artist,
                     modifier = Modifier.size(92.dp),
                 )
@@ -1912,7 +1912,8 @@ private fun StatsWeekRhythmCard(
     val peakSlot = remember(slots) { slots.filter { it.timeListened > 0 }.maxByOrNull { it.timeListened }?.slot }
     val primary = MaterialTheme.colorScheme.primary
     val emptyBar = MaterialTheme.colorScheme.surfaceContainerHighest
-    val sunnyShape = MaterialShapes.Sunny.toShape()
+    // [VoidTune Patch: uniform circle shapes (Spotify shape language); emphasis shown by color + icon + size]
+    val circleShape = MaterialShapes.Circle.toShape()
 
     Surface(
         modifier = modifier,
@@ -1984,7 +1985,7 @@ private fun StatsWeekRhythmCard(
                                             Modifier
                                                 .padding(top = 3.dp)
                                                 .size(24.dp)
-                                                .background(MaterialTheme.colorScheme.tertiary, sunnyShape),
+                                                .background(MaterialTheme.colorScheme.tertiary, circleShape),
                                         contentAlignment = Alignment.Center,
                                     ) {
                                         Icon(
@@ -2303,7 +2304,7 @@ private fun StatsRankBadge(
                 .size(if (isChampion) 38.dp else 32.dp)
                 .background(
                     color = if (isChampion) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.secondary,
-                    shape = if (isChampion) MaterialShapes.Sunny.toShape() else MaterialShapes.Cookie6Sided.toShape(),
+                    shape = if (isChampion) MaterialShapes.Circle.toShape() else MaterialShapes.Circle.toShape(),
                 ).semantics { contentDescription = rankDescription },
         contentAlignment = Alignment.Center,
     ) {
@@ -2491,7 +2492,7 @@ private fun StatsArtistOrb(
         Box(modifier = Modifier.size(108.dp)) {
             StatsShapedArtwork(
                 url = artist.artist.thumbnailUrl,
-                shape = if (isChampion) MaterialShapes.Cookie9Sided.toShape() else CircleShape,
+                shape = if (isChampion) MaterialShapes.Circle.toShape() else CircleShape,
                 placeholderRes = R.drawable.artist,
                 modifier = Modifier.fillMaxSize(),
             )
@@ -2617,7 +2618,7 @@ private fun StatsYearPickerDialog(
                 modifier =
                     Modifier
                         .size(56.dp)
-                        .background(MaterialTheme.colorScheme.tertiaryContainer, MaterialShapes.Cookie9Sided.toShape()),
+                        .background(MaterialTheme.colorScheme.tertiaryContainer, MaterialShapes.Circle.toShape()),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(

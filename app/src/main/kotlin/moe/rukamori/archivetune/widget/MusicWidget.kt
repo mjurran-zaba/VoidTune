@@ -91,7 +91,7 @@ private fun MusicWidgetContent(context: Context) {
                         context = context,
                         contentDescription = null,
                         targetSize = artSize,
-                        shape = WidgetArtShape.Cookie,
+                        shape = WidgetArtShape.Rounded,
                         palette = palette,
                         modifier = GlanceModifier.size(artSize),
                     )

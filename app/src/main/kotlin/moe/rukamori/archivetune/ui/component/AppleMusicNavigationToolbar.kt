@@ -10,11 +10,13 @@
 
 package moe.rukamori.archivetune.ui.component
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.snap
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -33,9 +35,12 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
@@ -57,6 +62,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import dev.chrisbanes.haze.HazeState
 import moe.rukamori.archivetune.LocalAnimationsDisabled
+import moe.rukamori.archivetune.R
 import moe.rukamori.archivetune.constants.NavigationBarHeight
 import moe.rukamori.archivetune.constants.NavigationBarMaxWidth
 import moe.rukamori.archivetune.ui.screens.Screens
@@ -70,6 +76,13 @@ internal fun AppleMusicNavigationToolbar(
     isSelected: (Screens) -> Boolean,
     onItemClick: (Screens, Boolean) -> Unit,
     onSearchItemDoubleClick: (() -> Unit)?,
+    // [VoidTune Patch: overflow actions slot (formerly the Home FAB)]
+    showOverflowAction: Boolean = false,
+    overflowExpanded: Boolean = false,
+    onOverflowExpandedChange: (Boolean) -> Unit = {},
+    onMusicRecognitionClick: () -> Unit = {},
+    onMusicTogetherClick: () -> Unit = {},
+    onShuffleClick: () -> Unit = {},
 ) {
     val groupedItems = remember(items) { items.filterNot { it == Screens.Search } }
     val hasSearch = Screens.Search in items
@@ -183,6 +196,86 @@ internal fun AppleMusicNavigationToolbar(
                         onItemClick = onItemClick,
                         onSearchItemDoubleClick = onSearchItemDoubleClick,
                     )
+                }
+            }
+            // [VoidTune Patch: overflow actions slot (formerly the Home FAB)]
+            // Separate pill box mirroring the Search box, so the animated
+            // selection indicator math of the grouped items stays untouched.
+            if (showOverflowAction) {
+                val overflowLabel = stringResource(R.string.navigation_more)
+                Box(
+                    modifier =
+                        Modifier
+                            .size(NavigationBarHeight)
+                            .clip(shape)
+                            .border(
+                                width = 1.dp,
+                                color = Color.White.copy(alpha = if (pureBlack) 0.14f else 0.22f),
+                                shape = shape,
+                            ),
+                ) {
+                    FloatingBarGlassBackground(
+                        hazeState = hazeState,
+                        shape = shape,
+                        pureBlack = pureBlack,
+                        modifier = Modifier.fillMaxSize(),
+                    )
+                    Box {
+                        BackHandler(overflowExpanded) { onOverflowExpandedChange(false) }
+                        Box(
+                            modifier =
+                                Modifier
+                                    .fillMaxSize()
+                                    .clickable { onOverflowExpandedChange(!overflowExpanded) }
+                                    .semantics { contentDescription = overflowLabel },
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Icon(
+                                painter =
+                                    painterResource(
+                                        if (overflowExpanded) R.drawable.close else R.drawable.extension,
+                                    ),
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier.size(32.dp),
+                            )
+                        }
+                        DropdownMenu(
+                            expanded = overflowExpanded,
+                            onDismissRequest = { onOverflowExpandedChange(false) },
+                        ) {
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.music_recognition)) },
+                                leadingIcon = {
+                                    Icon(painterResource(R.drawable.mic), contentDescription = null)
+                                },
+                                onClick = {
+                                    onOverflowExpandedChange(false)
+                                    onMusicRecognitionClick()
+                                },
+                            )
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.music_together)) },
+                                leadingIcon = {
+                                    Icon(painterResource(R.drawable.multi_user), contentDescription = null)
+                                },
+                                onClick = {
+                                    onOverflowExpandedChange(false)
+                                    onMusicTogetherClick()
+                                },
+                            )
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.shuffle)) },
+                                leadingIcon = {
+                                    Icon(painterResource(R.drawable.shuffle), contentDescription = null)
+                                },
+                                onClick = {
+                                    onOverflowExpandedChange(false)
+                                    onShuffleClick()
+                                },
+                            )
+                        }
+                    }
                 }
             }
         }

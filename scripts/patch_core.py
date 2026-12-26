@@ -659,6 +659,3 @@ if os.path.exists(repo_file):
         with open(repo_file, "w", encoding="utf-8") as f:
             f.write(repo_content)
         print("Applied YoutubeiStreamRepository guest-patented playback patch.")
-
-
-

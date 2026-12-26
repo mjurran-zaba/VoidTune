@@ -504,6 +504,9 @@ val PlaylistEditLockKey = booleanKey("playlistEditLock")
 val QuickPicksKey = stringKey("discover")
 
 val NewsLastReadTimestampKey = longKey("news_last_read_timestamp")
+// [VoidTune Patch: per-item news heard-state (issues #9/#10)]
+// Newline-joined bounded list of read NewsItem.stableKey values.
+val NewsReadIdsKey = stringKey("news_read_item_ids_v1")
 val SpeedDialSongIdsKey = stringKey("speedDialSongIds")
 val PreferredLyricsProviderKey = stringKey("lyricsProvider")
 val LyricsProviderOrderKey = stringKey("lyricsProviderOrder")

@@ -39,6 +39,7 @@ import moe.rukamori.archivetune.ui.screens.artist.ArtistItemsScreen
 import moe.rukamori.archivetune.ui.screens.artist.ArtistScreen
 import moe.rukamori.archivetune.ui.screens.artist.ArtistSongsScreen
 import moe.rukamori.archivetune.ui.screens.library.LibraryScreen
+import moe.rukamori.archivetune.ui.screens.library.ListenLaterScreen
 import moe.rukamori.archivetune.ui.screens.library.LocalSongScreen
 import moe.rukamori.archivetune.ui.screens.musicrecognition.MusicRecognitionScreen
 import moe.rukamori.archivetune.ui.screens.musicrecognition.MusicRecognitionDetailsScreen
@@ -56,7 +57,7 @@ import moe.rukamori.archivetune.ui.screens.search.OnlineSearchResultArgument
 import moe.rukamori.archivetune.ui.screens.search.OnlineSearchResultRoute
 import moe.rukamori.archivetune.ui.screens.search.OnlineSearchResultRoutePrefix
 import moe.rukamori.archivetune.ui.screens.search.SearchScreen
-import moe.rukamori.archivetune.ui.screens.settings.AboutScreen
+import moe.rukamori.archivetune.ui.screens.settings.AboutVoidTuneScreen
 import moe.rukamori.archivetune.ui.screens.settings.AccountSettings
 import moe.rukamori.archivetune.ui.screens.settings.AiIntegrationSettings
 import moe.rukamori.archivetune.ui.screens.settings.AodCustomizedScreen
@@ -129,6 +130,10 @@ fun NavGraphBuilder.navigationBuilder(
     }
     composable("local_songs") {
         LocalSongScreen(navController)
+    }
+    // [VoidTune Patch: Listen Later route (issue #11)]
+    composable("listen_later") {
+        ListenLaterScreen(navController, scrollBehavior)
     }
     composable(LocalSongSettingsRoute) { backStackEntry ->
         val localSongsEntry = remember(backStackEntry) { navController.getBackStackEntry("local_songs") }
@@ -529,8 +534,8 @@ fun NavGraphBuilder.navigationBuilder(
     composable("settings/changelog") {
         ChangelogScreen(navController)
     }
-    composable("settings/about") {
-        AboutScreen(navController)
+    composable("settings/about_voidtune") {
+        AboutVoidTuneScreen(navController)
     }
     composable("customize_background") {
         CustomizeBackground(navController)

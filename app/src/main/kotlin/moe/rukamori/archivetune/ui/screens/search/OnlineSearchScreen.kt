@@ -537,8 +537,8 @@ private fun SearchIdleHero(modifier: Modifier = Modifier) {
                 label = "searchIdleHeroSpin",
             )
         }
-    val heroShape = MaterialShapes.Cookie12Sided.toShape()
-    val accentShape = MaterialShapes.Sunny.toShape()
+    val heroShape = MaterialShapes.Circle.toShape()
+    val accentShape = MaterialShapes.Circle.toShape()
 
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -782,7 +782,7 @@ private fun SearchSuggestionRow(
                 containerColor = if (isHistory) colorScheme.secondaryContainer else colorScheme.surfaceContainerHighest,
                 contentColor = if (isHistory) colorScheme.onSecondaryContainer else colorScheme.onSurfaceVariant,
                 morphed = pressed,
-                restShape = if (isHistory) MaterialShapes.Cookie4Sided else MaterialShapes.Circle,
+                restShape = if (isHistory) MaterialShapes.Circle else MaterialShapes.Circle,
             )
         },
         trailingContent = {

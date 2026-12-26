@@ -99,7 +99,17 @@ import moe.rukamori.archivetune.db.entities.Playlist
 import moe.rukamori.archivetune.extensions.toMediaItem
 import moe.rukamori.archivetune.extensions.togglePlayPause
 import moe.rukamori.archivetune.playback.queues.ListQueue
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.PodcastItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.YTItem
 import moe.rukamori.archivetune.playback.queues.LocalAlbumRadio
+import moe.rukamori.archivetune.playback.queues.YouTubeAlbumRadio
+import moe.rukamori.archivetune.playback.queues.YouTubeQueue
 import moe.rukamori.archivetune.spotify.SpotifyLibraryViewModel
 import moe.rukamori.archivetune.ui.component.ExpressivePullToRefreshBox
 import moe.rukamori.archivetune.ui.component.ItemThumbnail
@@ -141,11 +151,17 @@ fun LibraryMixScreen(
 
     val likedSongsCount by database.likedSongsCount().collectAsState(initial = 0)
     val recentSongs by database.recentSongs(15).collectAsState(initial = emptyList())
+    // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+    val longTimeSongs by database.longTimeNoPlaySongs(15).collectAsState(initial = emptyList())
+    // [VoidTune Patch: Recently Added + Release Radar shelves (issues #9/#10/#11)]
+    val recentlyAddedSongs by database.recentlyAddedSongs(15).collectAsState(initial = emptyList())
+    val followedAlbums by database.followedArtistAlbums(15).collectAsState(initial = emptyList())
     val topSize by viewModel.topValue.collectAsStateWithLifecycle(initialValue = "50")
 
     val albums by viewModel.albums.collectAsStateWithLifecycle()
     val artists by viewModel.artists.collectAsStateWithLifecycle()
     val playlists by viewModel.playlists.collectAsStateWithLifecycle()
+    val recentActivityItems by viewModel.recentActivityItems.collectAsStateWithLifecycle()
     val refreshState by viewModel.refreshState.collectAsStateWithLifecycle()
     val refreshLibrary = remember(viewModel) { { viewModel.syncAllLibrary() } }
     val onRefreshErrorShown = remember(viewModel) { { viewModel.onRefreshErrorShown() } }
@@ -170,6 +186,12 @@ fun LibraryMixScreen(
     val visibleSpotifyPlaylists = if (showSpotifyPlaylists) spotifyPlaylists else emptyList()
     val recentMediaItems = remember(recentSongs) { recentSongs.map { it.toMediaItem() } }
     val recentlyPlayedTitle = stringResource(R.string.recently_played)
+    // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+    val longTimeMediaItems = remember(longTimeSongs) { longTimeSongs.map { it.toMediaItem() } }
+    val longTimeNoPlayTitle = stringResource(R.string.long_time_no_play)
+    val recentlyAddedMediaItems = remember(recentlyAddedSongs) { recentlyAddedSongs.map { it.toMediaItem() } }
+    val recentlyAddedTitle = stringResource(R.string.recently_added)
+    val releaseRadarTitle = stringResource(R.string.release_radar)
 
     LaunchedEffect(viewModel) {
         viewModel.topMixEvents.collect { message ->
@@ -241,8 +263,65 @@ fun LibraryMixScreen(
                         onOpenCached = { navController.navigate("cache_playlist/cached") },
                         onOpenLocal = { navController.navigate("local_songs") },
                         onOpenTop = { navController.navigate("top_playlist/$topSize") },
+                        // [VoidTune Patch: Listen Later entry (issue #11)]
+                        onOpenListenLater = { navController.navigate("listen_later") },
                         modifier = Modifier.padding(horizontal = LibraryContentHorizontalPadding),
                     )
+                }
+
+                // [VoidTune Patch: Recent Activity shelf (InnerTube WP3)]
+                // YouTube.libraryRecentActivity() wired at last; logged-in
+                // accounts only (ViewModel gates on the login cookie).
+                if (recentActivityItems.isNotEmpty()) {
+                    item(key = "recent_activity", contentType = "recent_activity") {
+                        LibraryMixSection(title = stringResource(R.string.recent_activity)) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                items(
+                                    items = recentActivityItems.take(LibraryMixRowLimit),
+                                    key = { item -> "recent_${item.javaClass.simpleName}_${item.id}" },
+                                    contentType = { "recent_activity_item" },
+                                ) { item ->
+                                    RecentActivityCard(
+                                        item = item,
+                                        navController = navController,
+                                        onPlay = { playItem ->
+                                            when (playItem) {
+                                                is SongItem -> playerConnection.playQueue(
+                                                    ListQueue(title = playItem.title, items = listOf(playItem.toMediaItem())),
+                                                )
+
+                                                is AlbumItem -> playerConnection.playQueue(
+                                                    YouTubeAlbumRadio(playItem.playlistId),
+                                                )
+
+                                                is PlaylistItem -> playerConnection.playQueue(
+                                                    YouTubeQueue.playlist(
+                                                        playItem.playEndpoint ?: WatchEndpoint(playlistId = playItem.id),
+                                                    ),
+                                                )
+
+                                                is ArtistItem -> {
+                                                    val endpoint = playItem.radioEndpoint ?: playItem.shuffleEndpoint
+                                                    if (endpoint != null) {
+                                                        playerConnection.playQueue(YouTubeQueue.playlist(endpoint))
+                                                    } else {
+                                                        navController.navigateToArtist(playItem.id)
+                                                    }
+                                                }
+
+                                                is PodcastItem -> navController.navigateToAlbum(playItem.browseId)
+
+                                                is EpisodeItem -> playerConnection.playQueue(YouTubeQueue(playItem.endpoint))
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
                 }
 
                 val mostPlayedState = mostPlayedAlbumUiState
@@ -308,6 +387,116 @@ fun LibraryMixScreen(
                                                 )
                                             }
                                         },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Long Time No Play shelf (issue #11)]
+                // Mirrors the Recently Played shelf above, oldest last-play first.
+                if (longTimeSongs.isNotEmpty()) {
+                    item(key = "long_time_no_play", contentType = "media_row") {
+                        LibraryMixSection(title = longTimeNoPlayTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                itemsIndexed(
+                                    items = longTimeSongs,
+                                    key = { _, song -> song.id },
+                                    contentType = { _, _ -> "long_time_song" },
+                                ) { index, song ->
+                                    val isActive = song.id == mediaMetadata?.id
+                                    RecentSongCard(
+                                        title = song.song.title,
+                                        subtitle = song.artists.joinToString(", ") { it.name },
+                                        thumbnailUrl = song.song.thumbnailUrl,
+                                        isActive = isActive,
+                                        isPlaying = isActive && isPlaying,
+                                        onClick = {
+                                            if (isActive) {
+                                                playerConnection.player.togglePlayPause()
+                                            } else {
+                                                playerConnection.playQueue(
+                                                    ListQueue(
+                                                        title = longTimeNoPlayTitle,
+                                                        items = longTimeMediaItems,
+                                                        startIndex = index,
+                                                    ),
+                                                )
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Recently Added shelf (issue #11)]
+                // Mirrors the Recently Played shelf, newest library adds first.
+                if (recentlyAddedSongs.isNotEmpty()) {
+                    item(key = "recently_added", contentType = "media_row") {
+                        LibraryMixSection(title = recentlyAddedTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                itemsIndexed(
+                                    items = recentlyAddedSongs,
+                                    key = { _, song -> song.id },
+                                    contentType = { _, _ -> "recently_added_song" },
+                                ) { index, song ->
+                                    val isActive = song.id == mediaMetadata?.id
+                                    RecentSongCard(
+                                        title = song.song.title,
+                                        subtitle = song.artists.joinToString(", ") { it.name },
+                                        thumbnailUrl = song.song.thumbnailUrl,
+                                        isActive = isActive,
+                                        isPlaying = isActive && isPlaying,
+                                        onClick = {
+                                            if (isActive) {
+                                                playerConnection.player.togglePlayPause()
+                                            } else {
+                                                playerConnection.playQueue(
+                                                    ListQueue(
+                                                        title = recentlyAddedTitle,
+                                                        items = recentlyAddedMediaItems,
+                                                        startIndex = index,
+                                                    ),
+                                                )
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Release Radar shelf (issues #9/#10)]
+                // Albums by bookmarked (followed) artists, newest first.
+                if (followedAlbums.isNotEmpty()) {
+                    item(key = "release_radar", contentType = "media_row") {
+                        LibraryMixSection(title = releaseRadarTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                items(
+                                    items = followedAlbums,
+                                    key = { album -> "radar_album_${album.id}" },
+                                    contentType = { "radar_album" },
+                                ) { album ->
+                                    LibraryMixArtworkCard(
+                                        title = album.album.title,
+                                        subtitle = album.subtitleText(),
+                                        artworkUrls = listOfNotNull(album.album.thumbnailUrl),
+                                        fallbackIconRes = R.drawable.album,
+                                        onClick = { navController.navigateToAlbum(album.id) },
+                                        onPlay = { playAlbum(album) },
                                     )
                                 }
                             }
@@ -483,6 +672,8 @@ private fun LibraryQuickAccessBento(
     onOpenCached: () -> Unit,
     onOpenLocal: () -> Unit,
     onOpenTop: () -> Unit,
+    // [VoidTune Patch: Listen Later entry callback (issue #11)]
+    onOpenListenLater: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val heartShape = MaterialShapes.Heart.toShape()
@@ -546,7 +737,10 @@ private fun LibraryQuickAccessBento(
             }
         }
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .height(IntrinsicSize.Max),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             // - Always meticulous in everyhthing to minimize the case
@@ -576,7 +770,8 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.snippet_folder,
                 accent = Color(0xFFA3BE8C), // Emerald Mint
                 onClick = onOpenLocal,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
             )
             QuickAccessTile(
                 title = "${stringResource(R.string.my_top)} $topSize",
@@ -584,7 +779,18 @@ private fun LibraryQuickAccessBento(
                 iconRes = R.drawable.trending_up,
                 accent = Color(0xFFF59E0B), // Radiant Amber Gold
                 onClick = onOpenTop,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
+            )
+            // [VoidTune Patch: Listen Later quick access (issue #11)]
+            QuickAccessTile(
+                title = stringResource(R.string.listen_later),
+                subtitle = stringResource(R.string.listen_later_desc),
+                iconRes = R.drawable.bookmark,
+                accent = Color(0xFF5E81AC), // Nordic Frost Blue
+                onClick = onOpenListenLater,
+                modifier = Modifier.weight(1f).fillMaxHeight(),
+                compact = true,
             )
         }
     }
@@ -621,7 +827,7 @@ private fun LikedSongsTile(
         onClick = onClick,
         interactionSource = interactionSource,
         shape = RoundedCornerShape(16.dp),
-        color = Color(0xFF0A1828).copy(alpha = 0.60f),
+        color = Color(0xFF0B100E).copy(alpha = 0.60f),
         contentColor = Color.White,
         border = BorderStroke(1.dp, Color(0xFF38BDF8).copy(alpha = 0.40f)),
         modifier =
@@ -671,6 +877,53 @@ private fun LikedSongsTile(
 }
 
 @Composable
+private fun QuickAccessIconBox(
+    accent: Color,
+    @DrawableRes iconRes: Int,
+) {
+    Box(
+        modifier =
+            Modifier
+                .size(36.dp)
+                .background(accent.copy(alpha = 0.18f), RoundedCornerShape(10.dp))
+                .border(1.dp, accent.copy(alpha = 0.35f), RoundedCornerShape(10.dp)),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(
+            painter = painterResource(iconRes),
+            contentDescription = null,
+            tint = accent,
+            modifier = Modifier.size(18.dp),
+        )
+    }
+}
+
+@Composable
+private fun QuickAccessTileTexts(
+    title: String,
+    subtitle: String,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier = modifier) {
+        // maxLines 2: wrap instead of truncating mid-word on narrow tiles;
+        // ellipsis only kicks in beyond two lines.
+        Text(
+            text = title,
+            style = MaterialTheme.typography.titleSmallEmphasized,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Text(
+            text = subtitle,
+            style = MaterialTheme.typography.bodySmall,
+            color = Color.White.copy(alpha = 0.65f),
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}
+
+@Composable
 private fun QuickAccessTile(
     title: String,
     subtitle: String,
@@ -678,34 +931,22 @@ private fun QuickAccessTile(
     accent: Color,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
+    // Compact tiles stack the icon above the text. Used by the 3-across
+    // row, where the horizontal layout left only ~34dp for text and
+    // truncated titles like "File Lokal" / "Di perangkat ini" and
+    // subtitles like "Pemutaran Instan" to a few characters.
+    compact: Boolean = false,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val scale by rememberLibraryPressScale(interactionSource)
-    // - Always meticulous in everyhthing to minimize the case
-    // [VoidTune Patch: Frosted Arctic Glass Tile for Quick Access]
-    // MAKSUD KODE ASLI: color = Color.White.copy(alpha = 0.08f), border = BorderStroke(1.dp, Color.White.copy(alpha = 0.18f))
-    // MENGAPA DIKOMEN: Menyelaraskan dengan surface gelap transparan Nordic (#07121E 50% transparan) dan border halus.
-    // ORIGINAL CODE:
-    // Surface(
-    //     onClick = onClick,
-    //     interactionSource = interactionSource,
-    //     shape = RoundedCornerShape(14.dp),
-    //     color = Color.White.copy(alpha = 0.08f),
-    //     contentColor = Color.White,
-    //     border = BorderStroke(1.dp, Color.White.copy(alpha = 0.18f)),
-    //     modifier =
-    //         modifier
-    //             .fillMaxWidth()
-    //             .graphicsLayer {
-    //                 scaleX = scale
-    //                 scaleY = scale
-    //             },
-    // ) {
+    // [VoidTune Patch: Charcoal glass tile] Surface/border colors moved
+    // from the old navy glass (#07121E) to charcoal (#070B09) so the
+    // tiles blend with the app-wide charcoal gradient background.
     Surface(
         onClick = onClick,
         interactionSource = interactionSource,
         shape = RoundedCornerShape(14.dp),
-        color = Color(0xFF07121E).copy(alpha = 0.55f),
+        color = Color(0xFF070B09).copy(alpha = 0.55f),
         contentColor = Color.White,
         border = BorderStroke(1.dp, Color.White.copy(alpha = 0.16f)),
         modifier =
@@ -716,39 +957,32 @@ private fun QuickAccessTile(
                     scaleY = scale
                 },
     ) {
-        Row(
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Box(
-                modifier =
-                    Modifier
-                        .size(40.dp)
-                        .background(accent.copy(alpha = 0.18f), RoundedCornerShape(10.dp))
-                        .border(1.dp, accent.copy(alpha = 0.35f), RoundedCornerShape(10.dp)),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(
-                    painter = painterResource(iconRes),
-                    contentDescription = null,
-                    tint = accent,
-                    modifier = Modifier.size(20.dp),
+        if (compact) {
+            Column(modifier = Modifier.padding(12.dp)) {
+                QuickAccessIconBox(
+                    accent = accent,
+                    iconRes = iconRes,
+                )
+                Spacer(modifier = Modifier.height(10.dp))
+                QuickAccessTileTexts(
+                    title = title,
+                    subtitle = subtitle,
                 )
             }
-            Spacer(modifier = Modifier.width(12.dp))
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.titleSmallEmphasized,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
+        } else {
+            Row(
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                QuickAccessIconBox(
+                    accent = accent,
+                    iconRes = iconRes,
                 )
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.65f),
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
+                Spacer(modifier = Modifier.width(10.dp))
+                QuickAccessTileTexts(
+                    title = title,
+                    subtitle = subtitle,
+                    modifier = Modifier.weight(1f),
                 )
             }
         }
@@ -987,6 +1221,67 @@ private fun LibraryMixArtworkCard(
 }
 
 @Composable
+private fun RecentActivityCard(
+    item: YTItem,
+    navController: NavController,
+    onPlay: (YTItem) -> Unit,
+) {
+    val subtitle: String
+    val fallbackIconRes: Int
+    val onClick: () -> Unit
+    when (item) {
+        is SongItem -> {
+            subtitle = item.artists.joinToString(", ") { it.name }
+            fallbackIconRes = R.drawable.music_note
+            onClick = { onPlay(item) }
+        }
+
+        is AlbumItem -> {
+            subtitle =
+                listOfNotNull(
+                    item.artists.orEmpty().joinToString(", ") { it.name }.takeIf { it.isNotBlank() },
+                    item.year?.toString(),
+                ).joinToString(" \u2022 ")
+            fallbackIconRes = R.drawable.album
+            onClick = { navController.navigateToAlbum(item.browseId) }
+        }
+
+        is PlaylistItem -> {
+            subtitle = item.songCountText ?: item.author?.name.orEmpty()
+            fallbackIconRes = R.drawable.queue_music
+            onClick = { navController.navigate("online_playlist/${item.id}") }
+        }
+
+        is ArtistItem -> {
+            subtitle = item.subscriberCountText ?: item.monthlyListenerCountText.orEmpty()
+            fallbackIconRes = R.drawable.person
+            onClick = { navController.navigateToArtist(item.id) }
+        }
+
+        is PodcastItem -> {
+            subtitle = item.author?.name.orEmpty()
+            fallbackIconRes = R.drawable.mic
+            // navigateToAlbum routes podcast browseIds to the podcast page
+            onClick = { navController.navigateToAlbum(item.browseId) }
+        }
+
+        is EpisodeItem -> {
+            subtitle = item.podcast?.name ?: item.dateText.orEmpty()
+            fallbackIconRes = R.drawable.mic
+            onClick = { onPlay(item) }
+        }
+    }
+    LibraryMixArtworkCard(
+        title = item.title,
+        subtitle = subtitle,
+        artworkUrls = listOfNotNull(item.thumbnail),
+        fallbackIconRes = fallbackIconRes,
+        onClick = onClick,
+        onPlay = { onPlay(item) },
+    )
+}
+
+@Composable
 private fun MixArtistAvatar(
     artist: Artist,
     onClick: () -> Unit,
@@ -1154,7 +1449,7 @@ private fun TopMixesEmptyCard(
     onRefresh: () -> Unit,
     onConfigureAi: () -> Unit,
 ) {
-    val sparkleShape = MaterialShapes.Sunny.toShape()
+    val sparkleShape = MaterialShapes.Circle.toShape()
     Surface(
         shape = MaterialTheme.shapes.extraLarge,
         color = MaterialTheme.colorScheme.surfaceContainer,

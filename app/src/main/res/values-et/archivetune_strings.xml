@@ -103,7 +103,7 @@
     <string name="glow">Kuma</string>
     <string name="default_style">Vaikimisi</string>
     <string name="secondary_color_style">Teisene</string>
-    <string name="audio_quality_max">Maksimaalne (beeta)</string>
+    <string name="audio_quality_max">Maksimaalne</string>
     <string name="history_duration">Ajaloo kestus</string>
     <string name="information">Teave</string>
     <string name="description">Kirjeldus</string>

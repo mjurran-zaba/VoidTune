@@ -150,10 +150,11 @@ enum class MenuRowTone {
 
 private fun MenuArtworkStyle.morphPolygons(): Pair<RoundedPolygon, RoundedPolygon> =
     when (this) {
-        MenuArtworkStyle.Song -> MaterialShapes.Circle to MaterialShapes.Cookie9Sided
-        MenuArtworkStyle.Album -> MaterialShapes.Square to MaterialShapes.Cookie4Sided
-        MenuArtworkStyle.Artist -> MaterialShapes.Circle to MaterialShapes.Cookie12Sided
-        MenuArtworkStyle.Playlist -> MaterialShapes.Square to MaterialShapes.Slanted
+        // [VoidTune Patch: artwork tiles keep their resting geometry (Spotify: circle=people, square=artwork); decorative morph targets removed]
+        MenuArtworkStyle.Song -> MaterialShapes.Circle to MaterialShapes.Circle
+        MenuArtworkStyle.Album -> MaterialShapes.Square to MaterialShapes.Square
+        MenuArtworkStyle.Artist -> MaterialShapes.Circle to MaterialShapes.Circle
+        MenuArtworkStyle.Playlist -> MaterialShapes.Square to MaterialShapes.Square
     }
 
 private class MenuEntranceCounter {

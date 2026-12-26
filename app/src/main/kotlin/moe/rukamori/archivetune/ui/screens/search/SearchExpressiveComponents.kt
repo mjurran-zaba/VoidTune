@@ -125,7 +125,7 @@ internal fun SearchMorphBadge(
     modifier: Modifier = Modifier,
     morphed: Boolean = false,
     restShape: RoundedPolygon = MaterialShapes.Circle,
-    activeShape: RoundedPolygon = MaterialShapes.Cookie9Sided,
+    activeShape: RoundedPolygon = MaterialShapes.Circle,
     size: Dp = SearchBadgeSize,
     iconSize: Dp = SearchBadgeIconSize,
     activeRotation: Float = SearchBadgeActiveRotation,
@@ -482,7 +482,7 @@ internal fun SearchStatePanel(
     title: String,
     message: String,
     modifier: Modifier = Modifier,
-    badgeShape: RoundedPolygon = MaterialShapes.Cookie9Sided,
+    badgeShape: RoundedPolygon = MaterialShapes.Circle,
     isError: Boolean = false,
     action: (@Composable () -> Unit)? = null,
 ) {

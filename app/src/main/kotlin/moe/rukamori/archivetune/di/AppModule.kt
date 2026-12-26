@@ -25,6 +25,8 @@ import dagger.hilt.components.SingletonComponent
 import moe.rukamori.archivetune.constants.MaxSongCacheSizeKey
 import moe.rukamori.archivetune.db.InternalDatabase
 import moe.rukamori.archivetune.db.MusicDatabase
+import moe.rukamori.archivetune.radio.RadioFeedbackRecorder
+import moe.rukamori.archivetune.spotify.SpotifyPlaybackResolver
 import moe.rukamori.archivetune.storage.StorageFolderKind
 import moe.rukamori.archivetune.storage.StorageLocationRepository
 import moe.rukamori.archivetune.utils.dataStore
@@ -144,7 +146,18 @@ object AppModule {
     @Provides
     fun provideDatabase(
         @ApplicationContext context: Context,
-    ): MusicDatabase = InternalDatabase.newInstance(context)
+    ): MusicDatabase =
+        InternalDatabase.newInstance(context).also { database ->
+            // [VoidTune Patch: bind persistent mapping cache (issue #1)]
+            // The resolver stays an object because it is called from Compose
+            // screens that have no Hilt entry point; binding the singleton
+            // database here (always requested at playback startup) gives it
+            // its L2 store without changing any call site. Binding is
+            // fail-open: until this runs, resolution uses only L1 + network.
+            SpotifyPlaybackResolver.bindDatabase(database)
+            // [VoidTune Patch: bind on-device radio feedback (issue #8)]
+            RadioFeedbackRecorder.bindDatabase(database)
+        }
 
     @Singleton
     @Provides

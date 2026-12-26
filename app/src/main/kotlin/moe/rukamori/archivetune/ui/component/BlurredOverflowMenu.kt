@@ -132,7 +132,10 @@ fun BlurredOverflowMenu(
         return
     }
 
-    val surfaceColor = if (pureBlack) Color(0xFF000000) else Color(0xFF0D1117)
+    // [VoidTune Patch: Spotify-plain drawer surface — flat theme surface, no artwork background]
+    // ORIGINAL CODE:
+    // val surfaceColor = if (pureBlack) Color(0xFF000000) else Color(0xFF0D1117)
+    val surfaceColor = if (pureBlack) Color.Black else MaterialTheme.colorScheme.surfaceContainerHigh
     val contentColor = if (pureBlack) Color.White else MaterialTheme.colorScheme.onSurface
     val shape = RoundedCornerShape(topEnd = 16.dp, bottomEnd = 16.dp)
     val unifrakturCookFont = remember { FontFamily(Font(R.font.unifrakturcook)) }
@@ -267,14 +270,16 @@ fun BlurredOverflowMenu(
 
                         content()
                     */
+                    // [VoidTune Patch: plain flat theme surface (Spotify-like); violin artwork + gradient scrim removed below]
                     Box(
                         modifier = modifier
                             .fillMaxHeight()
                             .width(310.dp)
                             .clip(shape)
+                            .background(surfaceColor)
                             .border(
                                 width = 1.dp,
-                                color = Color.White.copy(alpha = 0.25f),
+                                color = contentColor.copy(alpha = 0.08f),
                                 shape = shape,
                             )
                             .clickable(
@@ -283,6 +288,8 @@ fun BlurredOverflowMenu(
                                 onClick = {}, // Absorb click inside drawer
                             ),
                     ) {
+                        /*
+                        // [VoidTune Patch: Spotify-plain — violin artwork background removed; drawer is now a flat theme surface]
                         // Background Drawer: High-Contrast Violin Anime Girl
                         Image(
                             painter = painterResource(R.drawable.drawer_bg),
@@ -305,6 +312,7 @@ fun BlurredOverflowMenu(
                                     ),
                                 ),
                         )
+                        */
 
                         Column(
                             modifier = Modifier
@@ -332,7 +340,7 @@ fun BlurredOverflowMenu(
                                             letterSpacing = 1.4.sp,
                                             fontWeight = FontWeight.Bold,
                                         ),
-                                        color = MaterialTheme.colorScheme.primary,
+                                        color = MaterialTheme.colorScheme.onSurface,
                                     )
                                     Text(
                                         text = "MJURRAN ARC",
@@ -341,7 +349,7 @@ fun BlurredOverflowMenu(
                                             letterSpacing = 2.sp,
                                             fontWeight = FontWeight.SemiBold,
                                         ),
-                                        color = Color(0xFF38BDF8),
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
                                         modifier = Modifier.padding(top = 1.dp),
                                     )
                                 }
@@ -355,7 +363,7 @@ fun BlurredOverflowMenu(
                             HorizontalDivider(
                                 modifier = Modifier.padding(horizontal = 10.dp, vertical = 10.dp),
                                 thickness = 0.5.dp,
-                                color = Color.White.copy(alpha = 0.18f),
+                                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f),
                             )
 
                             // VoidTune Drawer Footer (Crisp, High-Contrast White)
@@ -365,7 +373,7 @@ fun BlurredOverflowMenu(
                                     letterSpacing = 0.8.sp,
                                     fontWeight = FontWeight.Medium,
                                 ),
-                                color = Color.White.copy(alpha = 0.85f),
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 modifier = Modifier.padding(horizontal = 14.dp, vertical = 4.dp),
                             )
                         }
@@ -379,7 +387,7 @@ fun BlurredOverflowMenu(
 @Composable
 fun OverflowMenuDivider(modifier: Modifier = Modifier) {
     // - Always meticulous in everyhthing to minimize the case
-    // [VoidTune Patch: Crisp Translucent White Divider on Artwork Background]
+    // [VoidTune Patch: theme divider restored — drawer is now a plain surface (Spotify-like)]
     // ORIGINAL CODE:
     /*
     HorizontalDivider(
@@ -390,7 +398,7 @@ fun OverflowMenuDivider(modifier: Modifier = Modifier) {
     */
     HorizontalDivider(
         modifier = modifier.padding(horizontal = 16.dp),
-        thickness = 0.8.dp,
-        color = Color.White.copy(alpha = 0.20f),
+        thickness = 0.5.dp,
+        color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f),
     )
 }

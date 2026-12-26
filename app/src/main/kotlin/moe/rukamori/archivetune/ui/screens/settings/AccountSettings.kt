@@ -717,7 +717,8 @@ private fun AccountHeroAvatar(
     imageUrl: String?,
     ringColor: Color,
 ) {
-    val avatarShape = MaterialShapes.Cookie9Sided.toShape()
+    // [VoidTune Patch: circular avatar (Spotify shape language: circle = people)]
+    val avatarShape = MaterialShapes.Circle.toShape()
     val fallbackIcon: @Composable () -> Unit = {
         Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Icon(
@@ -1222,7 +1223,7 @@ private fun UpdateAvailableBanner(
                 modifier =
                     Modifier
                         .size(48.dp)
-                        .background(MaterialTheme.colorScheme.tertiary, MaterialShapes.SoftBurst.toShape()),
+                        .background(MaterialTheme.colorScheme.tertiary, MaterialShapes.Circle.toShape()),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(

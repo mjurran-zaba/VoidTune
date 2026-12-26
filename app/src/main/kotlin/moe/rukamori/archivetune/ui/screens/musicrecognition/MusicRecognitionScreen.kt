@@ -707,11 +707,12 @@ internal class PolygonMorphState(initial: RoundedPolygon) {
 
 private fun RecognitionStage.polygon(): RoundedPolygon =
     when (this) {
-        RecognitionStage.Idle -> MaterialShapes.Cookie9Sided
-        RecognitionStage.Listening -> MaterialShapes.SoftBurst
+        // [VoidTune Patch: uniform circle stage shapes (Spotify shape language); stage shown by icon + color]
+        RecognitionStage.Idle -> MaterialShapes.Circle
+        RecognitionStage.Listening -> MaterialShapes.Circle
         RecognitionStage.Processing -> MaterialShapes.Circle
-        RecognitionStage.Result -> MaterialShapes.Sunny
-        RecognitionStage.Failure -> MaterialShapes.Cookie4Sided
+        RecognitionStage.Result -> MaterialShapes.Circle
+        RecognitionStage.Failure -> MaterialShapes.Circle
     }
 
 private enum class OrbProgressMode {
@@ -975,7 +976,7 @@ private fun RecognitionOrbContent(
     reveal: Animatable<Float, AnimationVector1D>,
 ) {
     val motion = MaterialTheme.motionScheme
-    val artworkShape = MaterialShapes.Cookie12Sided.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
     AnimatedContent(
         targetState = state,
         contentKey = { it.stage() },

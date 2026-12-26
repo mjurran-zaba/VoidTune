@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>VoidTune — Concept A: V Gem</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B132B"/>
+      <stop offset="0.55" stop-color="#07121E"/>
+      <stop offset="1" stop-color="#020408"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="url(#bg)"/>
+  <!-- Left half: the Void (polar cyan) -->
+  <polygon points="44,56 120,184 120,124 88,56" fill="#38BDF8"/>
+  <!-- Right half: the Tune (warm gold) -->
+  <polygon points="196,56 120,184 120,124 152,56" fill="#F5B544"/>
+  <!-- Gem in the bowl of the V -->
+  <polygon points="120,68 133,86 120,104 107,86" fill="#38BDF8"/>
+  <circle cx="120" cy="86" r="3.2" fill="#F8FAFC"/>
+</svg>

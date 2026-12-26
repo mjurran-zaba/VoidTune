@@ -124,7 +124,7 @@ internal fun SuggestedSongsShelf(
         DiscoverySectionHeader(
             title = title,
             iconRes = R.drawable.music_note,
-            badgeShape = MaterialShapes.Cookie9Sided,
+            badgeShape = MaterialShapes.Circle,
             supporting = pluralStringResource(R.plurals.n_song, songs.size, songs.size),
             action = {
                 FilledTonalButton(
@@ -312,7 +312,7 @@ internal fun SuggestedArtistsShelf(
         DiscoverySectionHeader(
             title = stringResource(R.string.search_suggested_artists),
             iconRes = R.drawable.artist,
-            badgeShape = MaterialShapes.Clover4Leaf,
+            badgeShape = MaterialShapes.Circle,
             supporting = pluralStringResource(R.plurals.n_artist, artists.size, artists.size),
         )
 
@@ -354,7 +354,7 @@ internal fun SearchArtistTile(
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
     val animationsDisabled = LocalAnimationsDisabled.current
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie12Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val progress by animateFloatAsState(
         targetValue = if (pressed) 1f else 0f,
         animationSpec = if (animationsDisabled) snap() else MaterialTheme.motionScheme.fastSpatialSpec(),
@@ -431,7 +431,7 @@ internal fun TrendingAlbumsShelf(
         DiscoverySectionHeader(
             title = stringResource(R.string.search_trending_albums),
             iconRes = R.drawable.album,
-            badgeShape = MaterialShapes.Slanted,
+            badgeShape = MaterialShapes.Circle,
             supporting = pluralStringResource(R.plurals.n_album, albums.size, albums.size),
         )
 

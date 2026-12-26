@@ -78,6 +78,7 @@ import moe.rukamori.archivetune.extensions.filterVideo
 import moe.rukamori.archivetune.extensions.reversed
 import moe.rukamori.archivetune.extensions.toEnum
 import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.YTItem
 import moe.rukamori.archivetune.library.LibrarySyncFailure
 import moe.rukamori.archivetune.library.LibrarySyncTarget
 import moe.rukamori.archivetune.library.LibraryTopMix
@@ -530,6 +531,13 @@ class LibraryMixViewModel
         observeLibraryTopMixes: ObserveLibraryTopMixesUseCase,
         private val refreshLibraryTopMixes: RefreshLibraryTopMixesUseCase,
     ) : LibraryRefreshViewModel(refreshLibrary) {
+        // [VoidTune Patch: Recent Activity wiring (InnerTube WP3)]
+        // libraryRecentActivity() existed in core with zero app usages.
+        // Loaded only with a login cookie (account-scoped browse); without
+        // one the shelf simply stays empty instead of failing requests.
+        private val _recentActivityItems = MutableStateFlow<List<YTItem>>(emptyList())
+        val recentActivityItems = _recentActivityItems.asStateFlow()
+
         private val _isTopMixRefreshing = MutableStateFlow(false)
         private val _topMixInitialError = MutableStateFlow<String?>(null)
         private val _topMixEvents = MutableSharedFlow<String>()
@@ -640,6 +648,21 @@ class LibraryMixViewModel
                 }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), MostPlayedAlbumUiState.Loading)
 
         init {
+            refreshRecentActivity()
+        }
+
+        fun refreshRecentActivity() {
+            viewModelScope.launch(Dispatchers.IO) {
+                _recentActivityItems.value =
+                    if (YouTube.hasLoginCookie()) {
+                        YouTube.libraryRecentActivity().getOrNull()?.items.orEmpty()
+                    } else {
+                        emptyList()
+                    }
+            }
+        }
+
+        init {
             viewModelScope.launch {
                 combine(observedTopMixes, isTopMixAiAvailable) { mixes, isAiAvailable ->
                     mixes != null && mixes.isEmpty() && isAiAvailable
@@ -655,6 +678,7 @@ class LibraryMixViewModel
 
         fun syncAllLibrary() {
             refreshLibrary(LibrarySyncTarget.All)
+            refreshRecentActivity()
         }
 
         fun refreshTopMixes() {

@@ -107,7 +107,15 @@ class DriveBackupViewModel @Inject constructor(
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DriveBackupScreenState.Loading)
 
     init {
-        if (savedStateHandle.get<String>(PENDING_ACCOUNT) == null && savedStateHandle.get<Boolean>(PICKING_ACCOUNT) != true) {
+        // [VoidTune Patch: clear a stale account-picking flag]
+        // If the process died while the picker was open, the restored
+        // flag would make every later chooseAccount() return silently.
+        // A redelivered picker result still lands in onAccountResult(),
+        // which clears the flag itself.
+        if (savedStateHandle.get<Boolean>(PICKING_ACCOUNT) == true) {
+            savedStateHandle[PICKING_ACCOUNT] = false
+        }
+        if (savedStateHandle.get<String>(PENDING_ACCOUNT) == null) {
             refresh()
         }
     }

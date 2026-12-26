@@ -281,7 +281,7 @@ fun SettingsScreen(
                 colors =
                     TopAppBarDefaults.largeTopAppBarColors(
                         containerColor = Color.Transparent,
-                        scrolledContainerColor = Color(0xFF07121E).copy(alpha = 0.85f),
+                        scrolledContainerColor = Color(0xFF070B09).copy(alpha = 0.85f),
                     ),
                 scrollBehavior = scrollBehavior,
             )

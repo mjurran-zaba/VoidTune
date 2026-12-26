@@ -301,7 +301,7 @@ private fun IconScreenContent(
 
                 IconScreenState.Empty -> {
                     IconScreenMessage(
-                        polygon = MaterialShapes.Flower,
+                        polygon = MaterialShapes.Circle,
                         iconResId = R.drawable.palette,
                         message = stringResource(R.string.app_icon_empty),
                         isError = false,
@@ -311,7 +311,7 @@ private fun IconScreenContent(
 
                 is IconScreenState.Error -> {
                     IconScreenMessage(
-                        polygon = MaterialShapes.Cookie9Sided,
+                        polygon = MaterialShapes.Circle,
                         iconResId = R.drawable.error,
                         message = stringResource(screenState.messageResId),
                         isError = true,
@@ -554,7 +554,7 @@ private fun StageOrnaments(modifier: Modifier = Modifier) {
                     .graphicsLayer { rotationZ = -18f }
                     .background(
                         color = colors.primaryContainer.copy(alpha = 0.5f),
-                        shape = MaterialShapes.Clover4Leaf.toShape(),
+                        shape = MaterialShapes.Circle.toShape(),
                     ),
         )
         Box(
@@ -565,7 +565,7 @@ private fun StageOrnaments(modifier: Modifier = Modifier) {
                     .size(148.dp)
                     .background(
                         color = colors.tertiaryContainer.copy(alpha = 0.45f),
-                        shape = MaterialShapes.Flower.toShape(),
+                        shape = MaterialShapes.Circle.toShape(),
                     ),
         )
         Box(
@@ -576,7 +576,7 @@ private fun StageOrnaments(modifier: Modifier = Modifier) {
                     .size(22.dp)
                     .background(
                         color = colors.secondary.copy(alpha = 0.3f),
-                        shape = MaterialShapes.Diamond.toShape(),
+                        shape = MaterialShapes.Circle.toShape(),
                     ),
         )
         Box(
@@ -633,7 +633,7 @@ private fun StageArtwork(
                         scaleY = haloScale.value
                     }.background(
                         color = colors.primaryContainer,
-                        shape = MaterialShapes.Cookie12Sided.toShape(),
+                        shape = MaterialShapes.Circle.toShape(),
                     ),
         )
         AnimatedContent(
@@ -1292,7 +1292,7 @@ private fun NoSearchMatches(modifier: Modifier = Modifier) {
             modifier =
                 Modifier
                     .size(48.dp)
-                    .background(colors.secondaryContainer, MaterialShapes.Ghostish.toShape()),
+                    .background(colors.secondaryContainer, MaterialShapes.Circle.toShape()),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
@@ -1329,7 +1329,7 @@ private fun CommunityFooter(modifier: Modifier = Modifier) {
             modifier =
                 Modifier
                     .size(44.dp)
-                    .background(colors.tertiaryContainer, MaterialShapes.Flower.toShape()),
+                    .background(colors.tertiaryContainer, MaterialShapes.Circle.toShape()),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
@@ -1390,7 +1390,7 @@ private fun IconDetailsSheet(
                             .matchParentSize()
                             .background(
                                 color = colors.secondaryContainer,
-                                shape = MaterialShapes.Cookie9Sided.toShape(),
+                                shape = MaterialShapes.Circle.toShape(),
                             ),
                 )
                 IconArtwork(
@@ -1606,7 +1606,8 @@ private suspend fun Activity.updateTaskIcon(
     setTaskDescription(description)
 }
 
-private val TileMorph by lazy { Morph(MaterialShapes.Square, MaterialShapes.Cookie9Sided) }
+// [VoidTune Patch: icon tiles stay square (authentic launcher tile); decorative cookie morph removed]
+private val TileMorph by lazy { Morph(MaterialShapes.Square, MaterialShapes.Square) }
 private val FullLineSpan: LazyGridItemSpanScope.() -> GridItemSpan = { GridItemSpan(maxLineSpan) }
 
 private const val StageContentKey = "icon_stage"

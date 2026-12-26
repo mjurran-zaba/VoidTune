@@ -331,8 +331,8 @@ private fun MediaInfoStage(
     val colors = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
     val animationsDisabled = LocalAnimationsDisabled.current
-    val haloShape = MaterialShapes.SoftBurst.toShape()
-    val artworkShape = MaterialShapes.Cookie9Sided.toShape()
+    val haloShape = MaterialShapes.Circle.toShape()
+    val artworkShape = MaterialShapes.Circle.toShape()
     val rotation = rememberAmbientRotation(durationMillis = 36_000)
     val entrance = remember { Animatable(if (animationsDisabled) 1f else 0.82f) }
 
@@ -832,8 +832,8 @@ private fun MediaInfoLinerNotes(
 private fun MediaInfoNumbersBoard(numbers: MediaInfoNumbers) {
     val colors = MaterialTheme.colorScheme
     val unknownText = stringResource(R.string.unknown)
-    val badgeShape = MaterialShapes.Cookie4Sided.toShape()
-    val sunnyShape = MaterialShapes.Sunny.toShape()
+    val badgeShape = MaterialShapes.Circle.toShape()
+    val circleShape = MaterialShapes.Circle.toShape()
 
     Column(
         verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -852,7 +852,7 @@ private fun MediaInfoNumbersBoard(numbers: MediaInfoNumbers) {
                             .align(Alignment.TopEnd)
                             .offset(x = 40.dp, y = (-40).dp)
                             .size(156.dp)
-                            .clip(sunnyShape)
+                            .clip(circleShape)
                             .background(colors.primary.copy(alpha = 0.14f)),
                 )
                 Column(modifier = Modifier.padding(24.dp)) {
@@ -1045,7 +1045,7 @@ private fun MediaInfoStatusPanel(
     onRetry: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val glyphShape = MaterialShapes.Cookie9Sided.toShape()
+    val glyphShape = MaterialShapes.Circle.toShape()
     val message = stringResource(
         when (state) {
             MediaInfoState.Loading -> R.string.please_wait
@@ -1118,7 +1118,7 @@ private fun MediaInfoPlaceholder(
     onClose: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val haloShape = MaterialShapes.SoftBurst.toShape()
+    val haloShape = MaterialShapes.Circle.toShape()
     val rotation = rememberAmbientRotation(durationMillis = 12_000)
 
     Box(modifier = Modifier.fillMaxWidth()) {

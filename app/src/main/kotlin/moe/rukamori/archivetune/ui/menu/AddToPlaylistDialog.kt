@@ -466,7 +466,7 @@ fun AddToPlaylistDialog(
                     title = stringResource(R.string.create_playlist),
                     supporting = stringResource(R.string.add_to_playlist_create_supporting),
                     icon = R.drawable.add,
-                    badgePolygon = MaterialShapes.Cookie4Sided,
+                    badgePolygon = MaterialShapes.Circle,
                     containerColor = colors.tertiaryContainer,
                     contentColor = colors.onTertiaryContainer,
                     badgeColor = colors.tertiary,
@@ -802,7 +802,7 @@ private fun AddToPlaylistDuplicatesDialog(
     onDismiss: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val badgeShape = MaterialShapes.Cookie9Sided.toShape()
+    val badgeShape = MaterialShapes.Circle.toShape()
     val totalDuplicates =
         remember(duplicateSongsMap) {
             duplicateSongsMap.values

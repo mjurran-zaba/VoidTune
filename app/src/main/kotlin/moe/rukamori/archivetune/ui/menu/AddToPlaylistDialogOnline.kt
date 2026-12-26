@@ -339,7 +339,7 @@ fun AddToPlaylistDialogOnline(
                         title = stringResource(R.string.create_playlist),
                         supporting = stringResource(R.string.add_to_playlist_create_supporting),
                         icon = R.drawable.add,
-                        badgePolygon = MaterialShapes.Cookie4Sided,
+                        badgePolygon = MaterialShapes.Circle,
                         containerColor = colors.tertiaryContainer,
                         contentColor = colors.onTertiaryContainer,
                         badgeColor = colors.tertiary,

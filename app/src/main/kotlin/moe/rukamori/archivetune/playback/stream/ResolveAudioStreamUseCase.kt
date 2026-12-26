@@ -549,7 +549,37 @@ class ResolveAudioStreamUseCase
                 }
             }
 
-            return resolveWithAuth(request, priority)
+            // [VoidTune Patch: guest token-free fallback on bot-detection]
+            // Guest resolution mints PoTokens via BotGuard; on some networks
+            // (cellular/CGNAT) YouTube rejects every minted generator, and
+            // the verifier discards generator after generator while the UI
+            // spins. Mirror the logged-in branch: one token-free anonymous
+            // attempt (PlaybackAuthState.EMPTY) before giving up. If that
+            // also fails, the ORIGINAL bot-detection error is rethrown so
+            // error handling upstream stays exactly as before.
+            try {
+                return resolveWithAuth(request, priority)
+            } catch (failure: Exception) {
+                if (failure is CancellationException) throw failure
+                if (failure !is YTPlayerUtils.BotDetectionPlaybackException) throw failure
+                Timber.tag(TAG).w(
+                    failure,
+                    "Guest PoToken resolution rejected; trying token-free anonymous resolution",
+                )
+                try {
+                    return youtubeiRepository.resolve(
+                        request = request.copy(authState = PlaybackAuthState.EMPTY),
+                        priority = priority,
+                    )
+                } catch (fallbackFailure: Exception) {
+                    if (fallbackFailure is CancellationException) throw fallbackFailure
+                    Timber.tag(TAG).w(
+                        fallbackFailure,
+                        "Token-free guest fallback failed; keeping original bot-detection error",
+                    )
+                    throw failure
+                }
+            }
         }
 
         private suspend fun resolveWithAuth(

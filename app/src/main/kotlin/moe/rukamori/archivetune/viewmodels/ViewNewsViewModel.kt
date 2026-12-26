@@ -7,10 +7,12 @@
 
 package moe.rukamori.archivetune.viewmodels
 
+import android.content.Context
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -36,6 +38,7 @@ class ViewNewsViewModel
     @Inject
     constructor(
         private val repository: NewsRepository,
+        @ApplicationContext private val context: Context,
         savedStateHandle: SavedStateHandle,
     ) : ViewModel() {
         val newsId: String = savedStateHandle.get<String>("newsId") ?: ""
@@ -55,6 +58,8 @@ class ViewNewsViewModel
                     repository.fetchNewsContent(newsId)
                 }.onSuccess { content ->
                     _contentState.value = ViewNewsUiState.Success(content)
+                    // [VoidTune Patch: per-item heard-state (issues #9/#10)]
+                    newsItem?.stableKey?.let { markNewsItemRead(context, it) }
                 }.onFailure { error ->
                     _contentState.value = ViewNewsUiState.Error(error.message ?: "Unknown error")
                 }

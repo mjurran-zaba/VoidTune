@@ -450,7 +450,7 @@ private fun PlaybackErrorGlyph(
     @DrawableRes icon: Int,
     animate: Boolean,
 ) {
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie9Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val entrance = remember { Animatable(if (animate) 0f else 1f) }
     val entranceSpec = MaterialTheme.motionScheme.slowSpatialSpec<Float>()
     LaunchedEffect(icon, animate) {
@@ -472,7 +472,7 @@ private fun PlaybackErrorGlyph(
         } else {
             remember { mutableFloatStateOf(0f) }
         }
-    val haloShape = MaterialShapes.SoftBurst.toShape()
+    val haloShape = MaterialShapes.Circle.toShape()
     val haloColor = MaterialTheme.colorScheme.error.copy(alpha = PlaybackErrorHaloAlpha)
 
     Box(
@@ -647,7 +647,7 @@ private fun PlaybackPathNode(
         animationSpec = effects,
         label = "playbackPathNodeContent",
     )
-    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Cookie6Sided) }
+    val morph = remember { Morph(MaterialShapes.Circle, MaterialShapes.Circle) }
     val pulse: State<Float> =
         if (animate && state == PlaybackPathNodeState.Failed) {
             rememberInfiniteTransition(label = "playbackPathPulse").animateFloat(
@@ -758,10 +758,10 @@ private fun PlaybackSourceCard(
     val colors = MaterialTheme.colorScheme
     val avatarShape: Shape =
         when (source) {
-            is PlaybackFailureSource.Module, PlaybackFailureSource.ModulePipeline -> MaterialShapes.Cookie9Sided.toShape()
-            is PlaybackFailureSource.YouTubeMusic -> MaterialShapes.Sunny.toShape()
-            is PlaybackFailureSource.DirectLink -> MaterialShapes.Clover4Leaf.toShape()
-            PlaybackFailureSource.LocalFile -> MaterialShapes.Cookie4Sided.toShape()
+            is PlaybackFailureSource.Module, PlaybackFailureSource.ModulePipeline -> MaterialShapes.Circle.toShape()
+            is PlaybackFailureSource.YouTubeMusic -> MaterialShapes.Circle.toShape()
+            is PlaybackFailureSource.DirectLink -> MaterialShapes.Circle.toShape()
+            PlaybackFailureSource.LocalFile -> MaterialShapes.Circle.toShape()
         }
     val avatarColor =
         when (source) {

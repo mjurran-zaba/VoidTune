@@ -279,27 +279,41 @@ fun buildSettingsContent(
             onClick = onOpenSupportQr,
         )
 
+    // [VoidTune Patch: About split into Developer (browser) + VoidTune (native)]
+    // About Developer opens the developer profile in the system browser.
+    // An in-app WebView version was tried and removed: on-device probe
+    // showed the page DOM/timers/images all healthy (Infinix/Android 14
+    // WebView) but its layers never painted. The browser renders it
+    // correctly, so this entry just hands off to it. App info/license/
+    // credits live in their own native entry below.
     val about =
         SettingsItem(
             key = "about",
-            icon = painterResource(R.drawable.info),
-            title = stringResource(R.string.about),
-            subtitle = stringResource(R.string.settings_about_subtitle),
+            icon = painterResource(R.drawable.person),
+            title = stringResource(R.string.about_developer),
+            subtitle = stringResource(R.string.about_developer_subtitle),
             accentColor = MaterialTheme.colorScheme.secondary,
-            /*
-            ORIGINAL CODE:
-            onClick = { navController.navigate("settings/about") },
-            */
-            // [VoidTune Patch: Direct Redirect to moezaq.vercel.app on About Click]
             onClick = { uriHandler.openUri("https://moezaq.vercel.app/") },
         )
 
+    val aboutVoidtune =
+        SettingsItem(
+            key = "about_voidtune",
+            icon = painterResource(R.drawable.info),
+            title = stringResource(R.string.about_voidtune),
+            subtitle = stringResource(R.string.about_voidtune_subtitle),
+            accentColor = MaterialTheme.colorScheme.secondary,
+            onClick = { navController.navigate("settings/about_voidtune") },
+        )
+
+    // [VoidTune Patch: uniform circle highlight glyphs (Spotify shape language)]
+    // Differentiation comes from icon + tone color, not container silhouette.
     val highlights =
         listOf(
-            SettingsHighlight(item = appearance, tone = SettingsTone.Primary, glyph = MaterialShapes.Cookie9Sided),
-            SettingsHighlight(item = playback, tone = SettingsTone.Tertiary, glyph = MaterialShapes.Clover4Leaf),
-            SettingsHighlight(item = lyrics, tone = SettingsTone.Secondary, glyph = MaterialShapes.Sunny),
-            SettingsHighlight(item = stats, tone = SettingsTone.Neutral, glyph = MaterialShapes.Puffy),
+            SettingsHighlight(item = appearance, tone = SettingsTone.Primary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = playback, tone = SettingsTone.Tertiary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = lyrics, tone = SettingsTone.Secondary, glyph = MaterialShapes.Circle),
+            SettingsHighlight(item = stats, tone = SettingsTone.Neutral, glyph = MaterialShapes.Circle),
         )
 
     val groups =
@@ -345,6 +359,7 @@ fun buildSettingsContent(
                             defaultLinks?.let(::add)
                             updates?.let(::add)
                             add(about)
+                            add(aboutVoidtune)
                         },
                 ),
             )

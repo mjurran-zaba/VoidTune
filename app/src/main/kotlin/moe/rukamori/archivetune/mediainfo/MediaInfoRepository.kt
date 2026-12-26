@@ -42,6 +42,9 @@ class MediaInfoRepository @Inject constructor(
                         sampleRate = it.sampleRate,
                         loudnessDb = it.loudnessDb,
                         contentLength = it.contentLength,
+                        // [VoidTune Patch: carry stream provenance through (issue #13)]
+                        sourceName = it.sourceName,
+                        streamVariant = it.streamVariant,
                     )
                 },
             )

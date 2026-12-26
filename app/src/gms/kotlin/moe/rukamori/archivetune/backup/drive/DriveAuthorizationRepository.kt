@@ -85,6 +85,14 @@ class DriveAuthorizationRepository @Inject constructor(@ApplicationContext priva
         if (GoogleApiAvailability.getInstance().isGooglePlayServicesAvailable(context) != ConnectionResult.SUCCESS) {
             throw DriveBackupException(DriveBackupFailure.AUTHORIZATION)
         }
+        // [VoidTune Patch: fail fast when the OAuth web client is missing]
+        // Identity AuthorizationClient needs the default_web_client_id
+        // resource generated from google-services.json. Without it,
+        // authorize() only fails later (after the account picker) with a
+        // developer error that looks like nothing happened.
+        if (context.resources.getIdentifier("default_web_client_id", "string", context.packageName) == 0) {
+            throw DriveBackupException(DriveBackupFailure.CONFIGURATION)
+        }
     }
 
     private companion object {

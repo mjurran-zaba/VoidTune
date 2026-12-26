@@ -1035,7 +1035,7 @@ private fun DownloadedOverview(
                 add(pluralStringResource(R.plurals.n_playlist, storage.playlistCount, storage.playlistCount))
             }
         }.joinToString(separator)
-    val badgeShape = MaterialShapes.Cookie6Sided.toShape()
+    val badgeShape = MaterialShapes.Circle.toShape()
     val buttonHeight = ButtonDefaults.MediumContainerHeight
 
     Surface(
@@ -1723,7 +1723,7 @@ private fun DownloadArtwork(
     selected: Boolean,
     size: Dp,
 ) {
-    val selectedShape = MaterialShapes.Cookie9Sided.toShape()
+    val selectedShape = MaterialShapes.Circle.toShape()
 
     Box(
         modifier = Modifier.size(size),
@@ -1770,7 +1770,7 @@ private fun DownloadEmptyState(
     onAction: (() -> Unit)?,
     modifier: Modifier = Modifier,
 ) {
-    val shape = MaterialShapes.Cookie9Sided.toShape()
+    val shape = MaterialShapes.Circle.toShape()
 
     Column(
         modifier = modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 48.dp),

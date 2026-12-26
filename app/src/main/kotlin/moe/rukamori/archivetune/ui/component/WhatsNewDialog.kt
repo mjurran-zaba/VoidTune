@@ -207,7 +207,7 @@ fun WhatsNewDialog(
                                 if (content.reason == WhatsNewContent.Reason.LOAD_FAILED) {
                                     WhatsNewNotice(
                                         iconRes = R.drawable.error,
-                                        shape = MaterialShapes.SoftBurst.toShape(),
+                                        shape = MaterialShapes.Circle.toShape(),
                                         containerColor = MaterialTheme.colorScheme.errorContainer,
                                         contentColor = MaterialTheme.colorScheme.onErrorContainer,
                                         title = stringResource(R.string.whats_new_load_failed_title),
@@ -231,7 +231,7 @@ fun WhatsNewDialog(
                                 } else {
                                     WhatsNewNotice(
                                         iconRes = R.drawable.history,
-                                        shape = MaterialShapes.Arch.toShape(),
+                                        shape = MaterialShapes.Circle.toShape(),
                                         containerColor = MaterialTheme.colorScheme.secondaryContainer,
                                         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
                                         title = stringResource(R.string.release_notes),
@@ -274,21 +274,21 @@ private fun WhatsNewCategory.style(): WhatsNewCategoryStyle {
         WhatsNewCategory.FEATURES -> WhatsNewCategoryStyle(
             titleRes = R.string.whats_new_features,
             iconRes = R.drawable.auto_awesome,
-            glyph = MaterialShapes.Sunny,
+            glyph = MaterialShapes.Circle,
             containerColor = colors.primaryContainer,
             contentColor = colors.onPrimaryContainer,
         )
         WhatsNewCategory.IMPROVEMENTS -> WhatsNewCategoryStyle(
             titleRes = R.string.whats_new_improvements,
             iconRes = R.drawable.tune,
-            glyph = MaterialShapes.Clover4Leaf,
+            glyph = MaterialShapes.Circle,
             containerColor = colors.secondaryContainer,
             contentColor = colors.onSecondaryContainer,
         )
         WhatsNewCategory.FIXES -> WhatsNewCategoryStyle(
             titleRes = R.string.whats_new_fixes,
             iconRes = R.drawable.check,
-            glyph = MaterialShapes.Cookie6Sided,
+            glyph = MaterialShapes.Circle,
             containerColor = colors.tertiaryContainer,
             contentColor = colors.onTertiaryContainer,
         )
@@ -317,7 +317,7 @@ private fun WhatsNewHero(
                     scaleX = badgeScale()
                     scaleY = badgeScale()
                 }
-                .background(MaterialTheme.colorScheme.primaryContainer, MaterialShapes.Cookie9Sided.toShape()),
+                .background(MaterialTheme.colorScheme.primaryContainer, MaterialShapes.Circle.toShape()),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
