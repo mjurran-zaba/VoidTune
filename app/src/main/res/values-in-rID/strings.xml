@@ -82,6 +82,9 @@
     <string name="sort_artist">Artis</string>
     <string name="most_played_sort">Sering diputar</string>
     <string name="recently_added">Baru ditambahkan</string>
+    <string name="long_time_no_play">Lama Tidak Diputar</string>
+    <string name="release_radar">Radar Rilis</string>
+    <string name="mood_radio_unavailable">Tidak bisa memulai radio untuk mood ini</string>
     <string name="sort_descending">Urutkan menurun</string>
     <string name="sort_ascending">Urutkan menaik</string>
     <string name="playing_desc">Memutar</string>

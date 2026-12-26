@@ -78,6 +78,8 @@
     <string name="recently_played">Recently Played</string>
     <string name="recent_activity">Recent activity</string>
     <string name="long_time_no_play">Long Time No Play</string>
+    <string name="release_radar">Release Radar</string>
+    <string name="mood_radio_unavailable">Could not start radio for this mood</string>
     <string name="top_mixes">Top Mixes for You</string>
     <string name="library_top_mixes_loading">Preparing your AI mixes…</string>
     <string name="library_top_mixes_refresh">Refresh mixes</string>

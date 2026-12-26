@@ -153,6 +153,9 @@ fun LibraryMixScreen(
     val recentSongs by database.recentSongs(15).collectAsState(initial = emptyList())
     // [VoidTune Patch: Long Time No Play shelf (issue #11)]
     val longTimeSongs by database.longTimeNoPlaySongs(15).collectAsState(initial = emptyList())
+    // [VoidTune Patch: Recently Added + Release Radar shelves (issues #9/#10/#11)]
+    val recentlyAddedSongs by database.recentlyAddedSongs(15).collectAsState(initial = emptyList())
+    val followedAlbums by database.followedArtistAlbums(15).collectAsState(initial = emptyList())
     val topSize by viewModel.topValue.collectAsStateWithLifecycle(initialValue = "50")
 
     val albums by viewModel.albums.collectAsStateWithLifecycle()
@@ -186,6 +189,9 @@ fun LibraryMixScreen(
     // [VoidTune Patch: Long Time No Play shelf (issue #11)]
     val longTimeMediaItems = remember(longTimeSongs) { longTimeSongs.map { it.toMediaItem() } }
     val longTimeNoPlayTitle = stringResource(R.string.long_time_no_play)
+    val recentlyAddedMediaItems = remember(recentlyAddedSongs) { recentlyAddedSongs.map { it.toMediaItem() } }
+    val recentlyAddedTitle = stringResource(R.string.recently_added)
+    val releaseRadarTitle = stringResource(R.string.release_radar)
 
     LaunchedEffect(viewModel) {
         viewModel.topMixEvents.collect { message ->
@@ -422,6 +428,75 @@ fun LibraryMixScreen(
                                                 )
                                             }
                                         },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Recently Added shelf (issue #11)]
+                // Mirrors the Recently Played shelf, newest library adds first.
+                if (recentlyAddedSongs.isNotEmpty()) {
+                    item(key = "recently_added", contentType = "media_row") {
+                        LibraryMixSection(title = recentlyAddedTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                itemsIndexed(
+                                    items = recentlyAddedSongs,
+                                    key = { _, song -> song.id },
+                                    contentType = { _, _ -> "recently_added_song" },
+                                ) { index, song ->
+                                    val isActive = song.id == mediaMetadata?.id
+                                    RecentSongCard(
+                                        title = song.song.title,
+                                        subtitle = song.artists.joinToString(", ") { it.name },
+                                        thumbnailUrl = song.song.thumbnailUrl,
+                                        isActive = isActive,
+                                        isPlaying = isActive && isPlaying,
+                                        onClick = {
+                                            if (isActive) {
+                                                playerConnection.player.togglePlayPause()
+                                            } else {
+                                                playerConnection.playQueue(
+                                                    ListQueue(
+                                                        title = recentlyAddedTitle,
+                                                        items = recentlyAddedMediaItems,
+                                                        startIndex = index,
+                                                    ),
+                                                )
+                                            }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // [VoidTune Patch: Release Radar shelf (issues #9/#10)]
+                // Albums by bookmarked (followed) artists, newest first.
+                if (followedAlbums.isNotEmpty()) {
+                    item(key = "release_radar", contentType = "media_row") {
+                        LibraryMixSection(title = releaseRadarTitle) {
+                            LazyRow(
+                                contentPadding = PaddingValues(horizontal = LibraryContentHorizontalPadding),
+                                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                            ) {
+                                items(
+                                    items = followedAlbums,
+                                    key = { album -> "radar_album_${album.id}" },
+                                    contentType = { "radar_album" },
+                                ) { album ->
+                                    LibraryMixArtworkCard(
+                                        title = album.album.title,
+                                        subtitle = album.subtitleText(),
+                                        artworkUrls = listOfNotNull(album.album.thumbnailUrl),
+                                        fallbackIconRes = R.drawable.album,
+                                        onClick = { navController.navigateToAlbum(album.id) },
+                                        onPlay = { playAlbum(album) },
                                     )
                                 }
                             }

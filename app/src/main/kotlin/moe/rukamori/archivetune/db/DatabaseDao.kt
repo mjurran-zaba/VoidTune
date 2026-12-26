@@ -1560,6 +1560,41 @@ interface DatabaseDao {
     )
     fun longTimeNoPlaySongs(limit: Int = 15): Flow<List<Song>>
 
+    // [VoidTune Patch: Recently Added shelf (issue #11)]
+    // Most recently added library songs first, by actual library-add
+    // timestamp (inLibrary), not release date. Capped by LIMIT.
+    @Transaction
+    @Query(
+        """
+        SELECT song.*
+        FROM song
+        WHERE song.inLibrary IS NOT NULL AND song.isMusicVideo = 0 AND song.isPodcast = 0
+        ORDER BY song.inLibrary DESC
+        LIMIT :limit
+        """,
+    )
+    fun recentlyAddedSongs(limit: Int = 15): Flow<List<Song>>
+
+    // [VoidTune Patch: Release Radar shelf (issues #9/#10)]
+    // Albums by bookmarked (followed) artists, newest release year
+    // first. Joined on stable ids only (album_artist_map), never on
+    // display names. Local albums without a year sort last.
+    @Transaction
+    @SuppressWarnings(RoomWarnings.QUERY_MISMATCH)
+    @Query(
+        """
+        SELECT album.*
+        FROM album
+        JOIN album_artist_map ON album_artist_map.albumId = album.id
+        JOIN artist ON artist.id = album_artist_map.artistId
+        WHERE artist.bookmarkedAt IS NOT NULL
+        GROUP BY album.id
+        ORDER BY album.year DESC, album.lastUpdateTime DESC
+        LIMIT :limit
+        """,
+    )
+    fun followedArtistAlbums(limit: Int = 15): Flow<List<Album>>
+
     @Query("SELECT * FROM library_top_mix ORDER BY position LIMIT :limit")
     fun libraryTopMixes(limit: Int): Flow<List<LibraryTopMixEntity>>
 
