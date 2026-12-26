@@ -79,22 +79,28 @@ private const val VT_PROBE_COLLECT =
         "var g=function(id){return document.getElementById(id);};" +
         "var pc=g('about-photo-card'),hc=g('about-hero-card'),tb=g('topbar-44'),bi=g('bg-image');" +
         "var pr=window.__vt||{};" +
-        "var res='';" +
-        "try{res=performance.getEntriesByType('resource')" +
-        ".filter(function(e){return e.name.indexOf('bg_void')>-1||e.name.indexOf('_astro')>-1;})" +
-        ".map(function(e){return e.name.split('/').pop()+' dur='+Math.round(e.duration)+' sz='+e.transferSize;})" +
-        ".join(',');}catch(e){res='n/a';}" +
+        "var rect=function(el){if(!el)return'null';var b=el.getBoundingClientRect();" +
+        "return Math.round(b.x)+','+Math.round(b.y)+' '+Math.round(b.width)+'x'+Math.round(b.height);};" +
+        "var cs=function(el){if(!el)return'null';var x=getComputedStyle(el);" +
+        "return x.display+'/'+x.visibility+'/op='+x.opacity+'/fi='+x.filter;};" +
+        "var desc=function(el){if(!el)return'null';var c='';try{c=String(el.className).split(' ')[0];}" +
+        "catch(e){c='svg';}return el.tagName.toLowerCase()+'#'+(el.id||'-')+'.'+c;};" +
+        "var pb=pc?pc.getBoundingClientRect():null;" +
+        "var cx=pb?Math.round(pb.x+pb.width/2):0,cy=pb?Math.round(pb.y+pb.height/2):0;" +
+        "var vv=window.visualViewport;" +
+        "var db=g('drawer-backdrop'),lb=g('lightbox-comms');" +
         "var lines=[" +
-        "'vis='+document.visibilityState+' focus='+document.hasFocus()+' rs='+document.readyState," +
-        "'timerFired='+pr.fired+' dt='+(pr.t1&&pr.t0?(pr.t1-pr.t0):'-')," +
-        "'topbar='+(tb?tb.className:'null')+' op='+(tb?getComputedStyle(tb).opacity:'-')," +
-        "'photo='+(pc?pc.className:'null')+' op='+(pc?getComputedStyle(pc).opacity:'-')," +
-        "'hero='+(hc?hc.className:'null')+' op='+(hc?getComputedStyle(hc).opacity:'-')," +
-        "'story='+((g('about-story-card')||{}).className||'null')," +
-        "'bgimg done='+(bi?bi.complete:'-')+' nat='+(bi?(bi.naturalWidth+'x'+bi.naturalHeight):'-')," +
-        "'inner='+window.innerWidth+'x'+window.innerHeight+' dpr='+window.devicePixelRatio," +
-        "'res='+res," +
-        "'ua='+(navigator.userAgent||'').slice(0,80)" +
+        "'vis='+document.visibilityState+' timerFired='+pr.fired," +
+        "'photoRect='+rect(pc)+' '+cs(pc)," +
+        "'heroRect='+rect(hc)," +
+        "'bgRect='+rect(bi)+' '+cs(bi)," +
+        "'shellRect='+rect(g('content-shell'))," +
+        "'topAtPhoto('+cx+','+cy+')='+desc(document.elementFromPoint(cx,cy))," +
+        "'drawerBd op='+(db?getComputedStyle(db).opacity:'-')+' pe='+(db?getComputedStyle(db).pointerEvents:'-')," +
+        "'lightbox op='+(lb?getComputedStyle(lb).opacity:'-')+' pe='+(lb?getComputedStyle(lb).pointerEvents:'-')," +
+        "'vvScale='+(vv?vv.scale:'-')+' vvOff='+(vv?(Math.round(vv.offsetTop)+','+Math.round(vv.offsetLeft)):'-')," +
+        "'pageOff='+Math.round(window.pageXOffset)+','+Math.round(window.pageYOffset)," +
+        "'inner='+window.innerWidth+'x'+window.innerHeight" +
         "];" +
         "if(window.VTProbe){VTProbe.report(lines.join('\\n'));}" +
         "}catch(e){if(window.VTProbe){VTProbe.report('ERR '+e.message);}}})();"
@@ -207,6 +213,12 @@ fun AboutScreen(navController: NavController) {
                             // Match the app background so the pre-load frame
                             // does not flash white over the charcoal theme.
                             setBackgroundColor(surfaceColor.toArgb())
+                            // [VoidTune Diagnostic/Workaround: software compositing
+                            // for this WebView. Probe shows DOM/style/timers all
+                            // healthy but layers never paint on this device's
+                            // GPU (Mali/WebView hardware-accel failure mode).
+                            // Keep while diagnosing; may stay for this static page.
+                            setLayerType(android.view.View.LAYER_TYPE_SOFTWARE, null)
                             // [VoidTune Diagnostic: temporary JS probe bridge]
                             addJavascriptInterface(
                                 object {
