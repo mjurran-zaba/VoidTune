@@ -124,6 +124,16 @@ Candidates to confirm against live responses before coding: delete/clear watch h
 ### WP5 — Parser resilience (core + app)
 Log (Timber, debug builds) unparsed/unknown renderer types in browse/search/next/home parsers; guard continuations against repeats.
 **Acceptance:** logs observable in `adb logcat` on a browse session; no production behavior change.
+**Status 2026-12-26 (slice 1, app PR):** implemented via `scripts/patch_core.py`
+(CI-applied to `:core`, following the repo's existing patch pattern) because the
+sandbox GitHub token is scoped to this repo only and cannot push the core fork
+(403 "not accessible by integration"). `InnerTubeParseLog` sink (default null) is
+wired to Timber tag `InnerTubeParse` in `App.onCreate` under `BuildConfig.DEBUG`
+only. Hooks: `BrowseResult.sections`, home `toHomePage`, `search`,
+`searchSummary`; continuation-repeat guards in `searchContinuation` and
+`browseContinuation` (token logged by length only). When fork push access is
+available: push the same change to `mjurran-zaba/core`, bump the gitlink, and
+delete Patch 3 from `scripts/patch_core.py`.
 
 ---
 
