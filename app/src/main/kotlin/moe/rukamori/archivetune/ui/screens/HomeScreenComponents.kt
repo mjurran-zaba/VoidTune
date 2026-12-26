@@ -414,6 +414,7 @@ fun RemoteQuickPicksSection(
     mediaMetadata: MediaMetadata?,
     isPlaying: Boolean,
     displayMode: QuickPicksDisplayMode,
+    isRefreshing: Boolean,
     navController: NavController,
     playerConnection: PlayerConnection,
     menuState: MenuState,
@@ -442,8 +443,18 @@ fun RemoteQuickPicksSection(
                 val requestWidthPx = with(density) { heroMaxWidth.roundToPx().coerceAtLeast(1) }
                 val requestHeightPx = with(density) { heroHeight.roundToPx().coerceAtLeast(1) }
 
+                // [VoidTune Patch: port ArchiveTune #1555 (issue 1505)] Reset the
+                // hero carousel to the first item whenever a refresh runs, so
+                // refreshed quick picks don't stay scrolled to a stale position.
+                val carouselState = rememberCarouselState { songs.size }
+                LaunchedEffect(isRefreshing) {
+                    if (isRefreshing && songs.isNotEmpty()) {
+                        carouselState.scrollToItem(0)
+                    }
+                }
+
                 HorizontalCenteredHeroCarousel(
-                    state = rememberCarouselState { songs.size },
+                    state = carouselState,
                     preferredItemWidth = heroMaxWidth,
                     itemSpacing = 10.dp,
                     contentPadding = PaddingValues(horizontal = 16.dp),
