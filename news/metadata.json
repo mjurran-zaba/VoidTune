@@ -20,6 +20,42 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_ce6e37850da7a252d86c",
+    "Title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+    "Description": "Ye is teasing a film documenting his wedding celebration with Bianca Censori in Los Angeles.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798321768,
+    "SourceURL": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_069a59e8f07d2cc76790",
+    "Title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+    "Description": "\"Enjoy my mixtape or don’t but i hope you do,\" singer wrote Saturday",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798317626,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b703e4343c6910fbb8e2",
+    "Title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+    "Description": "Doja Cat surprised fans with a new release the day after Christmas.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798317355,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_d3b456fb8c9dca11e702",
     "Title": "Everything We Know About Lana Del Rey’s Tenth Album",
     "Description": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
@@ -285,6 +321,38 @@
       "2027-04-07",
       "2027-04-09",
       "2027-04-11"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-01",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-03",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-06",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-04-07",
+        "Venue": "Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-09",
+        "Venue": "Newcastle Foreshore, Newcastle",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-11",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -967,18 +1035,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_70ea031112555555d185",
-    "Title": "Bullet Train’s ‘Etrance Fever’ Debuts at No. 1 on Japan Hot 100",
-    "Description": "Bullet Train‘s “Etrance Fever” hits No. 1 on the Billboard JAPAN Hot 100, released Dec. 23.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798055980,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/bullet-train-etrance-fever-number-1-japan-hot-100-1236412892/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_4bc438bbfc3c5f6c1cfa",
     "Title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
     "Description": "Travis Scott has teamed up with Manni L. Perez, the actor behind Grand Theft Auto 6’s Lucia Caminos, for his ‘Burn This Shit Down’ music video.",
@@ -989,18 +1045,6 @@
     "Author": "NME Music",
     "Date": 1798054912,
     "SourceURL": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c180cce1ff8755e68ff9",
-    "Title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 26, 2026 | Billboard Latin",
-    "Description": "Omar Camacho grabs two spots in the top 10, with Fuerza Regida, Karol G and Bad Bunny continuing to take the top three spots.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798053343,
-    "SourceURL": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-december-26-2026/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1323,6 +1367,38 @@
       "2027-05-02",
       "2027-05-03",
       "2027-05-05"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-26",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-28",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-30",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-02",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-03",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-05",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -1676,6 +1752,38 @@
       "2027-06-17",
       "2027-06-19"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-06-10",
+        "Venue": "ICF: WAREHOUSE, Perth",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-12",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-13",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-15",
+        "Venue": "Palais Theatre, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-17",
+        "Venue": "Hindley Street Music Hall, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-19",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1700,6 +1808,48 @@
       "2027-06-18",
       "2027-06-20",
       "2027-06-23"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-06-06",
+        "Venue": "Wolfbrook Arena, Christchurch",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-08",
+        "Venue": "TSB Arena, Wellington",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-09",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-11",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-14",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-18",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-20",
+        "Venue": "Adelaide Entertainment Centre, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-23",
+        "Venue": "RAC Arena , Perth",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -1727,6 +1877,53 @@
       "2027-09-24",
       "2027-09-25"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-09-11",
+        "Venue": "RAC Arena , Perth",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-14",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-15",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-17",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-18",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-21",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-22",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-24",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-25",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1750,6 +1947,38 @@
       "2027-08-04",
       "2027-08-06"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-07-27",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-28",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-30",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-08-03",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-08-04",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-08-06",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1770,6 +1999,23 @@
       "2027-05-06",
       "2027-05-08"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-05-04",
+        "Venue": "The Night Cat, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-06",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-08",
+        "Venue": "Crowbar, Brisbane",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1789,6 +2035,18 @@
       "2027-03-04",
       "2027-03-08"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-03-04",
+        "Venue": "Max Watt's Melbourne, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-08",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1806,6 +2064,13 @@
     "Category": "Upcoming Tours",
     "EventDates": [
       "2027-02-18"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-18",
+        "Venue": "Margaret Court Arena, Melbourne",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -1827,6 +2092,23 @@
       "2027-03-09",
       "2027-03-14"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-03-03",
+        "Venue": "Roundhouse, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-09",
+        "Venue": "Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-14",
+        "Venue": "Great Western Hotel , Rockhampton",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1846,6 +2128,18 @@
       "2027-02-09",
       "2027-02-14"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-02-09",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-02-14",
+        "Venue": "Max Watt's Melbourne, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -1863,6 +2157,13 @@
     "Category": "Upcoming Tours",
     "EventDates": [
       "2027-02-15"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-15",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -1883,6 +2184,23 @@
       "2027-07-14",
       "2027-07-15",
       "2027-07-17"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-07-14",
+        "Venue": "The Croxton Bandroom, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-15",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-17",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -1979,6 +2297,28 @@
       "2027-03-20",
       "2027-03-23"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-03-17",
+        "Venue": "City Recital Hall, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-19",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-20",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-23",
+        "Venue": "Astor Theatre, Perth",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2000,6 +2340,33 @@
       "2027-04-14",
       "2027-04-20",
       "2027-04-23"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-09",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-13",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-14",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-20",
+        "Venue": "The Tivoli, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-23",
+        "Venue": "Freo.Social, Fremantle",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -2025,6 +2392,43 @@
       "2027-09-28",
       "2027-09-30"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-09-16",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-18",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-21",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-09-22",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-25",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-28",
+        "Venue": "Hindley Street Music Hall, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-30",
+        "Venue": "Astor Theatre, Perth",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2046,6 +2450,33 @@
       "2027-05-26",
       "2027-05-28",
       "2027-05-29"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-05-22",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-23",
+        "Venue": "TikTok Entertainment Centre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-26",
+        "Venue": "Adelaide Entertainment Centre Theatre, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-28",
+        "Venue": "Margaret Court Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-29",
+        "Venue": "Perth HPC, Perth",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -2069,6 +2500,33 @@
       "2027-03-10",
       "2027-03-11"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-03-02",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-03-03",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-05",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-10",
+        "Venue": "170 Russell, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-03-11",
+        "Venue": "170 Russell, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2086,6 +2544,13 @@
     "Category": "Upcoming Tours",
     "EventDates": [
       "2027-02-09"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-09",
+        "Venue": "Hamer Hall, Melbourne",
+        "Status": "Sold out"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -2112,6 +2577,48 @@
       "2027-12-18",
       "2027-12-19"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-12-02",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-03",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-04",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-10",
+        "Venue": "Accor Stadium, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-11",
+        "Venue": "Accor Stadium, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-17",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-18",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-19",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2133,6 +2640,28 @@
       "2027-02-10",
       "2027-02-11"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-02-05",
+        "Venue": "Corner Hotel, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-09",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-10",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-11",
+        "Venue": "Crowbar, Brisbane",
+        "Status": "Sold out"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2150,6 +2679,13 @@
     "Category": "Upcoming Tours",
     "EventDates": [
       "2027-04-02"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-02",
+        "Venue": "MCA @ Melbourne Park, Melbourne",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -2173,6 +2709,33 @@
       "2027-05-22",
       "2027-05-25"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-05-15",
+        "Venue": "James Hay Theatre, Christchurch",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-18",
+        "Venue": "The Tivoli, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-21",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-22",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-25",
+        "Venue": "Metropolis Fremantle, Fremantle",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2194,6 +2757,28 @@
       "2027-03-27",
       "2027-03-28"
     ],
+    "EventItems": [
+      {
+        "Date": "2027-03-24",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-25",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-27",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-28",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
     "SourceKind": "Official promoter"
   },
   {
@@ -2212,6 +2797,18 @@
     "EventDates": [
       "2027-03-13",
       "2027-03-16"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-13",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-16",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      }
     ],
     "SourceKind": "Official promoter"
   },
@@ -2828,18 +3425,6 @@
     "Date": 1797803760,
     "SourceURL": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cdeeee1bd8f2aa207a97",
-    "Title": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
-    "Description": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797795989,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
