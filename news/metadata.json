@@ -20,6 +20,32 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_5ea3916cc318795e6317",
+    "Title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+    "Description": "Greg Roberts, a founding member and drummer of both Big Audio Dynamite and Dreadzone, has died at the age of 70 following a brief illness. Roberts was an original member of Big Audio Dynamite, the band formed by Mick Jones following his departure from The Clash in 1983. Roberts played…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Greg-Roberts.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798337894,
+    "SourceURL": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_91f1aa821ef6c0fa3807",
+    "Title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+    "Description": "Lana Del Rey‘s Christmas gift to fans is a preview of new music.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798330703,
+    "SourceURL": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_ce6e37850da7a252d86c",
     "Title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
     "Description": "Ye is teasing a film documenting his wedding celebration with Bianca Censori in Los Angeles.",
@@ -1019,18 +1045,6 @@
     "Author": "Billboard",
     "Date": 1798057218,
     "SourceURL": "https://www.billboard.com/lists/drake-generosity-timeline-charity-gifts/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8738b696f2088d11e709",
-    "Title": "Alex Warren’s ‘Ordinary’ Is Gabb Music’s Most Played Song for Second Year in a Row",
-    "Description": "For the second year in a row, Alex Warren’s “Ordinary” was the most played song on Gabb Music.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798056254,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/alex-warren-ordinary-gabb-music-most-played-song-2026-1236412883/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -3409,22 +3423,6 @@
     "Date": 1797811214,
     "SourceURL": "https://www.nme.com/news/music/gallows-reunite-frank-carter-two-new-singles-brixton-academy-comeback-show-3979414",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_48f46d07b0401c6f36d0",
-    "Title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
-    "Description": "You could learn a great deal about the appeal of Argentine club music sensation Six Sex just by looking at the audience assembled at Buenos Aires’ C Art Media on Saturday night. The overwhelmingly young crowd was dressed to the nines: harnesses, latex, glitter, a dazzling confluence of wildly divergent…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-on-stage-C-Art-Media-01.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-on-stage-C-Art-Media-02.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-C-Art-Media-Buenos-Aires-Review.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797803760,
-    "SourceURL": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
