@@ -20,6 +20,142 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_f503d58eeda4c09750c0",
+    "Title": "Doja Cat Releases Surprise Mixtape Girljunk",
+    "Description": "“enjoy my mixtape or don’t but i hope you do”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b31207e30648bf3fa816318/master/pass/3000x3000bb-100%20(16).jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798382396,
+    "SourceURL": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2b3f9999269a36339705",
+    "Title": "Frank Ocean Releases First New Song in Five Years",
+    "Description": "Ocean's new song, which some fans dubbed \"My Letter,\" is a raw, hazy acoustic ballad that finds him grappling with loneliness and longing amid the backdrop of the holiday season.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Frank-Ocean.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798380620,
+    "SourceURL": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5445483322ca0ed6995c",
+    "Title": "Frank Ocean Debuts New Song",
+    "Description": "The sparse, currently untitled track features actress Taylor Russell",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b255f31895cb77a87305598/master/pass/frank-ocean-new-album.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798379498,
+    "SourceURL": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b2cbeeb5260c2054f241",
+    "Title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+    "Description": "A rep for Ocean confirmed to Rolling Stone that the actress, who’s reportedly starring in his first feature film, is the “Taylor” heard on the track",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798374834,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0672d9133a62c508fe74",
+    "Title": "Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk",
+    "Description": "Australia’s Beyond The Valley festival has cancelled its first two days due to forecasts of extreme heat, strong winds and an increased risk of bushfires.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/beyond_the_valley.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798371507,
+    "SourceURL": "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1445851bec49e59cafa6",
+    "Title": "Lana Del Rey previews new song and teases New Year’s Eve announcement: “Can’t wait to show you everything”",
+    "Description": "Lana Del Rey has shared a preview of a new song and teased an announcement for New Year’s Eve – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/lana_del_rey.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798367842,
+    "SourceURL": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4c63447fd2a3093d4f68",
+    "Title": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+    "Description": "Greg Roberts, a founding member of Big Audio Dynamite and Dreadzone, has died at the age of 70.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/greg_roberts_rip.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798363729,
+    "SourceURL": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_335aafbed14041d211f9",
+    "Title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
+    "Description": "Doja Cat has surprise-released a collection of 20 previously unreleased songs, titled ‘GIRLJUNK MIXTAPE’ – listen below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/doja_cat_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798360046,
+    "SourceURL": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b5cb0f09c6089aa799a9",
+    "Title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+    "Description": "Meek Mill spent Christmas Day taking his long-running dispute with DJ Akademiks into the recording booth, releasing a new diss track titled “AK47” aimed at the streamer and media personality.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798359085,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_eb316abc9c19252f6945",
+    "Title": "Gitaris For Revenge Arief Ismail Perkenalkan LUSH. lewat Singel Perdana Half Loved",
+    "Description": "Arief Ismail, yang dikenal sebagai gitaris For Revenge, membuka babak baru perjalanan bermusiknya melalui proyek alternative pop bernama LUSH. Bersama Dyranissa sebagai vokalis, ia memperkenalkan singel perdana berjudul “Half Loved” yang dirilis pada 11 Desember 2026. Lagu ini menjadi pengantar menuju album penuh bertajuk Bitter and Hollow yang direncanakan hadir pada 2027.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-56.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798347613,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/arief-ismail-perkenalkan-lush-lewat-singel-perdana-half-loved/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_5ea3916cc318795e6317",
     "Title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
     "Description": "Greg Roberts, a founding member and drummer of both Big Audio Dynamite and Dreadzone, has died at the age of 70 following a brief illness. Roberts was an original member of Big Audio Dynamite, the band formed by Mick Jones following his departure from The Clash in 1983. Roberts played…",
@@ -281,7 +417,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/rosalia_lux_tour.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798185879,
     "SourceURL": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
     "Category": "Live News",
@@ -295,7 +431,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/bono_glen_hansard.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798182757,
     "SourceURL": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
     "Category": "Releases News",
@@ -1033,18 +1169,6 @@
     "Author": "Billboard",
     "Date": 1798057222,
     "SourceURL": "https://www.billboard.com/music/latin/rosalia-holiday-video-reaction-rauw-alejandro-fans-think-1236412888/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_79c8fd6c5409900e118c",
-    "Title": "God’s Plan: A Timeline of Drake’s Generosity",
-    "Description": "With Christmas around the corner, Drake has been playing Saint Nick for the better part of a decade. The 6 God’s generosity is unmatched in hip-hop, as he’s always looking for ways to give back to the community and OVO fans that have supported him throughout his decorated 20-year career.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798057218,
-    "SourceURL": "https://www.billboard.com/lists/drake-generosity-timeline-charity-gifts/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -3305,124 +3429,6 @@
     "Date": 1797843168,
     "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-wrote-250-songs-latest-album-will-never-see-light-of-day-3979467",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5d688b7d461a9d271254",
-    "Title": "The 20 best debut albums of 2026",
-    "Description": "In our age of digital fragmentation – when the bounds of formerly familiar formats like EPs and mixtapes have been blurred, when a project’s tracklist can be retroactively edited – it’s easy to get confused about what a ‘debut album’ literally means in music today. When it comes to assessing their excellence, though, one point stands: a debut album is a statement that, at its best, feels like an artist has arrived. Sometimes that’s with pomp and circumstance (hear the synthpop flamboyance of Hau",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/BEST-DEBUT-ALBUMS-NEW-2026-HERO.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797841826,
-    "SourceURL": "https://www.nme.com/lists/end-of-year/best-debut-albums-2026-3979436",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7da67e3dd0f25518eee4",
-    "Title": "Festival apologises after The Chainsmokers’ Drew Taggart hit in the head by drone",
-    "Description": "Organisers of the Indian Sneaker Festival have apologised after The Chainsmokers’ Drew Taggart was hit in the head by a drone during his performance.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/chainsmokers_taggart_2024.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797840071,
-    "SourceURL": "https://www.nme.com/news/music/festival-apologises-chainsmokers-drew-taggart-hit-in-head-by-drone-3979463",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2f87100ee13c26638357",
-    "Title": "Tributes paid as Four Seasons frontman Frankie Valli dies aged 92: “There was no other voice like his”",
-    "Description": "Frankie Valli, the lead singer of The Four Seasons, has died at the age of 92.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/frankie_valli_rip.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797837854,
-    "SourceURL": "https://www.nme.com/news/music/tributes-four-seasons-frankie-valli-dies-aged-92-no-other-voice-like-his-3979459",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c1ca9814b3f88040814c",
-    "Title": "Frankie Valli, Four Seasons Leader With Enduring Falsetto And ‘Jersey Boys’ Inspiration, Dies At 92",
-    "Description": "NEW YORK (AP) — Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock ’n’ roll standards as “Sherry” and “Big Girls Don’t Cry” with his piercing falsetto and remained a popular entertainer for decades after, died Sunday at age 92.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797830804,
-    "SourceURL": "https://news.pollstar.com/2026/12/20/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d5e572382bc0fab136bf",
-    "Title": "10 Album Pilihan Pophariini 2026",
-    "Description": "Sepanjang 2026, musisi dan band Indonesia merilis begitu banyak album. Rilisan baru terus bermunculan hampir sepanjang tahun, sampai rasanya waktu 12 bulan saja tidak cukup untuk mendengarkan semuanya secara utuh. Ada album yang sempat kami ikuti sejak awal, ada yang baru tersimak belakangan, dan mungkin ada pula yang terlewat dari perhatian.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797829257,
-    "SourceURL": "https://pophariini.com/kaleidospop-2026/10-album-pilihan-pophariini-2026/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_74c0a15c6de8dab6f37e",
-    "Title": "Frankie Valli, Four Seasons Singer and Doo-Wop Pioneer, Dead at 92",
-    "Description": "Crooner sang enduring classics like “Can’t Take My Eyes Off You,” “Grease,” “December 1963,” and “Big Girls Don't Cry”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797827158,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46cc1158170d381274b7",
-    "Title": "Frankie Valli Dead at 92",
-    "Description": "Frankie Valli, lead singer of The Four Seasons and owner of one of the most distinctive falsettos of all-time, has died at the age of 92. The legendary crooner’s passing was confirmed late Sunday in a statement to People. “It is with profound sadness and immeasurable love that The Valli…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/05/Frankie-Valli.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797826759,
-    "SourceURL": "https://consequence.net/2026/12/frankie-valli-dead-at-92/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d058c73ad456d49150da",
-    "Title": "OLIVIA DEAN 横浜公演 注釈付きSS指定席の追加販売が決定！",
-    "Description": "先週末からチケット一般発売となったオリヴィア・ディーン来日公演で、",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797822000,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110425/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b6111e159e9b060f5f28",
-    "Title": "Gallows reunite with Frank Carter for two new singles and Brixton Academy comeback show",
-    "Description": "Gallows have reunited with Frank Carter and released two new singles, ‘CHAOS’ and ‘ROT’, as well as announcing a huge London comeback show.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/GALLOWS_JUDE_HARRISON.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797811214,
-    "SourceURL": "https://www.nme.com/news/music/gallows-reunite-frank-carter-two-new-singles-brixton-academy-comeback-show-3979414",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
