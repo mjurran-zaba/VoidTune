@@ -20,6 +20,54 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_cb81a349a83ec4b03dc9",
+    "Title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+    "Description": "Bing Crosby tops the Billboard 200 albums chart for the first time in nearly 69 years, as his Ultimate Christmas collection climbs 2-1 on the list dated Jan. 2, 2027. The latest ranking reflects the tracking week of Dec. 18 through Dec. 24. In that span, Ultimate Christmas earned 113,000 equivalent album units in the United States (up 45% week over week), according to Luminate, largely driven by streaming activity.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798402187,
+    "SourceURL": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_84d2d65f342e1f505bce",
+    "Title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+    "Description": "A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, left at least 21 people dead, authorities said Sunday (Dec. 27). It was the second show on the artist’s African tour to face major issues.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798396796,
+    "SourceURL": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8ac0eab93816540a2c70",
+    "Title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+    "Description": "Frank Ocean has returned with a melancholic new song for the holiday season.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798394315,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9f8c6ff99a6d1234bcf3",
+    "Title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
+    "Description": "Drummer also formed dub band Dreadzone following stint in Mick Jones' post-Clash outfit",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798393820,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead-obit-1235683743/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_f503d58eeda4c09750c0",
     "Title": "Doja Cat Releases Surprise Mixtape Girljunk",
     "Description": "“enjoy my mixtape or don’t but i hope you do”",
@@ -64,7 +112,7 @@
   {
     "id": "news_b2cbeeb5260c2054f241",
     "Title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
-    "Description": "A rep for Ocean confirmed to Rolling Stone that the actress, who’s reportedly starring in his first feature film, is the “Taylor” heard on the track",
+    "Description": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature film, is the “Taylor” heard on the track",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -196,7 +244,7 @@
   {
     "id": "news_069a59e8f07d2cc76790",
     "Title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
-    "Description": "\"Enjoy my mixtape or don’t but i hope you do,\" singer wrote Saturday",
+    "Description": "“Enjoy my mixtape or don’t but i hope you do,” singer wrote Saturday",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -364,7 +412,7 @@
   {
     "id": "news_4bbde4b64c95fa46cfec",
     "Title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-    "Description": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
+    "Description": "Alabama-born musician went from Muscle Shoals to Nashville’s top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1064,7 +1112,7 @@
   {
     "id": "news_242f673898b2cc532757",
     "Title": "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
-    "Description": "\"We had two days,\" the guitarist recalls in Godfather of Heavy Metal: Volume Two. \"One day was for recording and the second was for mixing. … You had one go at it.\"",
+    "Description": "“We had two days,” the guitarist recalls in Godfather of Heavy Metal: Volume Two. “One day was for recording and the second was for mixing. … You had one go at it.”",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1122,18 +1170,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_253cc2847670ef13e925",
-    "Title": "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
-    "Description": "In the fourth and final episode of Justin Timberlake’s Apple TV docuseries Timberlake, titled “Under the Influence,” the singer is in the recording studio working on what appears to be a new song. His longtime collaborator Timbaland also shared a snippet of the track — which appears to be titled “Wheels” — on social media not long after the finale dropped.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798061582,
-    "SourceURL": "https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8190285eefd4a0588449",
     "Title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
     "Description": "It has been a difficult time for guitarist Dave Keuning of The Killers: In November, the guitarist suffered a stroke, and then on December 11th, his Brentwood home was burglarized, with his wife Emilie sustaining multiple injuries after jumping off a balcony with their infant daughter. Dave is still seeking…",
@@ -1146,30 +1182,6 @@
     "Date": 1798058736,
     "SourceURL": "https://consequence.net/2026/12/the-killers-dave-keuning-heart-surgery/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_63e72be2e7653411666e",
-    "Title": "Usher & Chris Brown Squeeze One More Boxscore Win from Record-Breaking Tour",
-    "Description": "Once more, Usher and Chris Brown land atop Billboard’s monthly Top Tours chart. According to figures reported to Billboard Boxscore, the R&B duo grossed $74.3 million from 413,000 tickets sold across nine shows in November.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798058451,
-    "SourceURL": "https://www.billboard.com/pro/usher-chris-brown-boxscore-record-breaking-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3b9c5b7bc3aa18435e3b",
-    "Title": "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
-    "Description": "A holiday message from Rosalía has sparked curiosity among her fans, who have connected it to the recent news that her ex-partner Rauw Alejandro is now a father.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798057222,
-    "SourceURL": "https://www.billboard.com/music/latin/rosalia-holiday-video-reaction-rauw-alejandro-fans-think-1236412888/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -3415,20 +3427,6 @@
     "Date": 1797844637,
     "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110439/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f7f0aa8e2001585d539c",
-    "Title": "Olivia Rodrigo wrote around 250 songs for latest album that “will never see the light of day”",
-    "Description": "Olivia Rodrigo has revealed that she wrote around 250 songs for her latest album that she never intends to release.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/olivia_rodrigo_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797843168,
-    "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-wrote-250-songs-latest-album-will-never-see-light-of-day-3979467",
-    "Category": "Releases News",
     "MusicRelevant": true
   }
 ]
