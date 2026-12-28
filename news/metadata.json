@@ -20,6 +20,374 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_53b08384a685b2ed6722",
+    "Title": "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
+    "Description": "Beginning with Debby Boone’s “You Light Up My Life” in 1977, a relatively select few smashes have led the Billboard Hot 100 for at least 10 weeks. How few? Just a mere 4% of all Hot 100 No. 1s dating to the chart’s launch on Aug. 4, 1958, have earned the achievement.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798481531,
+    "SourceURL": "https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9641fc787416141dd9ca",
+    "Title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
+    "Description": "Mariah Carey‘s “All I Want for Christmas Is You” sleighs to (and slays for) a 26th total week at No. 1 on the Billboard Hot 100.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798480238,
+    "SourceURL": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_23e6cd9d09c80872727b",
+    "Title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
+    "Description": "After weeks of uncertainty and the cancellation of two concerts, Shakira’s return to Brazil is taking shape. Preparations are underway for the remaining dates of her “Las Mujeres Ya No Lloran World Tour” in the country, with stage construction already in progress in Fortaleza. According to Billboard Brasil, production crews…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Shakira-Brazilian-Tour-Moves-On.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798480014,
+    "SourceURL": "https://consequence.net/2026/12/shakira-brazilian-tour-moves-forward/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_628ed74d2798d185a917",
+    "Title": "Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’",
+    "Description": "The alt-pop singer had some choice words about an alleged Del Rey song making the rounds on the internet",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798479873,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_afa7453e3bcf7b9a18a5",
+    "Title": "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
+    "Description": "For an eighth consecutive year, Karol G reigns atop Billboard’s year-end Top Latin Artists — Female chart, extending a winning streak that began in 2019. And what a year it’s been for La Bichota and the genre she continues to propel around the globe.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798478941,
+    "SourceURL": "https://www.billboard.com/lists/top-latin-artists-female-year-end-chart-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_144cd59d2b45963d10fa",
+    "Title": "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
+    "Description": "Jelly Roll is learning the hard way that losing weight, and keeping it off, is a full-time commitment. The country superstar, who has been chronicling his weight loss journey for fans over the past three years, made a difficult confession earlier this month when he said he’d gained back a substantial amount of the weight he’d lost.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798478648,
+    "SourceURL": "https://www.billboard.com/music/country/jelly-roll-boxing-ring-workout-video-1236413806/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bbdafb58d1ce716b9392",
+    "Title": "Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch",
+    "Description": "Ozuna certainly knows how to make an entrance. During his long-awaited homecoming concert at the Coliseo de Puerto Rico José Miguel Agrelot over the weekend the reggaeton star took a baseball bat to a blue Porsche in one of the more extravagant moments of the evening. As seen in footage…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Ozuna-Smashes-Portsche-Puerto-Rico-Concert.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798478531,
+    "SourceURL": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_503fcba29f612abc782a",
+    "Title": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
+    "Description": "Guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798478301,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9b9a12f1c043e769778c",
+    "Title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+    "Description": "She gives a full rundown to Modern Drummer going over her multi-piece kit required to play RUSH's complex musical arrangements.",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Screenshot-62.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798478226,
+    "SourceURL": "https://consequence.net/2026/12/anika-nilles-rush-drum-kit-neil-pearts-sticks/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1628fdedef711f3fb338",
+    "Title": "10 Things You Should Know About Bing Crosby, Who Has the No. 1 Album on the Billboard 200",
+    "Description": "As Billboard reported on Sunday (Dec. 27), Bing Crosby’s Ultimate Christmas moves up to No. 1 on the Billboard 200 dated Jan. 2, 2027. Crosby’s collection dethrones Olivia Rodrigo’s you seem pretty sad for a girl so in love. Rodrigo was born in February 2003, nearly 100 years after Crosby’s birth in May 1903.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798477901,
+    "SourceURL": "https://www.billboard.com/lists/bing-crosby-fun-facts-to-know/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bf9924ecb9d18c94abd0",
+    "Title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+    "Description": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b3291225fd4673937a2fb1e/master/pass/GettyImages-2303231042.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798476476,
+    "SourceURL": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a863ce27a0dd0fdbb1d4",
+    "Title": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+    "Description": "At least 21 people have died following a crowd crush ahead of a concert by French-Congolese rapper Tiakola in Cameroon.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/tiakola_rapper_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798475732,
+    "SourceURL": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6ef8db0125a4dd4c4410",
+    "Title": "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
+    "Description": "Alex Warren’s “Ordinary” breaks the record for the most weeks spent at No. 1 on Billboard’s Adult Contemporary radio airplay chart, adding a 58th frame atop the list (dated Jan. 2, 2027).",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798475418,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/alex-warren-ordinary-number-1-record-weeks-adult-contemporary-1236413779/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3069d0019d3e2b1019fa",
+    "Title": "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
+    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms Nine Days opened Bourbon & Beyond 2026 with thousands of people singing along and a malfunctioning stage clock that nearly landed them in trouble with the stage manager. Later that afternoon, Matt Hansen would take the stage with a billion streams under his belt…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/matt-hansen-nine-days-story-of-a-girl-interview-podcast-kyle-meredith-with-interview-bourbon-and-beyond.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798474363,
+    "SourceURL": "https://consequence.net/2026/12/nine-days-story-of-a-girl-matt-hansen-podcast/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_84a981148db71c796e70",
+    "Title": "A Complete List of BLACKPINK’s Solo Projects (So Far)",
+    "Description": "As a group, BLACKPINK is a force to be reckoned with. But individually, bandmates ROSÉ, JENNIE, JISOO and LISA are powerful singers, songwriters and performers in their own right, something they’ve each proven at different points by nurturing their solo careers in addition to fulfilling their girl group duties.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798472979,
+    "SourceURL": "https://www.billboard.com/lists/blackpink-members-solo-projects-list/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_489f52dbf238275ef74d",
+    "Title": "Bing Crosby Has the No. 1 Album in America",
+    "Description": "The holiday season has propelled Bing Crosby to the top of the Billboard album chart for the first time in nearly six decades. The crooner’s holiday compilation Ultimate Christmas — which features classics like “White Christmas,” “Winter Wonderland,” “It’s Beginning To Look A Lot Like Christmas,” and more — claimed…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Bing-Crosby-Ultimate-Christmas-CD.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Bing-Crosby-Ultimate-Christmas-CD.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Bing-Crosby-Ultimate-Christmas-CD.jpg?quality=80&w=832"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798472874,
+    "SourceURL": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c1f615cd0e4decc56baf",
+    "Title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
+    "Description": "Greg Roberts, the founding drummer of Mick Jones’ post-Clash hip-hop rock outfit Big Audio Dynamite has died at 70. The news was shared by Roberts’ post-B.A.D. band, Dreadzone, who wrote in an Instagram post that the English musician passed away following a short illness.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798471761,
+    "SourceURL": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1afb0a462668bfb431e1",
+    "Title": "Harry Styles Gives a Peek Inside the ‘Kissco’ Sessions in Surprise ‘Berlin, Berlin’ Video",
+    "Description": "The 10-minute video posted to Styles’ social media shows the recording sessions behind his fourth record, Kiss All the Time. Disco, Occasionally",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798470618,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/harry-styles-berlin-berlin-music-video-1235683967/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6a7e0b55508f74119da7",
+    "Title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+    "Description": "Jan. 21! No wait, Feb. 4! Scratch that — make it March 25! Never mind! It’s a surprise release! Whew! Keeping up with new album announcements from your favorite artists can sometimes be difficult, what with delayed release dates, unexpected announcements in which new projects drop within a matter of days, and of course, completely out of the blue surprise albums!",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798470555,
+    "SourceURL": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_64cc6d293babc74cc201",
+    "Title": "Elvis Presley and Muscle Shoals bassist Norbert Putnam dies aged 84",
+    "Description": "Norbert Putnam, the influential session bassist who played on over 100 recordings by Elvis Presley, has died at the age of 84.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/norbert_putnam_rip.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798467921,
+    "SourceURL": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d6cdbc891cf399a82386",
+    "Title": "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
+    "Description": "Cain issued a fiery response to the leaked \"All About Ethel,\" disputing Del Rey's allegations and telling her to \"leave me and my etsy dress alone!!!!\"",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Ethel-and-Lana.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798467787,
+    "SourceURL": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e6d381042199416322ac",
+    "Title": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
+    "Description": "A seven-member songwriting collective is shortlisted for an Oscar for best original song. Dernst Emile II (D’Mile), Lady Gaga, Jaylah Hickmon (Doechii), Jayda Love, Bruno Mars, Henry Walter (Cirkut) and Andrew Watt are on the shortlist, which was announced on Dec. 15, for co-writing “Runway” from The Devil Wears Prada 2.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798466400,
+    "SourceURL": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f49c4af37d44a26b985b",
+    "Title": "UK vinyl sales set to rise by up to 10 per cent in 2026 – and could overtake CDs next year",
+    "Description": "Sales of vinyl records in the UK are projected to have risen by up to 10 per cent in 2026, with the format set to potentially overtake CDs as early as next year.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/vinyl_record_store.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798462242,
+    "SourceURL": "https://www.nme.com/news/music/uk-vinyl-sales-rise-10-per-cent-2026-could-overtake-cds-next-year-3979966",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3a0a4fb8af4e1a780e23",
+    "Title": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’",
+    "Description": "BLACKPINK’s Jisoo has announced her debut solo studio album, ‘Blur’.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/jisoo_blackpink_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798459892,
+    "SourceURL": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_25835b6f6945a7b9fae8",
+    "Title": "The Killers’ Dave Keuning to undergo heart surgery after surviving life-threatening stroke",
+    "Description": "The Killers guitarist Dave Keuning is set to undergo heart surgery this week, his wife has revealed.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/dave_keuning_killers-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798456656,
+    "SourceURL": "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cfa498d4940c9e75b1ae",
+    "Title": "Watch Brandon Flowers preview unreleased song ‘More Than That To Me’",
+    "Description": "Brandon Flowers has shared rehearsal footage of a previously unreleased song titled ‘More Than That To Me’ – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/brandon_flowers_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798453228,
+    "SourceURL": "https://www.nme.com/news/music/watch-brandon-flowers-preview-unreleased-song-more-than-that-to-me-3979952",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7a516e4b5b0867a2bfbd",
+    "Title": "Frank Ocean returns with rare new song featuring Taylor Russell",
+    "Description": "Frank Ocean has surprised fans by sharing a new song featuring actress Taylor Russell – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Frank_Ocean_Andras_Ladocsi.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798450613,
+    "SourceURL": "https://www.nme.com/news/music/frank-ocean-returns-with-rare-new-song-featuring-taylor-russell-3979948",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ca2bbcf4d489af9b2b2f",
+    "Title": "Bilal Indrajaya Persembahkan Ulang Tahun Kita untuk Putra Pertamanya",
+    "Description": "Ulang tahun Bilal Indrajaya pada tahun lalu menjadi momen yang istimewa. Pada 19 Desember 2025, tepat saat genap berusia 30 tahun, Bilal juga menyambut kelahiran putra pertamanya. Setahun berselang, ia merayakan ulang tahun pertama sang buah hati dengan mempersembahkan singel terbaru berjudul “Ulang Tahun Kita”, yang dirilis pada 19 Desember 2026. Lagu ini hadir setelah Bilal mengeluarkan singel “Sah!” sebulan sebelumnya.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/image.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798434044,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/bilal-indrajaya-persembahkan-ulang-tahun-kita-untuk-putra-pertamanya/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_c2ffa602e05e5f193fe8",
     "Title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
     "Description": "Harry Styles has created a Dec. 27 tradition: Surprise everyone with a release no one saw coming. No explanation needed. Just press play.",
@@ -130,7 +498,7 @@
   {
     "id": "news_9f8c6ff99a6d1234bcf3",
     "Title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
-    "Description": "Drummer also formed dub band Dreadzone following stint in Mick Jones' post-Clash outfit",
+    "Description": "Drummer also formed dub band Dreadzone following stint in Mick Jones’ post-Clash outfit",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -201,7 +569,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/beyond_the_valley.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798371507,
     "SourceURL": "https://www.nme.com/news/music/australia-beyond-the-valley-festival-cancels-first-two-days-extreme-heat-bushfire-risk-3979937",
     "Category": "Live News",
@@ -215,10 +583,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/lana_del_rey.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798367842,
     "SourceURL": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -229,10 +597,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/greg_roberts_rip.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798363729,
     "SourceURL": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -827,18 +1195,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_6734cb0e03a3343431bf",
-    "Title": "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-    "Description": "Besides its catchy melodies and stellar vocal performance, what sonically has helped make Mariah Carey’s “All I Want for Christmas Is You” the top title on Billboard’s Greatest of All Time Holiday 100 Songs chart and a perennial No. 1 on the Billboard Hot 100 each holiday season since 2019?",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798130747,
-    "SourceURL": "https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_de97d5499d684f010543",
     "Title": "Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game",
     "Description": "Zakk Wylde will perform “The Star-Spangled Banner” on guitar at the Seattle Seahawks’ home game against the Los Angeles Rams on Christmas Day. Get Megadeth & Black Label Society Tickets The Black Label Society frontman and longtime Ozzy Osbourne guitarist will take the field at 8:09 ET / 5:09 PT…",
@@ -868,18 +1224,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_07f3c067b187383c939a",
-    "Title": "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour",
-    "Description": "If 2026 was a special year for the members of Powderfinger, the next will blow their socks off.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798125788,
-    "SourceURL": "https://www.billboard.com/music/rock/powderfinger-first-rehearsal-photo-2027-reunion-tour-1236413307/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ed2dfcc600b983d71a08",
     "Title": "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
     "Description": "A petition to rename Birmingham Airport in the UK after hometown hero Ozzy Osbourne has been rejected despite amassing nearly 80,000 signatures. According to Birmingham Now, an airport spokesperson stated, “We have been clear that Birmingham Airport will not be renamed Ozzy Osbourne Airport, and our position remains unchanged.” Get…",
@@ -891,30 +1235,6 @@
     "Date": 1798125762,
     "SourceURL": "https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e3444c93486bd28babbb",
-    "Title": "Forever No. 1: The Four Seasons’ ‘Rag Doll’",
-    "Description": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No. 1 single — by taking an extended look back at the chart-topping songs that made them part of this exclusive club. Here, we begin to honor Frankie Valli, who died on Sunday (Dec. 20) at 92, with a look at the fourth of the five songs his iconic pop group The Four Seasons would top the chart with over a 15-year span: 1964’s",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798125481,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/the-four-seasons-rag-doll-frankie-valli-forever-number-one-1236413311/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6721da36377927f91f27",
-    "Title": "Did Our Own Reactions to the ‘Timberlake’ Apple Docuseries Match the Public Conversation About It? (Greatest Pop Stars Podcast)",
-    "Description": "If you’ve been on social media at all the past few weeks, you’ve probably seen some thoughts shared about Timberlake, the four-part Apple TV series capturing the life and career of pop star Justin Timberlake. While the series offers a full portrayal of a brilliant but highly imperfect artist and human, much of the social media conversation around the early episodes surrounded a handful of clips that have been widely circulated, making Timberlake look defensive and arrogant. But with the series’ ",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798122284,
-    "SourceURL": "https://www.billboard.com/music/pop/justin-timberlake-apple-series-greatest-pop-stars-podcast-1236413301/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -946,18 +1266,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_770c8353918bf53bc9c4",
-    "Title": "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
-    "Description": "Robert Bell, founding bass player and co-songwriter with The Blue Nile, part of a phalanx of border-hopping alternative rock bands that broke out of Scotland in the early 1980s, died late December at the age of 74.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798118126,
-    "SourceURL": "https://www.billboard.com/music/music-news/robert-bell-co-founder-the-blue-nile-dead-74-1236413294/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_f2df07ff35065dcc4c00",
     "Title": "Foals drummer Jack Bevan reveals cameo and soundtrack appearance in Robert Eggers’ ‘Werwulf’",
     "Description": "Foals drummer Jack Bevan has revealed that he makes a cameo appearance in Robert Eggers’ new horror film Werwulf and has contributed to its soundtrack.",
@@ -983,18 +1291,6 @@
     "Date": 1798110012,
     "SourceURL": "https://pophariini.com/papparappop/alkateri-dan-syma-utilized-garap-tas-edisi-terbatas-untuk-flex-con-2026/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5a8bead9936bce7f1e49",
-    "Title": "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
-    "Description": "Quevedo and Elvis Crespo crash the summit of Billboard’s Tropical Airplay chart, as “La Graciosa” ascends 4-1 on the Dec. 26-dated ranking. The song gives Quevedo his first chart-topper on his first try. It’s also Crespo’s return to the throne for the first time in more than a decade.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798109885,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1080,18 +1376,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_c23b1ad69392335e7fad",
-    "Title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
-    "Description": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798078439,
-    "SourceURL": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ba46d9187f97e8673ac5",
     "Title": "FRLYN Menandai Kemunculan dengan Perilisan Singel Fantasy",
     "Description": "Band synth-pop asal Solo, FRLYN, resmi memperkenalkan diri melalui karya perdana berupa singel bertajuk “Fantasy” (01/12). Melalui lagu ini, mereka menghadirkan perpaduan musik elektronik, lapisan synthesizer, melodi atmosferik, dan sentuhan pop modern sebagai karakter awal perjalanan musikal mereka. Tidak hanya mengandalkan komposisi yang nyaman didengar, FRLYN juga ingin menghadirkan cerita yang memiliki kedekatan emosional dengan pendengarnya.",
@@ -1118,30 +1402,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0885d810cdac2304be6e",
-    "Title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
-    "Description": "Lizzo is opening up about her struggles with hair loss.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798072851,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/lizzo-hair-transplant-traction-alopecia-1236413111/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c36bcb60bfa55d2b9834",
-    "Title": "Watch Travis Scott & ‘Grand Theft Auto VI’ Star Manni L. Perez Take Over Vice City for the Heist of a Lifetime in ‘Burn This Sh– Down’ Video",
-    "Description": "With Travis Scott’s “Burn This Sh– Down” providing the soundtrack to one of Grand Theft Auto VI’s seminal missions, it’s only right he recruited GTA VI star and protagonist Lucia, who is played by actress Manni L. Perez, for the Vice City-inspired music video.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798071833,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_75047eab7ecf628d35ef",
     "Title": "Of Monsters and Men and Angus & Julia Stone on Neil Diamond, Covering Spice Girls, and the Festival Circuit: Podcast",
     "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms Angus & Julia Stone have a suggestion for anyone looking to make their next record a little more enjoyable: book a series of vacations and make sure there’s a recording studio within walking distance. The Australian siblings and Iceland’s Of Monsters and Men spoke…",
@@ -1153,18 +1413,6 @@
     "Date": 1798070668,
     "SourceURL": "https://consequence.net/2026/12/of-monsters-and-men-angus-julia-stone-interview/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_896a787376eed61b4e40",
-    "Title": "Solange Celebrates 10 Years of ‘A Seat at the Table’ With Digital Archive & Merch: ‘This Was the Album I Was Destined to Make’",
-    "Description": "Solange is honoring and looking back at her 2016 album A Seat at the Table in celebration of its 10th anniversary.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798067773,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/solange-a-seat-at-the-table-10th-anniversary-archive-merch-1236413028/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -3179,252 +3427,6 @@
     "Date": 1797868768,
     "SourceURL": "https://consequence.net/2026/12/angine-de-poitrine-rush-interview/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6324e4460793d32ccef5",
-    "Title": "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’",
-    "Description": "Gaudio, who co-wrote many of the group’s biggest hits, remembered the handshake promise that that cemented his friendship and musical partnership with Valli",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797868450,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9fddbe5fc7c03e44a8d1",
-    "Title": "Faith No More Perform 18-Song Set at First Show in More Than a Decade: Setlist",
-    "Description": "Faith No More played their first show in more than a decade on Friday night, performing an 18-song set at the Fox Theater in Oakland, California. The hometown gig was the band’s first with frontman Mike Patton since 2015 (they played two reunion shows with previous singer Chuck Mosley in…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/11/Faith-No-More-2027.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797868348,
-    "SourceURL": "https://consequence.net/2026/12/faith-no-more-first-show-more-than-a-decade-setlist/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f17b528b0aa2351bab01",
-    "Title": "In 2026 Global Goes Big: Acts From All Genres Thriving In International Markets",
-    "Description": "Over the past 12 months, a K-pop group sold out three stadium shows in Brazil, a Puerto Rican moved 65,039 tickets in Poland, a hip-hop star played to 35,000 South Koreans at Goyang Stadium and a Colombian had a temporary 50,000-capacity stadium built for a 13-night residency in Madrid. Welcome to 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797867900,
-    "SourceURL": "https://news.pollstar.com/2026/12/21/going-global-acts-from-all-genres-thriving-in-international-markets/",
-    "Category": "Live Industry",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_636c3aa6b67593feb655",
-    "Title": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-    "Description": "Organizers of the Indian Sneaker Festival said the drone that crashed into Drew Taggart was not associated with their team and profusely apologized",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797867447,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_15efaa65ab1c1a79af94",
-    "Title": "Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead",
-    "Description": "Kendrick Lamar‘s live-action comedy film with South Park creators Matt Stone and Trey Parker is no longer going forward as planned.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/KendrickLamarSouthParkmovie-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797866758,
-    "SourceURL": "https://www.nme.com/news/film/kendrick-lamars-movie-with-south-park-creators-no-longer-going-ahead-3979520",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_7dc6c5c1c73369e23cd2",
-    "Title": "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
-    "Description": "Arriving on Prime Video this Christmas Eve, the concert film offers a privileged perspective on the meticulous craftsmanship behind Rosalía’s most ambitious tour.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-LUX-Concert-Film-07.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-LUX-Concert-Film-06.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Rosalia-LUX-Concert-Film-03.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797866438,
-    "SourceURL": "https://consequence.net/2026/12/rosalia-lux-concert-film-review/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e5c495289268f42803f3",
-    "Title": "Yacht rock king Michael McDonald on his “validating” ‘GTA 6’ anthem ‘Starting From Zero’",
-    "Description": "Despite the 13 year wait in between games, Grand Theft Auto 6 instantly made us feel at home. The blockbuster game’s cinematic opening introduces fiery young outlaws Jason and Lucia in the middle of stealing a flash car as they attempt to start a better life. It doesn’t go to plan though. After an alleyway brawl, they end up ditching the police and falling head over heels for one another. “Are you ready to have some fun?” Lucia asks with a smirk as Change’s dreamy 1980 R&B bop ‘Searching’ is rep",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Michael-McDonald-and-Justice.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797865559,
-    "SourceURL": "https://www.nme.com/features/gaming-features/michael-mcdonald-interview-grand-theft-auto-gta6-starting-from-zero-justice-yacht-rock-3979527",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_adc8aa4b7143ed503018",
-    "Title": "Fievel Is Glauque Break Up",
-    "Description": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/5c4791006250af5b8085cd2f/master/pass/GenericNewsImage-3.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797864923,
-    "SourceURL": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5cb038a5ae29cb091196",
-    "Title": "Frankie Valli Dies at 92",
-    "Description": "The vaulting Four Seasons singer behind “Sherry,” “Beggin’,” and countless more hits kept touring until last year",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2931970473aa93512921ae/master/pass/frankie-valli.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797864862,
-    "SourceURL": "https://pitchfork.com/story/frankie-valli-dies-at-92/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e96534bae8f9e2767e01",
-    "Title": "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show",
-    "Description": "Now it’s clear why Frank Carter is ending his run as Sex Pistols frontman. The singer has reunited with his old hardcore band Gallows, who’ve released two new singles and have announced a comeback show in London. Carter rejoins fellow original members Laurent “Lags” Barnard (guitar), Stuart Gili-Ross (bass), and…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Gallows-2026.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797864469,
-    "SourceURL": "https://consequence.net/2026/12/gallows-reunite-frank-carter/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1d898207adb7666f02ea",
-    "Title": "One in five songs listened to this week will be Christmas songs",
-    "Description": "One in five songs streamed this week is expected to be a Christmas song, according to new figures released by Amazon Music.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/mariah_carey_santa.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797864136,
-    "SourceURL": "https://www.nme.com/news/music/one-in-five-songs-listened-to-this-week-will-be-christmas-songs-3979521",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_944f000f8f068d9dda61",
-    "Title": "Lily Allen admits she has no desire “to be bigger” as she reflects on “wild ride” of ‘West End Girl’",
-    "Description": "Lily Allen has admitted that she has no desire to be a “bigger” artist, while reflecting on the “wild ride” of her massive ‘West End Girl’ tour.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/LilyAllennodesiretobebiggerWestEndGirltour-news.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797862692,
-    "SourceURL": "https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3ee0bc20ffb920da4aa4",
-    "Title": "Ticketmaster’s Holiday Sale Offers Half-Price and Two-for-One Tickets",
-    "Description": "If you’re looking for a last-minute stocking stuffers, Ticketmaster has launched a holiday deal for 2026 offering major discounts on tickets. Running now through December 31st, music fans can take advantage of the following deals: — Two-For-One: Save 50% off when you buy two tickets (excluding fees). Use offer code…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Concert-tickets-scaled.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797862162,
-    "SourceURL": "https://consequence.net/2026/12/ticketmaster-holiday-ticket-deal-2026/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f5b67fcc83c36772c128",
-    "Title": "Oasis fan accused of exaggerating hearing loss after attending reunion gig awarded over £1million in NHS compensation",
-    "Description": "An Oasis fan who was accused of exaggerating the impact of his hearing loss after attending one of the band’s reunion shows has been awarded £1.18million in compensation from the NHS.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/liam_big_brother.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797859941,
-    "SourceURL": "https://www.nme.com/news/music/oasis-fan-accused-exaggerating-hearing-loss-reunion-gig-awarded-1million-nhs-3979513",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ea64694f91728d1e25df",
-    "Title": "The Cure to release “recut, remixed, remastered” Rock En Seine 2026 concert film",
-    "Description": "The Cure are set to officially release their Rock En Seine 2026 live show as a new concert film. Find all the details below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/TheCureRockEnSeinereleaseshow-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797857891,
-    "SourceURL": "https://www.nme.com/news/music/the-cure-to-release-recut-remixed-remastered-rock-en-seine-2026-concert-film-3979477",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5d38ffd73198248abcd7",
-    "Title": "Rihanna recalls shooting ordeal at LA home: “My spirit just fell out of my body – I dropped to the floor”",
-    "Description": "Rihanna has described the terrifying moments when her Los Angeles home came under fire earlier this year, in newly unsealed court testimony.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/rihanna_photo_2026.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797853199,
-    "SourceURL": "https://www.nme.com/news/music/rihanna-recalls-shooting-ordeal-spirit-fell-out-of-body-dropped-to-floor-3979492",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_400350e28ebbd86c30f9",
-    "Title": "The Beach Boys’ Al Jardine “taking some time off to pause and reflect” following Mike Love’s death",
-    "Description": "The Beach Boys’ Al Jardine has announced that he and his touring band are taking a break following the death of his longtime bandmate Mike Love.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/al_jardine_beachboys.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797850631,
-    "SourceURL": "https://www.nme.com/news/music/the-beach-boys-al-jardine-taking-time-off-pause-reflect-mike-love-death-3979481",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_92641e61b2ed9e044b3a",
-    "Title": "＜LOUDNESS 12/29 -Extra- Nothing is. 東京公演がSOLD OUT!!＞",
-    "Description": "高松、広島公演を終えたばかりのLOUDNESS 45th Anniversary Tour 2025-2026-EXTRA- Nothing is.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797847055,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110453/",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
