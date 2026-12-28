@@ -20,6 +20,78 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_c2ffa602e05e5f193fe8",
+    "Title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
+    "Description": "Harry Styles has created a Dec. 27 tradition: Surprise everyone with a release no one saw coming. No explanation needed. Just press play.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798427153,
+    "SourceURL": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_465645b7d77a1045b06e",
+    "Title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
+    "Description": "Rapper canceled the remainder of his African tour following the incident",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798417490,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ff412462981d2334c230",
+    "Title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+    "Description": "Ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798414084,
+    "SourceURL": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3c9a284f44398f528806",
+    "Title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+    "Description": "Ye is giving fans an inside look at his wedding ceremony with Bianca Censori.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798406874,
+    "SourceURL": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_338de0153ed58d26640c",
+    "Title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+    "Description": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798406436,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6a59b3368ef158a7af5a",
+    "Title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+    "Description": "The Vince Guaraldi Trio’s A Charlie Brown Christmas, which was first released in 1965, returns to No. 1 on Billboard’s Soundtracks chart dated Jan. 2, 2027. The holiday perennial dethrones, at least for the moment, Grand Theft Auto VI: The Album, which had spent four consecutive weeks on top.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798404797,
+    "SourceURL": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_cb81a349a83ec4b03dc9",
     "Title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
     "Description": "Bing Crosby tops the Billboard 200 albums chart for the first time in nearly 69 years, as his Ultimate Christmas collection climbs 2-1 on the list dated Jan. 2, 2027. The latest ranking reflects the tracking week of Dec. 18 through Dec. 24. In that span, Ultimate Christmas earned 113,000 equivalent album units in the United States (up 45% week over week), according to Luminate, largely driven by streaming activity.",
@@ -1119,54 +1191,6 @@
     "Date": 1798065293,
     "SourceURL": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d35787539c4328392a3d",
-    "Title": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
-    "Description": "Kid Cudi has nothing left to prove. The days of the Ohio native chasing hits, chart-topping albums and being part of the major label machine are behind him, as Cudi is only pursuing whatever’s creatively fueling him at the moment.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798063984,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a557b44686691ac602bf",
-    "Title": "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
-    "Description": "Panteón Rococó will take a pause in its career for the first time. The decision by the iconic ska-rock Mexican band comes after 30 years, during which it has toured the Americas and Europe multiple times, with a spirit of resistance and socially conscious and festive lyrics that have resonated across generations.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798062954,
-    "SourceURL": "https://www.billboard.com/music/latin/panteon-rococo-temporarily-bids-farewell-interview-1236413019/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_b22084444bfb359759c3",
-    "Title": "Matt Rife, Kevin Bridges & More Make the Monthly Comedy Boxscore Recap: By the Numbers",
-    "Description": "Billboard published the November Boxscore report with Usher and Chris Brown back on top Wednesday (Dec. 23), wrapping their historic co-headline tour alongside Karol G, Robbie Williams, Foo Fighters and Jonas Brothers. But while the biggest stars of R&B, Latin, rock and more packed stadiums, comedians were road warrioring their way to sold-out theaters and arenas. Here, Billboard looks at the five biggest comedy tours of November 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798062241,
-    "SourceURL": "https://www.billboard.com/lists/matt-rife-tops-november-2026-comedy-boxscore-recap/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_535d782bf594c38db31d",
-    "Title": "Jenni Rivera’s History-Making L.A. Concert Is Coming to Streaming This Christmas: Here’s How to Watch It",
-    "Description": "Fifteen years after Jenni Rivera made history as the first female regional Mexican artist to sell out Los Angeles’ Staples Center, fans will get to relive that night this Christmas.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798061956,
-    "SourceURL": "https://www.billboard.com/music/latin/jenni-rivera-2011-los-angeles-concert-how-to-watch-1236412936/",
-    "Category": "Live News",
     "MusicRelevant": true
   },
   {
@@ -3400,32 +3424,6 @@
     "Author": "Creativeman",
     "Date": 1797847055,
     "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110453/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_44a3872f5833365be1e1",
-    "Title": "King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not sure how that happened!”",
-    "Description": "King Gizzard & The Lizard Wizard have opened up about the making of their unlikely global hit for the Grand Theft Auto 6 soundtrack.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/king_gizzard_lizard_wizard.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797846278,
-    "SourceURL": "https://www.nme.com/news/music/king-gizzard-lizard-wizard-on-surprise-gta-6-hit-not-sure-how-that-happened-3979471",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_5d3a62a3f34a4244ccdd",
-    "Title": "REIKO 新規公演決定！",
-    "Description": "REIKO One-man tour “SUGAR”【レイコ ワンマンツアー シュガー】の開催が決定！ 詳しくはコチラ",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797844637,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/21/110439/",
     "Category": "Live News",
     "MusicRelevant": true
   }
