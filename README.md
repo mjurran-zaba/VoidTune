@@ -1,4 +1,7 @@
-# VoidTune
+<p align="center">
+  <img src="assets/voidtune-wordmark-dark.png#gh-light-mode-only" alt="VoidTune" width="420" />
+  <img src="assets/voidtune-wordmark-light.png#gh-dark-mode-only" alt="VoidTune" width="420" />
+</p>
 
 VoidTune is the music player I use every day on my phone. It plays music from YouTube Music, can pull in your Spotify playlists, and works fine without an account if you just want to hit play and listen.
 
@@ -80,7 +83,8 @@ VoidTune would not exist without [ArchiveTune](https://github.com/rukamori/Archi
 Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
 
 <p align="center">
-  <img src="assets/voidtune-icon.png" alt="VoidTune app icon" width="120" /><br />
+  <img src="assets/voidtune-icon.png" alt="VoidTune app icon" width="200" /><br />
   <b>VoidTune</b><br />
+  <img src="assets/voidtune-dance.gif" alt="Animated chibi dancers celebrating" width="320" /><br />
   <sub>Thanks for stopping by.</sub>
 </p>
