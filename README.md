@@ -1,6 +1,8 @@
 # VoidTune
 
-A friendly Android music player for everyday listening. VoidTune streams from YouTube Music, plays nicely with your Spotify library, and keeps your offline songs, lyrics, and listening habits in one place — no account required to just press play.
+VoidTune is the music player I use every day on my phone. It plays music from YouTube Music, can pull in your Spotify playlists, and works fine without an account if you just want to hit play and listen.
+
+I forked ArchiveTune after getting tired of playback buffering on my own connection, then kept fixing the small things I ran into daily. Some changes are tiny. Some are not. This repo is where they ended up.
 
 <p align="center">
   <a href="https://github.com/mjurran-zaba/VoidTune/releases"><img src="https://img.shields.io/github/v/release/mjurran-zaba/VoidTune?style=for-the-badge" alt="Latest release" /></a>
@@ -11,8 +13,6 @@ A friendly Android music player for everyday listening. VoidTune streams from Yo
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
-
-VoidTune started life as a personal fork of [ArchiveTune](https://github.com/rukamori/ArchiveTune) and grew into the app we use every day — faster playback, fewer buffering headaches, a tidier library, and Spotify support that doesn't get in the way. The code below is the result of a lot of small fixes, polish, and listening.
 
 ## Preview
 
@@ -36,30 +36,32 @@ VoidTune started life as a personal fork of [ArchiveTune](https://github.com/ruk
 
 ## Features
 
-- **Streaming that just works** — songs from YouTube Music with fast starts, and guest mode works without signing in. Logged in? Your likes, playlists, and history follow you.
-- **Spotify, the friendly way** — browse your Spotify playlists, liked songs, and followed artists right inside VoidTune. Tracks are matched to YouTube audio automatically (with ISRC-based matching to avoid wrong versions), and any playlist can be cloned into a local one.
-- **Offline downloads** — download songs, albums, and playlists for offline listening. A storage manager shows exactly what's taking space, and downloads can live on internal storage or an SD card.
-- **Lyrics and artwork** — synced lyrics from multiple providers, plus animated canvas artwork when it's available.
-- **Discover what's new** — new releases from artists you follow on YouTube Music and Spotify, a music news feed, and charts/trending playlists on the home screen.
-- **Recognize what's playing** — tap to identify songs around you (floating recognition bubble available on the GMS flavor).
-- **Your library, your way** — liked songs, downloaded and cached music, local files, Listen Later, your top 50, stats, and a Year in Music recap you can share.
-- **Made to fit your phone** — many player designs and themes, widgets, Android Auto, TV and automotive builds, and translations for a lot of languages.
-- **Backup & restore** — take your settings and library with you; downloaded tracks are re-downloaded automatically after a restore.
+- **Playback** — Music comes from YouTube Music and usually starts fast. You do not need an account; guest mode works. Sign in if you want your liked songs, playlists, and history.
+- **Spotify playlists** — Your Spotify playlists, liked songs, and followed artists show up in the library. VoidTune finds the matching track on YouTube and plays that. Occasionally it picks the wrong version, so there is a button to flag the match and fix it.
+- **Downloads** — Songs, albums, and playlists can be downloaded for offline listening. The storage screen shows how much space everything takes, and you can move downloads to an SD card when internal storage gets tight.
+- **Lyrics and artwork** — Lyrics come from several providers, so one of them being down is usually not the end of the world. Animated canvas artwork shows up when a song has it.
+- **Stuff to discover** — Quick picks and trending playlists on Home, new releases from artists you follow, and a small news feed. Nothing fancy. Just things to tap when you do not know what to play next.
+- **Music recognition** — There is a screen for identifying a song playing around you. The floating bubble version is only in the GMS flavor.
+- **Library bits** — Liked songs, downloaded music, cached songs, local files, Listen Later, your top 50, listening stats, and a Year in Music recap you can share. It adds up over time.
+- **Making it yours** — Themes and player layouts can be changed quite a bit. There are widgets, Android Auto support, and TV builds too, plus translations for a bunch of languages.
+- **Backup** — Settings and library data can be backed up and restored. The audio files themselves are not inside the backup, so downloaded songs are downloaded again after a restore.
 
 ## Download
 
-Grab the latest build from [GitHub Releases](https://github.com/mjurran-zaba/VoidTune/releases). There are two flavors:
+New builds are posted on [GitHub Releases](https://github.com/mjurran-zaba/VoidTune/releases). There are two flavors:
 
 | Flavor | Good for | Notes |
 | --- | --- | --- |
-| **GMS** | Most Android phones | Includes Chromecast support, the floating music-recognition bubble, and in-app update installation. |
-| **FOSS** | De-Googled phones | No Google Play services libraries. Core listening features are identical; updates are installed manually. |
+| **GMS** | Most Android phones | Adds Chromecast, the floating music-recognition bubble, and installing updates from inside the app. |
+| **FOSS** | Phones without Google Play services | No Google Play services libraries. Listening works the same; you update by downloading a new APK yourself. |
 
-For most phones, the GMS universal APK is the one to pick. Installing a newer release over the old one keeps your downloads, settings, and logins — no need to uninstall first.
+If your phone is a normal Android phone, the GMS universal APK is the safe pick. Installing a newer build over the old one keeps your downloads, settings, and logins.
 
 ## Build from source
 
-You'll need JDK 21 and the Android SDK (compile SDK 37). VoidTune uses Git submodules (`:core` and friends), so clone recursively:
+You will need JDK 21 and the Android SDK 37 to compile. The app itself runs on Android 8.0 and newer.
+
+VoidTune uses Git submodules, so clone it recursively:
 
 ```bash
 git clone --recurse-submodules https://github.com/mjurran-zaba/VoidTune.git
@@ -69,16 +71,16 @@ python3 scripts/patch_core.py
 ./gradlew :app:assembleGmsMobileUniversalRelease
 ```
 
-Swap `Gms` for `Foss` in the last command if you want the FOSS flavor.
+The patch script applies the same tweaks CI uses to the core module. Running the core tests first tends to save surprises later. Use `Foss` instead of `Gms` in the last command if you want the FOSS flavor.
 
 ## Credits & license
 
-VoidTune is built on top of **[ArchiveTune](https://github.com/rukamori/ArchiveTune)** by **[Rukamori](https://github.com/rukamori)** — thank you for the foundation this project stands on. It also leans on a bunch of open-source libraries and modules; see [MODULES.md](MODULES.md) for the full list.
+VoidTune would not exist without [ArchiveTune](https://github.com/rukamori/ArchiveTune) by [Rukamori](https://github.com/rukamori). I forked that project, changed a lot of small things along the way, and tried to keep the original code easy to find next to the changes. Thanks also to everyone behind the libraries in [MODULES.md](MODULES.md).
 
 Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
 
 <p align="center">
   <img src="assets/voidtune-icon.png" alt="VoidTune app icon" width="120" /><br />
   <b>VoidTune</b><br />
-  <sub>Press play. Enjoy the music.</sub>
+  <sub>Thanks for stopping by.</sub>
 </p>
