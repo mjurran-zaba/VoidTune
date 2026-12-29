@@ -20,6 +20,86 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_eb43ce00f8aaa9bc258e",
+    "Title": "Harry Styles shares surprise behind-the-scenes film ‘Berlin, Berlin’ documenting making of latest album",
+    "Description": "Harry Styles has surprised fans with the release of a new short film documenting the making of his latest album – watch it below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/harry_styles_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798545087,
+    "SourceURL": "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d4fcdf1554322e7bdf0f",
+    "Title": "Roger Waters, Tom Morello, Garbage’s Shirley Manson and more speak out over US strikes on Cuba",
+    "Description": "Roger Waters, Tom Morello and Garbage’s Shirley Manson are among the musicians to have spoken out against the US airstrikes on Cuba.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Jim_Dyson_Kevin_Mazur_Medios_yMedia.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798540095,
+    "SourceURL": "https://www.nme.com/news/music/roger-waters-tom-morello-garbage-shirley-manson-speak-out-us-strikes-cuba-3979991",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d5acf7a05e6273b39dd7",
+    "Title": "Ethel Cain hits back after alleged Lana Del Rey diss track leaks online",
+    "Description": "Ethel Cain has hit back at Lana Del Rey following the apparent leak of a diss track aimed at her by the singer.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Peter_White_Dimitrios_Kambouris.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798536725,
+    "SourceURL": "https://www.nme.com/news/music/ethel-cain-hits-back-after-alleged-lana-del-rey-diss-track-leaks-online-3979987",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f69ba54a014afe4fbf9f",
+    "Title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+    "Description": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798532057,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_eec2f3dfca9bf8da2ad7",
+    "Title": "Andi Rianto Aransemen Ulang Bintang Kehidupan dengan Vokal Asli Nike Ardilla",
+    "Description": "Jika melihat 10 lagu teratas Nike Ardilla di layanan musik streaming, “Bintang Kehidupan” menjadi salah satu yang masih banyak didengarkan. Lagu ciptaan Deddy Dores ini pertama kali dirilis pada 1990 sebagai bagian dari album studio kedua Nike Ardilla yang juga menggunakan judul sama. Kini, karya tersebut hadir dengan interpretasi musik terbaru melalui kolaborasi bersama Andi Rianto.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/NIKE-X-ANDI-PROMO-4.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798520451,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/andi-rianto-aransemen-ulang-bintang-kehidupan-dengan-vokal-asli-nike-ardilla/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_35a44c8553b9eec08907",
+    "Title": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
+    "Description": "Duncan Jones posted a 2002 video of Bowie having a lively discussion about the Yorkshire accent, parenthood, and more",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798518364,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_3d733a27b31cfd78b11f",
     "Title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
     "Description": "Suki Ewers, a founding member, keyboardist, and multi-instrumentalist of dream-pop giants Mazzy Star, has died. The band confirmed Ewers’ passing in a statement posted to Facebook on Monday: “We have lost a true artist. Yesterday morning we said goodbye to the amazingly talented Suki Ewers. She brought so much beauty…",
@@ -458,10 +538,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/norbert_putnam_rip.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798467921,
     "SourceURL": "https://www.nme.com/news/music/elvis-presley-and-muscle-shoals-bassist-norbert-putnam-dies-aged-84-3979971",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -498,10 +578,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/vinyl_record_store.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798462242,
     "SourceURL": "https://www.nme.com/news/music/uk-vinyl-sales-rise-10-per-cent-2026-could-overtake-cds-next-year-3979966",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -512,7 +592,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/jisoo_blackpink_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798459892,
     "SourceURL": "https://www.nme.com/news/music/blackpinks-jisoo-announces-debut-solo-album-blur-3979962",
     "Category": "Releases News",
@@ -526,10 +606,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/dave_keuning_killers-1.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798456656,
     "SourceURL": "https://www.nme.com/news/music/the-killers-dave-keuning-undergo-heart-surgery-surviving-life-threatening-stroke-3979956",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2219,20 +2299,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_97addfc6ec56f5f60b16",
-    "Title": "Os Mutantes’ Sérgio Dias announces retirement from performing due to neurological condition",
-    "Description": "Sérgio Dias, guitarist and founding member of influential Brazilian psychedelic rock band Os Mutantes, has announced his retirement from performing.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/sergio_dias_osmutantes.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797927412,
-    "SourceURL": "https://www.nme.com/news/music/os-mutantes-sergio-dias-announces-retirement-performing-neurological-condition-3979597",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_187165c15753fa0fcb8e",
     "Title": "David Kushner 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
@@ -3351,77 +3417,6 @@
     "Date": 1797883443,
     "SourceURL": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d2664a60de54ee09439c",
-    "Title": "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
-    "Description": "The Dune: Part Three star says only the birth of his children top his hosting gig at the final Ozzy and Black Sabbath concert.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Jason-Momoa-Ozzy-Osbourne.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Screenshot-61.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797882015,
-    "SourceURL": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1612dbd749579e00e213",
-    "Title": "Anthony Ramos Announces “Noches de Familia 2027″ Tour",
-    "Description": "Anthony Ramos, the Grammy Award-winning artist, Golden Globe and Emmy-nominated actor and producer has announced the “Noches de Familia 2027 Tour” with dates set for Miami, Chicago and Los Angeles. The multi-hyphenate is taking his sold-out New York City Nublu residency on the road. Ramos will stop at Miami’s Flamingo Theater Bar on Jan. 23, the Outset in Chicago on Jan. 28, and then the Blue Note Los Angeles on Mar. 10 with two performances at 7:00 PM and 9:30 PM.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Pollstar",
-    "Date": 1797881232,
-    "SourceURL": "https://news.pollstar.com/2026/12/21/anthony-ramos-announces-noches-de-familia-2027-tour/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c611038342470394b45b",
-    "Title": "Jack Black and The Rock Blown Away by “Final Countdown” Flashmob Performance at Jumanji Premiere",
-    "Description": "Jack Black and Dwayne “The Rock” Johnson were left mesmerized by a flashmob performance of Europe’s “The Final Countdown” during the red-carpet Paris premiere of their new movie Jumanji: Open World. The two actors were introduced to viral pianist Julien Cohen, who has staged a number of flashmob performances over…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Jack-Black-and-The-Rock-Flashmob.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797877933,
-    "SourceURL": "https://consequence.net/2026/12/jack-black-the-rock-final-countdown-flashmob-jumanji-premiere/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4c8f499c1e356b497ae9",
-    "Title": "Taskmaster Announces 2027-2028 North American Live Tour Dates",
-    "Description": "Following quick sellouts and expansions of its previously announced New York and Los Angeles dates, Taskmaster Live On Stage has revealed a full 2028 North American tour. The newly announced dates will see Taskmaster Greg Davies and his meticulous minion Little Alex Horne bring their games of absurdity and comedy…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Taskmaster-scaled.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/TM_LIVE_WorldTour_KA_Press_HZ_Textless.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Taskmaster-scaled.jpg?quality=80&w=819"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797876405,
-    "SourceURL": "https://consequence.net/2026/12/taskmaster-live-tour-dates-north-america/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_377ab95a2430501165b7",
-    "Title": "Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pitchfork Selects Playlist",
-    "Description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b296401890e611ef222ef99/master/pass/P4K26-1221_Selects_2x1.gif"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797874842,
-    "SourceURL": "https://pitchfork.com/story/faye-wong-a-phoebe-bridgers-remix-and-more-this-weeks-pitchfork-selects-playlist/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
