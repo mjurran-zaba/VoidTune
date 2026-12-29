@@ -1,100 +1,52 @@
-# 🛠️ CONTRIBUTE TO ARCHIVETUNE
+# Contributing to VoidTune
 
-This document defines the protocols for setting up the development environment, understanding the underlying technology stack, and compiling **ArchiveTune** from the source.
+Thanks for taking an interest. VoidTune is a small project with a small team, so clear bug reports and small, well-explained pull requests help a lot more than perfect code. You do not need to know everything about the codebase to contribute something useful.
 
----
+## Building the app
 
-## 🏗️ Operational Readiness
+You will need JDK 21, the Android SDK 37, and Git. Android Studio works, but any editor is fine.
 
-To ensure build stability and environment parity, the following hardware and software configurations are mandatory.
+VoidTune uses Git submodules, so clone recursively:
 
-### **Development Environment**
-
-* **IDE:** [Android Studio](https://developer.android.com/studio) **Ladybug (2024.2.1) or newer**.
-* **Java Runtime:** **JDK 17** (Amazon Corretto or Azul Zulu recommended for deterministic builds).
-* **Android SDK:** API Level 34+ (Upside Down Cake).
-* **Version Control:** Git 2.40+.
-
-### **Technical DNA (Skill Requirements)**
-
-The ArchiveTune codebase is built on a modern, reactive architecture. Contributors are expected to have a high level of familiarity with:
-
-* **Kotlin (Advanced):** Proficiency in Coroutines, Flow API, and functional paradigms.
-* **Jetpack Compose:** Understanding of State Hoisting, Recomposition optimization, and Material 3 design systems.
-* **Gradle (KTS):** Ability to navigate Kotlin DSL build scripts and Version Catalogs (`libs.versions.toml`).
-* **Modern Android Architecture:** Deep understanding of MVVM, Repository patterns, and UDF (Unidirectional Data Flow).
-
----
-
-## 📐 Architectural Manifesto
-
-ArchiveTune follows a strict **Clean Architecture** approach. This separation of concerns ensures that the audio engine remains independent of the UI layer.
-
-1. **UI Layer (Compose):** Handles user interactions and renders state emitted by ViewModels.
-2. **Domain Layer:** Contains business logic, Use Cases, and high-level audio processing interfaces.
-3. **Data Layer:** Manages the single source of truth—coordinating between the YouTube Music API (Retrofit) and the local encrypted cache (Room).
-4. **Service Layer (Media3):** A specialized background layer managing the `MediaSession` and low-latency audio pipelines.
-
----
-
-## 🚀 Environment Initialization
-
-1. **Clone the Source:**
 ```bash
-git clone https://github.com/rukamori/ArchiveTune.git
-cd ArchiveTune
-
+git clone --recurse-submodules https://github.com/mjurran-zaba/VoidTune.git
+cd VoidTune
+python3 scripts/patch_core.py
+./gradlew :core:test
+./gradlew :app:assembleGmsMobileUniversalRelease
 ```
 
+Use `Foss` instead of `Gms` in the last command if you want the FOSS flavor.
 
-2. **Secret Management:**
-ArchiveTune uses a modular properties system. If your build requires specific API keys (e.g., Discord Client IDs), define them in your `local.properties`:
-```properties
-# Path to your Android SDK
-sdk.dir=/Users/yourname/Library/Android/sdk
+A few repo-specific things worth knowing:
 
-```
+- `:core` is a separate repository (the InnerTube layer). VoidTune pins one specific commit of it, so changes there usually need to land in that repo first.
+- `scripts/patch_core.py` applies VoidTune-specific tweaks before CI builds. Running it locally keeps your build closer to CI.
+- Please do not commit `local.properties`, keystores, APKs, or generated files.
 
+## Reporting a bug
 
-3. **Syncing the Core:**
-Open the project in Android Studio. The IDE will automatically trigger a Gradle sync. We use **Version Catalogs** to ensure all dependencies (Media3, Hilt, Compose) are locked to tested versions.
+A report with the following details gets fixed much faster:
 
----
+- Phone model and Android version
+- Flavor (GMS or FOSS) and app version
+- Whether you were logged in or using guest mode (this matters a lot for playback issues)
+- Steps to reproduce, and what you expected to happen
+- A logcat, screenshot, or video if the app crashes or freezes
 
-## 📦 Build Pipelines
+One bug per issue keeps things manageable. And a quick check that saves everyone time: if a song will not play, try opening the same link in the official YouTube Music app first. If it does not play there either, the source video may be deleted, private, or region-locked — that is not really a VoidTune bug.
 
-Use the Gradle Wrapper to execute verified build scripts.
+## Suggesting a feature
 
-| Command | Output | Context |
-| --- | --- | --- |
-| `./gradlew assembleDebug` | `app-debug.apk` | Local testing & feature development. |
-| `./gradlew assembleRelease` | `app-release.apk` | Production-ready, R8-optimized build. |
-| `./gradlew bundleRelease` | `app-release.aab` | Optimized bundle for distribution. |
-| `./gradlew clean` | `N/A` | Flushes build cache to resolve sync issues. |
+Tell us the problem you are trying to solve, not just the solution you have in mind. Keep the scope realistic for a small project. Maintainers may say “not planned” or “later” — that is not personal, it is just limited time.
 
----
+## Making changes
 
-## 🛡️ Code Quality & Static Analysis
+- Work on a branch and open a pull request with a short explanation of *why* the change exists.
+- Keep pull requests reasonably small, and follow the style of the code around your change. Please avoid unrelated reformatting.
+- Run the checks that match your change — for example `:core:test` when you touch the core module, or an app build when you touch UI/playback code.
+- If you are unsure whether a change fits, opening an issue to discuss it first is usually faster than opening a large pull request.
 
-Before initiating a Pull Request, every contributor must run the following quality gates:
+## Reviews
 
-* **Linting:** `./gradlew lintDebug` (Ensures adherence to Android XML/Compose standards).
-* **Formatting:** `./gradlew ktlintCheck` (Ensures consistent Kotlin styling).
-* **Logic Verification:** `./gradlew testDebugUnitTest` (Runs the architectural unit tests).
-
----
-
-## ⚖️ Troubleshooting
-
-> [!IMPORTANT]
-> **Heap Memory:** If you experience `GC overhead limit exceeded`, ensure your `gradle.properties` has sufficient memory allocated:
-> `org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g`
-
-> [!WARNING]
-> **Compose Compiler:** If the build fails due to a Compose version mismatch, verify that the `kotlinCompilerExtensionVersion` in the build script matches the current Kotlin version.
-
----
-
-<div align="center">
-<sub>ArchiveTune: Engineering audio freedom. Part of the <strong>Koiverse</strong> ecosystem.</sub>
-</div>
+Reviews can take a while because this is not a big team. Thanks for your patience. If your pull request sits quietly for a while, a polite ping is fine.
