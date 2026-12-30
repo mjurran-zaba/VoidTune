@@ -20,6 +20,329 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_6be8f447e0ad6a8966bd",
+    "Title": "Jonah Kagen 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/jonah-kagen-jc1kbqt/0olp7627_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798630405,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/jonahkagen",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-09",
+      "2027-04-13",
+      "2027-04-14",
+      "2027-04-20",
+      "2027-04-23"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-09",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-13",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-14",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-20",
+        "Venue": "The Tivoli, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-23",
+        "Venue": "Freo.Social, Fremantle",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_4e3900f54d2459048cee",
+    "Title": "Dinosaur Jr. 2027",
+    "Description": "Frontier Touring · 7 upcoming listed date(s). First listed: 2027-09-16. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dinosaurjr-oBi88rz/DJR27hb65f_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798630405,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dinosaurjr",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-09-16",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-25",
+      "2027-09-28",
+      "2027-09-30"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-09-16",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-18",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-21",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-09-22",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-25",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-28",
+        "Venue": "Hindley Street Music Hall, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-30",
+        "Venue": "Astor Theatre, Perth",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_17b1e127dc2f67400350",
+    "Title": "Craig David 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-22. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/craig-david-egU7s8D/CD_frontier_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798630405,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/craigdavid",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-22",
+      "2027-05-23",
+      "2027-05-26",
+      "2027-05-28",
+      "2027-05-29"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-05-22",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-23",
+        "Venue": "TikTok Entertainment Centre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-26",
+        "Venue": "Adelaide Entertainment Centre Theatre, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-28",
+        "Venue": "Margaret Court Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-29",
+        "Venue": "Perth HPC, Perth",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_f16da1e89017e068ea0d",
+    "Title": "Haute & Freddy 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-03-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/haute-freddy-2ExM5Tl/1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798630405,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/hauteandfreddy",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-02",
+      "2027-03-03",
+      "2027-03-05",
+      "2027-03-10",
+      "2027-03-11"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-02",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-03-03",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-05",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-10",
+        "Venue": "170 Russell, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-03-11",
+        "Venue": "170 Russell, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_4aa40ee311a5b2c7f351",
+    "Title": "Damien Rice 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/damien-rice-Yu6LMVr/DamienRice27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798630405,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/damienrice",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-09",
+        "Venue": "Hamer Hall, Melbourne",
+        "Status": "Sold out"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_deecafd14ad72e8ec3eb",
+    "Title": "PJ Harvey shares end-of-year playlist featuring Kim Gordon and Fontaines D.C. and gives update on new album",
+    "Description": "PJ Harvey has shared a 35-track playlist of music that has inspired her over the past year, as well as an update on her forthcoming album and book.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/polly_harvey_photo.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798628694,
+    "SourceURL": "https://www.nme.com/news/music/pj-harvey-shares-end-of-year-playlist-kim-gordon-fontaines-d-c-update-new-album-3980031",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8c3d9160737c6f074f0d",
+    "Title": "Walt Disco announce split after 10 years together and cancel all upcoming shows",
+    "Description": "Walt Disco have announced that they are splitting up after a decade together.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/walt_disco_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798625839,
+    "SourceURL": "https://www.nme.com/news/music/walt-disco-announce-split-after-10-years-together-cancel-all-upcoming-shows-3980027",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2500bd42557381b92a02",
+    "Title": "Mazzy Star founding member Suki Ewers dies aged 66: “We have lost a true artist”",
+    "Description": "Suki Ewers, a founding member of Mazzy Star, has died at the age of 66.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/suki_ewers_rip.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798622930,
+    "SourceURL": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_82ea87e9fd3669112b59",
+    "Title": "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
+    "Description": "K-pop boyband EXO will turn over a new leaf in 2027 with the departure of Baekhyun, Chen, and Xiumin.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798610776,
+    "SourceURL": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a67198520b60e91593b1",
+    "Title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+    "Description": "Olivia Rodrigo and Jamie Miller will wear the respective Australian chart crowns into the New Year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798607757,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7b9c56984b67ab12e85c",
+    "Title": "100 Lagu Indonesia Terbaik 2026",
+    "Description": "Tidak ditemukan data pasti mengenai total lagu Indonesia yang rilis sepanjang 2026. Namun, jika melihat siaran pers yang masuk ke surel Pophariini pada 16 November–13 Desember 2026, jumlahnya berkisar antara 85–104 lagu setiap minggunya. Angka ini menjadi gambaran betapa produktifnya para pelaku musik dalam melahirkan karya.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798606842,
+    "SourceURL": "https://pophariini.com/kaleidospop-2026/100-lagu-indonesia-terbaik-2026/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_42f78494e9f5e1e36af6",
+    "Title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
+    "Description": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798604430,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_d4074ee303bb34e84e7c",
     "Title": "Zach Bryan 2027",
     "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-12-02. Check the official page for latest status.",
@@ -636,7 +959,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/harry_styles_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798545087,
     "SourceURL": "https://www.nme.com/news/music/harry-styles-shares-behind-the-scenes-film-berlin-berlin-making-of-album-3979999",
     "Category": "Releases News",
@@ -1264,18 +1587,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_c2ffa602e05e5f193fe8",
-    "Title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
-    "Description": "Harry Styles has created a Dec. 27 tradition: Surprise everyone with a release no one saw coming. No explanation needed. Just press play.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798427153,
-    "SourceURL": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_465645b7d77a1045b06e",
     "Title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
     "Description": "Rapper canceled the remainder of his African tour following the incident",
@@ -1285,18 +1596,6 @@
     "Date": 1798417490,
     "SourceURL": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ff412462981d2334c230",
-    "Title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
-    "Description": "Ariana Grande put her relationship with Ricky Alvarez on display for the holiday season. The pop star posted a slideshow flush with personal snapshots full of love and cheer just ahead of the new year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798414084,
-    "SourceURL": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2672,20 +2971,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_e4c10ed91efb3c631f0d",
-    "Title": "Watch Iceage’s Elias Rønnenfelt cover The Pogues’ ‘Fairytale Of New York’ on Danish TV",
-    "Description": "Iceage frontman Elias Rønnenfelt has covered The Pogues‘ ‘Fairytale Of New York’. Watch below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2024/11/Elias-Ronnenfelt-hero-credit-Jonas-Bang@2000x1270.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797935826,
-    "SourceURL": "https://www.nme.com/news/music/watch-iceages-elias-ronnenfelt-cover-the-pogues-fairytale-of-new-york-3979610",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_469ba0f0a0239e1ebace",
     "Title": "Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game",
     "Description": "The pop star went full Kansas City red with her festive attire as the team took on the New England Patriots",
@@ -3010,242 +3295,6 @@
       {
         "Date": "2027-03-08",
         "Venue": "Oxford Art Factory, Sydney",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_f214bba3df8507597e44",
-    "Title": "Beck 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/beck",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-18"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-02-18",
-        "Venue": "Margaret Court Arena, Melbourne",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_191480a5a9970ecf0b07",
-    "Title": "Gavin Adcock 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-03",
-      "2027-03-09",
-      "2027-03-14"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-03-03",
-        "Venue": "Roundhouse, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-09",
-        "Venue": "Forum, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-14",
-        "Venue": "Great Western Hotel , Rockhampton",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_d5ee36b1d3a0dc4e851b",
-    "Title": "Rico Nasty 2027",
-    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/riconasty",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-09",
-      "2027-02-14"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-02-09",
-        "Venue": "Metro Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-02-14",
-        "Venue": "Max Watt's Melbourne, Melbourne",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_5a91656c21646543e975",
-    "Title": "MUNA 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/muna",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-15"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-02-15",
-        "Venue": "Forum, Melbourne",
-        "Status": "Sold out"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_5c15bfedc446110b39f1",
-    "Title": "This Is Lorelei 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-07-14",
-      "2027-07-15",
-      "2027-07-17"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-07-14",
-        "Venue": "The Croxton Bandroom, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-07-15",
-        "Venue": "Metro Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-07-17",
-        "Venue": "The Princess Theatre, Brisbane",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_c9d601a7be59ae7b28f9",
-    "Title": "Vira Talisa Gandeng Label Jepang untuk Rilis Piringan Hitam Primavera",
-    "Description": "Vira Talisa akan merilis album Primavera dalam format piringan hitam melalui kerja sama demajors dengan Think! Records, label rekaman asal Jepang yang merupakan bagian dari Diskunion. Kolaborasi ini membuka jalur distribusi album tersebut ke pasar internasional, khususnya Jepang, melalui jaringan toko musik Diskunion yang memiliki 46 cabang di enam prefektur.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Vira-Talisa.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1797915627,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/vira-talisa-gandeng-label-jepang-untuk-rilis-piringan-hitam-primavera/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_df4260aabef08954388b",
-    "Title": "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
-    "Description": "The clip begins at Marcy Projects, the public-housing complex where Jay-Z grew up",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797913872,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f6fbdb4d377de15d8bfa",
-    "Title": "GREENROOM FESTIVAL’27 第1弾アーティスト発表！",
-    "Description": "YOKOHAMA：2027年5月22日(土)・23日(日) 横浜赤レンガ倉庫",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1797908429,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/22/110441/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_18fda5ca0ffa5678b5f7",
-    "Title": "Beth Orton 2027",
-    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/beth-orton-QYdzywN/Beth Orton 27_1080x1080_No Datesjpg.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/bethorton",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-17",
-      "2027-03-19",
-      "2027-03-20",
-      "2027-03-23"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-03-17",
-        "Venue": "City Recital Hall, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-19",
-        "Venue": "The Forum, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-20",
-        "Venue": "The Princess Theatre, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-23",
-        "Venue": "Astor Theatre, Perth",
         "Status": "Scheduled"
       }
     ],
