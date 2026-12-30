@@ -20,6 +20,362 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_d4074ee303bb34e84e7c",
+    "Title": "Zach Bryan 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-12-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/zachbryan-WdcIMVI/3463298472.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/zachbryan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-12-02",
+      "2027-12-03",
+      "2027-12-04",
+      "2027-12-10",
+      "2027-12-11",
+      "2027-12-17",
+      "2027-12-18",
+      "2027-12-19"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-12-02",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-03",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-04",
+        "Venue": "Marvel Stadium, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-10",
+        "Venue": "Accor Stadium, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-11",
+        "Venue": "Accor Stadium, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-12-17",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-18",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-12-19",
+        "Venue": "Suncorp Stadium, Brisbane",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_b68edad9871f8c4289cc",
+    "Title": "Marlon Funaki 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-02-05. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/marlon-funaki-Htjz2g9/MarlonFunaki27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/marlonfunaki",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-05",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-05",
+        "Venue": "Corner Hotel, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-09",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-10",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-02-11",
+        "Venue": "Crowbar, Brisbane",
+        "Status": "Sold out"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d74e72c3d99413a7b6b3",
+    "Title": "SUPAGLOO",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-04-02. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/supagloo-oSwnXUV/SUPAGLOO_Website_DEC-1080x1080.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/supagloo",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-02"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-02",
+        "Venue": "MCA @ Melbourne Park, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d40f9a6e90d317c9bf9a",
+    "Title": "The Mary Wallopers 2027",
+    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/the-mary-wallopers-gUzcMwt/TMW27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/themarywallopers",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-15",
+      "2027-05-18",
+      "2027-05-21",
+      "2027-05-22",
+      "2027-05-25"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-05-15",
+        "Venue": "James Hay Theatre, Christchurch",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-18",
+        "Venue": "The Tivoli, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-21",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-22",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-25",
+        "Venue": "Metropolis Fremantle, Fremantle",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_6ca85e75932ad8d10e94",
+    "Title": "Brooks & Dunn 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-24. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/brooks-dunn-2027/0271616300.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/brooksanddunn",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-27",
+      "2027-03-28"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-24",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-25",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-27",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-28",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_996c11257f1779da6f01",
+    "Title": "Eric Church 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-13. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/eric-church-uHx2ePD/ERCH27-1080x1080-SquareND.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798593129,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/ericchurch",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-13",
+      "2027-03-16"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-13",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-16",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_f40729808068bc2319c6",
+    "Title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+    "Description": "2026 has been a fascinating year for sneaker culture. Between rising retail prices, a shifting resale market and a growing number of releases sitting on shelves, the sneaker economy finally feels like it’s beginning to heal. For the first time in my memory, I’m 27, starting last year, I could walk into a local sneaker store and see walls lined with Jordans, from coveted retros to more accessible general releases. Suddenly, getting the sneakers you wanted didn’t feel like winning the lottery. No ",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798590600,
+    "SourceURL": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_aff70e750b05b477af9e",
+    "Title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
+    "Description": "The 49th annual Kennedy Center Honors averaged 3.85 million preliminary viewers, up 28% compared to the 2025 edition. The biggest difference between the two shows is that President Donald Trump’s role was lessened. Last year, he became the first sitting or former president to host the show. This year, there was no formal host. There were three reaction shots of President Trump in the audience at Capital One Arena in Washington, D.C., but his role was not so great as to drive people who can’t sta",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798582665,
+    "SourceURL": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_62b3b8e76c28759a3d5c",
+    "Title": "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
+    "Description": "Days before the breach-of-contract lawsuit filed against former THE BOYZ member Ju Haknyeon by his agency was set to go to trial last December, the K-pop star told Billboard that losing the case would be financially ruinous. But two recent rulings from a Seoul court have gone his way.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798580104,
+    "SourceURL": "https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_641a9ef2838d2de3fb04",
+    "Title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+    "Description": "SZA is cleaning out the vault and she put a bow on the SOS era by releasing the “Low” music video featuring an appearance by Travis Scott on Tuesday (Dec. 29). The Grammy-winning singer cleared the decks heading into 2027 and delivered fans the Gibson Hazard-directed visual.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798579141,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f341eaa75ea2b0892936",
+    "Title": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
+    "Description": "Singer-songwriter picked 35 songs she said inspired her as she worked on her new book and album this year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798577324,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0ca94dfbafed8c369bc0",
+    "Title": "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
+    "Description": "UPDATE (Dec. 29): Lil Wayne is set to receive the first star of 2027 on the Hollywood Walk of Fame. The rapper’s star ceremony is set for Thursday, Jan. 14 at 11:30 a.m. PT. Walk of Famer and radio personality Big Boy is set to emcee the ceremony, which will be streamed live at www.walkoffame.com.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798577021,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dedc5a4cec03ea6927ca",
+    "Title": "Mazzy Star’s Suki Ewers Dead at 66",
+    "Description": "Multi-instrumentalist was previously a member of Opal, which became the \"Fade Into You\" band",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798575239,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_db00a306f3523d91de4e",
+    "Title": "Mazzy Star’s Suki Ewers Dies at 66",
+    "Description": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b33d4e1c4b4fe00a86b3931/master/pass/GettyImages-142884211.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798574969,
+    "SourceURL": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_27c80e0bebbc63d9741d",
     "Title": "Soulja Boy Arrested on Felony Drug Charges in Georgia",
     "Description": "Soulja Boy was arrested in Georgia ahead of Christmas on Dec. 22, and he’s promising it’ll be the last time he’s locked up.",
@@ -294,10 +650,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Jim_Dyson_Kevin_Mazur_Medios_yMedia.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798540095,
     "SourceURL": "https://www.nme.com/news/music/roger-waters-tom-morello-garbage-shirley-manson-speak-out-us-strikes-cuba-3979991",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -308,16 +664,16 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Peter_White_Dimitrios_Kambouris.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798536725,
     "SourceURL": "https://www.nme.com/news/music/ethel-cain-hits-back-after-alleged-lana-del-rey-diss-track-leaks-online-3979987",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
     "id": "news_f69ba54a014afe4fbf9f",
-    "Title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
-    "Description": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
+    "Title": "Olivia Rodrigo Makes ‘Billboard’ Chart History With ‘Take Me Home (4 Christmas)’",
+    "Description": "The song became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -944,18 +1300,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_3c9a284f44398f528806",
-    "Title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
-    "Description": "Ye is giving fans an inside look at his wedding ceremony with Bianca Censori.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798406874,
-    "SourceURL": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_338de0153ed58d26640c",
     "Title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
     "Description": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
@@ -965,54 +1309,6 @@
     "Date": 1798406436,
     "SourceURL": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6a59b3368ef158a7af5a",
-    "Title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-    "Description": "The Vince Guaraldi Trio’s A Charlie Brown Christmas, which was first released in 1965, returns to No. 1 on Billboard’s Soundtracks chart dated Jan. 2, 2027. The holiday perennial dethrones, at least for the moment, Grand Theft Auto VI: The Album, which had spent four consecutive weeks on top.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798404797,
-    "SourceURL": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cb81a349a83ec4b03dc9",
-    "Title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
-    "Description": "Bing Crosby tops the Billboard 200 albums chart for the first time in nearly 69 years, as his Ultimate Christmas collection climbs 2-1 on the list dated Jan. 2, 2027. The latest ranking reflects the tracking week of Dec. 18 through Dec. 24. In that span, Ultimate Christmas earned 113,000 equivalent album units in the United States (up 45% week over week), according to Luminate, largely driven by streaming activity.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798402187,
-    "SourceURL": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_84d2d65f342e1f505bce",
-    "Title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
-    "Description": "A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, left at least 21 people dead, authorities said Sunday (Dec. 27). It was the second show on the artist’s African tour to face major issues.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798396796,
-    "SourceURL": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_8ac0eab93816540a2c70",
-    "Title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
-    "Description": "Frank Ocean has returned with a melancholic new song for the holiday season.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798394315,
-    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2390,34 +2686,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_f4a79b080b6114f5b550",
-    "Title": "Chairlift’s Patrick Wimberly launches new digital album format, ALBM: “We’re solving a creative problem that comes with economic upside”",
-    "Description": "Chairlift’s Patrick Wimberly has announced the launch of a new digital album format named ALBM.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/chairlift_patrick_wimberly.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797935206,
-    "SourceURL": "https://www.nme.com/news/music/chairlift-patrick-wimberly-new-digital-album-format-albm-3979620",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_13cf787184f91832d55a",
-    "Title": "Frankie Valli’s cause of death revealed",
-    "Description": "Frankie Valli’s cause of death has been confirmed as “pneumonia due to respiratory failure” by a representative for the late singer.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/frankie_valli_rip-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797932019,
-    "SourceURL": "https://www.nme.com/news/music/frankie-vallis-cause-of-death-revealed-3979605",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_469ba0f0a0239e1ebace",
     "Title": "Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game",
     "Description": "The pop star went full Kansas City red with her festive attire as the team took on the New England Patriots",
@@ -2941,30 +3209,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_a5d5cca085a138ac32de",
-    "Title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
-    "Description": "Spears defended her ex after he addressed her abortion and cheating allegations on camera",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797907991,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_444709a88795d8bb3aae",
-    "Title": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
-    "Description": "Stevie Van Zandt and the Four Seasons’ Bob Gaudio also paid tribute to the legendary singer",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797895030,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "event_18fda5ca0ffa5678b5f7",
     "Title": "Beth Orton 2027",
     "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
@@ -3003,239 +3247,6 @@
         "Date": "2027-03-23",
         "Venue": "Astor Theatre, Perth",
         "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_6be8f447e0ad6a8966bd",
-    "Title": "Jonah Kagen 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/jonah-kagen-jc1kbqt/0olp7627_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/jonahkagen",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-09",
-      "2027-04-13",
-      "2027-04-14",
-      "2027-04-20",
-      "2027-04-23"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-04-09",
-        "Venue": "Powerstation, Auckland",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-13",
-        "Venue": "Metro Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-14",
-        "Venue": "The Forum, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-20",
-        "Venue": "The Tivoli, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-23",
-        "Venue": "Freo.Social, Fremantle",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_4e3900f54d2459048cee",
-    "Title": "Dinosaur Jr. 2027",
-    "Description": "Frontier Touring · 7 upcoming listed date(s). First listed: 2027-09-16. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dinosaurjr-oBi88rz/DJR27hb65f_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/dinosaurjr",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-09-16",
-      "2027-09-18",
-      "2027-09-21",
-      "2027-09-22",
-      "2027-09-25",
-      "2027-09-28",
-      "2027-09-30"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-09-16",
-        "Venue": "Powerstation, Auckland",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-18",
-        "Venue": "The Fortitude Music Hall, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-21",
-        "Venue": "The Forum, Melbourne",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-09-22",
-        "Venue": "The Forum, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-25",
-        "Venue": "Enmore Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-28",
-        "Venue": "Hindley Street Music Hall, Adelaide",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-30",
-        "Venue": "Astor Theatre, Perth",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_17b1e127dc2f67400350",
-    "Title": "Craig David 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-05-22. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/craig-david-egU7s8D/CD_frontier_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/craigdavid",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-05-22",
-      "2027-05-23",
-      "2027-05-26",
-      "2027-05-28",
-      "2027-05-29"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-05-22",
-        "Venue": "The Fortitude Music Hall, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-23",
-        "Venue": "TikTok Entertainment Centre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-26",
-        "Venue": "Adelaide Entertainment Centre Theatre, Adelaide",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-28",
-        "Venue": "Margaret Court Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-29",
-        "Venue": "Perth HPC, Perth",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_f16da1e89017e068ea0d",
-    "Title": "Haute & Freddy 2027",
-    "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-03-02. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/haute-freddy-2ExM5Tl/1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/hauteandfreddy",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-02",
-      "2027-03-03",
-      "2027-03-05",
-      "2027-03-10",
-      "2027-03-11"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-03-02",
-        "Venue": "Metro Theatre, Sydney",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-03-03",
-        "Venue": "Metro Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-05",
-        "Venue": "The Princess Theatre, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-10",
-        "Venue": "170 Russell, Melbourne",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-03-11",
-        "Venue": "170 Russell, Melbourne",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_4aa40ee311a5b2c7f351",
-    "Title": "Damien Rice 2027",
-    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/damien-rice-Yu6LMVr/DamienRice27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797886132,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/damienrice",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-02-09"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-02-09",
-        "Venue": "Hamer Hall, Melbourne",
-        "Status": "Sold out"
       }
     ],
     "SourceKind": "Official promoter"
