@@ -20,6 +20,448 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_f214bba3df8507597e44",
+    "Title": "Beck 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beck-xDw2CNX/pot76h27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/beck",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-18"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-18",
+        "Venue": "Margaret Court Arena, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_191480a5a9970ecf0b07",
+    "Title": "Gavin Adcock 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-03-03. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gavin-adcock-mEVlYgc/GavinAdcock27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gavinadcock",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-03",
+      "2027-03-09",
+      "2027-03-14"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-03",
+        "Venue": "Roundhouse, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-09",
+        "Venue": "Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-14",
+        "Venue": "Great Western Hotel , Rockhampton",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_d5ee36b1d3a0dc4e851b",
+    "Title": "Rico Nasty 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-02-09. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/rico-nasty-2027-hgvf6d/RN7864gv27_1080X1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/riconasty",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-09",
+      "2027-02-14"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-09",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-02-14",
+        "Venue": "Max Watt's Melbourne, Melbourne",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5a91656c21646543e975",
+    "Title": "MUNA 2027",
+    "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-15. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/muna-YtWvdWW/MUNA27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/muna",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-02-15"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-02-15",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_5c15bfedc446110b39f1",
+    "Title": "This Is Lorelei 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-07-14. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/this-is-lorelei-smIv5oT/8kil927_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/thisislorelei",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-14",
+      "2027-07-15",
+      "2027-07-17"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-07-14",
+        "Venue": "The Croxton Bandroom, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-15",
+        "Venue": "Metro Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-17",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_18fda5ca0ffa5678b5f7",
+    "Title": "Beth Orton 2027",
+    "Description": "Frontier Touring · 4 upcoming listed date(s). First listed: 2027-03-17. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/beth-orton-QYdzywN/Beth Orton 27_1080x1080_No Datesjpg.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798657365,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bethorton",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-17",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-23"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-17",
+        "Venue": "City Recital Hall, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-19",
+        "Venue": "The Forum, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-20",
+        "Venue": "The Princess Theatre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-23",
+        "Venue": "Astor Theatre, Perth",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_ad60fd09ffa9a4c51383",
+    "Title": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
+    "Description": "“When you write a song, you want it to apply to as many people as possible.”",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798654104,
+    "SourceURL": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7b96da63cad49c52abf5",
+    "Title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+    "Description": "Travis Kelce is fresh off his first Swiftmas as a married man, and on the latest episode of New Heights, he shared some of the gifts he and Taylor Swift received from family over the holidays.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798653951,
+    "SourceURL": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_127e73b470487b4f1c3f",
+    "Title": "Neil Young Plots “Canada United Tour”",
+    "Description": "Neil Young is eyeing a return to the road for what he’s dubbed the “Canada United Tour.” In a post on Neil Young Archives, the 81-year-old Ontario native detailed the proposed trek, which is “now under consideration.” Young said he is currently exploring potential routing for a run of shows…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Neil-Young.jpeg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Neil-Young-Canada-tour.jpg?quality=80",
+      "https://consequence.net/wp-content/uploads/2026/12/Neil-Young-Canada-tour.jpg?quality=80&w=878"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798653889,
+    "SourceURL": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b730d67b0cb1df098da9",
+    "Title": "The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song",
+    "Description": "The Red Clay Strays are being sued for copyright infringement over a song off their 2024 breakout album Made by These Moments.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798652282,
+    "SourceURL": "https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_d17c042d9128dd1ca74f",
+    "Title": "The Songs With the Most Weeks at No. 1 on Every Billboard Airplay Chart",
+    "Description": "Like a brightly shining star atop a Christmas tree, Mariah Carey’s “All I Want for Christmas Is You” has spent a record 65 weeks at No. 1 on Billboard’s Holiday Airplay chart. Not only is the total a best for that Yuletide list, it marks the most time spent at No. 1 on any Billboard radio-based ranking.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798651601,
+    "SourceURL": "https://www.billboard.com/lists/songs-most-weeks-number-one-every-billboard-airplay-chart/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3c963b0e3dcb6b32a7fd",
+    "Title": "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
+    "Description": "As Avengers: Doomsday basks in a record box-office debut, the film helps rally another debut: Madvillain’s “All Caps” on Billboard‘s Hot R&B/Hip-Hop Songs chart, bringing the group and its members, MF DOOM and Madlib, to the chart for the first time.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798650171,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bf4cf6136b4e238c5bb7",
+    "Title": "Becky G Talks Coachella, New Music & Her Favorite New Year’s Eve Memory",
+    "Description": "Becky G reflects on a year of dreams coming true—and what she’s manifesting next—as she talks about her Coachella lineup announcement, her proudest creative milestone this year, and the mindset shift she’s carrying into 2026. In the interview, she explains why her new album Baraja Bendita feels like her proudest body of work yet, shares her favorite throwback New Year’s Eve memory of dancing in her grandma’s living room with family, reveals her 2026 mantra of leaving people-pleasing behind and g",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798650000,
+    "SourceURL": "https://www.billboard.com/video/becky-g-interview-2026/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8e2978aa97799b49a83a",
+    "Title": "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
+    "Description": "Bruno Mars’ “I Just Might” breaks the record for the longest-leading No. 1 on Billboard’s Hot R&B Songs chart, claiming an unprecedented 49th week at the summit of the 12-year-old ranking. With the feat, on the chart dated Jan. 2, 2027, “I Just Might” overtakes the 48-week reign of The Weeknd’s “Blinding Lights” in 2020-21.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798649520,
+    "SourceURL": "https://www.billboard.com/music/chart-beat/bruno-mars-just-might-number-1-record-hot-rb-songs-chart-1236414955/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_bbf3a4bb51a2310036da",
+    "Title": "Zach Bryan Reveals Wife Samantha Is Expecting Their First Baby: ‘Haven’t Stopped Smiling in Months’",
+    "Description": "Zach Bryan is going to be a dad.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798649181,
+    "SourceURL": "https://www.billboard.com/music/music-news/zach-bryan-wife-samantha-pregnant-couple-first-baby-1236414952/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ea642145f92ad8ae0e45",
+    "Title": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
+    "Description": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12, 2027",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798649175,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_101127cdfee3ed262c8a",
+    "Title": "‘GTA 6’ star Dylan Rourke names Fat Dog’s ‘Cancel Me (I’m Tired)’ his album of the year",
+    "Description": "Grand Theft Auto 6 star Dylan Rourke has singled out Fat Dog’s ‘Cancel Me (I’m Tired)’ as his favourite record of 2026.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2025/04/NMEAR_NME-FAT-DOG-THE-COVER-2024-2-CREDIT-SAM-KEELER@2000x1270.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798648521,
+    "SourceURL": "https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_dac000e8675be6e875fa",
+    "Title": "Patti Smith: Year of Horses Coming to Theaters in February 2027",
+    "Description": "Patti Smith: Year of Horses, a new concert documentary chronicling the live tour and performance of her seminal album Horses, will be released in theaters on February 12th, 2027. Directed by longtime collaborator Steven Sebring, the film includes a full performance of the album captured at Los Angeles’ Wiltern Theater…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Patti-Smith-Year-of-Horses.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798645823,
+    "SourceURL": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0bf4143949c03a9a1618",
+    "Title": "SZA shares long-awaited ‘Low’ video with Travis Scott as she closes ‘SOS’ era",
+    "Description": "SZA has shared the long-awaited video for ‘Low’, featuring Travis Scott – check it out below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/sza_live_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798644330,
+    "SourceURL": "https://www.nme.com/news/music/sza-shares-long-awaited-low-video-with-travis-scott-as-she-closes-sos-era-3980045",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8ada06c6c9f83e461703",
+    "Title": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
+    "Description": "The musician married his now-wife Samantha Leonard during a private ceremony in San Sebastian, Spain last December",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798643615,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5434a11bc4f4e287e759",
+    "Title": "The Defining Moments for Reparto Music in 2026",
+    "Description": "Reparto — a genre that was once not supported in Cuba because of its explicit lyrics that often reflected the poverty, struggles and street life of the island’s marginalized neighborhoods — has become one of the fastest-growing movements in 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798642800,
+    "SourceURL": "https://www.billboard.com/lists/cuba-reparto-music-defining-moments/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_1f248e72980b6f46e0bd",
+    "Title": "EXO’s Baekhyun, Chen and Xiumin to officially leave group",
+    "Description": "EXO’s Baekhyun, Chen and Xiumin are officially leaving the group, SM Entertainment has confirmed.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Baekhyun_Chen_Xiumin.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798641439,
+    "SourceURL": "https://www.nme.com/news/music/exos-baekhyun-chen-and-xiumin-to-officially-leave-group-3980041",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_322d886384b2f02169df",
+    "Title": "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
+    "Description": "Just days before the end of a year in which by Taracá — an album rooted in the traditions of Uruguayan folk music — earned him two Grammy nominations, Jorge Drexler is making me a cup of coffee in his studio in Madrid’s Chueca neighborhood. We sit down to chat next to a display case holding several of his Latin Grammys, along with the Oscar and Goya awards he won in 2005 and 2011, respectively, both for best original song.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798639200,
+    "SourceURL": "https://www.billboard.com/music/latin/jorge-drexler-taraca-grammy-nominations-2027-interview-1236414595/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0286892d9ce81f9915f2",
+    "Title": "Northern Soul legend and Wigan Casino DJ Russ Winstanley dies aged 74: “The heart of the casino”",
+    "Description": "Russ Winstanley, the legendary Northern Soul DJ and founder of Wigan Casino’s famous all-nighters, has died at the age of 74.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2024/09/NME-news-breaking-1.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798633064,
+    "SourceURL": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_690df43bbdbe39fc2bf0",
+    "Title": "David Bowie’s son Duncan Jones shares interview showing what his father was really like in private",
+    "Description": "David Bowie’s son Duncan Jones has shared an archive interview with his late father that he believes offers a particularly authentic glimpse of the musician away from his public persona.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/duncan_jones_david_bowie.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798630691,
+    "SourceURL": "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_6be8f447e0ad6a8966bd",
     "Title": "Jonah Kagen 2027",
     "Description": "Frontier Touring · 5 upcoming listed date(s). First listed: 2027-04-09. Check the official page for latest status.",
@@ -333,7 +775,7 @@
   {
     "id": "news_42f78494e9f5e1e36af6",
     "Title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-    "Description": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain",
+    "Description": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’” said Cain",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -675,7 +1117,7 @@
   {
     "id": "news_dedc5a4cec03ea6927ca",
     "Title": "Mazzy Star’s Suki Ewers Dead at 66",
-    "Description": "Multi-instrumentalist was previously a member of Opal, which became the \"Fade Into You\" band",
+    "Description": "Multi-instrumentalist was previously a member of Opal, which became the “Fade Into You” band",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -893,10 +1335,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/future_rapper_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798558406,
     "SourceURL": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -919,7 +1361,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/justin_hawkins_darkness.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798553635,
     "SourceURL": "https://www.nme.com/news/music/the-darkness-justin-hawkins-upcoming-solo-album-teenage-fanclub-art-project-3980006",
     "Category": "Releases News",
@@ -1219,30 +1661,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_53b08384a685b2ed6722",
-    "Title": "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
-    "Description": "Beginning with Debby Boone’s “You Light Up My Life” in 1977, a relatively select few smashes have led the Billboard Hot 100 for at least 10 weeks. How few? Just a mere 4% of all Hot 100 No. 1s dating to the chart’s launch on Aug. 4, 1958, have earned the achievement.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798481531,
-    "SourceURL": "https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9641fc787416141dd9ca",
-    "Title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
-    "Description": "Mariah Carey‘s “All I Want for Christmas Is You” sleighs to (and slays for) a 26th total week at No. 1 on the Billboard Hot 100.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798480238,
-    "SourceURL": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_23e6cd9d09c80872727b",
     "Title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
     "Description": "After weeks of uncertainty and the cancellation of two concerts, Shakira’s return to Brazil is taking shape. Preparations are underway for the remaining dates of her “Las Mujeres Ya No Lloran World Tour” in the country, with stage construction already in progress in Fortaleza. According to Billboard Brasil, production crews…",
@@ -1265,30 +1683,6 @@
     "Author": "Rolling Stone",
     "Date": 1798479873,
     "SourceURL": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_afa7453e3bcf7b9a18a5",
-    "Title": "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
-    "Description": "For an eighth consecutive year, Karol G reigns atop Billboard’s year-end Top Latin Artists — Female chart, extending a winning streak that began in 2019. And what a year it’s been for La Bichota and the genre she continues to propel around the globe.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798478941,
-    "SourceURL": "https://www.billboard.com/lists/top-latin-artists-female-year-end-chart-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_144cd59d2b45963d10fa",
-    "Title": "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
-    "Description": "Jelly Roll is learning the hard way that losing weight, and keeping it off, is a full-time commitment. The country superstar, who has been chronicling his weight loss journey for fans over the past three years, made a difficult confession earlier this month when he said he’d gained back a substantial amount of the weight he’d lost.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798478648,
-    "SourceURL": "https://www.billboard.com/music/country/jelly-roll-boxing-ring-workout-video-1236413806/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1333,18 +1727,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_1628fdedef711f3fb338",
-    "Title": "10 Things You Should Know About Bing Crosby, Who Has the No. 1 Album on the Billboard 200",
-    "Description": "As Billboard reported on Sunday (Dec. 27), Bing Crosby’s Ultimate Christmas moves up to No. 1 on the Billboard 200 dated Jan. 2, 2027. Crosby’s collection dethrones Olivia Rodrigo’s you seem pretty sad for a girl so in love. Rodrigo was born in February 2003, nearly 100 years after Crosby’s birth in May 1903.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798477901,
-    "SourceURL": "https://www.billboard.com/lists/bing-crosby-fun-facts-to-know/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_bf9924ecb9d18c94abd0",
     "Title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
     "Description": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
@@ -1373,18 +1755,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_6ef8db0125a4dd4c4410",
-    "Title": "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
-    "Description": "Alex Warren’s “Ordinary” breaks the record for the most weeks spent at No. 1 on Billboard’s Adult Contemporary radio airplay chart, adding a 58th frame atop the list (dated Jan. 2, 2027).",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798475418,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/alex-warren-ordinary-number-1-record-weeks-adult-contemporary-1236413779/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_3069d0019d3e2b1019fa",
     "Title": "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
     "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms Nine Days opened Bourbon & Beyond 2026 with thousands of people singing along and a malfunctioning stage clock that nearly landed them in trouble with the stage manager. Later that afternoon, Matt Hansen would take the stage with a billion streams under his belt…",
@@ -1396,18 +1766,6 @@
     "Date": 1798474363,
     "SourceURL": "https://consequence.net/2026/12/nine-days-story-of-a-girl-matt-hansen-podcast/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_84a981148db71c796e70",
-    "Title": "A Complete List of BLACKPINK’s Solo Projects (So Far)",
-    "Description": "As a group, BLACKPINK is a force to be reckoned with. But individually, bandmates ROSÉ, JENNIE, JISOO and LISA are powerful singers, songwriters and performers in their own right, something they’ve each proven at different points by nurturing their solo careers in addition to fulfilling their girl group duties.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798472979,
-    "SourceURL": "https://www.billboard.com/lists/blackpink-members-solo-projects-list/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1427,18 +1785,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_c1f615cd0e4decc56baf",
-    "Title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
-    "Description": "Greg Roberts, the founding drummer of Mick Jones’ post-Clash hip-hop rock outfit Big Audio Dynamite has died at 70. The news was shared by Roberts’ post-B.A.D. band, Dreadzone, who wrote in an Instagram post that the English musician passed away following a short illness.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798471761,
-    "SourceURL": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_1afb0a462668bfb431e1",
     "Title": "Harry Styles Gives a Peek Inside the ‘Kissco’ Sessions in Surprise ‘Berlin, Berlin’ Video",
     "Description": "The 10-minute video posted to Styles’ social media shows the recording sessions behind his fourth record, Kiss All the Time. Disco, Occasionally",
@@ -1448,18 +1794,6 @@
     "Date": 1798470618,
     "SourceURL": "https://www.rollingstone.com/music/music-news/harry-styles-berlin-berlin-music-video-1235683967/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6a7e0b55508f74119da7",
-    "Title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
-    "Description": "Jan. 21! No wait, Feb. 4! Scratch that — make it March 25! Never mind! It’s a surprise release! Whew! Keeping up with new album announcements from your favorite artists can sometimes be difficult, what with delayed release dates, unexpected announcements in which new projects drop within a matter of days, and of course, completely out of the blue surprise albums!",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798470555,
-    "SourceURL": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -1488,18 +1822,6 @@
     "Date": 1798467787,
     "SourceURL": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e6d381042199416322ac",
-    "Title": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
-    "Description": "A seven-member songwriting collective is shortlisted for an Oscar for best original song. Dernst Emile II (D’Mile), Lady Gaga, Jaylah Hickmon (Doechii), Jayda Love, Bruno Mars, Henry Walter (Cirkut) and Andrew Watt are on the shortlist, which was announced on Dec. 15, for co-writing “Runway” from The Devil Wears Prada 2.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798466400,
-    "SourceURL": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2859,445 +3181,5 @@
     "SourceURL": "https://www.rollingstone.com/music/music-news/jonas-brothers-cover-frankie-valli-in-new-jersey-1235681626/",
     "Category": "News",
     "MusicRelevant": true
-  },
-  {
-    "id": "news_b3893484dcf29d44d2e1",
-    "Title": "Solange Launches A Seat at the Table Archive",
-    "Description": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2a979b7e6ad9eef5580c26/master/pass/GettyImages-894715796.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797952810,
-    "SourceURL": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4710620f627ee362bd6d",
-    "Title": "Jay-Z’s daughter Rumi Carter narrates rapper’s journey to Super Bowl Halftime Show in new trailer: “He made every stop count”",
-    "Description": "Jay-Z’s nine-year-old daughter Rumi Carter has narrated a new trailer for his upcoming Super Bowl Halftime Show – watch it below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/jayz_rumi_superbowl.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797950370,
-    "SourceURL": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ef6f9e58753ab89af3a5",
-    "Title": "Mining Metal: 10 Best Underground Metal Albums of 2026",
-    "Description": "Mining Metal is a monthly column from Heavy Consequence contributing writers Langdon Hickman and Colin Dempsey. The focus is on noteworthy new music emerging from the non-mainstream metal scene, highlighting releases from small and independent labels — or even releases from unsigned acts. I’d rather read every Brandon Sanderson book…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Best-Underground-Metal-Albums-of.png"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797950188,
-    "SourceURL": "https://consequence.net/2026/12/mining-metal-10-best-2026/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3b54e96145500115b5c9",
-    "Title": "Check out New York Mayor Zohran Mamdani’s top 10 songs of 2026",
-    "Description": "New York City Mayor Zohran Mamdani has revealed his top 10 songs of 2026. Check out the playlist below.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/NewYorkCityMayorZohranMamdanitop10songsoftheyear-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797949015,
-    "SourceURL": "https://www.nme.com/news/music/check-out-new-york-mayor-zohran-mamdanis-top-10-songs-of-2026-3979643",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_cd99c25310519f69823e",
-    "Title": "Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’",
-    "Description": "The Beatles, Cat Stevens, Spice Girls, Eminem, and Notorious B.I.G. are among the artists who made the model/actor/musician’s list",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797948232,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c8b6dc5e2493dbd712cd",
-    "Title": "Olivia Rodrigo says “women had more autonomy and rights over their bodies in America in the ’90s” than they do today",
-    "Description": "Olivia Rodrigo has spoken out about the rollback of reproductive rights in the United States, arguing that women had greater bodily autonomy in the ’90s than they do today.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/olivia_rodrigo_2026-1.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797945486,
-    "SourceURL": "https://www.nme.com/news/music/olivia-rodrigo-women-more-autonomy-rights-bodies-america-90s-than-today-3979650",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_55211721fac56e4c470a",
-    "Title": "New Spinal Tap-inspired study finds that heavy metal singers are in fact more cursed than drummers",
-    "Description": "A new study inspired by the 1984 mockumentary This Is Spinal Tap has found that heavy metal singers die at a higher rate than their bands’ drummers.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/spinal_tap_1984.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797939017,
-    "SourceURL": "https://www.nme.com/news/music/spinal-tap-study-finds-heavy-metal-singers-more-cursed-than-drummers-3979636",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2b119488b1c87c4a9991",
-    "Title": "A24 debunks viral rumour that Frank Ocean is releasing his mystery film project this Christmas",
-    "Description": "A24 have debunked rumours they’re releasing Frank Ocean’s mystery movie project in US cinemas this Christmas day.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Frank-Ocean-2021.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1797938337,
-    "SourceURL": "https://www.nme.com/news/film/frank-ocean-a24-directorial-debut-film-christmas-release-rumour-debunked-3979632",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_469ba0f0a0239e1ebace",
-    "Title": "Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game",
-    "Description": "The pop star went full Kansas City red with her festive attire as the team took on the New England Patriots",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797928566,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_187165c15753fa0fcb8e",
-    "Title": "David Kushner 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/davidkushner",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-06-10",
-      "2027-06-12",
-      "2027-06-13",
-      "2027-06-15",
-      "2027-06-17",
-      "2027-06-19"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-06-10",
-        "Venue": "ICF: WAREHOUSE, Perth",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-12",
-        "Venue": "Enmore Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-13",
-        "Venue": "The Fortitude Music Hall, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-15",
-        "Venue": "Palais Theatre, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-17",
-        "Venue": "Hindley Street Music Hall, Adelaide",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-19",
-        "Venue": "Powerstation, Auckland",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_390ea3588541ac127f96",
-    "Title": "Macklemore 2027",
-    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/macklemore",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-06-06",
-      "2027-06-08",
-      "2027-06-09",
-      "2027-06-11",
-      "2027-06-14",
-      "2027-06-18",
-      "2027-06-20",
-      "2027-06-23"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-06-06",
-        "Venue": "Wolfbrook Arena, Christchurch",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-08",
-        "Venue": "TSB Arena, Wellington",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-09",
-        "Venue": "Spark Arena, Auckland",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-11",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-14",
-        "Venue": "Brisbane Entertainment Centre, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-18",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-20",
-        "Venue": "Adelaide Entertainment Centre, Adelaide",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-06-23",
-        "Venue": "RAC Arena , Perth",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_e510f4ca1a4ea79611e7",
-    "Title": "Pitbull 2027",
-    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/pitbull",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-09-11",
-      "2027-09-14",
-      "2027-09-15",
-      "2027-09-17",
-      "2027-09-18",
-      "2027-09-21",
-      "2027-09-22",
-      "2027-09-24",
-      "2027-09-25"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-09-11",
-        "Venue": "RAC Arena , Perth",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-14",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-15",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-17",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-18",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-21",
-        "Venue": "Brisbane Entertainment Centre, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-22",
-        "Venue": "Brisbane Entertainment Centre, Brisbane",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-24",
-        "Venue": "Spark Arena, Auckland",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-09-25",
-        "Venue": "Spark Arena, Auckland",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_c1e957a5b465848dd30a",
-    "Title": "Gracie Abrams 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-07-27",
-      "2027-07-28",
-      "2027-07-30",
-      "2027-08-03",
-      "2027-08-04",
-      "2027-08-06"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-07-27",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-07-28",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-07-30",
-        "Venue": "Rod Laver Arena, Melbourne",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-08-03",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-08-04",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-08-06",
-        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_3e6a72f4f773d7c0f624",
-    "Title": "Dylan 2027",
-    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/dylan",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-05-04",
-      "2027-05-06",
-      "2027-05-08"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-05-04",
-        "Venue": "The Night Cat, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-06",
-        "Venue": "Oxford Art Factory, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-05-08",
-        "Venue": "Crowbar, Brisbane",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "event_0336159502e5182248cd",
-    "Title": "Dove Ellis 2027",
-    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797917761,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/doveellis",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-03-04",
-      "2027-03-08"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-03-04",
-        "Venue": "Max Watt's Melbourne, Melbourne",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-03-08",
-        "Venue": "Oxford Art Factory, Sydney",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
   }
 ]
