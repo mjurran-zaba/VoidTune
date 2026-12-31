@@ -20,6 +20,181 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_69b95df85380f0edec44",
+    "Title": "Bella Kay 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798718192,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/bellakay",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-04-26",
+      "2027-04-28",
+      "2027-04-30",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-05"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-04-26",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-28",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-04-30",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-02",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-03",
+        "Venue": "Forum, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-05-05",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_913e881dd54361a7e743",
+    "Title": "ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home",
+    "Description": "ADÉLA has spoken out about invasive fan behaviour after strangers turned up at her family home over the Christmas period.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/adela_live_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798716782,
+    "SourceURL": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8ee0908fa6f2d43038e7",
+    "Title": "Goldie and ‘Wallace & Gromit’ creator Nick Park among those recognised in New Year Honours 2027",
+    "Description": "Goldie, Wallace & Gromit creator Nick Park and comedian Sarah Millican are among those recognised in the King’s New Year Honours list for 2027.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Matt_Crossick_Ian_West.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798714054,
+    "SourceURL": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6f310b1bee3c8feafe9d",
+    "Title": "Watch Tinashe document the making of ‘Popstar’ in new short film",
+    "Description": "Tinashe has shared a new behind-the-scenes documentary charting the making of ‘Popstar’, NME’s album of the year for 2026 – watch it below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/tinashe_photo_2026.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798712010,
+    "SourceURL": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9066302ba6d755085010",
+    "Title": "Robbie Williams defends Justin Timberlake following documentary backlash: “Have we lost our minds?”",
+    "Description": "Robbie Williams has defended Justin Timberlake in a lengthy statement following the backlash to the latter’s recent documentary series.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2026/12/Emilee_Chinn_Matt_Winkelmeyer.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798709976,
+    "SourceURL": "https://www.nme.com/news/music/robbie-williams-defends-justin-timberlake-documentary-backlash-lost-our-minds-3980076",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_cc71038beedccebc2a29",
+    "Title": "Shihad Saluted With New Zealand’s Order of Merit",
+    "Description": "When New Zealand’s New Year honors list rolled out today, the beloved rockers were awarded the Order of Merit, for services to music.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798693271,
+    "SourceURL": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_baea16732b88cd173cf6",
+    "Title": "Mawih Tuangkan Doa untuk Ibu lewat Singel 1 Triliun Miliar Juta Doa untuk Ibu",
+    "Description": "Mawih, proyek musik solo Ramadhan Fajar Anggoro asal Tangerang Selatan, kembali menghadirkan karya terbaru melalui singel berjudul “1 Triliun Miliar Juta Doa untuk Ibu” pada Jumat (18/12). Ditulis berdasarkan pengalaman personal, lagu ini mengangkat kisah saat sang ibu jatuh sakit dan harus menjalani proses pemulihan. Melalui karya tersebut, Mawih mencoba menuangkan perasaan kehilangan, kecemasan, hingga upaya menerima keadaan sembari berharap sang ibu dapat kembali pulih.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-58.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798693203,
+    "SourceURL": "https://pophariini.com/news/mawih-tuangkan-doa-untuk-ibu-lewat-singel-1-triliun-miliar-juta-doa-untuk-ibu/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e28d472a9a1c6ae0ea6d",
+    "Title": "The Who Are Working on a New Album",
+    "Description": "The Who have begun work on a new studio album slated for release in spring 2027. Pete Townshend shared news of the forthcoming project in a post on Instagram on Wednesday, revealing that the band has signed a deal with Vertigo Records “to make a collection of songs.” The release…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/The-Who.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798687895,
+    "SourceURL": "https://consequence.net/2026/12/the-who-new-album/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_6b32a816968f82f4ede1",
+    "Title": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+    "Description": "Rapper Lil Tony has been arrested in connection with a deadly shooting that took place in Atlanta last year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798680327,
+    "SourceURL": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9e878d9f409446891fc",
+    "Title": "Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame",
+    "Description": "The artist reflected on the massive success of Prima, sticking to her guts, and the price of pop stardom",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798679961,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_187165c15753fa0fcb8e",
     "Title": "David Kushner 2027",
     "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
@@ -845,10 +1020,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Baekhyun_Chen_Xiumin.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798641439,
     "SourceURL": "https://www.nme.com/news/music/exos-baekhyun-chen-and-xiumin-to-officially-leave-group-3980041",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -871,10 +1046,10 @@
       "https://www.nme.com/wp-content/uploads/2024/09/NME-news-breaking-1.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798633064,
     "SourceURL": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -885,10 +1060,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/duncan_jones_david_bowie.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798630691,
     "SourceURL": "https://www.nme.com/news/music/david-bowie-son-duncan-jones-shares-interview-father-really-like-3980034",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1132,7 +1307,7 @@
       "https://www.nme.com/wp-content/uploads/2026/12/polly_harvey_photo.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798628694,
     "SourceURL": "https://www.nme.com/news/music/pj-harvey-shares-end-of-year-playlist-kim-gordon-fontaines-d-c-update-new-album-3980031",
     "Category": "Releases News",
@@ -1966,18 +2141,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0561f7669e4ce805ff53",
-    "Title": "Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance",
-    "Description": "Ask Riley Green to pick one word to describe his 2026 and he considers for a minute before settling on “epic.”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798498173,
-    "SourceURL": "https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_f8adc220c90b65839fc1",
     "Title": "Noah Kahan Pens Heartfelt Letter to Fans and 2026: ‘I Feel Like the Luckiest Man Alive’",
     "Description": "Kahan showed gratitude for his fans and tremendous year, which included his \"ugly ass\" appearing on the cover of Rolling Stone this June",
@@ -1986,18 +2149,6 @@
     "Author": "Rolling Stone",
     "Date": 1798497344,
     "SourceURL": "https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_588034746d4f2428b4b3",
-    "Title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
-    "Description": "Zac Brown and Kendra Scott are going their separate ways.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798495281,
-    "SourceURL": "https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -3228,62 +3379,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_e053edb9aaa8fefac567",
-    "Title": "London Mayor Sadiq Khan takes powers to overrule councils that block live music venues",
-    "Description": "London Mayor Sadiq Khan has launched a new licensing policy that will allow him to overrule councils that block applications from live music venues.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/sadiq_khan_mayor.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798021856,
-    "SourceURL": "https://www.nme.com/news/music/london-mayor-sadiq-khan-powers-overrule-councils-block-live-music-venues-3979743",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_dc72da9ca3944aefb2d8",
-    "Title": "Jack Black pitches “full-on heavy metal rock opera” to Celine Dion: “Who wouldn’t want tickets to that?”",
-    "Description": "Jack Black has pitched a “heavy metal rock opera” to Celine Dion, after the pair were spotted headbanging together at a Metallica show.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/JackBlackpitchesCelineDionheavymetalrockopera-news-story.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798021605,
-    "SourceURL": "https://www.nme.com/news/music/jack-black-pitches-full-on-heavy-metal-rock-opera-to-celine-dion-who-wouldnt-want-tickets-to-that-3979732",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_978a0e8bcdad7d27e142",
-    "Title": "Prime Minister Andy Burnham says his kids introduced him to Phoebe Bridgers’ “lovely” music",
-    "Description": "Prime Minister Andy Burnham has revealed that his children introduced him to the music of Phoebe Bridgers.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Alastair_Grant_Amy_Sussman.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798018236,
-    "SourceURL": "https://www.nme.com/news/music/prime-minister-andy-burnham-kids-introduced-him-phoebe-bridgers-lovely-music-3979726",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3b155e8095518bd97b92",
-    "Title": "Charli XCX responds to Sky Ferreira’s ‘Wuthering Heights’ songwriting credits claims: “It’s hurtful and destructive”",
-    "Description": "Charli XCX has responded to renewed claims from Sky Ferreira that she was not properly credited for her contributions to the ‘Wuthering Heights’ soundtrack.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Chloe_Kern_Jed_Cullen_Dave_Benett.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798013941,
-    "SourceURL": "https://www.nme.com/news/music/charli-xcx-responds-sky-ferreira-wuthering-heights-songwriting-credits-claims-hurtful-destructive-3979717",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_be8845cf446e6486dda1",
     "Title": "Vhanz Garap Mandiri Album Perdana BERKAH DARI UNDERGROUND",
     "Description": "Vhanz, produser sekaligus anggota kolektif hip-hop PORIS, merilis album solo perdananya bertajuk BERKAH DARI UNDERGROUND pada 18 Desember 2026. Berisi 11 lagu, album ini dikerjakan secara mandiri oleh Vhanz, mulai dari komposisi, penulisan lirik, produksi musik, hingga proses mixing dan mastering.",
@@ -3319,57 +3414,6 @@
     "Date": 1797993904,
     "SourceURL": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
     "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4071a5297cdadf68c655",
-    "Title": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
-    "Description": "The star discussed his June 2024 stop in Apple TV documentary Timberlake",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797991712,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4e2aa905b5a6e52412dd",
-    "Title": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
-    "Description": "The former rapper was 23 when he was convicted of firing a gun in a packed New York City nightclub in 1999",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797985362,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a9bf2e974f096c687a56",
-    "Title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
-    "Description": "Ferreira renewed allegations that she wasn’t properly credited for her Wuthering Heights contributions, and claimed she was “treated like garbage”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797979149,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_049a5dc1f998ca4c7e01",
-    "Title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
-    "Description": "Ferriera also posted audio snippets, lyric drafts, and what seem to be private texts between her and Charli XCX to back up her claims.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/sky-Ferreira-charli-xcx.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/sky-ferreira-leash.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797975438,
-    "SourceURL": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
-    "Category": "Discovery",
     "MusicRelevant": true
   }
 ]
