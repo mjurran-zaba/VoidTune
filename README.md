@@ -57,6 +57,10 @@ I forked ArchiveTune after getting tired of playback buffering on my own connect
 - **Making it yours** — Themes and player layouts can be changed quite a bit. There are widgets, Android Auto support, and TV builds too, plus translations for a bunch of languages.
 - **Backup** — Settings and library data can be backed up and restored. The audio files themselves are not inside the backup, so downloaded songs are downloaded again after a restore.
 
+<p align="center">
+  <img src="assets/voidtune-localization-candles.png" alt="Localization coverage by language" width="720" />
+</p>
+
 ## Download
 
 New builds are posted on [GitHub Releases](https://github.com/mjurran-zaba/VoidTune/releases). There are two flavors:
