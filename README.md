@@ -7,13 +7,17 @@ VoidTune is the music player I use every day on my phone. It plays music from Yo
 I forked ArchiveTune after getting tired of playback buffering on my own connection, then kept fixing the small things I ran into daily. Some changes are tiny. Some are not. This repo is where they ended up.
 
 <p align="center">
-  <a href="https://github.com/mjurran-zaba/VoidTune/releases"><img src="https://img.shields.io/github/v/release/mjurran-zaba/VoidTune?style=for-the-badge" alt="Latest release" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/mjurran-zaba/VoidTune?style=for-the-badge" alt="License: GPL-3.0" /></a>
-  <img src="https://img.shields.io/badge/Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Requires Android 8.0 or higher" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <a href="https://github.com/mjurran-zaba/VoidTune/releases"><img src="https://img.shields.io/github/v/release/mjurran-zaba/VoidTune?style=flat-square&label=RELEASE&labelColor=23262B&color=0DA58C" alt="Latest release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mjurran-zaba/VoidTune?style=flat-square&label=LICENSE&labelColor=23262B&color=0DA58C" alt="License: GPL-3.0" /></a>
+  <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0DA58C?style=flat-square&labelColor=23262B" alt="Requires Android 8.0 or higher" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+<p align="center">
+  <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" width="172" />
 </p>
 
 ## Preview
