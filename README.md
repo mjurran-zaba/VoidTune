@@ -6,9 +6,49 @@ VoidTune is the music player I use every day on my phone. It plays music from Yo
 
 I forked ArchiveTune after getting tired of playback buffering on my own connection, then kept fixing the small things I ran into daily. Some changes are tiny. Some are not. This repo is where they ended up.
 
-<p align="center">
-  <img src="assets/voidtune-badges-bento2.png" alt="Badges: latest release, license, languages, features, and build tech stack" width="720" />
-</p>
+<table align="center" border="0" cellspacing="14" cellpadding="6">
+  <tr>
+    <td rowspan="2" valign="middle" align="center">
+      <b>LATEST RELEASE</b><br /><br />
+      <a href="https://github.com/mjurran-zaba/VoidTune/releases"><img src="https://img.shields.io/github/v/release/mjurran-zaba/VoidTune?style=flat-square&label=RELEASE&labelColor=23262B&color=0DA58C" alt="Latest release" height="38" /></a><br /><br />
+      <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" height="34" />
+    </td>
+    <td align="center">
+      <a href="LICENSE"><img src="https://img.shields.io/github/license/mjurran-zaba/VoidTune?style=flat-square&label=LICENSE&labelColor=23262B&color=0DA58C" alt="License: GPL-3.0" height="28" /></a>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/46%20LANGUAGES-0DA58C?style=flat-square&labelColor=23262B" alt="46 languages" height="28" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0DA58C?style=flat-square&labelColor=23262B" alt="Requires Android 8.0 or higher" height="28" />
+    </td>
+    <td align="center">
+      <a href="https://github.com/mjurran-zaba/VoidTune/pulls"><img src="https://img.shields.io/badge/PRs%20WELCOME-0DA58C?style=flat-square&labelColor=23262B" alt="Pull requests welcome" height="28" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/NO%20ADS-0DA58C?style=flat-square&labelColor=23262B" alt="No ads" height="32" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/NO%20LOGIN-0DA58C?style=flat-square&labelColor=23262B" alt="No login required, guest mode works" height="32" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/OFFLINE%20DOWNLOADS-0DA58C?style=flat-square&labelColor=23262B" alt="Offline downloads" height="32" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <b>TECH STACK</b><br />
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" height="24" />&nbsp;
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="24" />&nbsp;
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="24" />&nbsp;
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" height="24" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=pPS2NO2RRt4"><img src="assets/voidtune-promo-poster-yt.jpg" alt="Watch the VoidTune promo video on YouTube" width="720" /></a><br />
