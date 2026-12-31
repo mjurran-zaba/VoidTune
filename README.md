@@ -12,12 +12,18 @@ I forked ArchiveTune after getting tired of playback buffering on my own connect
   <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0DA58C?style=flat-square&labelColor=23262B" alt="Requires Android 8.0 or higher" />
 </p>
 <p align="center">
+  <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" height="36" style="vertical-align: middle;" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 <p align="center">
-  <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" width="172" />
+  <img src="https://img.shields.io/badge/NO%20ADS-0DA58C?style=flat-square&labelColor=23262B" alt="No ads" />
+  <img src="https://img.shields.io/badge/NO%20LOGIN-0DA58C?style=flat-square&labelColor=23262B" alt="No login required, guest mode works" />
+  <img src="https://img.shields.io/badge/OFFLINE%20DOWNLOADS-0DA58C?style=flat-square&labelColor=23262B" alt="Offline downloads" />
+  <img src="https://img.shields.io/badge/46%20LANGUAGES-0DA58C?style=flat-square&labelColor=23262B" alt="46 languages" />
+  <a href="https://github.com/mjurran-zaba/VoidTune/pulls"><img src="https://img.shields.io/badge/PRs%20WELCOME-0DA58C?style=flat-square&labelColor=23262B" alt="Pull requests welcome" /></a>
 </p>
 
 <p align="center">
