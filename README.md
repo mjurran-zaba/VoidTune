@@ -105,6 +105,6 @@ Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE
 <p align="center">
   <img src="assets/voidtune-wordmark-dark.png#gh-light-mode-only" alt="VoidTune" width="320" />
   <img src="assets/voidtune-wordmark-light.png#gh-dark-mode-only" alt="VoidTune" width="320" /><br />
-  <img src="assets/voidtune-dance.gif" alt="Animated chibi dancers celebrating" width="320" /><br />
+  <img src="assets/voidtune-dance.gif" alt="Animated chibi dancers celebrating" width="720" /><br />
   <sub>Thanks for stopping by.</sub>
 </p>
