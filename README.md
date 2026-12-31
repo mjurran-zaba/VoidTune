@@ -20,12 +20,12 @@ I forked ArchiveTune after getting tired of playback buffering on my own connect
   <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" width="172" />
 </p>
 
-## Preview
-
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=pPS2NO2RRt4"><img src="assets/voidtune-promo-poster.jpg" alt="Watch the VoidTune promo video on YouTube" width="720" /></a><br />
+  <a href="https://www.youtube.com/watch?v=pPS2NO2RRt4"><img src="assets/voidtune-promo-poster-yt.jpg" alt="Watch the VoidTune promo video on YouTube" width="720" /></a><br />
   <sub><a href="https://www.youtube.com/watch?v=pPS2NO2RRt4">Watch the promo video on YouTube</a></sub>
 </p>
+
+## Preview
 
 <table align="center">
   <tr>
