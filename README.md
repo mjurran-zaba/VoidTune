@@ -7,7 +7,7 @@ VoidTune is the music player I use every day on my phone. It plays music from Yo
 I forked ArchiveTune after getting tired of playback buffering on my own connection, then kept fixing the small things I ran into daily. Some changes are tiny. Some are not. This repo is where they ended up.
 
 <p align="center">
-  <img src="assets/voidtune-badges-bento.png" alt="Badges: latest release, build tech stack, and features" width="720" />
+  <img src="assets/voidtune-badges-bento2.png" alt="Badges: latest release, license, languages, features, and build tech stack" width="720" />
 </p>
 
 <p align="center">
