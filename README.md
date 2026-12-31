@@ -22,6 +22,11 @@ I forked ArchiveTune after getting tired of playback buffering on my own connect
 
 ## Preview
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=pPS2NO2RRt4"><img src="assets/voidtune-promo-poster.jpg" alt="Watch the VoidTune promo video on YouTube" width="720" /></a><br />
+  <sub><a href="https://www.youtube.com/watch?v=pPS2NO2RRt4">Watch the promo video on YouTube</a></sub>
+</p>
+
 <table align="center">
   <tr>
     <td align="center"><img src="assets/preview/01-home-quick-picks.png" alt="Home screen with Quick picks" width="220" /><br /><sub>Home · Quick picks</sub></td>
