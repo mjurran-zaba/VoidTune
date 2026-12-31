@@ -10,20 +10,17 @@ I forked ArchiveTune after getting tired of playback buffering on my own connect
   <a href="https://github.com/mjurran-zaba/VoidTune/releases"><img src="https://img.shields.io/github/v/release/mjurran-zaba/VoidTune?style=flat-square&label=RELEASE&labelColor=23262B&color=0DA58C" alt="Latest release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/mjurran-zaba/VoidTune?style=flat-square&label=LICENSE&labelColor=23262B&color=0DA58C" alt="License: GPL-3.0" /></a>
   <img src="https://img.shields.io/badge/ANDROID-8.0%2B-0DA58C?style=flat-square&labelColor=23262B" alt="Requires Android 8.0 or higher" />
-</p>
-<p align="center">
-  <img src="assets/built-with-kotlin.svg" alt="Built with Kotlin" height="36" style="vertical-align: middle;" />
+  <br />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Built with Kotlin" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-<p align="center">
+  <br />
   <img src="https://img.shields.io/badge/YouTube%20Music-FF0000?style=flat-square&logo=youtubemusic&logoColor=white" alt="Plays from YouTube Music" />
   <img src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify playlist import" />
   <img src="https://img.shields.io/badge/Android%20Auto-4285F4?style=flat-square&logo=androidauto&logoColor=white" alt="Android Auto support" />
-</p>
-<p align="center">
+  <br />
   <img src="https://img.shields.io/badge/NO%20ADS-0DA58C?style=flat-square&labelColor=23262B" alt="No ads" />
   <img src="https://img.shields.io/badge/NO%20LOGIN-0DA58C?style=flat-square&labelColor=23262B" alt="No login required, guest mode works" />
   <img src="https://img.shields.io/badge/OFFLINE%20DOWNLOADS-0DA58C?style=flat-square&labelColor=23262B" alt="Offline downloads" />
