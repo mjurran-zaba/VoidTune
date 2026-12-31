@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="assets/voidtune-wordmark-dark.png#gh-light-mode-only" alt="VoidTune" width="420" />
-  <img src="assets/voidtune-wordmark-light.png#gh-dark-mode-only" alt="VoidTune" width="420" />
+  <img src="assets/voidtune-logo-blackbg-hd.gif" alt="VoidTune" width="360" />
 </p>
 
 VoidTune is the music player I use every day on my phone. It plays music from YouTube Music, can pull in your Spotify playlists, and works fine without an account if you just want to hit play and listen.
