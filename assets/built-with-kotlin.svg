@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 128" role="img" aria-label="Built with Kotlin">
+  <title>Built with Kotlin</title>
+  <defs>
+    <linearGradient id="tileGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7F52FF"/>
+      <stop offset="0.55" stop-color="#C711E1"/>
+      <stop offset="1" stop-color="#E2499B"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B14BF4"/>
+      <stop offset="0.6" stop-color="#E86CE0"/>
+      <stop offset="1" stop-color="#FF7AB8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="342" height="126" rx="25" fill="#11141B" stroke="#2A3040" stroke-width="2"/>
+  <rect x="18" y="18" width="92" height="92" rx="22" fill="url(#tileGrad)"/>
+  <path d="M24 24H0V0h24L12 12Z" fill="#FFFFFF" transform="translate(28 28) scale(3)"/>
+  <text x="128" y="58" font-family="Inter, Arial, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="0.2" fill="#A7B0BE">Built with</text>
+  <text x="126" y="101" font-family="Inter, Arial, Helvetica, sans-serif" font-size="41" font-weight="800" fill="url(#textGrad)">Kotlin</text>
+</svg>
