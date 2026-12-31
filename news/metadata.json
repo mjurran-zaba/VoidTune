@@ -20,6 +20,436 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "event_187165c15753fa0fcb8e",
+    "Title": "David Kushner 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-06-10. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/david-kushner-YgVgc17/DavidKushner27_1080x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/davidkushner",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-10",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-06-15",
+      "2027-06-17",
+      "2027-06-19"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-06-10",
+        "Venue": "ICF: WAREHOUSE, Perth",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-12",
+        "Venue": "Enmore Theatre, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-13",
+        "Venue": "The Fortitude Music Hall, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-15",
+        "Venue": "Palais Theatre, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-17",
+        "Venue": "Hindley Street Music Hall, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-19",
+        "Venue": "Powerstation, Auckland",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_390ea3588541ac127f96",
+    "Title": "Macklemore 2027",
+    "Description": "Frontier Touring · 8 upcoming listed date(s). First listed: 2027-06-06. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/macklemore-L4jufkT/327819312.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/macklemore",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-06-06",
+      "2027-06-08",
+      "2027-06-09",
+      "2027-06-11",
+      "2027-06-14",
+      "2027-06-18",
+      "2027-06-20",
+      "2027-06-23"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-06-06",
+        "Venue": "Wolfbrook Arena, Christchurch",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-08",
+        "Venue": "TSB Arena, Wellington",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-09",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-11",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-14",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-18",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-20",
+        "Venue": "Adelaide Entertainment Centre, Adelaide",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-06-23",
+        "Venue": "RAC Arena , Perth",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_e510f4ca1a4ea79611e7",
+    "Title": "Pitbull 2027",
+    "Description": "Frontier Touring · 9 upcoming listed date(s). First listed: 2027-09-11. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/pitbull-2027-hb765fv/PT7hfbgu79_1920x1080.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/pitbull",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-09-11",
+      "2027-09-14",
+      "2027-09-15",
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-24",
+      "2027-09-25"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-09-11",
+        "Venue": "RAC Arena , Perth",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-14",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-15",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-17",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-18",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-21",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-22",
+        "Venue": "Brisbane Entertainment Centre, Brisbane",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-24",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-09-25",
+        "Venue": "Spark Arena, Auckland",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_c1e957a5b465848dd30a",
+    "Title": "Gracie Abrams 2027",
+    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-07-27. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/gracie-abrams-2027/213123432.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/gracieabrams",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-07-27",
+      "2027-07-28",
+      "2027-07-30",
+      "2027-08-03",
+      "2027-08-04",
+      "2027-08-06"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-07-27",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-28",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-07-30",
+        "Venue": "Rod Laver Arena, Melbourne",
+        "Status": "Sold out"
+      },
+      {
+        "Date": "2027-08-03",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-08-04",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-08-06",
+        "Venue": "Afterpay Arena, Formerly known as Qudos Bank Arena |",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_3e6a72f4f773d7c0f624",
+    "Title": "Dylan 2027",
+    "Description": "Frontier Touring · 3 upcoming listed date(s). First listed: 2027-05-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dylan-2027/R6Ah7HG_Dylan_2027_Frontier_SquareND_1080x1080_V2.png"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/dylan",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-05-04",
+      "2027-05-06",
+      "2027-05-08"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-05-04",
+        "Venue": "The Night Cat, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-06",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-05-08",
+        "Venue": "Crowbar, Brisbane",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "event_0336159502e5182248cd",
+    "Title": "Dove Ellis 2027",
+    "Description": "Frontier Touring · 2 upcoming listed date(s). First listed: 2027-03-04. Check the official page for latest status.",
+    "ImageURL": [
+      "https://frontiertouringcom.coredna.site/files/images/pages/dove-ellis-JlGBqee/453432342.jpg"
+    ],
+    "Important": false,
+    "Author": "Frontier Touring",
+    "Date": 1798678421,
+    "DateNote": "First observed by VoidTune, not announcement date.",
+    "SourceURL": "https://www.frontiertouring.com/doveellis",
+    "Category": "Upcoming Tours",
+    "EventDates": [
+      "2027-03-04",
+      "2027-03-08"
+    ],
+    "EventItems": [
+      {
+        "Date": "2027-03-04",
+        "Venue": "Max Watt's Melbourne, Melbourne",
+        "Status": "Scheduled"
+      },
+      {
+        "Date": "2027-03-08",
+        "Venue": "Oxford Art Factory, Sydney",
+        "Status": "Scheduled"
+      }
+    ],
+    "SourceKind": "Official promoter"
+  },
+  {
+    "id": "news_6b1a485e3422bd0329db",
+    "Title": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
+    "Description": "The singer takes fans behind the scenes of her eighth studio album",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798672855,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_080a2b8dd3ec1669d5ec",
+    "Title": "St. Paul & The Broken Bones’ Paul Janeway on Onstage Danger, Proxy, and a Demanding Music Industry: Podcast",
+    "Description": "﻿ Listen via: Apple Podcasts | Spotify | Amazon Podcasts | More Platforms St. Paul & The Broken Bones now travel with their own ladder, and it’s not for the road crew. Frontman Paul Janeway had just finished scaling one in the middle of the crowd at Bourbon & Beyond 2026 when he caught up with Kyle…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/st.-paul-and-the-broken-bones-kyle-meredith-with-podcast-interview.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798670319,
+    "SourceURL": "https://consequence.net/2026/12/st-paul-the-broken-bones-proxy-ep-interview/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ddc869534da9d92332cb",
+    "Title": "12 Latin Songs to Ring in the New Year",
+    "Description": "To welcome 2027, Billboard has compiled a list of 12 songs to accompany the 12 chimes at midnight on New Year’s Eve. The selection includes tracks that talk about gratitude, self-confidence and the importance of letting go of things that no longer serve us. Some invite us to reflect on what we experienced this year, while others simply encourage us to dance and have a good time.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798669518,
+    "SourceURL": "https://www.billboard.com/lists/latin-songs-new-years/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ba553bd7f73a4cb0cd1c",
+    "Title": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
+    "Description": "British multi-talent Estelle initially made her U.S. breakthrough in 2008 with “American Boy” featuring Kanye West. Released through John Legend’s HomeSchool label and Atlantic Records, the song garnered Estelle the 2009 Grammy Award for best rap/sung collaboration.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798667365,
+    "SourceURL": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_4b131bf9f25715085b7a",
+    "Title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+    "Description": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798666045,
+    "SourceURL": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_14afdcd98b4385a4f09a",
+    "Title": "Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April",
+    "Description": "The 5-year-old boy's lawyer tells Rolling Stone he expects the evidence will show the boy would have received $20 million from his father’s earnings had the singer not died of an overdose",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798665783,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f7b306d1c2981fc63507",
+    "Title": "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
+    "Description": "Earlier this month, Billboard‘s business reporters compiled the year’s top stories in a variety of music industry sectors, including record labels, AI, publishing, touring, streaming, finance and legal — not to mention roundups of the biggest stories in the Latin and U.K. music businesses.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798665627,
+    "SourceURL": "https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e6cb8730f0730e0c0937",
+    "Title": "Neil Young Plotting Return to Road With Canadian Tour",
+    "Description": "After canceling all 2026 tour plans, rocker and the Chrome Hearts might embark on Canada jaunt next summer or 2028, Young says",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798661365,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_846da5bf475379c4b419",
+    "Title": "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
+    "Description": "ADÉLA is speaking out about the invasive fan behavior she’s witnessed since going home for the holidays this year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798660867,
+    "SourceURL": "https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
     "id": "event_f214bba3df8507597e44",
     "Title": "Beck 2027",
     "Description": "Frontier Touring · 1 upcoming listed date(s). First listed: 2027-02-18. Check the official page for latest status.",
@@ -332,7 +762,7 @@
   {
     "id": "news_ea642145f92ad8ae0e45",
     "Title": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
-    "Description": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12, 2027",
+    "Description": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -386,7 +816,7 @@
   {
     "id": "news_8ada06c6c9f83e461703",
     "Title": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
-    "Description": "The musician married his now-wife Samantha Leonard during a private ceremony in San Sebastian, Spain last December",
+    "Description": "The musician married his now-wife, Samantha Leonard, during a private ceremony in San Sebastian, Spain, last December",
     "ImageURL": [],
     "Important": false,
     "Author": "Rolling Stone",
@@ -1586,42 +2016,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_fa18aabb1398dc4503bf",
-    "Title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
-    "Description": "Even though Christmas has passed, Queen of Christmas Mariah Carey continues to rule the charts, along with all the holiday classics we love from Wham!, Ariana Grande, Kelly Clarkson and more.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798491035,
-    "SourceURL": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_56fe0b4261a37ee03a4b",
-    "Title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
-    "Description": "It’s looking a lot like Christmas on the Billboard charts dated Jan. 2, 2027. For the first time since Dwight Eisenhower was president, Christmas music occupies the No. 1 spot on both the Billboard 200 and Billboard Hot 100. Bing Crosby’s Ultimate Christmas leads the Billboard 200 for the first time and Mariah Carey’s “All I Want for Christmas Is You” tops the Hot 100 for a 26th total week.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798490888,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1309a2e639458c7ba5eb",
-    "Title": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-    "Description": "Multiple musical artists have spoken out following the U.S. military attack on Cuba Monday (Dec. 28), including Roger Waters, Emilio Estefan, Garbage and Tom Morello.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798490564,
-    "SourceURL": "https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_b8040445850b7fe6f1f4",
     "Title": "Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch”",
     "Description": "Mastodon singer-bassist Troy Sanders has opened up about the band’s finances, revealing that the bulk of their income comes from merch rather than ticket or album sales. The reveal came on the Bob Lefsetz Podcast as Sanders reflected on the changing economic conditions of being a touring band over Mastodon’s…",
@@ -1645,18 +2039,6 @@
     "Author": "Rolling Stone",
     "Date": 1798488810,
     "SourceURL": "https://www.rollingstone.com/music/music-news/future-ex-girlfriend-rape-domestic-violence-lawsuit-1235684149/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_05ab5f28bdf63e6b688f",
-    "Title": "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
-    "Description": "Three holiday favorites hit the Billboard Hot 100 for the first time each, as Stevie Wonder makes his first appearance on the chart in more than 20 years, Trans-Siberian Orchestra reaches the list for the first time ever and Elton John’s original 1973 solo version of “Step Into Christmas” jingles in, three weeks after his new update, with CMAT, debuted.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798488313,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -2988,198 +3370,6 @@
     "Date": 1797975438,
     "SourceURL": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "event_69b95df85380f0edec44",
-    "Title": "Bella Kay 2027",
-    "Description": "Frontier Touring · 6 upcoming listed date(s). First listed: 2027-04-26. Check the official page for latest status.",
-    "ImageURL": [
-      "https://frontiertouringcom.coredna.site/files/images/pages/bella-kay-2027-p6LwV1d/BEKA27-NoDate-Square ND-1080x1080.jpg"
-    ],
-    "Important": false,
-    "Author": "Frontier Touring",
-    "Date": 1797974058,
-    "DateNote": "First observed by VoidTune, not announcement date.",
-    "SourceURL": "https://www.frontiertouring.com/bellakay",
-    "Category": "Upcoming Tours",
-    "EventDates": [
-      "2027-04-26",
-      "2027-04-28",
-      "2027-04-30",
-      "2027-05-02",
-      "2027-05-03",
-      "2027-05-05"
-    ],
-    "EventItems": [
-      {
-        "Date": "2027-04-26",
-        "Venue": "Enmore Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-28",
-        "Venue": "Enmore Theatre, Sydney",
-        "Status": "Scheduled"
-      },
-      {
-        "Date": "2027-04-30",
-        "Venue": "The Fortitude Music Hall, Brisbane",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-05-02",
-        "Venue": "Forum, Melbourne",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-05-03",
-        "Venue": "Forum, Melbourne",
-        "Status": "Sold out"
-      },
-      {
-        "Date": "2027-05-05",
-        "Venue": "Powerstation, Auckland",
-        "Status": "Scheduled"
-      }
-    ],
-    "SourceKind": "Official promoter"
-  },
-  {
-    "id": "news_6ce0d68ce2d2627ad14b",
-    "Title": "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
-    "Description": "There were two main things we knew about Michael, the Michael Jackson biopic: it was not very good, and it made an insane amount of money. If a new report from Deadline is to be believed, the production also made undisclosed use of AI. According to Deadline, Lionsgate and director…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Michael-Jackson-biopic_6eb5a6.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797971567,
-    "SourceURL": "https://consequence.net/2026/12/lionsgate-reportedly-used-ai-dubbing-on-michael-in-secret/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e4327dc4a5d001380011",
-    "Title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Old Songs for Wuthering Heights (Again)[Updated]",
-    "Description": "Editors’ Note: This article has been updated to reflect new posts made by Sky Ferriera. Happy holidays from Sky Ferreira, who took to Instagram earlier today to call out stan culture and subtweet artists who she believes use their dedicated fanbases irresponsibly. While her first posts were vague in regard…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/sky-Ferreira-charli-xcx.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/sky-ferreira-leash.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797965718,
-    "SourceURL": "https://consequence.net/2026/12/sky-ferreira-blasts-stan-culture-in-new-posts/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_d3fbaee559f346f9428d",
-    "Title": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
-    "Description": "The rapper thanked Kathy Hochul “for recognizing that mistakes made more than three decades ago do not define the person I am today”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797964596,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_2288e2989fcd2b0f14e8",
-    "Title": "“Tangana Did It First”: The Enduring Legacy of El Madrileño in the Eyes of Four Latin American Artists",
-    "Description": "Five years after its release, Jorge Drexler, Gepe, Conociendo Rusia, and Ed Maverick reflect on the album that reconciled musical tradition with contemporary pop.",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/Ed-Maverick-El-Madrileno-C-Tangana.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Conociendo-Rusia-El-Madrileno-C-Tangana.jpg?quality=80",
-      "https://consequence.net/wp-content/uploads/2026/12/Gepe-El-Madrileno-C-Tangana.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797963990,
-    "SourceURL": "https://consequence.net/2026/12/c-tangana-el-madrileno-legacy-latin-america-interview/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_46bfcf9d39ee026f6ce4",
-    "Title": "Metallica’s James Hetfield Has “Perverse” Take on What Elton John’s “Tiny Dancer” Is About",
-    "Description": "Long have we communally puzzled by Bernie Taupin’s evocative lyrics for the Elton John classic “Tiny Dancer.” Well, Metallica frontman James Hetfield has his own NSFW interpretation that he shared recently for CNN Films’ upcoming documentary on Taupin. Actor Gary Oldman, who appears first in the clip, exclusively shared with People,…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2026/12/James-Hetfield-Elton-John.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1797963838,
-    "SourceURL": "https://consequence.net/2026/12/metallica-james-hetfield-elton-john-tiny-dancer/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_089dfd2535ca72afc029",
-    "Title": "Frost Children and Kim Petras Link Up for New EP",
-    "Description": "The three-track FC vs. KP is out now",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2ab1870e6035ea6002d9e4/master/pass/unnamed%20-%202026-12-22T120459.660.jpg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797960374,
-    "SourceURL": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_6f3d428304a4bfb70db4",
-    "Title": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
-    "Description": "Artist will donate all of her royalties to “organizations dedicated to advancing research and providing support for people, specifically women of color, living with autoimmune diseases”",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797959998,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_df1e4f78c58f2b218a8d",
-    "Title": "Sault Return With Surprise Album Untitled (Courage)",
-    "Description": "It’s the collective’s second release of 2026",
-    "ImageURL": [
-      "https://media.pitchfork.com/photos/6b2aa2fe110943d0ec87a781/master/pass/image%20(4).jpeg"
-    ],
-    "Important": false,
-    "Author": "Pitchfork News",
-    "Date": 1797957031,
-    "SourceURL": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_4bb9f608682dc0743ba1",
-    "Title": "Phoebe Bridgers says performing her old songs “feels like singing about a kid’s life” as she makes dig at Ryan Adams",
-    "Description": "Phoebe Bridgers has said that performing her old songs can sometimes feel like she is “singing about a kid’s life”, while commenting on Ryan Adams‘ engagement.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/08/Phoebe-Bridgers-Credit-Olof-Grind.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Asia",
-    "Date": 1797954012,
-    "SourceURL": "https://www.nme.com/news/music/phoebe-bridgers-says-performing-her-old-songs-feels-like-im-singing-about-a-kids-life-3979671",
-    "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_340083a970690705febc",
-    "Title": "Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey",
-    "Description": "“We love you, Frankie Valli,” Nick shared as the band launched into the hit with an image of the late musician projected behind them",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1797953771,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/jonas-brothers-cover-frankie-valli-in-new-jersey-1235681626/",
-    "Category": "News",
     "MusicRelevant": true
   }
 ]
