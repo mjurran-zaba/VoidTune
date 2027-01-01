@@ -20,6 +20,122 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_22aa6b99a143a9ac31c3",
+    "Title": "Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Dies at 73",
+    "Description": "Louie Pérez, a founding member, principal lyricist, and multi-instrumentalist of the pioneering Mexican-American rock band Los Lobos, died on Thursday. He was 73. According to the Los Angeles Times, the musician died after suffering a stroke. “It is with heavy hearts that we share the news that our beloved brother…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2027/01/Los-Lobos-Louie-Perez-Dead.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798803494,
+    "SourceURL": "https://consequence.net/2027/01/los-lobos-louie-perez-diez/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ded90d35845e26d64cc6",
+    "Title": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
+    "Description": "The Smashing Pumpkins have welcomed in 2027 with a special hometown performance featuring My Chemical Romance guitarist Frank Iero – watch the footage below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2027/01/smashing_pumpkins_nye.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798802626,
+    "SourceURL": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_f706a66d2688c0b7f7e5",
+    "Title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+    "Description": "Lana Del Rey has announced two new albums, ‘Stove’ and ‘You’ve Got A Friend’ – check out the tracklists and release details below.",
+    "ImageURL": [
+      "https://www.nme.com/wp-content/uploads/2027/01/Lana_Del_Rey_Chuck_Grant.jpg"
+    ],
+    "Important": false,
+    "Author": "NME Asia",
+    "Date": 1798796935,
+    "SourceURL": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+    "Category": "Asia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_da5cdeef2238c069ef5b",
+    "Title": "Alicia Keys to Host 2027 Grammys",
+    "Description": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798780800,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_fbd383d56c30b3fdb671",
+    "Title": "Alicia Keys Set to Host 2027 Grammys",
+    "Description": "Alicia Keys is set to host the 2027 Grammys. The singer, songwriter and producer will become the first woman to host Music’s Biggest Night three times. She previously hosted in 2019 and 2020, before turning host duties over to comedian Trevor Noah, who hosted the last six years.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798780800,
+    "SourceURL": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_ab60a9f92c57d93fc59c",
+    "Title": "Tinky Winky Ceritakan Pilihan Adul Menekuni Musik di Singel Anak Tetangga",
+    "Description": "Tumbuh di lingkungan yang dekat dengan dunia kepolisian, Adul, vokalis Tinky Winky, melihat banyak teman sebayanya memilih menjadi abdi negara. Sementara itu, ia justru memutuskan untuk menekuni musik. Pengalaman personal tersebut menjadi latar belakang lahirnya singel terbaru Tinky Winky, “Anak Tetangga”, yang dirilis pada 25 November 2026.",
+    "ImageURL": [
+      "https://pophariini.com/wp-content/uploads/2026/12/Photo-Group-2-e1798009877434.webp"
+    ],
+    "Important": false,
+    "Author": "POP Hari Ini",
+    "Date": 1798779647,
+    "SourceURL": "https://pophariini.com/sehidup-semusik/tinky-winky-ceritakan-pilihan-adul-menekuni-musik-di-singel-anak-tetangga/",
+    "Category": "Indonesia",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_48d3dfb54956a6cf82c4",
+    "Title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+    "Description": "Louie Pérez, a founding member and the primary lyricist of Los Lobos — the East L.A., Mexican-American rock band who had a No. 1 breakthrough hit on the Billboard Hot 100 and Hot Latin Songs charts with their recording of “La Bamba” in 1987, and whose decades-long career has included four Grammy Award wins — died on Thursday, Dec. 31, the group confirmed. Pérez was 73.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798779232,
+    "SourceURL": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_8aed034244592c3b3976",
+    "Title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+    "Description": "The musician made a brief appearance during the telecast to help ring in the New Year",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798778228,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_beaf9f1e31b2214b3636",
+    "Title": "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
+    "Description": "Lainey Wilson, who’s set to debut new song “Ride All Night” live during her performance on Dick Clark’s New Year’s Rockin’ Eve 2027 on ABC and Disney+, has announced a new album.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798769461,
+    "SourceURL": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_41c5dc0c2b3130fda3fb",
     "Title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
     "Description": "It was the worst of times and then the best of times — at least when it comes to progress on new music — for Chappell Roan this year. The hitmaker behind “Pink Pony Club” and “Good Luck, Babe!” sent a year-end email update to her fan list on Thursday (Dec. 31) that addressed both the struggles of 2026 and the status of her highly-anticipated sophomore album.",
@@ -584,10 +700,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/adela_live_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798716782,
     "SourceURL": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -598,10 +714,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Matt_Crossick_Ian_West.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798714054,
     "SourceURL": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -612,10 +728,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/tinashe_photo_2026.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798712010,
     "SourceURL": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -626,10 +742,10 @@
       "https://www.nme.com/wp-content/uploads/2026/12/Emilee_Chinn_Matt_Winkelmeyer.jpg"
     ],
     "Important": false,
-    "Author": "NME Asia",
+    "Author": "NME Music",
     "Date": 1798709976,
     "SourceURL": "https://www.nme.com/news/music/robbie-williams-defends-justin-timberlake-documentary-backlash-lost-our-minds-3980076",
-    "Category": "Asia",
+    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2150,42 +2266,6 @@
     "SourceKind": "Official promoter"
   },
   {
-    "id": "news_f40729808068bc2319c6",
-    "Title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
-    "Description": "2026 has been a fascinating year for sneaker culture. Between rising retail prices, a shifting resale market and a growing number of releases sitting on shelves, the sneaker economy finally feels like it’s beginning to heal. For the first time in my memory, I’m 27, starting last year, I could walk into a local sneaker store and see walls lined with Jordans, from coveted retros to more accessible general releases. Suddenly, getting the sneakers you wanted didn’t feel like winning the lottery. No ",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798590600,
-    "SourceURL": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_aff70e750b05b477af9e",
-    "Title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
-    "Description": "The 49th annual Kennedy Center Honors averaged 3.85 million preliminary viewers, up 28% compared to the 2025 edition. The biggest difference between the two shows is that President Donald Trump’s role was lessened. Last year, he became the first sitting or former president to host the show. This year, there was no formal host. There were three reaction shots of President Trump in the audience at Capital One Arena in Washington, D.C., but his role was not so great as to drive people who can’t sta",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798582665,
-    "SourceURL": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_62b3b8e76c28759a3d5c",
-    "Title": "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
-    "Description": "Days before the breach-of-contract lawsuit filed against former THE BOYZ member Ju Haknyeon by his agency was set to go to trial last December, the K-pop star told Billboard that losing the case would be financially ruinous. But two recent rulings from a Seoul court have gone his way.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798580104,
-    "SourceURL": "https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_f341eaa75ea2b0892936",
     "Title": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
     "Description": "Singer-songwriter picked 35 songs she said inspired her as she worked on her new book and album this year",
@@ -2854,18 +2934,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_b2cbeeb5260c2054f241",
-    "Title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
-    "Description": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature film, is the “Taylor” heard on the track",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798374834,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_0672d9133a62c508fe74",
     "Title": "Australia’s Beyond The Valley festival cancels first two days due to extreme heat and bushfire risk",
     "Description": "Australia’s Beyond The Valley festival has cancelled its first two days due to forecasts of extreme heat, strong winds and an increased risk of bushfires.",
@@ -2947,18 +3015,6 @@
     "Date": 1798337894,
     "SourceURL": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_069a59e8f07d2cc76790",
-    "Title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
-    "Description": "“Enjoy my mixtape or don’t but i hope you do,” singer wrote Saturday",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798317626,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
-    "Category": "Releases News",
     "MusicRelevant": true
   },
   {
@@ -3359,60 +3415,6 @@
     "Date": 1798107414,
     "SourceURL": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
     "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c6395df94ef55c840174",
-    "Title": "Thundercat to feature on Jamiroquai’s first new album in 10 years: “It’s gonna be great”",
-    "Description": "Thundercat has confirmed that he will appear on Jamiroquai’s forthcoming ninth studio album.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/Frazer_Harrison_Medios_yMedia.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798104833,
-    "SourceURL": "https://www.nme.com/news/music/thundercat-to-feature-jamiroquai-first-new-album-in-10-years-3979865",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_3f947244c1e1af17d16b",
-    "Title": "NOA 新規公演決定！",
-    "Description": "NOA 2027 TOUR “CLEAN+NOISE” WHAT’S YOURS?が開催決定! 公演ページはこちら!!",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Creativeman",
-    "Date": 1798091897,
-    "SourceURL": "https://www.creativeman.co.jp/2026/12/24/110537/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_c3cdb3d0a0e06696295c",
-    "Title": "Dhira Bongs Angkat Hubungan Tanpa Status Lewat Video Musik Ketahuan Sedunia",
-    "Description": "Dhira Bongs merilis video musik “Ketahuan Sedunia” pada 9 Desember 2026. Mengusung konsep komedi romantis dengan sentuhan humor absurd, video ini mengambil latar permainan mahjong untuk menggambarkan dinamika hubungan dua orang yang lebih dari sekadar teman, tetapi belum memiliki status yang jelas.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/1.-Horizontal-Dhira-Bongs-e1797830992738.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1798088415,
-    "SourceURL": "https://pophariini.com/sehidup-semusik/dhira-bongs-angkat-hubungan-tanpa-status-lewat-video-musik-ketahuan-sedunia/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ed4f4b32b16c4b0fe7ce",
-    "Title": "Setelah 11 Tahun Hiatus, HAMUN Kembali lewat Singel BLESSED IS THE FLAME",
-    "Description": "Trio doom/sludge metal asal Bogor, HAMUN, kembali merilis karya setelah menjalani masa hiatus. Menjelang akhir 2026, mereka memperkenalkan singel terbaru berjudul “BLESSED IS THE FLAME” yang kini dapat didengarkan melalui Bandcamp.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Ghostly-Trio-in-Grainy-Noir.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1798086861,
-    "SourceURL": "https://pophariini.com/news/setelah-11-tahun-hiatus-hamun-kembali-lewat-singel-blessed-is-the-flame/",
-    "Category": "Indonesia",
     "MusicRelevant": true
   }
 ]
