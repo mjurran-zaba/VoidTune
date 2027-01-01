@@ -20,6 +20,298 @@
     "DateNote": "Legacy future timestamp normalized; original publication date unknown."
   },
   {
+    "id": "news_d630a94a15b886878440",
+    "Title": "Chappelle Roan, Sabrina Carpenter Tease New Music to Kick Off 2027",
+    "Description": "Outside of standout releases from Charli xcx, Tinashe, and Olivia Rodrigo, 2026 was a relatively subdued year for mainstream pop. Already, 2027 is shaping up to be a much bigger one. Billie Eilish, Dua Lipa, SZA, and Clairo have all teased new music for the coming months, and that was…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2027/01/Chappelle-Roan-Sabrina-Carpenter.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798840442,
+    "SourceURL": "https://consequence.net/2027/01/chappelle-roan-sabrina-carpenter-new-music-2027/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9e36ff274fe7825627a0",
+    "Title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+    "Description": "Anne Hathaway is expressing interest in potentially collaborating with Taylor Swift.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798836569,
+    "SourceURL": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_e18ce98220ad82a6c187",
+    "Title": "Tainy Releasing New Album Bestia Next Week",
+    "Description": "Penélope Cruz narrates a trailer for the Data follow-up",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b38013f468fe81a92520f95/master/pass/tainy-new-album.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798832542,
+    "SourceURL": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_c3e9819617e076ed32f9",
+    "Title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+    "Description": "Chappell Roan is looking back at some of her most memorable fashion moments of 2026.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798830922,
+    "SourceURL": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_da50d1c33a455c11e53a",
+    "Title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+    "Description": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b37f48fe6e89ac022906278/master/pass/los-lobos-loiue-perez.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798829656,
+    "SourceURL": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_006c2988a151569f80c6",
+    "Title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
+    "Description": "The pop star announced she was planning to direct her feature debut film back in 2022",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798829479,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a642276decdfae888033",
+    "Title": "Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’",
+    "Description": "The pop star called 2026 \"maybe the worst year of my life\"",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798827098,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7a6410f8219be2c50595",
+    "Title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+    "Description": "JoJo ended the year on a high note by getting engaged to jazz pianist Emmet Cohen.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798826152,
+    "SourceURL": "https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9cbd923803d6a33a16cc",
+    "Title": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+    "Description": "The annual U.K. fireworks show also included a remembrance of Michael Caine",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798821174,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_5ec7ce393d658d776861",
+    "Title": "Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’",
+    "Description": "Taylor Swift is sharing a hopeful message for 2027.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798819984,
+    "SourceURL": "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_496355bf802e7c329c76",
+    "Title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+    "Description": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798817045,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b20a011ac63087b0bd32",
+    "Title": "Alicia Keys to Host 2027 Grammys",
+    "Description": "Seventeen-statuette holder Keys returns after hosting in 2019 and 2020",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b37c1acb5d497300963b563/master/pass/alicia-keys-grammys-2027.jpg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798816354,
+    "SourceURL": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_10c0b428126cab0b4541",
+    "Title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
+    "Description": "From career milestones to new music releases to major announcements and those little important moments, Billboard highlights uplifting moments in Latin music. In our first edition of 2027, we look at how Latin artists bid farewell to 2026 and ushered in the new year.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798815600,
+    "SourceURL": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/",
+    "Category": "Live News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_3b0991e1f2548a3cf82d",
+    "Title": "Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago",
+    "Description": "My Chemical Romance’s Frank Iero joined the band for their hometown set",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798814628,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_76965156013fdfb5f9b2",
+    "Title": "Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘New Year’s Rockin’ Eve’",
+    "Description": "The singer revisited her hit from The Lizzie Maguire Movie during the annual New Year's Eve show",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798814247,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/hilary-duff-new-years-rockin-eve-performance-1235685296/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_a6777cbc6d3d2f43fb0e",
+    "Title": "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+    "Description": "The singer and songwriter's sisters Amma and Absolutely joined to perform the optimistic This Music May Contain Hope single",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798813596,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/raye-performs-joy-new-years-rockin-eve-1235685270/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_11c72b24d4063b2e4741",
+    "Title": "Otto Benson Drops New Batch of Pocket Loops",
+    "Description": "An ambient downtempo record is 2027’s new-year release from the NYC producer",
+    "ImageURL": [
+      "https://media.pitchfork.com/photos/6b36645416aadd1c7d2f410f/master/pass/otto-b-press-pic.jpeg"
+    ],
+    "Important": false,
+    "Author": "Pitchfork News",
+    "Date": 1798813562,
+    "SourceURL": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_811445aa1db6ab037cc9",
+    "Title": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+    "Description": "The musician closes out a stellar year, releasing new album Day and Night and having an older song climb the charts",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798812712,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_9e7f3deac1baaae4ec96",
+    "Title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+    "Description": "More than 300 songs have peaked at No. 27 on the Billboard Hot 100, and despite not hitting No. 1 or even the top 10, many remain in playlists, and happily in fans’ ears and minds, years later.",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Billboard",
+    "Date": 1798812000,
+    "SourceURL": "https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_0f777c6dd55e2612544e",
+    "Title": "Watch Lainey Wilson Ring in the New Year With ‘Just a Woman,’ ‘Ride All Night’",
+    "Description": "The country star headlined Dick Clark’s New Year’s Rockin’ Eve in New York's Times Square",
+    "ImageURL": [],
+    "Important": false,
+    "Author": "Rolling Stone",
+    "Date": 1798811913,
+    "SourceURL": "https://www.rollingstone.com/music/music-news/lainey-wilson-performs-new-years-eve-2027-1235685638/",
+    "Category": "News",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_2e762038291908b040a0",
+    "Title": "Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Castronovo’s Passing",
+    "Description": "Journey performed on Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest, which marked their first gig since the passing of longtime drummer Deen Castronovo. Castronovo had officially announced his departure from the band on December 9th, and was replaced by Brian Tichy. Sadly, Castronovo died a few days later…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2027/01/Journey.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798810678,
+    "SourceURL": "https://consequence.net/2027/01/journey-new-years-rockin-eve/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_b9c6435d6222473cecd1",
+    "Title": "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+    "Description": "The Smashing Pumpkins rang in 2027 in the Midwest with a three-song performance on Dick Clark’s New Years’ Rockin’ Eve with Ryan Seacrest from their hometown of Chicago. Get Smashing Pumpkins Tickets The band featured a unique lineup for the televised gig, with guitarists James Iha and Kiki Wong unavailable…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2026/12/Smashing-Pumpkins.jpeg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798809810,
+    "SourceURL": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/",
+    "Category": "Discovery",
+    "MusicRelevant": true
+  },
+  {
+    "id": "news_7d43ffea5491a182cdb6",
+    "Title": "Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTIA with Penélope Cruz-Narrated Video",
+    "Description": "Tainy is getting ready to raise the curtain on his next musical chapter. The Grammy-winning Puerto Rican producer, whose work has helped define the sound of artists like Bad Bunny and J Balvin, closed out 2026 by sharing a new teaser for his long-awaited sophomore album, BESTIA, narrated by Oscar-winning…",
+    "ImageURL": [
+      "https://consequence.net/wp-content/uploads/2027/01/Tainy-teases-new-album-Bestia.jpg?quality=80"
+    ],
+    "Important": false,
+    "Author": "Consequence",
+    "Date": 1798807218,
+    "SourceURL": "https://consequence.net/2027/01/tainy-new-album-teaser-penelope-cruz/",
+    "Category": "Releases News",
+    "MusicRelevant": true
+  },
+  {
     "id": "news_22aa6b99a143a9ac31c3",
     "Title": "Los Lobos Co-Founder and Chicano Rock Pioneer Louie Pérez Dies at 73",
     "Description": "Louie Pérez, a founding member, principal lyricist, and multi-instrumentalist of the pioneering Mexican-American rock band Los Lobos, died on Thursday. He was 73. According to the Los Angeles Times, the musician died after suffering a stroke. “It is with heavy hearts that we share the news that our beloved brother…",
@@ -59,18 +351,6 @@
     "Date": 1798796935,
     "SourceURL": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
     "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_da5cdeef2238c069ef5b",
-    "Title": "Alicia Keys to Host 2027 Grammys",
-    "Description": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798780800,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -1529,30 +1809,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_8e2978aa97799b49a83a",
-    "Title": "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
-    "Description": "Bruno Mars’ “I Just Might” breaks the record for the longest-leading No. 1 on Billboard’s Hot R&B Songs chart, claiming an unprecedented 49th week at the summit of the 12-year-old ranking. With the feat, on the chart dated Jan. 2, 2027, “I Just Might” overtakes the 48-week reign of The Weeknd’s “Blinding Lights” in 2020-21.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798649520,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/bruno-mars-just-might-number-1-record-hot-rb-songs-chart-1236414955/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_bbf3a4bb51a2310036da",
-    "Title": "Zach Bryan Reveals Wife Samantha Is Expecting Their First Baby: ‘Haven’t Stopped Smiling in Months’",
-    "Description": "Zach Bryan is going to be a dad.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798649181,
-    "SourceURL": "https://www.billboard.com/music/music-news/zach-bryan-wife-samantha-pregnant-couple-first-baby-1236414952/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_ea642145f92ad8ae0e45",
     "Title": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
     "Description": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12",
@@ -1619,18 +1875,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_5434a11bc4f4e287e759",
-    "Title": "The Defining Moments for Reparto Music in 2026",
-    "Description": "Reparto — a genre that was once not supported in Cuba because of its explicit lyrics that often reflected the poverty, struggles and street life of the island’s marginalized neighborhoods — has become one of the fastest-growing movements in 2026.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798642800,
-    "SourceURL": "https://www.billboard.com/lists/cuba-reparto-music-defining-moments/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_1f248e72980b6f46e0bd",
     "Title": "EXO’s Baekhyun, Chen and Xiumin to officially leave group",
     "Description": "EXO’s Baekhyun, Chen and Xiumin are officially leaving the group, SM Entertainment has confirmed.",
@@ -1641,18 +1885,6 @@
     "Author": "NME Music",
     "Date": 1798641439,
     "SourceURL": "https://www.nme.com/news/music/exos-baekhyun-chen-and-xiumin-to-officially-leave-group-3980041",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_322d886384b2f02169df",
-    "Title": "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
-    "Description": "Just days before the end of a year in which by Taracá — an album rooted in the traditions of Uruguayan folk music — earned him two Grammy nominations, Jorge Drexler is making me a cup of coffee in his studio in Madrid’s Chueca neighborhood. We sit down to chat next to a display case holding several of his Latin Grammys, along with the Oscar and Goya awards he won in 2005 and 2011, respectively, both for best original song.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798639200,
-    "SourceURL": "https://www.billboard.com/music/latin/jorge-drexler-taraca-grammy-nominations-2027-interview-1236414595/",
     "Category": "News",
     "MusicRelevant": true
   },
@@ -1957,30 +2189,6 @@
     "Date": 1798622930,
     "SourceURL": "https://www.nme.com/news/music/mazzy-star-founding-member-suki-ewers-dies-aged-66-we-have-lost-a-true-artist-3980023",
     "Category": "Asia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_82ea87e9fd3669112b59",
-    "Title": "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
-    "Description": "K-pop boyband EXO will turn over a new leaf in 2027 with the departure of Baekhyun, Chen, and Xiumin.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798610776,
-    "SourceURL": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a67198520b60e91593b1",
-    "Title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
-    "Description": "Olivia Rodrigo and Jamie Miller will wear the respective Australian chart crowns into the New Year.",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Billboard",
-    "Date": 1798607757,
-    "SourceURL": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2555,18 +2763,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_f8adc220c90b65839fc1",
-    "Title": "Noah Kahan Pens Heartfelt Letter to Fans and 2026: ‘I Feel Like the Luckiest Man Alive’",
-    "Description": "Kahan showed gratitude for his fans and tremendous year, which included his \"ugly ass\" appearing on the cover of Rolling Stone this June",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798497344,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_8e420f57325c0c1d5a62",
     "Title": "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
     "Description": "Pink Floyd legend Roger Waters, Rage Against the Machine guitarist Tom Morello, and Garbage singer Shirley Manson are among the musicians condemning the United States’ overnight military strikes on Cuba. The strikes on a military facility and naval shipyard in Havana were the United States’ first bombing of Cuba since…",
@@ -2596,18 +2792,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_0f01ad7c076667b55c43",
-    "Title": "Future’s Ex-Girlfriend Accuses Him of Rape and Domestic Violence in Lawsuit",
-    "Description": "Brittni Mealy, the mother of the rapper’s son, alleges he repeatedly sexually and physically assaulted her during their relationship",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798488810,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/future-ex-girlfriend-rape-domestic-violence-lawsuit-1235684149/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_23e6cd9d09c80872727b",
     "Title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
     "Description": "After weeks of uncertainty and the cancellation of two concerts, Shakira’s return to Brazil is taking shape. Preparations are underway for the remaining dates of her “Las Mujeres Ya No Lloran World Tour” in the country, with stage construction already in progress in Fortaleza. According to Billboard Brasil, production crews…",
@@ -2622,18 +2806,6 @@
     "MusicRelevant": true
   },
   {
-    "id": "news_628ed74d2798d185a917",
-    "Title": "Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’",
-    "Description": "The alt-pop singer had some choice words about an alleged Del Rey song making the rounds on the internet",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798479873,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
     "id": "news_bbdafb58d1ce716b9392",
     "Title": "Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch",
     "Description": "Ozuna certainly knows how to make an entrance. During his long-awaited homecoming concert at the Coliseo de Puerto Rico José Miguel Agrelot over the weekend the reggaeton star took a baseball bat to a blue Porsche in one of the more extravagant moments of the evening. As seen in footage…",
@@ -2645,18 +2817,6 @@
     "Date": 1798478531,
     "SourceURL": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_503fcba29f612abc782a",
-    "Title": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
-    "Description": "Guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798478301,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2729,18 +2889,6 @@
     "Date": 1798472874,
     "SourceURL": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/",
     "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_1afb0a462668bfb431e1",
-    "Title": "Harry Styles Gives a Peek Inside the ‘Kissco’ Sessions in Surprise ‘Berlin, Berlin’ Video",
-    "Description": "The 10-minute video posted to Styles’ social media shows the recording sessions behind his fourth record, Kiss All the Time. Disco, Occasionally",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798470618,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/harry-styles-berlin-berlin-music-video-1235683967/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -2853,42 +3001,6 @@
     "Date": 1798434044,
     "SourceURL": "https://pophariini.com/sehidup-semusik/bilal-indrajaya-persembahkan-ulang-tahun-kita-untuk-putra-pertamanya/",
     "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_465645b7d77a1045b06e",
-    "Title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
-    "Description": "Rapper canceled the remainder of his African tour following the incident",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798417490,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
-    "Category": "Live News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_338de0153ed58d26640c",
-    "Title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
-    "Description": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798406436,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
-    "Category": "Releases News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_9f8c6ff99a6d1234bcf3",
-    "Title": "Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70",
-    "Description": "Drummer also formed dub band Dreadzone following stint in Mick Jones’ post-Clash outfit",
-    "ImageURL": [],
-    "Important": false,
-    "Author": "Rolling Stone",
-    "Date": 1798393820,
-    "SourceURL": "https://www.rollingstone.com/music/music-news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead-obit-1235683743/",
-    "Category": "News",
     "MusicRelevant": true
   },
   {
@@ -3302,119 +3414,6 @@
     "Date": 1798127705,
     "SourceURL": "https://consequence.net/2026/12/zakk-wylde-national-anthem-seahawks-rams-christmas-day-game/",
     "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a7228715654b74aeb161",
-    "Title": "Shane MacGowan: The Drunk Poet Who Saved Christmas",
-    "Description": "Editor’s Note: This article was originally published in 2023. On November 30th, 2023, Celtic punk legend and The Pogues frontman Shane MacGowan passed away at the age of 65. A gifted songwriter and lyricist, MacGowan left an unmistakable mark on music history, both as a member of The Pogues and…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2023/11/Shane-MacGowan-2.jpeg?quality=80",
-      "https://consequence.net/wp-content/uploads/2023/11/shane-macgowan-the-pogues-fairy-tale-of-new-york-Photo-by-Tim-RoneyGetty-Images.jpg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1798126102,
-    "SourceURL": "https://consequence.net/2026/12/shane-macgowan-fairytale-of-new-york/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_ed2dfcc600b983d71a08",
-    "Title": "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
-    "Description": "A petition to rename Birmingham Airport in the UK after hometown hero Ozzy Osbourne has been rejected despite amassing nearly 80,000 signatures. According to Birmingham Now, an airport spokesperson stated, “We have been clear that Birmingham Airport will not be renamed Ozzy Osbourne Airport, and our position remains unchanged.” Get…",
-    "ImageURL": [
-      "https://consequence.net/wp-content/uploads/2025/07/Untitled-3_81854a.jpeg?quality=80"
-    ],
-    "Important": false,
-    "Author": "Consequence",
-    "Date": 1798125762,
-    "SourceURL": "https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/",
-    "Category": "Discovery",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_11711a54c340194a24a8",
-    "Title": "Tributes paid as New York rapper Tragedy Khadafi dies aged 55: “There is no one to take ya place”",
-    "Description": "The influential New York rapper Tragedy Khadafi has died at the age of 55.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/tragedy_khadafi_rip.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798121460,
-    "SourceURL": "https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_a188aef6e4b468707fc3",
-    "Title": "de-Luma Angkat Cerita Hubungan Tidak Sehat di Singel Perdana",
-    "Description": "Band pop alternatif asal Pontianak, de-Luma, resmi memperkenalkan diri melalui singel perdana bertajuk “Lana” yang dilepas 14 Oktober 2026 lalu. Digawangi oleh empat personel perempuan, lagu ini mengangkat cerita tentang pengalaman berada dalam hubungan tidak sehat yang dipenuhi manipulasi, kontrol berlebihan, hingga perlakuan yang perlahan mengikis jati diri seseorang.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/Untitled-Design-60.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1798120801,
-    "SourceURL": "https://pophariini.com/news/de-luma-angkat-cerita-hubungan-tidak-sehat-di-singel-perdana/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_f2df07ff35065dcc4c00",
-    "Title": "Foals drummer Jack Bevan reveals cameo and soundtrack appearance in Robert Eggers’ ‘Werwulf’",
-    "Description": "Foals drummer Jack Bevan has revealed that he makes a cameo appearance in Robert Eggers’ new horror film Werwulf and has contributed to its soundtrack.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/jack_bevan_foals.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798115663,
-    "SourceURL": "https://www.nme.com/news/music/foals-drummer-jack-bevan-cameo-soundtrack-appearance-robert-eggers-werwulf-3979881",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_e07e6e0090756c4face4",
-    "Title": "Alkateri dan SYMA Utilized Garap Tas Edisi Terbatas untuk Flex-Con 2026",
-    "Description": "Unit indie pop asal Bandung, Alkateri, berkolaborasi dengan merek fesyen lokal SYMA Utilized melalui koleksi bertajuk No Particular Direction. Kolaborasi ini menghasilkan Peach Alkateri Tote Bag yang akan diperkenalkan di Flex-Con 2026 pada 24–27 Desember 2026, bertempat di Trans Convention Centre (TCC), Trans Studio Mall, Bandung.",
-    "ImageURL": [
-      "https://pophariini.com/wp-content/uploads/2026/12/SYMA-Alkateri.webp"
-    ],
-    "Important": false,
-    "Author": "POP Hari Ini",
-    "Date": 1798110012,
-    "SourceURL": "https://pophariini.com/papparappop/alkateri-dan-syma-utilized-garap-tas-edisi-terbatas-untuk-flex-con-2026/",
-    "Category": "Indonesia",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_68b05a3d01ab917c647f",
-    "Title": "Spain confirms Eurovision 2027 boycott over Israel’s participation",
-    "Description": "Spain has confirmed it will boycott the Eurovision Song Contest for a second consecutive year in protest at Israel’s participation.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/eurovision_song_contest.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798109594,
-    "SourceURL": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873",
-    "Category": "News",
-    "MusicRelevant": true
-  },
-  {
-    "id": "news_beed3e04f76ef1b4b92e",
-    "Title": "Samaritans to close music festival service after more than 50 years",
-    "Description": "Samaritans is set to close its dedicated music festival service after more than 50 years.",
-    "ImageURL": [
-      "https://www.nme.com/wp-content/uploads/2026/12/samaritans_logo_image.jpg"
-    ],
-    "Important": false,
-    "Author": "NME Music",
-    "Date": 1798107414,
-    "SourceURL": "https://www.nme.com/news/music/samaritans-to-close-music-festival-service-after-more-than-50-years-3979869",
-    "Category": "Live News",
     "MusicRelevant": true
   }
 ]
